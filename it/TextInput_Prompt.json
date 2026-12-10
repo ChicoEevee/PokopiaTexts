@@ -1,0 +1,11 @@
+{
+ "TextInput_Prompt_0001": "Inserisci il nome della città.",
+ "TextInput_Prompt_0002": "Inserisci il tuo nome (non potrai cambiarlo in seguito).",
+ "TextInput_Prompt_0003": "Inserisci un indirizzo.",
+ "TextInput_Prompt_0004": "Inserisci una password.",
+ "TextInput_Prompt_0005": "Inserisci il nome dell'isola.",
+ "TextInput_Prompt_0006": "Spiega il motivo della segnalazione.",
+ "TextInput_Prompt_0007": "Inserisci la sequenza magica.",
+ "TextInput_Prompt_0008": "Puoi inserire una nota da aggiungere al backup.",
+ "TextInput_Prompt_0009": "Inserisci il codice seriale o la password."
+}

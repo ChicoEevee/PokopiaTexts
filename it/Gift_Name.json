@@ -1,0 +1,17 @@
+{
+ "Gift_Name_0002": "Dono per l'acquisto entro una certa data",
+ "Gift_Name_0003": "Dono: <fqty(1)><$iname;0(lnum1)>",
+ "Gift_Name_0004": "Dono: set di oggetti",
+ "Gift_Name_0005": "Dono: oggetto",
+ "Gift_Name_0006": "Dono: set di materiali",
+ "Gift_Name_0007": "Dono: set di bacche",
+ "Gift_Name_0008": "Dono: Monete Life",
+ "Gift_Name_0009": "Dono: set di elementi d'arredo",
+ "Gift_Name_0010": "Dono: set utile per la vita di tutti i giorni",
+ "Gift_Name_0011": "Dono per l'acquisto in negozio",
+ "Gift_Name_0012": "Dono per l'acquisto della versione scaricabile",
+ "Gift_Name_0013": "Dono per l'acquisto della guida strategica",
+ "Gift_Name_0014": "Buon compleanno!",
+ "Gift_Name_0015": "Dono per l'acquisto",
+ "Gift_Name_0016": "Dono: <fqty(2)><$iname;0(lnum1)>"
+}

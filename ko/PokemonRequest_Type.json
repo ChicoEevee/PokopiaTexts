@@ -1,0 +1,11 @@
+{
+ "PokemonRequest_Type_0001": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)><br><$cdef(27)><dgt2;1(lnum2)></color>개 주자!",
+ "PokemonRequest_Type_0002": "새로 집을 짓자!",
+ "PokemonRequest_Type_0003": "<$cdef(27)><$hatname;0(lnum1)></color><ko(2)> 만들자!",
+ "PokemonRequest_Type_0004": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)> 만들어서<br><$cdef(27)><$cname;1(lnum4)></color>에게 주자!",
+ "PokemonRequest_Type_0009": "<$cdef(27)><$gquestdest;0(lnum1)></color>까지 가는 길을<br>걷기 쉽게 정비하자!",
+ "PokemonRequest_Type_0017": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)><br>보금자리 근처에 두자!",
+ "PokemonRequest_Type_0018": "<$cdef(27)><$cname;0(lnum1)></color>의 근처로<br><$cdef(27)><$cname;1(lnum2)></color><ko(2)> 데려가자!",
+ "PokemonRequest_Type_0019": "<$cdef(27)><$cname;0(lnum1)></color><ko(4)><br>함께 나오도록 사진을 찍자!",
+ "PokemonRequest_Type_0050": "<$cdef(27)><$cname;0(lnum1)></color>에게<br>말을 걸어 보자!"
+}

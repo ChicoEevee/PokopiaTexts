@@ -1,0 +1,11 @@
+{
+ "TextInput_Prompt_0001": "Quel nom souhaitez-vous donner à la ville ?",
+ "TextInput_Prompt_0002": "Quel est votre nom ? (Vous ne pourrez pas le modifier.)",
+ "TextInput_Prompt_0003": "Veuillez entrer une adresse où vous rendre.",
+ "TextInput_Prompt_0004": "Veuillez saisir le mot de passe.",
+ "TextInput_Prompt_0005": "Quel nom souhaitez-vous donner à l'île ?",
+ "TextInput_Prompt_0006": "Pour quelle raison souhaitez-vous envoyer ce rapport ?",
+ "TextInput_Prompt_0007": "Quel est le code magique ?",
+ "TextInput_Prompt_0008": "Vous pouvez ajouter une note à la sauvegarde de secours.",
+ "TextInput_Prompt_0009": "Quel est le code ou le mot de passe ?"
+}

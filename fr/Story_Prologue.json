@@ -1,0 +1,12 @@
+{
+ "Story_Prologue_0000": "Bonjour, toi !<br>Tu dormais profondément, dis donc !",
+ "Story_Prologue_0001": "Oh, que se passe-t-il ? Cherches-tu quelque chose ?",
+ "Story_Prologue_0002": "Oooh, un <$cdef(27)>Pokédex</color>... et en plus, c'est le modèle équipé<br>d'un appareil photo !",
+ "Story_Prologue_0003": "Est-ce l'endroit où tu habitais avant ?<br>C'est très joli !",
+ "Story_Prologue_0004": "C'est une photo de toi, pas vrai ? La personne qui<br>te câline semble beaucoup compter pour toi !<clear><br>Te souviens-tu de son apparence ?",
+ "Story_Prologue_0005": "Oooh, je vois...<br>C'est donc à cela que cette personne ressemblait ?",
+ "Story_Prologue_0006": "D'accord ! Est-ce que tu peux décrire son apparence<br>un peu plus en détail ?",
+ "Story_Prologue_0007": "Eh bien ! Tu as un véritable don pour la <$cdef(27)>transformation</color> !<br>Veux-tu partir à l'aventure sous cette forme ?",
+ "Story_Prologue_0008": "Oh ! As-tu besoin de plus de temps pour te remémorer<br>l'apparence de la personne qui s'occupait de toi ?",
+ "Story_Prologue_0009": "Allons... On dirait que ton esprit est encore embrumé..."
+}

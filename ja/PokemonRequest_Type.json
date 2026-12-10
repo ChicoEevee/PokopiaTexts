@@ -1,0 +1,11 @@
+{
+ "PokemonRequest_Type_0001": "<$cdef(27)><$iname;0(lnum1)></color>を<$cdef(27)><dgt2;1(lnum2)></color>コ<br>あげよう！",
+ "PokemonRequest_Type_0002": "<新:あたら>しく　<家:いえ>を<建:た>てよう！",
+ "PokemonRequest_Type_0003": "<$cdef(27)><$hatname;0(lnum1)></color>を<作:つく>ろう！",
+ "PokemonRequest_Type_0004": "<$cdef(27)><$iname;0(lnum1)></color>を　<作:つく>って<br><$cdef(27)><$cname;1(lnum4)></color>に　あげよう！",
+ "PokemonRequest_Type_0009": "<$cdef(27)><$gquestdest;0(lnum1)></color>までの<道:みち>を<br><歩:ある>きやすく　<整:ととの>えよう！",
+ "PokemonRequest_Type_0017": "<$cdef(27)><$iname;0(lnum1)></color>を<br>すみかの<近:ちか>くに<置:お>こう！",
+ "PokemonRequest_Type_0018": "<$cdef(27)><$cname;0(lnum1)></color>の<近:ちか>くまで<br><$cdef(27)><$cname;1(lnum2)></color>を<連:つ>れて<行:い>こう！",
+ "PokemonRequest_Type_0019": "<$cdef(27)><$cname;0(lnum1)></color>と<br><一緒:いっしょ>に<写:うつ>った<写真:しゃしん>を<撮:と>ろう！",
+ "PokemonRequest_Type_0050": "<$cdef(27)><$cname;0(lnum1)></color>に<br><話:はな>しかけてみよう！"
+}

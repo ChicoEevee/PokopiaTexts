@@ -1,0 +1,11 @@
+{
+ "PokemonRequest_Type_0001": "送出<$cdef(27)><dgt2;0(lnum2)></color>個<br><$cdef(27)><$iname;1(lnum1)></color>吧！",
+ "PokemonRequest_Type_0002": "建造新的房子吧！",
+ "PokemonRequest_Type_0003": "打造<$cdef(27)><$hatname;0(lnum1)></color>吧！",
+ "PokemonRequest_Type_0004": "製作<$cdef(27)><$iname;0(lnum1)></color><br>送給<$cdef(27)><$cname;1(lnum4)></color>吧！",
+ "PokemonRequest_Type_0009": "整理通往<$cdef(27)><$gquestdest;0(lnum1)></color>的道路，<br>讓路變得更好行走吧！",
+ "PokemonRequest_Type_0017": "把<$cdef(27)><$iname;0(lnum1)><br></color>擺放在住處的附近吧！",
+ "PokemonRequest_Type_0018": "帶<$cdef(27)><$cname;0(lnum2)></color>到<br><$cdef(27)><$cname;1(lnum1)></color>身邊吧！",
+ "PokemonRequest_Type_0019": "拍張和<$cdef(27)><$cname;0(lnum1)></color>的合照吧！",
+ "PokemonRequest_Type_0050": "向<$cdef(27)><$cname;0(lnum1)></color>搭話吧！"
+}

@@ -1,0 +1,7 @@
+{
+ "Story_Event085_0000": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>De qui tu veux que je te parle ?",
+ "Story_Event085_0006": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>Je vois souvent ce Pokémon dans les endroits où y a plein<br>de corail. Il adore ça !",
+ "Story_Event085_0007": "<$voicel(2,8)>Tu devrais essayer de chercher par là-bas, pour voir !",
+ "Story_Event085_0013": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>Oooh, t'as rencontré <$cdef(27)><$cname(567)></color> ? C'est super !<br>Offre-lui ton aide en cas de besoin, d'accord ?",
+ "Story_Event085_0019": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>T'as fait ce que <$cdef(27)><$cname(567)></color> voulait ! C'est super !<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>Si tu vois que tu peux encore faire quelque chose pour<br>l'aider, n'hésite pas, hein !"
+}
