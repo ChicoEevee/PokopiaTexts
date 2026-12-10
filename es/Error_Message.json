@@ -1,0 +1,6 @@
+{
+ "Error_Message_0001": "Se ha producido un error de conexión.<br>Vuelve a intentarlo más tarde.<br>Si el error se sigue produciendo, comprueba<br>tu conexión a internet.",
+ "Error_Message_0002": "Se ha superado el número máximo de jugadores.",
+ "Error_Message_0003": "No se ha podido guardar la partida porque no hay<br>espacio suficiente.",
+ "Error_Message_0004": "No se ha podido guardar la partida.<br>Si este error persiste, contacta con el servicio<br>de atención al cliente."
+}

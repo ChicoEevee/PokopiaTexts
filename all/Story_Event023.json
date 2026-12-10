@@ -1,0 +1,145 @@
+{
+ "Story_Event023_0008": {
+  "ja": "<$emotion(1,41)><$voicel(1,3)><$cdef(27)>ニャース</color>の<小屋:こや>は　<水:みず>びたしで<br>かわいそうじゃのう",
+  "en": "<$emotion(1,41)><$voicel(1,3)>Poor <$cdef(27)>Meowth</color>, having their shack flooded like that...",
+  "fr": "<$emotion(1,41)><$voicel(1,3)>La maison de <$cdef(27)>Miaouss</color> est complètement inondée...<br>Voilà qui fait bien peine à voir.",
+  "it": "<$emotion(1,41)><$voicel(1,3)>Povero <$cdef(27)>Meowth</color>, la sua casa è completamente<br>allagata...",
+  "de": "<$emotion(1,41)><$voicel(1,3)>Armes <$cdef(27)>Mauzi</color>, seine Hütte steht völlig unter Wasser...",
+  "es": "<$emotion(1,41)><$voicel(1,3)>¡Pobre <$cdef(27)>Meowth</color>! Su hogar ha quedado anegado.<br>Menuda tragedia.",
+  "zh-Hant": "<$emotion(1,41)><$voicel(1,3)><$cdef(27)>喵喵</color>的小屋淹水了，<br>真是可憐哪。",
+  "ko": "<$emotion(1,41)><$voicel(1,3)><$cdef(27)>나옹</color>의 오두막,<br>물에 잠겨서 참 안됐지 말일세.",
+  "zh-Hans": "<$emotion(1,41)><$voicel(1,3)><$cdef(27)>喵喵</color>的小屋被水淹没，<br>真是太可怜了。"
+ },
+ "Story_Event023_0009": {
+  "ja": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)><$cdef(27)>ポケセン</color>のときと　<同:おな>じように<br><流:なが>れの<元:もと>を　せき<止:と>めてやれば<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)><水:みず>は　<引:ひ>きそうじゃ",
+  "en": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>You know, if you block the source of the water like you did<br>for the <$cdef(27)>Pokémon Center</color>, <$comeff(1,10)><$motion(1,664)><$voicel(1,8)>the water might drain away!",
+  "fr": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Faisons comme nous avons fait pour le <$cdef(27)>Centre Pokémon </color>!<br>Si nous bouchons l'endroit par lequel l'eau s'infiltre,<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>elle devrait finir par disparaître...",
+  "it": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Se bloccassimo il punto da cui penetra l'acqua, come<br>abbiamo fatto per il <$cdef(27)>Centro Pokémon</color>, allora chissà...<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>l'acqua potrebbe ritirarsi.",
+  "de": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Wenn du die Quelle des Wassers blockieren könntest,<br>so wie beim <$cdef(27)>Pokémon-Center</color>...<clear><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>Dann müsste der Wasserpegel sinken!",
+  "es": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Tal y como hicimos con el <$cdef(27)>Centro Pokémon</color>, si bloqueamos<br>el origen del flujo del agua... <$comeff(1,10)><$motion(1,664)><$voicel(1,8)>¡esta debería retirarse!",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>就跟<$cdef(27)>寶可夢中心</color>那時一樣，<br>只要堵住水流的源頭，<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>水應該就會退了哪。",
+  "ko": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)><$cdef(27)>포켓몬센터 </color>때랑 똑같이<br>물이 흘러나오고 있는 곳을 막으면<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>물이 사라질 것 같다네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>像<$cdef(27)>宝可梦中心</color>那时一样，<br>把水源堵住的话，<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,8)>水应该就会退去了。"
+ },
+ "Story_Event023_0013": {
+  "ja": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>ガンコな　ドロよごれか･･･　あれは<br><水:みず>をかけただけでは　<取:と>れなさそうじゃなあ",
+  "en": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Mud can be quite stubborn. Sometimes just spraying it with<br>water isn’t enough to wash it away.",
+  "fr": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Cette boue a l'air bien tenace... Si nous nous contentons<br>de l'arroser, nous ne pourrons pas la faire partir.",
+  "it": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Lo sporco lasciato dal fango è piuttosto ostinato...<br>Buttarci sopra dell'acqua non è sufficiente per rimuoverlo.",
+  "de": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Hmmm... Hartnäckiger Schlamm, sagst du? Den wirst du<br>mit bloßem Wasser nicht los, fürchte ich.",
+  "es": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Hmm, ese condenado barro tan viscoso y persistente...<br>Creo que rociarlo con agua no bastaría para eliminarlo.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>頑強的泥垢嗎……那種東西<br>光靠潑水好像沒辦法清掉哪。",
+  "ko": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>찌든 때 같은 진흙인가... 그것은<br>물을 뿌리는 것만으로는 없애지 못할 듯하네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>顽固的泥垢啊……<br>只用水冲，恐怕冲不掉吧。"
+ },
+ "Story_Event023_0014": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>まずは　ドロを　やわらかくするために<br><$cdef(27)>あわ</color>を　かけてやるのが<良:よ>さそうじゃ",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>It would be best to soften it first with some <$cdef(27)>bubbles</color>.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Je pense qu'il faudrait peut-être la ramollir avec de<br>l'<$cdef(27)>écume</color>, avant.",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Come prima cosa, bisognerebbe ammorbidirlo<br>con della schiuma di <$cdef(27)>bolle</color>.",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Zuerst müsste man den Schlamm mit <$cdef(27)>Blubberblasen</color><br>einschäumen, um ihn aufzuweichen.",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Más bien deberíamos rociarlo primero con <$cdef(27)>Burbuja</color><br>para reblandecerlo.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>為了讓泥巴軟化，<br>先對它噴灑<$cdef(27)>泡沫</color>應該會比較好哪。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>우선 진흙을 부드럽게 만들기 위해<br><$cdef(27)>거품</color>을 뿌려 주는 게 좋을 것 같구먼.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>先喷上<$cdef(27)>泡沫</color>让泥垢变软，<br>感觉会比较好。"
+ },
+ "Story_Event023_0015": {
+  "ja": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><$spwfull(8)></color>のが　<得意:とくい>なポケモンなら<br><$cdef(27)>あわ</color>を<吐:は>けると<思:おも>うぞ",
+  "en": "<$emotion(1,38)><$voicel(1,9)>Pokémon who specialize in <$cdef(27)><$spwfull(8)>ing</color> can probably spit<br>some <$cdef(27)>bubbles </color>for you.",
+  "fr": "<$emotion(1,38)><$voicel(1,9)>Un Pokémon spécialiste en <$cdef(27)><$spwfull(8)></color> devrait pouvoir<br>y projeter de l'<$cdef(27)>écume</color> afin de t'aider.",
+  "it": "<$emotion(1,38)><$voicel(1,9)>Un Pokémon specializzato in <$cdef(27)><$spwfull(8)></color> dovrebbe<br>essere in grado di creare delle <$cdef(27)>bolle</color> all'uopo.",
+  "de": "<$emotion(1,38)><$voicel(1,9)>Ein Pokémon mit dem Talent <$cdef(27)><$spwfull(8)> </color>sollte in der<br>Lage sein, ein paar <$cdef(27)>Blasen </color>für dich zu erzeugen!",
+  "es": "<$emotion(1,38)><$voicel(1,9)>Un Pokémon especializado en <$cdef(27)><$spwfull(8)> </color>debería<br>ser capaz de escupir las <$cdef(27)>burbujas </color>necesarias.",
+  "zh-Hant": "<$emotion(1,38)><$voicel(1,9)>如果是擅長<$cdef(27)><$spwfull(8)></color>的寶可夢，<br>應該有辦法吐出<$cdef(27)>泡沫</color>喔。",
+  "ko": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><$spwfull(8)></color>가 특기인 포켓몬이라면<br><$cdef(27)>거품</color>을 뿜을 수 있을 것이야.",
+  "zh-Hans": "<$emotion(1,38)><$voicel(1,9)>如果是擅长<$cdef(27)><$spwfull(8)></color>的宝可梦，<br>应该有办法喷吐<$cdef(27)>泡沫</color>。"
+ },
+ "Story_Event023_0028": {
+  "ja": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>ニャース</color>が　<$cdef(27)><fqty(1)><$ifull(1367)></color>を<br><欲:ほ>しがっているんじゃな？",
+  "en": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>So <$cdef(27)>Meowth </color>wants a <$cdef(27)><fqty(1)><$ifull(1367)></color>, eh?",
+  "fr": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>Miaouss</color> voudrait des <$cdef(27)><fqty(2)><$ifull(1367)></color>,<br>c'est bien cela ?",
+  "it": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>Meowth</color> vorrebbe delle <$cdef(27)><fqty(2)><$ifull(1367)></color>,<br>se non erro.",
+  "de": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>Mauzi </color>wünscht sich also zwei <$cdef(27)><fqty(2)><$ifull(1367)></color>, nicht wahr?",
+  "es": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>Meowth </color>querría unas <$cdef(27)><fqty(2)><$ifull(1367)></color>, ¿no es así?",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>喵喵</color>他想要<$cdef(27)><fqty(1)><$ifull(1367)></color>對吧？",
+  "ko": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>나옹</color>이 <$cdef(27)><fqty(1)><$ifull(1367)></color>를<br>갖고 싶어 하는 것이지?",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><$cdef(27)>喵喵</color>是不是想要<$cdef(27)><fqty(1)><$ifull(1367)></color>？"
+ },
+ "Story_Event023_0029": {
+  "ja": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)><材料:ざいりょう>の　<$cdef(27)><fqty(1)><$ifull(819)></color>は　<洞窟:どうくつ>などの<br>うすぐらい<場所:ばしょ>で　よく<見:み>かけるぞ<slide><br><$voicel(1,6)>おそらく　この<街:まち>のどこかにも　あるじゃろう",
+  "en": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>You’ll need <$cdef(27)><fqty(1)><$ifull(819)></color> to make that. I often<br>see those in caves or other dim places.<clear><br><$voicel(1,6)>It’s likely there are some around this town too.",
+  "fr": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Pour sa conception, il faut des <$cdef(27)><fqty(2)><$ifull(819)></color>,<br>qu'on peut trouver dans les grottes et recoins sombres...<clear><br><$voicel(1,6)>Tu devrais sûrement pouvoir en dénicher quelque part<br>dans cette ville !",
+  "it": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>I <$cdef(27)><fqty(2)><$ifull(819)></color> che servono per realizzarla di solito<br>si trovano nelle grotte o in altri luoghi bui.<slide><br><$voicel(1,6)>Probabilmente ce ne sono anche in questa città.",
+  "de": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)><$cdef(27)><fqty(2)><$ifull(819)></color>, die du für solch eine Lampe benötigst,<br>wachsen oft an schummrigen Orten, wie etwa in Höhlen.<clear><br><$voicel(1,6)>Mit etwas Glück findest du auch hier in der Stadt ein<br>paar davon.",
+  "es": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Las <$cdef(27)><fqty(1)><$ifull(819)></color> necesarias como material<br>crecen en lugares oscuros, como por ejemplo cuevas.<clear><br><$voicel(1,6)>Estoy seguro de que podrás encontrarlas en algún lugar<br>de este mismo vecindario.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>在洞窟等陰暗的地方經常可以看到<br><$cdef(27)><fqty(1)><$ifull(819)></color>這個材料喔。<slide><br><$voicel(1,6)>在這個城鎮的某處應該也有才對哪。",
+  "ko": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>재료인 <$cdef(27)><fqty(1)><$ifull(819)></color>은 동굴 같은<br>약간 어두운 장소에서 자주 봤다네.<slide><br><$voicel(1,6)>아마 이 마을 어딘가에도 있을 것일세.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>用作材料的<$cdef(27)><fqty(1)><$ifull(819)></color><br>经常能在洞窟等昏暗的地方看到。<slide><br><$voicel(1,6)>在这城镇的什么地方应该也有吧。"
+ },
+ "Story_Event023_0030": {
+  "ja": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><fqty(1)><$ifull(1367)></color>が　できたら<br><$cdef(27)>ニャース</color>の<小屋:こや>に　<置:お>いてやるといい",
+  "en": "<$emotion(1,38)><$voicel(1,9)>Once you’ve made a <$cdef(27)><fqty(1)><$ifull(1367)></color>, go ahead and<br>put it by <$cdef(27)>Meowth</color>’s shack.",
+  "fr": "<$emotion(1,38)><$voicel(1,9)>Une fois que tu auras fabriqué les <$cdef(27)><fqty(2)><$ifull(1367)></color>,<br>dépose-les donc dans la maison de <$cdef(27)>Miaouss</color>.",
+  "it": "<$emotion(1,38)><$voicel(1,9)>Una volta realizzate le <$cdef(27)><fqty(2)><$ifull(1367)></color>,<br>mettile a casa di <$cdef(27)>Meowth</color>.",
+  "de": "<$emotion(1,38)><$voicel(1,9)>Sobald du die <$cdef(27)><fqty(2)><$ifull(1367)></color> gebaut hast, stell sie einfach<br>in <$cdef(27)>Mauzis </color>Hütte auf. Da wird es sich sicher drüber freuen!",
+  "es": "<$emotion(1,38)><$voicel(1,9)>Cuando tengas listas las <$cdef(27)><fqty(2)><$ifull(1367)></color>, no tienes<br>más que colocarlas en la casita de <$cdef(27)>Meowth</color>.",
+  "zh-Hant": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><fqty(1)><$ifull(1367)></color>完成之後，<br>就把它拿去擺在<$cdef(27)>喵喵</color>的小屋吧。",
+  "ko": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><fqty(1)><$ifull(1367)></color>가 완성되면<br><$cdef(27)>나옹</color>의 오두막에 놓아 보게나.",
+  "zh-Hans": "<$emotion(1,38)><$voicel(1,9)><$cdef(27)><fqty(1)><$ifull(1367)></color>做好后，<br>就把它摆放在<$cdef(27)>喵喵</color>的小屋里吧。"
+ },
+ "Story_Event023_0035": {
+  "ja": "<$emotion(1,51)><$voicel(1,4)>この<街:まち>は　<昼間:ひるま>でも　<暗:くら>いままじゃからのう",
+  "en": "<$emotion(1,51)><$voicel(1,4)>This town is so dark, even during the day.",
+  "fr": "<$emotion(1,51)><$voicel(1,4)>Dans cette ville, il fait sombre de jour comme de nuit !",
+  "it": "<$emotion(1,51)><$voicel(1,4)>Questa città è buia anche di giorno.",
+  "de": "<$emotion(1,51)><$voicel(1,4)>Diese Stadt ist selbst tagsüber ziemlich düster...",
+  "es": "<$emotion(1,51)><$voicel(1,4)>Este vecindario es un poco lúgubre incluso durante el día.",
+  "zh-Hant": "<$emotion(1,51)><$voicel(1,4)>這個城鎮連在白天也依然昏暗哪。",
+  "ko": "<$emotion(1,51)><$voicel(1,4)>이 마을은 낮에도 어두우니...",
+  "zh-Hans": "<$emotion(1,51)><$voicel(1,4)>毕竟这座城镇，在白天也很昏暗啊。"
+ },
+ "Story_Event023_0036": {
+  "ja": "<$comeff(1,14)><$voicel(1,5)><明:あ>かりを<作:つく>って　<灯:とも>せば<br>ポケモンたちの　<気持:きも>ちも<slide><br><$emotion(1,8)><$voicel(1,8)>すこし　<晴:は>れるじゃろう",
+  "en": "<$comeff(1,14)><$voicel(1,5)>If you manage to light the place up more, <$emotion(1,8)><$voicel(1,8)>I think it might<br>lift the spirits of the Pokémon around here.",
+  "fr": "<$comeff(1,14)><$voicel(1,5)>Si tu y ramènes la lumière, tu n'illumineras pas<br>seulement la ville,<slide><br><$emotion(1,8)><$voicel(1,8)>mais également le cœur des Pokémon qui y vivent !",
+  "it": "<$comeff(1,14)><$voicel(1,5)>Se tu realizzassi delle luci per illuminarla, <$emotion(1,8)><$voicel(1,8)>forse anche<br>l'umore dei Pokémon si rischiarerebbe un tantino.",
+  "de": "<$comeff(1,14)><$voicel(1,5)>Wenn du hier für ein paar Lichtquellen sorgen könntest,<br><$emotion(1,8)><$voicel(1,8)>dürfte sich auch die Stimmung der Pokémon aufhellen.",
+  "es": "<$comeff(1,14)><$voicel(1,5)>Si consiguiésemos producir luz para alumbrar la zona,<br><$emotion(1,8)><$voicel(1,8)>también iluminaríamos el ánimo de los demás Pokémon.",
+  "zh-Hant": "<$comeff(1,14)><$voicel(1,5)>如果製造並點亮照明，<br>寶可夢們的心情<slide><br><$emotion(1,8)><$voicel(1,8)>應該也會舒暢一些吧。",
+  "ko": "<$comeff(1,14)><$voicel(1,5)>조명을 만들어 밝히면<br>포켓몬들의 기분도<slide><br><$emotion(1,8)><$voicel(1,8)>조금 밝아질 거라네.",
+  "zh-Hans": "<$comeff(1,14)><$voicel(1,5)>如果可以制作点照明，<br>并点亮它们，<slide><br><$emotion(1,8)><$voicel(1,8)>宝可梦们的心情也会好一些吧。"
+ },
+ "Story_Event023_0037": {
+  "ja": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)><明:あ>かりにも　いろいろな<種類:しゅるい>が　あるが･･･<br><電気:でんき>のチカラを　<使:つか>うことが<出来:でき>れば<slide><br><$voicel(1,8)><効果:こうか>は　<高:たか>そうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>There are lots of different light sources you could use, but<br>I believe <$voicel(1,8)>electricity might be the most effective!",
+  "fr": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Il existe de nombreux moyens de créer de la lumière...<br>Mais c'est bel et bien en utilisant l'électricité<slide><br><$voicel(1,8)>que tu obtiendras les résultats les plus probants !",
+  "it": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Ci sono diverse fonti di illuminazione, <$voicel(1,8)>ma probabilmente<br>i risultati migliori si hanno con l'energia elettrica.",
+  "de": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>Licht gibt es in vielen Formen, gewiss... Aber wenn du es<br>schaffst, irgendwie an Elektrizität zu kommen...<slide><br><$voicel(1,8)>Das wäre natürlich ganz besonders wirkungsvoll!",
+  "es": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>La luz es un fenómeno que se produce de formas a cuál<br>más diversa...<clear><br><$voicel(1,8)>Pero, si averiguas un modo para valerte de la electricidad,<br>las probabilidades de éxito se me antojan bien altas.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>雖然照明也有各種類型……<br>但只要能使用電力，<slide><br><$voicel(1,8)>效果感覺會很顯著哪。",
+  "ko": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>조명에도 다양한 종류가 있다만...<br>전기의 힘을 사용할 수 있다면<slide><br><$voicel(1,8)>효과가 좋을 것이네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,824)><$voicel(1,5)>光源也有许多种类……<br>要是能利用电的话，<slide><br><$voicel(1,8)>效果应该会很显著吧。"
+ },
+ "Story_Event023_0038": {
+  "ja": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>ポケモンたちの　<好:この>みそうな　すみかを<br><作:つく>ってみるのが　<良:よ>さそうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>I think you should make some homes Pokémon would<br>like to live in.",
+  "fr": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Je te recommande de créer des habitats susceptibles<br>de plaire aux Pokémon.",
+  "it": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Magari potresti costruire delle case adatte alle preferenze<br>dei vari Pokémon.",
+  "de": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Vielleicht wäre es ratsam, den Pokémon Bleiben zu<br>errichten, die genau ihren Vorlieben entsprechen.",
+  "es": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>Sería aconsejable preparar hogares de todo tipo para<br>atraer a nuevos Pokémon.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>打造寶可夢可能會喜歡的住處<br>應該會是不錯的嘗試。",
+  "ko": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>포켓몬들이 좋아할 만한 보금자리를<br>만들어 보면 좋을 것 같구먼.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,824)><$voicel(1,7)>看来打造宝可梦们可能会喜欢的住处，<br>会是个不错的选择。"
+ },
+ "Story_Event023_0039": {
+  "ja": "<$voicel(1,5)>そうして　<前:まえ>の<街:まち>と<同:おな>じように<br>ポケモンたちが　<戻:もど>ってくれば<clear><br><$emotion(1,8)><$voicel(1,9)>きっと　おぬしのチカラに<br>なってくれるじゃろう！",
+  "en": "<$voicel(1,5)>If you do, I’d say it’s likely more Pokémon will return, like<br>they did in the last town.<clear><br><$emotion(1,8)><$voicel(1,9)>And I’d wager they’ll help you out too!",
+  "fr": "<$voicel(1,5)>Si tu parviens à les faire revenir comme tu as su le faire<br>dans la ville précédente,<slide><br><$emotion(1,8)><$voicel(1,9)>ils devraient certainement t'apporter leur aide !",
+  "it": "<$voicel(1,5)>In questo modo la città si riempirà di Pokémon, proprio<br>come una volta.<clear><br><$emotion(1,8)><$voicel(1,9)>E tu potrai avvalerti del loro aiuto!",
+  "de": "<$voicel(1,5)>Ich könnte mir gut vorstellen, dass sie dann auch hierher<br>zurückkehren, wie sie es in der letzten Stadt getan haben.<clear><br><$emotion(1,8)><$voicel(1,9)>Und meinereiner ist sich sicher, dass sie dir wieder<br>hilfreich zur Seite stehen würden.",
+  "es": "<$voicel(1,5)>Si los Pokémon regresan, tal y como ocurrió en el anterior<br>vecindario, <$emotion(1,8)><$voicel(1,9)>¡seguro que te ofrecerán su inestimable ayuda!",
+  "zh-Hant": "<$voicel(1,5)>然後就像前一個城鎮那樣，<br>如果寶可夢們回來，<clear><br><$emotion(1,8)><$voicel(1,9)>他們一定會願意成為<br>閣下的助力哪！",
+  "ko": "<$voicel(1,5)>그렇게 이전 마을처럼<br>포켓몬들이 돌아오면<clear><br><$emotion(1,8)><$voicel(1,9)>분명 자네에게<br>힘이 되어 줄 것일세!",
+  "zh-Hans": "<$voicel(1,5)>然后像之前的城镇那样，<br>等宝可梦们回来之后，<clear><br><$emotion(1,8)><$voicel(1,9)>他们一定能为你帮忙的！"
+ }
+}

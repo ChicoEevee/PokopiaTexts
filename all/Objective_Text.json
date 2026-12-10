@@ -1,0 +1,46 @@
+{
+ "Objective_Text_0001": {
+  "ja": "環境レベルを上げよう！",
+  "en": "Raise the environment level!",
+  "fr": "Améliorez la qualité de l'environnement !",
+  "it": "Aumenta il livello di vivibilità generale!",
+  "de": "Erhöhe den Umgebungslevel.",
+  "es": "¡Mejora la calidad del entorno!",
+  "zh-Hant": "提升環境等級吧！",
+  "ko": "환경 레벨을 올리자!",
+  "zh-Hans": "提升环境等级吧！"
+ },
+ "Objective_Text_0002": {
+  "ja": "<$cname;0(78)>・<$cname;1(79)>・<$cname;2(42)>のすみかを作ろう！",
+  "en": "Build homes for <$cname;0(78)>, <$cname;1(79)>, and <$cname;2(42)>!",
+  "fr": "Construisez un lieu de vie pour <$cname;0(78)>, <$cname;1(79)> et <$cname;2(42)> !",
+  "it": "Crea una casa per <$cname;0(78)>, <$cname;1(79)> e <$cname;2(42)>!",
+  "de": "Baue Bleiben für <$cname;0(78)>, <$cname;1(79)> und <$cname;2(42)>.",
+  "es": "¡Construye hogares para <$cname;0(78)>, <$cname;1(79)> <esye;2()><$cname;2(42)>!",
+  "zh-Hant": "打造<$cname;0(78)>、<$cname;1(79)>、<$cname;2(42)>的住處吧！",
+  "ko": "<$cname;0(78)>, <$cname;1(79)>, <$cname;2(42)>의 보금자리를 만들자!",
+  "zh-Hans": "打造<$cname;0(78)>、<$cname;1(79)>、<$cname;2(42)>的住处吧！"
+ },
+ "Objective_Text_0003": {
+  "ja": "<$cname;0(159)>・<$cname;1(184)>・<$cname;2(185)>のすみかを作ろう！",
+  "en": "Build homes for <$cname;0(159)>, <$cname;1(184)>, and <$cname;2(185)>!",
+  "fr": "Construisez un lieu de vie pour <$cname;0(159)>, <$cname;1(184)> et <$cname;2(185)> !",
+  "it": "Crea una casa per <$cname;0(159)>, <$cname;1(184)> e <$cname;2(185)>!",
+  "de": "Baue Bleiben für <$cname;0(159)>, <$cname;1(184)> und <$cname;2(185)>.",
+  "es": "¡Construye hogares para <$cname;0(159)>, <$cname;1(184)> <esye;2()><$cname;2(185)>!",
+  "zh-Hant": "打造<$cname;0(159)>、<$cname;1(184)>、<$cname;2(185)>的住處吧！",
+  "ko": "<$cname;0(159)>, <$cname;1(184)>, <$cname;2(185)>의 보금자리를 만들자!",
+  "zh-Hans": "打造<$cname;0(159)>、<$cname;1(184)>、<$cname;2(185)>的住处吧！"
+ },
+ "Objective_Text_0004": {
+  "ja": "<fqty(1)><$iname(95)>を購入しよう！",
+  "en": "Buy a <fqty(1)><$iname(95)>!",
+  "fr": "Achetez un <fqty(1)><$iname(95)> !",
+  "it": "Compra un <fqty(1)><$iname(95)>!",
+  "de": "Kaufe einen <fqty(1)><acc><$iname(95)>.",
+  "es": "¡Compra un <fqty(1)><$iname(95)>!",
+  "zh-Hant": "購買<fqty(1)><$iname(95)>吧！",
+  "ko": "<fqty(1)><$iname(95)>를 구입하자!",
+  "zh-Hans": "购买<fqty(1)><$iname(95)>吧！"
+ }
+}

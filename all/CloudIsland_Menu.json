@@ -1,0 +1,90 @@
+{
+ "CloudIsland_Menu_0001": {
+  "ja": "新しいクラウド島を　つくる",
+  "en": "Create a new Cloud Island",
+  "fr": "Créer une nouvelle Île-Nuage",
+  "it": "Crea una nuova Isola Nebula",
+  "de": "Neue Online-Insel erschaffen",
+  "es": "Crear una Isla Nube",
+  "zh-Hant": "打造全新的雲島",
+  "ko": "새로운 클라우드섬을 만들기",
+  "zh-Hans": "创建新的云岛"
+ },
+ "CloudIsland_Menu_0002": {
+  "ja": "クラウド島で　あそぶ",
+  "en": "Play on a Cloud Island",
+  "fr": "Jouer sur une Île-Nuage",
+  "it": "Gioca su un'Isola Nebula",
+  "de": "Auf einer Online-Insel spielen",
+  "es": "Visitar una Isla Nube",
+  "zh-Hant": "在雲島遊玩",
+  "ko": "클라우드섬에서 플레이하기",
+  "zh-Hans": "在云岛游玩"
+ },
+ "CloudIsland_Menu_0004": {
+  "ja": "おまかせで作る",
+  "en": "Generate a random Cloud Island",
+  "fr": "Générer une Île-Nuage aléatoire",
+  "it": "Genera un'Isola Nebula casuale",
+  "de": "Zufällige Online-Insel erstellen",
+  "es": "Generar una isla aleatoria",
+  "zh-Hant": "隨機打造",
+  "ko": "랜덤으로 만들기",
+  "zh-Hans": "随机创建"
+ },
+ "CloudIsland_Menu_0005": {
+  "ja": "おまじないで作る",
+  "en": "Generate via magic number",
+  "fr": "Générer une Île-Nuage avec un code magique",
+  "it": "Genera con sequenza magica",
+  "de": "Mit einem Zaubercode erstellen",
+  "es": "Generar usando un número mágico",
+  "zh-Hant": "用幸運咒語打造",
+  "ko": "주문으로 만들기",
+  "zh-Hans": "用幸运咒语创建"
+ },
+ "CloudIsland_Menu_0006": {
+  "ja": "行ったことがある島で　あそぶ",
+  "en": "Go to a previously visited Cloud Island",
+  "fr": "Vous rendre sur une Île-Nuage déjà visitée",
+  "it": "Vai su un'Isola Nebula già visitata",
+  "de": "Zuvor besuchte Online-Insel besuchen",
+  "es": "Ir a una Isla Nube ya visitada",
+  "zh-Hant": "到去過的島遊玩",
+  "ko": "간 적이 있는 섬 중에서 플레이하기",
+  "zh-Hans": "在去过的岛上游玩"
+ },
+ "CloudIsland_Menu_0007": {
+  "ja": "新しいクラウド島を　さがす",
+  "en": "Search for a new Cloud Island",
+  "fr": "Chercher une nouvelle Île-Nuage",
+  "it": "Cerca una nuova Isola Nebula",
+  "de": "Neue Online-Insel suchen",
+  "es": "Buscar una Isla Nube nueva",
+  "zh-Hant": "尋找新的雲島",
+  "ko": "새로운 클라우드섬을 찾기",
+  "zh-Hans": "寻找新的云岛"
+ },
+ "CloudIsland_Menu_0008": {
+  "ja": "<$stgname;0(13)>の設定",
+  "en": "<$stgname;0(13)> Settings",
+  "fr": "Paramètres <frdedef;0()><$stgname;0(13)>",
+  "it": "Opzioni di <$stgname;0(13)>",
+  "de": "<$stgname;0(13)>-Einstellungen",
+  "es": "Ajustes <esde;0()><$stgname;0(13)>",
+  "zh-Hant": "<$stgname;0(13)>的設定",
+  "ko": "<$stgname;0(13)> 설정",
+  "zh-Hans": "<$stgname;0(13)>的设置"
+ },
+ "CloudIsland_Menu_0009": {
+  "ja": "クラウド島の設定",
+  "en": "Cloud Island Settings",
+  "fr": "Paramètres de l'Île-Nuage",
+  "it": "Opzioni dell'Isola Nebula",
+  "de": "Online-Insel-Einstellungen",
+  "es": "Ajustes de la Isla Nube",
+  "zh-Hant": "雲島的設定",
+  "ko": "클라우드섬 설정",
+  "zh-Hans": "云岛设置"
+ }
+}

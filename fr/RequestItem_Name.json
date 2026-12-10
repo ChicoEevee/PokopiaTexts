@@ -1,0 +1,23 @@
+{
+ "RequestItem_Name_0001": "Beaucoup d'électricité",
+ "RequestItem_Name_0002": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0003": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0004": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0005": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+ "RequestItem_Name_0006": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+ "RequestItem_Name_0007": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+ "RequestItem_Name_0008": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+ "RequestItem_Name_0009": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0010": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0011": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+ "RequestItem_Name_0012": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0013": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0014": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0015": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0016": "<fqty(1)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0017": "<fcap><fqty(1)><$iname;0(lnum1)>",
+ "RequestItem_Name_0018": "<fcap><fqty(1)><$iname;0(lnum1)>",
+ "RequestItem_Name_0019": "Votre photo préférée",
+ "RequestItem_Name_0020": "<fqty(2)><fcap><$iname;0(lnum1)>",
+ "RequestItem_Name_0022": "<fqty(2)><fcap><$iname;0(lnum1)>"
+}

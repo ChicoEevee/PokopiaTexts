@@ -1,0 +1,233 @@
+{
+ "Story_Event052_0000": {
+  "ja": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>ぜぇ　ぜぇ･･･<br>ここまで　ずいぶん<歩:ある>いたのう･･･<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>この<辺:あた>りには　<何:なに>が　あるんじゃろうか？",
+  "en": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>*huff huff* My... *huff* That was...quite the walk.<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Now...what do you suppose we’ll find around here?",
+  "fr": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Han... Haaan... Eh bien, cela fait une trotte...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Voyons voir... Qu'y a-t-il ici ?",
+  "it": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Uff... Uff... È stata una bella scarpinata arrivare fin qui...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Vediamo un po', cosa c'è qua intorno?",
+  "de": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>*pust* *keuch* Da haben wir aber ein ordentliches Stück<br>zurückgelegt, was?<clear><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Mal sehen, was uns hier in der Umgebung erwartet.",
+  "es": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Arf... Arf... Yo no estoy ya para estos trotes...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>¿Qué crees que nos deparará esta nueva zona?...",
+  "zh-Hant": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>呼、呼……<br>走到這裡的路還真遠哪……<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>這一帶有什麼東西嗎？",
+  "ko": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>헉 헉...<br>여기까지 꽤나 걸었구먼...<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>이 근처에는 뭐가 있을 것인가?",
+  "zh-Hans": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>呼、呼……<br>真的走了很远路才走到这里啊……<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>这附近有什么呀？"
+ },
+ "Story_Event052_0001": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>あのヘンは　<見晴:みは>らしが　<良:よ>さそうじゃぞ<br>ひとまず　あそこまで　<行:い>ってみよう",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>We might get a good view from over there. Let’s try<br>heading that way first.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>La vue doit être à couper le souffle... Allons jeter un œil<br>par là.",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Laggiù sembra esserci una bella vista. Facciamo<br>una capatina lì, prima di tutto.",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Sieh mal, von da drüben hat man gewiss eine wunderbare<br>Aussicht. Lass uns zunächst dorthin gehen!",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Parece que desde allí podremos tener una panorámica<br>privilegiada del lugar... ¡Vayamos a echar un vistazo!",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>那邊視野好像不錯哪。<br>先去那裡看看吧。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>저쪽은 전망이 좋을 것 같으니<br>우선 저기까지 가 보세나.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>那边的视野好像还不错，<br>先去那边看看吧。"
+ },
+ "Story_Event052_0004": {
+  "ja": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>ぜぇ　ぜぇ･･･<br>ここまで　ずいぶん<歩:ある>いたのう･･･<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>この<辺:あた>りには　<何:なに>が　あるんじゃろうか？",
+  "en": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>*huff huff* My... *huff* That was...quite the walk.<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Now...what do you suppose we’ll find around here?",
+  "fr": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Han... Haaan... Eh bien, cela fait une trotte...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Voyons voir... Qu'y a-t-il ici ?",
+  "it": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Uff... Uff... È stata una bella scarpinata arrivare fin qui...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Vediamo un po', cosa c'è qua intorno?",
+  "de": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>*pust* *keuch* Da haben wir aber ein ordentliches Stück<br>zurückgelegt, was?<clear><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>Mal sehen, was uns hier in der Umgebung erwartet.",
+  "es": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>Arf... Arf... Yo no estoy ya para estos trotes...<br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>¿Qué crees que nos deparará esta nueva zona?...",
+  "zh-Hant": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>呼、呼……<br>走到這裡的路還真遠哪……<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>這一帶有什麼東西嗎？",
+  "ko": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>헉 헉...<br>여기까지 꽤나 걸었구먼...<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>이 근처에는 뭐가 있을 것인가?",
+  "zh-Hans": "<$comeff(1,4)><$motion(1,663)><$voicel(1,3)>呼、呼……<br>真的走了很远路才走到这里啊……<slide><br><$comeff(1,6)><$motion(1,803)><$voicel(1,6)>这附近有什么呀？"
+ },
+ "Story_Event052_0005": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>あのヘンは　<見晴:みは>らしが　<良:よ>さそうじゃぞ<br>ひとまず　あそこまで　<行:い>ってみよう",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>We might get a good view from over there. Let’s try<br>heading that way first.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>La vue doit être à couper le souffle... Allons jeter un œil<br>par là.",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Laggiù sembra esserci una bella vista. Facciamo<br>una capatina lì, prima di tutto.",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Sieh mal, von da drüben hat man gewiss eine wunderbare<br>Aussicht. Lass uns zunächst dorthin gehen!",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Parece que desde allí podremos tener una panorámica<br>privilegiada del lugar... ¡Vayamos a echar un vistazo!",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>那邊視野好像不錯喔。<br>先去那裡看看吧。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>저쪽은 전망이 좋을 것 같으니<br>우선 저기까지 가 보세나.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>那边的视野好像还不错，<br>先去那边看看吧。"
+ },
+ "Story_Event052_0008": {
+  "ja": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>こっちじゃよ！",
+  "en": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>Come along now—this way!",
+  "fr": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>En route !",
+  "it": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>Sono qui!",
+  "de": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>Hier entlang!",
+  "es": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>¡Por aquí!",
+  "zh-Hant": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>是這邊哪！",
+  "ko": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>이쪽이라네!",
+  "zh-Hans": "<$comeff(1,10)><$facial(1,4)><$motionoff(1,804)><$voicel(1,8)>是这边！"
+ },
+ "Story_Event052_0012": {
+  "ja": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>なんと！　ワシらは　<雲:くも>の<上:うえ>まで<br><歩:ある>いて<来:き>とったのか！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>どうりで　<疲:つか>れるワケじゃ･･･",
+  "en": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Gadzooks! Have we actually climbed all the way above<br>the clouds?! <$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Small wonder it was so exhausting...",
+  "fr": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Incroyable... Nous voici au-dessus des nuages !<br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Je comprends mieux pourquoi le trajet pour venir ici<slide><br>m'a paru si éprouvant.",
+  "it": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Perbacco! Abbiamo raggiunto le nuvole! Pensa quanto<br>abbiamo camminato!<clear><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Ecco perché mi sento così stanc<gen;-3(o,a)>...",
+  "de": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Potz Blitz! Sind wir bis in den blauen Himmel marschiert?<br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Kein Wunder, dass meinereiner so erschöpft ist...",
+  "es": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>¡Mira! Parecería que estamos por encima de las nubes.<br>¿Tan alto hemos subido? <$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Con razón estoy tan cansad<gen;-3(o,a)>...",
+  "zh-Hant": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>什麼！我們居然<br>一路走到雲上了嗎！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>難怪會這麼累……",
+  "ko": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>세상에나!<br>우리가 구름 위에까지 걸어왔다니!<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>어쩐지 힘들었다네...",
+  "zh-Hans": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>什么！我们居然<br>一路走到了云朵上！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>难怪会这么累……"
+ },
+ "Story_Event052_0013": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>この<辺:あた>りの<土地:とち>は　あの<青白:あおじろ>い<石:いし>によって<br><雲:くも>の<上:うえ>まで　<持:も>ち<上:あ>げられているようじゃ<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>まるで<島:しま>が　<空:そら>に　<浮:う>いておるみたいじゃな！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>まずは　こちらから　あちらの<島:しま>へ<br><渡:わた>る<方法:ほうほう>を　<考:かんが>えねば　ならんのう",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>It looks as though the land in this area is held above<br>the clouds by those bluish-white rocks, <$comeff(1,10)><$motion(1,664)><$voicel(1,10)>giving the<slide><br>appearance of islands floating in the sky!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>First thing’s first—we’ll have to come up with a way to get<br>to that island over there.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Cette pierre d'un blanc teinté de bleu... Elle semble<br>soulever ces terres au-dessus des nuages.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>On croirait voir des îles flotter dans le ciel !<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Prenons un instant pour réfléchir à un moyen de rejoindre<br>celle-ci, si tu le veux bien...",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>In questa zona il terreno si eleva così in alto nel cielo<br>per via di quella base di roccia azzurrina.<clear><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>È come se fosse un arcipelago di isole galleggianti<br>tra le nuvole!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Per prima cosa dovremo pensare a un modo<br>per raggiungere da qui l'isola laggiù...",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Wie es scheint, wird dieses Stück Land durch diese<br>hellblauen Steine dort über die Wolken gehoben.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>Es wirkt wahrlich, als würde die Insel schweben!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Nun müssen wir uns aber erst mal überlegen, wie wir zu<br>ihr kommen.",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Este terreno parece haber sido aupado hasta las nubes<br>por esas rocas de tono blanco azulado.<clear><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>¡Es como si nos encontrásemos en un archipiélago que<br>flota en el mismísimo cielo!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Bien... En primer lugar, debemos averiguar cómo llegar<br>hasta aquella isla de allí.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>這一帶的土地似乎是被那些<br>藍白色的石頭抬到雲朵上的。<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>看起來就好像島嶼浮在空中哪！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>我們必須先想辦法從這裡<br>到那一頭的島嶼才行。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>이 근처의 땅은 저 푸른 돌로<br>구름 위에까지 떠받쳐져 있는 것 같구먼.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>마치 섬이 떠 있는 것 같네!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>우선 이쪽에서 저쪽 섬까지<br>건너갈 방법을 생각해 봐야 할 것 같다네.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>这一带的土地似乎是被那块<br>青白色石头抬到云朵上面的。<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>看起来就像是岛浮在空中一样！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>我们首先得想想该如何<br>从这座岛去到那座岛上。"
+ },
+ "Story_Event052_0014": {
+  "ja": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>･･･ん？<br>あそこにある<奇妙:きみょう>な　<柱:はしら>は　なんじゃ？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>ちょっと　<見:み>てみるとしよう",
+  "en": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Wait a moment... What’s that strange-looking tower? <$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Let’s<br>go take a gander and find out.",
+  "fr": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>... Oh ?<br>Cette étrange structure, là-bas... Qu'est-ce donc ?<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Allons l'inspecter de plus près.",
+  "it": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Mh...? Cosa sarà quella bizzarra costruzione là in fondo?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Vieni, andiamo a dare un'occhiata.",
+  "de": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Nanu? Was ist das denn für ein seltsames Gebilde?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Sehen wir uns das doch mal genauer an.",
+  "es": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>¿Oh? ¿Qué es esa torre tan extraña que se ve ahí?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Vayamos a inspeccionarla de cerca.",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>……嗯？<br>那邊那根奇妙的柱子是什麼哪？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>我們過去瞧瞧吧。",
+  "ko": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>...음?<br>저 기묘한 기둥은 뭐지?<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>잠깐 살펴보세나.",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>……嗯？<br>那边那根奇怪的柱子是什么？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>我们过去看看吧。"
+ },
+ "Story_Event052_0018": {
+  "ja": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>なんと！　ワシらは　<雲:くも>の<上:うえ>まで<br><歩:ある>いて<来:き>とったのか！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>どうりで　<疲:つか>れるワケじゃ･･･",
+  "en": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Gadzooks! Have we actually climbed all the way above<br>the clouds?! <$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Small wonder it was so exhausting...",
+  "fr": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Incroyable... Nous voici au-dessus des nuages !<br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Je comprends mieux pourquoi le trajet pour venir ici<slide><br>m'a paru si éprouvant.",
+  "it": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Perbacco! Abbiamo raggiunto le nuvole! Pensa quanto<br>abbiamo camminato!<clear><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Ecco perché mi sento così stanc<gen;-3(o,a)>...",
+  "de": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>Potz Blitz! Sind wir bis in den blauen Himmel marschiert?<br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Kein Wunder, dass meinereiner so erschöpft ist...",
+  "es": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>¡Mira! Parecería que estamos por encima de las nubes.<br>¿Tan alto hemos subido? <$comeff(1,4)><$motion(1,807)><$voicel(1,4)>Con razón estoy tan cansad<gen;-3(o,a)>...",
+  "zh-Hant": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>什麼！我們居然<br>一路走到雲上了嗎！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>難怪會這麼累……",
+  "ko": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>세상에나!<br>우리가 구름 위에까지 걸어왔다니!<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>어쩐지 힘들었다네...",
+  "zh-Hans": "<$comeff(1,5)><$motion(1,665)><$voicel(1,7)>什么！我们居然一路走到了<br>比云朵还高的地方！<slide><br><$comeff(1,4)><$motion(1,807)><$voicel(1,4)>难怪会这么累……"
+ },
+ "Story_Event052_0019": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>この<辺:あた>りの<土地:とち>は　あの<青白:あおじろ>い<石:いし>によって<br><雲:くも>の<上:うえ>まで　<持:も>ち<上:あ>げられているようじゃ<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>まるで<島:しま>が　<空:そら>に　<浮:う>いておるみたいじゃな！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>まずは　こちらから　あちらの<島:しま>へ<br><渡:わた>る<方法:ほうほう>を　<考:かんが>えねば　ならんのう",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>It looks as though the land in this area is held above<br>the clouds by those bluish-white rocks, <$comeff(1,10)><$motion(1,664)><$voicel(1,10)>giving the<slide><br>appearance of islands floating in the sky!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>First thing’s first—we’ll have to come up with a way to get<br>to that island over there.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Cette pierre d'un blanc teinté de bleu... Elle semble<br>soulever ces terres au-dessus des nuages.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>On croirait voir des îles flotter dans le ciel !<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Prenons un instant pour réfléchir à un moyen de rejoindre<br>celle-ci, si tu le veux bien...",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>In questa zona il terreno si eleva così in alto nel cielo<br>per via di quella base di roccia azzurrina.<clear><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>È come se fosse un arcipelago di isole galleggianti<br>tra le nuvole!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Per prima cosa dovremo pensare a un modo<br>per raggiungere da qui l'isola laggiù...",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Wie es scheint, wird dieses Stück Land durch die<br>hellblauen Steine dort über die Wolken gehoben.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>Es wirkt wahrlich wie eine schwebende Insel!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Nun müssen wir uns aber erst mal überlegen,<br>wie wir dort hingelangen können.",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Este terreno parece haber sido aupado hasta las nubes<br>por esas rocas de tono blanco azulado.<clear><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>¡Es como si nos encontrásemos en un archipiélago que<br>flota en el mismísimo cielo!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>Bien... En primer lugar, debemos averiguar cómo llegar<br>hasta aquella isla de allí.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>這一帶的土地似乎是被那些<br>藍白色的石頭抬到雲朵上的。<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>看起來就好像島嶼浮在空中哪！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>我們必須先想辦法從這裡<br>到那一頭的島嶼才行。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>이 근처의 땅은 저 푸른 돌로<br>구름 위에까지 떠받쳐져 있는 것 같구먼.<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>마치 섬이 떠 있는 것 같네!<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>우선 이쪽에서 저쪽 섬까지<br>건너갈 방법을 생각해 봐야 할 것 같다네.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>这一带的土地似乎是被那块<br>青白色石头抬到云朵上面的。<slide><br><$comeff(1,10)><$motion(1,664)><$voicel(1,10)>看起来就像是岛浮在空中一样！<clear><br><$comeff(1,7)><$motion(1,666)><$voicel(1,5)>我们首先得想想该如何<br>从这座岛去到那座岛上。"
+ },
+ "Story_Event052_0020": {
+  "ja": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>･･･ん？<br>あそこにある<奇妙:きみょう>な　<柱:はしら>は　なんじゃ？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>ちょっと　<見:み>てみるとしよう",
+  "en": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Wait a moment... What’s that strange-looking tower? <$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Let’s<br>go take a gander and find out.",
+  "fr": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>... Oh ?<br>Cette étrange structure, là-bas... Qu'est-ce donc ?<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Allons l'inspecter de plus près.",
+  "it": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Mh...? Cosa sarà quella bizzarra costruzione là in fondo?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Vieni, andiamo a dare un'occhiata.",
+  "de": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>Nanu? Was ist das denn für ein seltsames Gebilde?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Sehen wir uns das doch mal genauer an.",
+  "es": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>¿Oh? ¿Qué es esa torre tan extraña que se ve ahí?<br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>Vayamos a inspeccionarla de cerca.",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>……嗯？<br>那邊那根奇妙的柱子是什麼哪？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>我們過去瞧瞧吧。",
+  "ko": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>...음?<br>저 기묘한 기둥은 뭐지?<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>잠깐 살펴보세나.",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,803)><$voicel(1,5)>……嗯？<br>那边那根奇怪的柱子是什么？<slide><br><$comeff(1,3)><$motion(1,661)><$voicel(1,8)>我们过去看看吧。"
+ },
+ "Story_Event052_0024": {
+  "ja": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>これは　いったい　<何:なん>なんじゃろうなぁ？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)><長:なが>いこと　<生:い>きてきたが<br>こんな　<奇妙:きみょう>な<柱:はしら>は　<初:はじ>めて<見:み>るぞ<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>これも　ニンゲンが　<作:つく>ったものじゃろうか？",
+  "en": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>What in the world could this be?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>In all my long years, I’ve never seen a tower quite as odd<br>as this one. <$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Would a human really have made this?",
+  "fr": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Je me demande bien ce que cela peut être...<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>J'en ai vu, des choses, au cours de ma longue vie...<br>Pourtant, c'est la première fois que je vois quelque chose<slide><br>d'aussi étrange.<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Serait-ce l'œuvre des êtres humains ?",
+  "it": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Cosa sarà mai, quest'affare?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>In tutti i miei lunghi anni di vita non avevo mai visto<br>una costruzione tanto strana.<clear><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Sarà anche questa un'opera degli umani?",
+  "de": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Äußerst kurios! Was könnte das nur sein?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>Obwohl ich nun schon viele Jahre auf dem Buckel habe –<br>solch ein Gebilde ist mir noch nie untergekommen.<clear><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Ob es sich hierbei wohl um ein von Menschenhand<br>gefertigtes Objekt handelt?",
+  "es": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Qué intriga... ¿Para qué servirá?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>A pesar de mi longeva edad, nunca había visto nada<br>remotamente parecido... <$comeff(1,6)><$motion(1,668)><$voicel(1,8)>¿Será una creación humana?",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>這究竟是什麼哪？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>我活了這麼久，<br>還是第一次見到這麼奇妙的柱子。<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>這也是人類做的東西嗎？",
+  "ko": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>이건 대체 뭐지?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>오래 살았지만<br>이런 기묘한 기둥은 처음 본다네.<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>이것도 인간이 만든 것인가?",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>这究竟是什么啊？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>活了这么久，<br>我还是第一次见到这么奇怪的柱子。<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>这也是人类制作的吗？"
+ },
+ "Story_Event052_0025": {
+  "ja": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>もしかしたら　この<辺:あた>りには<br>おぬしのように　モノづくりが<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)><得意:とくい>なポケモンが　いるのかもしれんのう！<$motion(1,652)>",
+  "en": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>You know, it’s possible there’s another Pokémon<br>somewhere nearby—<$comeff(1,5)><$motion(1,661)><$voicel(1,8)>one that’s good at building things,<slide><br>like you!<$motion(1,652)>",
+  "fr": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Cela dit, tu sais fabriquer des choses, toi aussi...<clear><br>Peut-être allons-nous rencontrer, près d'ici, <$comeff(1,5)><$motion(1,661)><$voicel(1,8)>un Pokémon<br>qui a le même talent que toi pour la construction !<$motion(1,652)>",
+  "it": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Oppure... può darsi che da queste parti viva un Pokémon<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>abile quanto te nel costruire e creare oggetti!<$motion(1,652)>",
+  "de": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Oder wer weiß? Vielleicht ist in der Nähe ein Pokémon,<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>das so talentiert wie du im Bauen von Dingen ist!<$motion(1,652)>",
+  "es": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>¡O quizá haya por aquí otro Pokémon que, como tú,<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>sea muy ducho en fabricar cosas!<$motion(1,652)>",
+  "zh-Hant": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>說不定這一帶<br>有跟閣下一樣<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>擅長做東西的寶可夢哪！<$motion(1,652)>",
+  "ko": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>어쩌면 이 근처에는<br>자네처럼 물건을 잘 만드는 게<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>특기인 포켓몬이 있는지도 모르겠구먼!<$motion(1,652)>",
+  "zh-Hans": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>说不定这一带<br>有像你一样<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>擅长制作东西的宝可梦在！<$motion(1,652)>"
+ },
+ "Story_Event052_0026": {
+  "ja": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>こっちにあるのは　おそらく<br>ニンゲンが<作:つく>った　キカイじゃろう",
+  "en": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Now this machine here DOES look human-made.",
+  "fr": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Quoi qu'il en soit, cet édifice semble bien avoir été<br>érigé par des êtres humains, lui.",
+  "it": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Piuttosto, credo che quest'altra struttura sia un qualche<br>tipo di marchingegno creato dagli umani.",
+  "de": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Das hier wiederum ist zweifelsohne eine Maschine<br>der Menschen.",
+  "es": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Aunque yo diría que esto sí es obra de los humanos.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>這邊這個應該是<br>人類做的機器吧。",
+  "ko": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>이쪽에 있는 건 아마도<br>인간이 만든 기계겠지.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>在这一边的东西，<br>大概是人类制作的机器吧。"
+ },
+ "Story_Event052_0027": {
+  "ja": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>しかし　どうやって　<使:つか>うモノなのか<br><分:わ>からんのう<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>･･･どうやら　<台:だい>の<上:うえ>に　<乗:の>れるようじゃな<br><$cdef(27)><pname;0></color>　おぬし　<乗:の>ってみてはどうじゃ？",
+  "en": "<oneline><$comeff(1,14)><$motion(1,666)><$voicel(1,5)>But I haven’t a clue how to use it.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Hmmm... It does appear you can ride on that platform.<br>Why don’t you hop on and see what happens,<slide><br><$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Malheureusement, je ne sais pas comment on s'en sert.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Visiblement, il est possible de monter dessus... Pourrais-tu<br>essayer, <$cdef(27)><pname;0></color> ?",
+  "it": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Ma non ho la minima idea di come vada usato.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Mi sembra che sia possibile salire sulla piattaforma...<br>Perché non ci provi tu, <$cdef(27)><pname;0></color>?",
+  "de": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Nur wie man sie benutzt, da ist meinereiner überfragt...<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Es wirkt fast, als könnte einen diese Plattform tragen...<br>Steig doch mal drauf, <$cdef(27)><pname;0></color>!",
+  "es": "<oneline><$comeff(1,14)><$motion(1,666)><$voicel(1,5)>¿Cómo se usará esta máquina?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>¿Por qué no pruebas a montarte sobre la plataforma,<br><$cdef(27)><pname;0></color>?<slide><br>A lo mejor ocurre algo.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>但我不知道<br>這個東西該怎麼使用。<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>……這個平台似乎能夠站上去哪。<br><$cdef(27)><pname;0></color>，閣下要不要上去看看？",
+  "ko": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>허나 어떻게 사용하는 물건인지는<br>모르겠구먼.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>...아무래도 발판 위에 탈 수 있을 것 같은데.<br><$cdef(27)><pname;0></color>, 자네 한번 타 보지 않겠나?",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>不过我还真不知道<br>这东西要怎么用啊。<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>……看来这台子能上去。<br><$cdef(27)><pname;0></color>，你要不要上去看看？"
+ },
+ "Story_Event052_0035": {
+  "ja": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>これは　いったい　<何:なん>なんじゃろうなぁ？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)><長:なが>いこと　<生:い>きてきたが<br>こんな　<奇妙:きみょう>な<柱:はしら>は　<初:はじ>めて<見:み>るぞ<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>これも　ニンゲンが　<作:つく>ったものじゃろうか？",
+  "en": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>What in the world could this be?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>In all my long years, I’ve never seen a tower quite as odd<br>as this one. <$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Would a human really have made this?",
+  "fr": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Je me demande bien ce que cela peut être...<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>J'en ai vu, des choses, au cours de ma longue vie...<br>Pourtant, c'est la première fois que je vois quelque chose<slide><br>d'aussi étrange.<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Serait-ce l'œuvre des êtres humains ?",
+  "it": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Cosa sarà mai, quest'affare?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>In tutti i miei lunghi anni di vita non avevo mai visto<br>una costruzione tanto strana.<clear><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Sarà anche questa un'opera degli umani?",
+  "de": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Äußerst kurios! Was könnte das nur sein?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>Obwohl ich nun schon viele Jahre auf dem Buckel habe –<br>solch ein Gebilde ist mir noch nie untergekommen.<clear><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>Ob es sich hierbei wohl um ein von Menschenhand<br>gefertigtes Objekt handelt?",
+  "es": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>Qué intriga... ¿Para qué servirá?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>A pesar de mi longeva edad, nunca había visto nada<br>remotamente parecido... <$comeff(1,6)><$motion(1,668)><$voicel(1,8)>¿Será una creación humana?",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>這究竟是什麼哪？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>我活了這麼久，<br>還是第一次見到這麼奇妙的柱子。<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>這也是人類做的東西嗎？",
+  "ko": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>이건 대체 뭐지?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>오래 살았지만<br>이런 기묘한 기둥은 처음 본다네.<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>이것도 인간이 만든 것인가?",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,806)><$voicel(1,6)>这究竟是什么啊？<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,5)>活了这么久，<br>我还是第一次见到这么奇怪的柱子。<slide><br><$comeff(1,6)><$motion(1,668)><$voicel(1,8)>这也是人类制作的吗？"
+ },
+ "Story_Event052_0036": {
+  "ja": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>もしかしたら　この<辺:あた>りには<br>おぬしのように　モノづくりが<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)><得意:とくい>なポケモンが　いるのかもしれんのう！<$motion(1,652)>",
+  "en": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>You know, it’s possible there’s another Pokémon<br>somewhere nearby—<$comeff(1,5)><$motion(1,661)><$voicel(1,8)>one that’s good at building things,<slide><br>like you!<$motion(1,652)>",
+  "fr": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Cela dit, tu sais fabriquer des choses, toi aussi...<clear><br>Peut-être allons-nous rencontrer, près d'ici, <$comeff(1,5)><$motion(1,661)><$voicel(1,8)>un Pokémon<br>qui a le même talent que toi pour la construction !<$motion(1,652)>",
+  "it": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Oppure... può darsi che da queste parti viva un Pokémon<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>abile quanto te nel costruire e creare oggetti!<$motion(1,652)>",
+  "de": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>Oder wer weiß? Vielleicht ist in der Nähe ein Pokémon,<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>das so talentiert wie du im Bauen von Dingen ist!<$motion(1,652)>",
+  "es": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>¡O quizá haya por aquí otro Pokémon que, como tú,<br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>sea muy ducho en fabricar cosas!<$motion(1,652)>",
+  "zh-Hant": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>說不定這一帶<br>有跟閣下一樣<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>擅長做東西的寶可夢哪！<$motion(1,652)>",
+  "ko": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>어쩌면 이 근처에는<br>자네처럼 물건을 잘 만드는 게<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>특기인 포켓몬이 있는지도 모르겠구먼!<$motion(1,652)>",
+  "zh-Hans": "<$comeff(1,10)><$motion(1,803)><$voicel(1,7)>说不定这一带<br>有像你一样<slide><br><$comeff(1,5)><$motion(1,661)><$voicel(1,8)>擅长制作东西的宝可梦在！<$motion(1,652)>"
+ },
+ "Story_Event052_0037": {
+  "ja": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>こっちにあるのは　おそらく<br>ニンゲンが<作:つく>った　キカイじゃろう",
+  "en": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Now this machine here DOES look human-made.",
+  "fr": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Quoi qu'il en soit, cet édifice semble bien avoir été<br>érigé par des êtres humains, lui.",
+  "it": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Piuttosto, credo che quest'altra struttura sia un qualche<br>tipo di marchingegno creato dagli umani.",
+  "de": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Das hier wiederum ist zweifelsohne eine Maschine<br>der Menschen.",
+  "es": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>Aunque yo diría que esto sí es obra de los humanos.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>這邊這個應該是<br>人類做的機器吧。",
+  "ko": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>이쪽에 있는 건 아마도<br>인간이 만든 기계겠지.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,801)><$voicel(1,5)>在这一边的东西，<br>大概是人类制作的机器吧。"
+ },
+ "Story_Event052_0038": {
+  "ja": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>しかし　どうやって　<使:つか>うモノなのか<br><分:わ>からんのう<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>･･･どうやら　<台:だい>の<上:うえ>に　<乗:の>れるようじゃな<br><$cdef(27)><pname;0></color>　おぬし　<乗:の>ってみてはどうじゃ？",
+  "en": "<oneline><$comeff(1,14)><$motion(1,666)><$voicel(1,5)>But I haven’t a clue how to use it.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Hmmm... It does appear you can stand on that platform.<br>Why don’t you hop on and see what happens,<slide><br><$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Malheureusement, je ne sais pas comment on s'en sert.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Visiblement, il est possible de monter dessus... Pourrais-tu<br>essayer, <$cdef(27)><pname;0></color> ?",
+  "it": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Ma non ho la minima idea di come vada usato.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Mi sembra che sia possibile salire sulla piattaforma...<br>Perché non ci provi tu, <$cdef(27)><pname;0></color>?",
+  "de": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Nur wie man sie benutzt, da ist meinereiner überfragt...<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Es wirkt fast, als könnte einen diese Plattform tragen...<br>Steig doch mal drauf, <$cdef(27)><pname;0></color>!",
+  "es": "<oneline><$comeff(1,14)><$motion(1,666)><$voicel(1,5)>¿Cómo se usará esta máquina?<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>¿Por qué no pruebas a montarte sobre la plataforma,<br><$cdef(27)><pname;0></color>?<slide><br>A lo mejor ocurre algo.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>但我不知道<br>這個東西該怎麼使用。<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>……這個平台似乎能夠站上去哪。<br><$cdef(27)><pname;0></color>，閣下要不要上去看看？",
+  "ko": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>허나 어떻게 사용하는 물건인지는<br>모르겠구먼.<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>...아무래도 발판 위에 탈 수 있을 것 같은데.<br><$cdef(27)><pname;0></color>, 자네 한번 타 보지 않겠나?",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>不过我还真不知道<br>这东西要怎么用啊。<clear><br><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>……看来这台子能上去。<br><$cdef(27)><pname;0></color>，你要不要上去看看？"
+ },
+ "Story_Event052_0046": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>このキカイ･･･　<台:だい>の<上:うえ>に　<乗:の>れるようじゃ<br><$cdef(27)><pname;0></color>　<乗:の>ってみてはどうじゃ？",
+  "en": "<oneline><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>This machine here... It looks like you can stand on that<br>platform. Care to hop on and see what happens,<slide><br><$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Cette plateforme... On dirait que l'on peut monter dessus.<br>Ne voudrais-tu pas essayer, <$cdef(27)><pname;0></color> ?",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Cosa sarà mai questo strano marchingegno...?<br>Sembra si possa salire sulla piattaforma.<slide><br>Perché non ci provi tu, <$cdef(27)><pname;0></color>?",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Was für eine rätselhafte Maschine... Versuch doch mal,<br>auf die Plattform zu steigen, <$cdef(27)><pname;0></color>!",
+  "es": "<oneline><$comeff(1,3)><$motion(1,661)><$voicel(1,7)>Tal vez si te subes sobre esa plataforma consigamos<br>activar la máquina. ¿Por qué no pruebas,<slide><br><$cdef(27)><pname;0></color>?",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>這個機器……它的平台似乎能夠站上去哪。<br><$cdef(27)><pname;0></color>，閣下要不要上去看看？",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>이 기계... 발판 위에 탈 수 있는 것 같은데<br><$cdef(27)><pname;0></color>, 타 보지 않겠나?",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,7)>这台机器……它的台子好像能上去。<br><$cdef(27)><pname;0></color>，你要不要上去看看？"
+ },
+ "Story_Event052_0050": {
+  "ja": "<$cdef(27)><$cname(341)></color>を　<置:お>きざりに<br>してしまったようです！<clear><br>いちど　<戻:もど>って<br>ハカセの　<話:はなし>を<聞:き>きましょう！",
+  "en": "It looks like you’ve left <$cdef(27)><$cname(341)></color> behind!<br>Go back and talk to them first.",
+  "fr": "Vous avez oublié le <$cdef(27)><$cname(341)></color> !<br>Revenez sur vos pas et parlez-lui.",
+  "it": "Hai lasciato indietro il <$cdef(27)><$cname(341)></color>!<br>Torna sui tuoi passi e vai a parlarci!",
+  "de": "Du hast <$cdef(27)><$cname(341)> </color>zurückgelassen...<br>Kehre bitte zurück und sprich mit ihm.",
+  "es": "¡El pobre <$cdef(27)><$cname(341)> </color>se ha quedado atrás!<br>Da media vuelta y habla con él.",
+  "zh-Hant": "好像不小心丟下<$cdef(27)><$cname(341)></color>了！<clear><br>先回去一趟，聽聽博士的說法吧！",
+  "ko": "<$cdef(27)><$cname(341)></color>를<br>두고 와 버린 것 같습니다!<clear><br>한번 돌아가서<br>박사의 이야기를 들어 봅시다!",
+  "zh-Hans": "好像不小心把<$cdef(27)><$cname(341)></color>落下了！<br>先回去一趟，听听博士有什么要说吧！"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "Favorite_Name_0001": {
+  "ja": "<食:た>べもの",
+  "en": "Food",
+  "fr": "De quoi manger ou boire",
+  "it": "Cibo",
+  "de": "Essen",
+  "es": "Comida",
+  "zh-Hant": "食物",
+  "ko": "음식",
+  "zh-Hans": "食物"
+ },
+ "Favorite_Name_0002": {
+  "ja": "おもちゃ",
+  "en": "Toy",
+  "fr": "De quoi s'amuser",
+  "it": "Oggetti per svagarsi",
+  "de": "Spielzeug",
+  "es": "Objeto de ocio",
+  "zh-Hant": "玩具",
+  "ko": "장난감",
+  "zh-Hans": "玩具"
+ },
+ "Favorite_Name_0003": {
+  "ja": "きゅうけい",
+  "en": "Relaxation",
+  "fr": "De quoi se reposer",
+  "it": "Posti per riposarsi",
+  "de": "Erholung",
+  "es": "Objeto de descanso",
+  "zh-Hant": "休憩",
+  "ko": "휴식",
+  "zh-Hans": "休息"
+ },
+ "Favorite_Name_0004": {
+  "ja": "かざりつけ",
+  "en": "Decoration",
+  "fr": "De quoi décorer",
+  "it": "Decorazioni",
+  "de": "Dekoration",
+  "es": "Decoración",
+  "zh-Hant": "裝飾",
+  "ko": "장식",
+  "zh-Hans": "装饰"
+ },
+ "Favorite_Name_0005": {
+  "ja": "もっと<暖:あたた>かく",
+  "en": "Warmer",
+  "fr": "Plus chaud",
+  "it": "Più caldo",
+  "de": "Wärmer",
+  "es": "Más caluroso",
+  "zh-Hant": "更暖和些",
+  "ko": "더 따뜻하게",
+  "zh-Hans": "更加温暖"
+ },
+ "Favorite_Name_0006": {
+  "ja": "もっと<涼:すず>しく",
+  "en": "Cooler",
+  "fr": "Plus frais",
+  "it": "Più fresco",
+  "de": "Kälter",
+  "es": "Más frío",
+  "zh-Hant": "更涼快些",
+  "ko": "더 시원하게",
+  "zh-Hans": "更加凉爽"
+ },
+ "Favorite_Name_0007": {
+  "ja": "もっと<明:あか>るく",
+  "en": "Brighter",
+  "fr": "Plus lumineux",
+  "it": "Più luce",
+  "de": "Heller",
+  "es": "Más luminoso",
+  "zh-Hant": "更明亮些",
+  "ko": "더 밝게",
+  "zh-Hans": "更加明亮"
+ },
+ "Favorite_Name_0008": {
+  "ja": "もっと<暗:くら>く",
+  "en": "Darker",
+  "fr": "Plus sombre",
+  "it": "Più buio",
+  "de": "Dunkler",
+  "es": "Más oscuro",
+  "zh-Hant": "更暗些",
+  "ko": "더 어둡게",
+  "zh-Hans": "更加昏暗"
+ },
+ "Favorite_Name_0009": {
+  "ja": "もっと　うるおい",
+  "en": "More humid",
+  "fr": "Plus humide",
+  "it": "Più umidità",
+  "de": "Feuchter",
+  "es": "Más húmedo",
+  "zh-Hant": "更濕潤些",
+  "ko": "더 촉촉하게",
+  "zh-Hans": "更加湿润"
+ },
+ "Favorite_Name_0010": {
+  "ja": "もっと　<乾:かん>そう",
+  "en": "Drier",
+  "fr": "Plus sec",
+  "it": "Meno umidità",
+  "de": "Trockener",
+  "es": "Más seco",
+  "zh-Hant": "更乾燥些",
+  "ko": "더 건조하게",
+  "zh-Hans": "更加干燥"
+ },
+ "Favorite_Name_0012": {
+  "ja": "どうろ",
+  "en": "Road",
+  "fr": "De quoi circuler facilement",
+  "it": "Strade",
+  "de": "Straße",
+  "es": "Pavimento",
+  "zh-Hant": "道路",
+  "ko": "도로",
+  "zh-Hans": "道路"
+ }
+}

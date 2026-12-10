@@ -1,0 +1,68 @@
+{
+ "EnvChange_Indoor_0005": {
+  "ja": "<暖:あたた>かくなった",
+  "en": "It got warmer",
+  "fr": "Il fait plus chaud !",
+  "it": "È più caldo",
+  "de": "Es ist jetzt wärmer.",
+  "es": "Hace más calor",
+  "zh-Hant": "變暖和了",
+  "ko": "따뜻해졌다",
+  "zh-Hans": "变温暖了"
+ },
+ "EnvChange_Indoor_0006": {
+  "ja": "<涼:すず>しくなった",
+  "en": "It got cooler",
+  "fr": "Il fait plus frais !",
+  "it": "È più fresco",
+  "de": "Es ist jetzt kühler.",
+  "es": "Hace más frío",
+  "zh-Hant": "變涼快了",
+  "ko": "시원해졌다",
+  "zh-Hans": "变凉爽了"
+ },
+ "EnvChange_Indoor_0007": {
+  "ja": "<明:あか>るくなった",
+  "en": "It got brighter",
+  "fr": "Il y a plus de lumière !",
+  "it": "C'è più luce",
+  "de": "Es ist jetzt heller.",
+  "es": "Está más iluminado",
+  "zh-Hant": "變明亮了",
+  "ko": "밝아졌다",
+  "zh-Hans": "变明亮了"
+ },
+ "EnvChange_Indoor_0008": {
+  "ja": "<暗:くら>くなった",
+  "en": "It got darker",
+  "fr": "Il fait plus sombre !",
+  "it": "È più buio",
+  "de": "Es ist jetzt dunkler.",
+  "es": "Está más oscuro",
+  "zh-Hant": "變暗了",
+  "ko": "어두워졌다",
+  "zh-Hans": "变昏暗了"
+ },
+ "EnvChange_Indoor_0009": {
+  "ja": "うるおった",
+  "en": "It got more humid",
+  "fr": "Il fait plus humide !",
+  "it": "È più umido",
+  "de": "Es ist jetzt feuchter.",
+  "es": "Está más húmedo",
+  "zh-Hant": "變濕潤了",
+  "ko": "촉촉해졌다",
+  "zh-Hans": "变湿润了"
+ },
+ "EnvChange_Indoor_0010": {
+  "ja": "<乾:かん>そうした",
+  "en": "It got drier",
+  "fr": "Il fait plus sec !",
+  "it": "È più secco",
+  "de": "Es ist jetzt trockener.",
+  "es": "Está más seco",
+  "zh-Hant": "變乾燥了",
+  "ko": "건조해졌다",
+  "zh-Hans": "变干燥了"
+ }
+}

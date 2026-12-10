@@ -1,0 +1,233 @@
+{
+ "Greeting_0001": {
+  "ja": "おはよう",
+  "en": "Good morning!",
+  "fr": "Bonjour !",
+  "it": "Buongiorno!",
+  "de": "Guten Morgen!",
+  "es": "¡Buenos días!",
+  "zh-Hant": "早安。",
+  "ko": "좋은 아침",
+  "zh-Hans": "早上好。"
+ },
+ "Greeting_0002": {
+  "ja": "こんにちは",
+  "en": "Hello!",
+  "fr": "Salut !",
+  "it": "Ciao!",
+  "de": "Hallo!",
+  "es": "¡Holi!",
+  "zh-Hant": "你好。",
+  "ko": "안녕",
+  "zh-Hans": "你好。"
+ },
+ "Greeting_0003": {
+  "ja": "こんばんは",
+  "en": "Good evening!",
+  "fr": "Bonsoir !",
+  "it": "Buonasera!",
+  "de": "Guten Abend!",
+  "es": "¡Buenas tardes!",
+  "zh-Hant": "晚安。",
+  "ko": "좋은 밤이야",
+  "zh-Hans": "晚上好。"
+ },
+ "Greeting_0004": {
+  "ja": "よろしく",
+  "en": "Nice to meet you!",
+  "fr": "Je compte sur toi !",
+  "it": "Piacere!",
+  "de": "Freut mich!",
+  "es": "¡Cuento contigo!",
+  "zh-Hant": "請多指教。",
+  "ko": "잘 부탁해",
+  "zh-Hans": "请多关照。"
+ },
+ "Greeting_0005": {
+  "ja": "またね",
+  "en": "See you later!",
+  "fr": "À bientôt !",
+  "it": "A presto!",
+  "de": "Bis bald!",
+  "es": "¡Nos vemos!",
+  "zh-Hant": "下次見。",
+  "ko": "또 보자",
+  "zh-Hans": "下次见～"
+ },
+ "Greeting_0006": {
+  "ja": "おやすみ",
+  "en": "Good night!",
+  "fr": "Bonne nuit !",
+  "it": "Buonanotte!",
+  "de": "Gute Nacht!",
+  "es": "¡Buenas noches!",
+  "zh-Hant": "晚安。",
+  "ko": "잘 자",
+  "zh-Hans": "晚安。"
+ },
+ "Greeting_0007": {
+  "ja": "ありがとう",
+  "en": "Thanks!",
+  "fr": "Merci !",
+  "it": "Grazie!",
+  "de": "Danke!",
+  "es": "¡Gracias!",
+  "zh-Hant": "謝謝。",
+  "ko": "고마워",
+  "zh-Hans": "谢谢。"
+ },
+ "Greeting_0008": {
+  "ja": "ごめんね",
+  "en": "Sorry...",
+  "fr": "Pardon...",
+  "it": "Scusa...",
+  "de": "Entschuldigung...",
+  "es": "Lo siento...",
+  "zh-Hant": "抱歉了。",
+  "ko": "미안해",
+  "zh-Hans": "对不起。"
+ },
+ "Greeting_0009": {
+  "ja": "オッケー！",
+  "en": "OK!",
+  "fr": "OK !",
+  "it": "Ok!",
+  "de": "Okay!",
+  "es": "¡Perfe!",
+  "zh-Hant": "OK！",
+  "ko": "오케이!",
+  "zh-Hans": "OK！"
+ },
+ "Greeting_0010": {
+  "ja": "ムリかも",
+  "en": "Maybe not...",
+  "fr": "Je ne préfère pas...",
+  "it": "Meglio di no...",
+  "de": "Lieber nicht...",
+  "es": "Mejor no...",
+  "zh-Hant": "可能沒辦法……",
+  "ko": "안 될 것 같아",
+  "zh-Hans": "可能不行……"
+ },
+ "Greeting_0011": {
+  "ja": "やったね！",
+  "en": "Woo-hoo!",
+  "fr": "Hourra !",
+  "it": "Evviva!",
+  "de": "Juhuuu!",
+  "es": "¡Yupi!",
+  "zh-Hant": "成功了！",
+  "ko": "해냈네!",
+  "zh-Hans": "太棒了！"
+ },
+ "Greeting_0012": {
+  "ja": "ドンマイ！",
+  "en": "No worries!",
+  "fr": "Pas de souci !",
+  "it": "Nessun problema!",
+  "de": "Mach dir nichts draus!",
+  "es": "¡No pasa nada!",
+  "zh-Hant": "別在意！",
+  "ko": "괜찮아!",
+  "zh-Hans": "没关系！"
+ },
+ "Greeting_0013": {
+  "ja": "じゅんび中･･･",
+  "en": "Getting ready...",
+  "fr": "Je me prépare...",
+  "it": "Mi preparo un attimo...",
+  "de": "Ich bereite mich gerade vor...",
+  "es": "Dame un segun...",
+  "zh-Hant": "正在準備……",
+  "ko": "준비 중...",
+  "zh-Hans": "正在准备……"
+ },
+ "Greeting_0014": {
+  "ja": "ここだよ！",
+  "en": "Over here!",
+  "fr": "Par ici !",
+  "it": "Da questa parte!",
+  "de": "Hier drüben!",
+  "es": "¡Por aquí!",
+  "zh-Hant": "在這邊！",
+  "ko": "여기야!",
+  "zh-Hans": "是这边哦！"
+ },
+ "Greeting_0015": {
+  "ja": "こまったな",
+  "en": "I’m having some trouble...",
+  "fr": "J'aurais besoin d'aide.",
+  "it": "Sono in difficoltà...",
+  "de": "Ich stecke in Schwierigkeiten.",
+  "es": "¡Socorro!",
+  "zh-Hant": "傷腦筋。",
+  "ko": "곤란하네",
+  "zh-Hans": "伤脑筋了。"
+ },
+ "Greeting_0016": {
+  "ja": "じゅんびできたよ",
+  "en": "I’m ready!",
+  "fr": "Tout est prêt, c'est parti !",
+  "it": "Tutto pronto, per me!",
+  "de": "Ich bin bereit!",
+  "es": "¡Cuando quieras!",
+  "zh-Hant": "我準備好了。",
+  "ko": "준비 완료!",
+  "zh-Hans": "准备好了哦。"
+ },
+ "Greeting_0017": {
+  "ja": "ここに何かあるよ",
+  "en": "I found something!",
+  "fr": "Il y a quelque chose ici !",
+  "it": "Qui c'è qualcosa!",
+  "de": "Hier ist was!",
+  "es": "Uy, aquí hay algo...",
+  "zh-Hant": "這裡好像有什麼。",
+  "ko": "여기 뭐가 있어",
+  "zh-Hans": "这里有什么东西。"
+ },
+ "Greeting_0018": {
+  "ja": "ポケモン発見！",
+  "en": "Look—a Pokémon!",
+  "fr": "Regarde, un Pokémon !",
+  "it": "Ecco un Pokémon!",
+  "de": "Ein Pokémon!",
+  "es": "¡Anda, un Pokémon!",
+  "zh-Hant": "發現寶可夢了！",
+  "ko": "포켓몬 발견!",
+  "zh-Hans": "发现宝可梦！"
+ },
+ "Greeting_0019": {
+  "ja": "チャレンジやるよ！",
+  "en": "Gonna try a challenge!",
+  "fr": "Je vais relever un défi !",
+  "it": "Facciamo una sfida!",
+  "de": "Beginnen wir eine Challenge!",
+  "es": "¿Completamos algún reto?",
+  "zh-Hant": "我要開始挑戰囉！",
+  "ko": "챌린지하자!",
+  "zh-Hans": "要进行挑战了！"
+ },
+ "Greeting_0020": {
+  "ja": "ゆめしまに行くね！",
+  "en": "Heading to a Dream Island!",
+  "fr": "Je vais sur une Île Rêve !",
+  "it": "Si parte per un'isola onirica!",
+  "de": "Ich gehe zu einer Wunderinsel!",
+  "es": "¿Vamos a una Isla Ensueño?",
+  "zh-Hant": "我要去夢島喔！",
+  "ko": "꿈섬에 가자!",
+  "zh-Hans": "要去梦岛了哦！"
+ },
+ "Greeting_0021": {
+  "ja": "ナイス！",
+  "en": "Nice!",
+  "fr": "Joli !",
+  "it": "Fantastico!",
+  "de": "Super!",
+  "es": "¡Genial!",
+  "zh-Hant": "讚喔！",
+  "ko": "나이스!",
+  "zh-Hans": "漂亮！"
+ }
+}

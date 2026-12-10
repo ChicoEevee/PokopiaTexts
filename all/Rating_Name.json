@@ -1,0 +1,57 @@
+{
+ "Rating_Name_0001": {
+  "ja": "びみょう",
+  "en": "Iffy",
+  "fr": "Passable",
+  "it": "Mediocre",
+  "de": "Akzeptabel",
+  "es": "aceptable",
+  "zh-Hant": "不太好",
+  "ko": "미묘한 느낌",
+  "zh-Hans": "不太好"
+ },
+ "Rating_Name_0002": {
+  "ja": "ふつう",
+  "en": "Average",
+  "fr": "Plutôt bon",
+  "it": "Sufficiente",
+  "de": "Durchschnittlich",
+  "es": "bueno",
+  "zh-Hant": "普通",
+  "ko": "보통",
+  "zh-Hans": "一般般"
+ },
+ "Rating_Name_0003": {
+  "ja": "ちょっといい<感:かん>じ",
+  "en": "Nice",
+  "fr": "Bon",
+  "it": "Buona",
+  "de": "Gut",
+  "es": "genial",
+  "zh-Hant": "還不錯",
+  "ko": "적당한 느낌",
+  "zh-Hans": "还不错"
+ },
+ "Rating_Name_0004": {
+  "ja": "めちゃイイ<感:かん>じ",
+  "en": "Great",
+  "fr": "Très bon",
+  "it": "Ottima",
+  "de": "Sehr gut",
+  "es": "fantástico",
+  "zh-Hant": "很棒",
+  "ko": "엄청 좋은 느낌",
+  "zh-Hans": "很不错"
+ },
+ "Rating_Name_0005": {
+  "ja": "<最高:さいこう>",
+  "en": "Awesome",
+  "fr": "Exceptionnel",
+  "it": "Eccellente",
+  "de": "Fantastisch",
+  "es": "perfecto",
+  "zh-Hant": "完美",
+  "ko": "최고",
+  "zh-Hans": "特别棒"
+ }
+}

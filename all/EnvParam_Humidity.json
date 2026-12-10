@@ -1,0 +1,24 @@
+{
+ "EnvParam_Humidity_0002": {
+  "ja": "うるおっている",
+  "en": "Humid",
+  "fr": "Humide",
+  "it": "Umido",
+  "de": "Feuchte Luft",
+  "es": "Húmedo",
+  "zh-Hant": "潮濕",
+  "ko": "촉촉함",
+  "zh-Hans": "潮湿"
+ },
+ "EnvParam_Humidity_0004": {
+  "ja": "乾そうしている",
+  "en": "Dry",
+  "fr": "Sec",
+  "it": "Secco",
+  "de": "Trockene Luft",
+  "es": "Seco",
+  "zh-Hant": "乾燥",
+  "ko": "건조함",
+  "zh-Hans": "干燥"
+ }
+}

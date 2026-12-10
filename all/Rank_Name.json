@@ -1,0 +1,46 @@
+{
+ "Rank_Name_0001": {
+  "ja": "ビギナー",
+  "en": "Beginner",
+  "fr": "Novice",
+  "it": "Principiante",
+  "de": "Anfänger-Rang",
+  "es": "Poké Ball",
+  "zh-Hant": "新手",
+  "ko": "비기너",
+  "zh-Hans": "新手"
+ },
+ "Rank_Name_0002": {
+  "ja": "スーパー",
+  "en": "Great",
+  "fr": "Super",
+  "it": "Mega",
+  "de": "Super-Rang",
+  "es": "Super Ball",
+  "zh-Hant": "超級",
+  "ko": "슈퍼",
+  "zh-Hans": "超级"
+ },
+ "Rank_Name_0003": {
+  "ja": "ハイパー",
+  "en": "Ultra",
+  "fr": "Hyper",
+  "it": "Ultra",
+  "de": "Hyper-Rang",
+  "es": "Ultra Ball",
+  "zh-Hant": "高級",
+  "ko": "하이퍼",
+  "zh-Hans": "高级"
+ },
+ "Rank_Name_0004": {
+  "ja": "マスター",
+  "en": "Master",
+  "fr": "Master",
+  "it": "Master",
+  "de": "Meister-Rang",
+  "es": "Master Ball",
+  "zh-Hant": "大師",
+  "ko": "마스터",
+  "zh-Hans": "大师"
+ }
+}

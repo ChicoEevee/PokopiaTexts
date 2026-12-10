@@ -1,0 +1,68 @@
+{
+ "PC_Menu_0001": {
+  "ja": "チャレンジ",
+  "en": "Challenges",
+  "fr": "Défis",
+  "it": "Sfide",
+  "de": "Challenges",
+  "es": "Retos",
+  "zh-Hant": "挑戰",
+  "ko": "챌린지",
+  "zh-Hans": "挑战"
+ },
+ "PC_Menu_0002": {
+  "ja": "ショップ",
+  "en": "Shop",
+  "fr": "Boutique",
+  "it": "Negozio",
+  "de": "Laden",
+  "es": "Tienda",
+  "zh-Hant": "商店",
+  "ko": "숍",
+  "zh-Hans": "商店"
+ },
+ "PC_Menu_0005": {
+  "ja": "アイテムを受け取る",
+  "en": "Get Items",
+  "fr": "Recevoir des objets",
+  "it": "Ritira articoli",
+  "de": "Items erhalten",
+  "es": "Recibir objetos",
+  "zh-Hant": "領取道具",
+  "ko": "아이템 받기",
+  "zh-Hans": "接收物品"
+ },
+ "PC_Menu_0006": {
+  "ja": "通信であそぶ",
+  "en": "Link Play",
+  "fr": "Jouer en réseau",
+  "it": "Comunicazione",
+  "de": "Mehrspieler/Online",
+  "es": "Juego en conexión",
+  "zh-Hant": "連線遊玩",
+  "ko": "통신 플레이",
+  "zh-Hans": "连接游玩"
+ },
+ "PC_Menu_0007": {
+  "ja": "スタンプカード",
+  "en": "Stamp Card",
+  "fr": "Carte à tampons",
+  "it": "Scheda timbri",
+  "de": "Stempelkarte",
+  "es": "Tarjeta de sellos",
+  "zh-Hant": "集章卡",
+  "ko": "스탬프 카드",
+  "zh-Hans": "印章卡"
+ },
+ "PC_Menu_0008": {
+  "ja": "かんてい",
+  "en": "Appraise",
+  "fr": "Expertise",
+  "it": "Identificazione",
+  "de": "Begutachten",
+  "es": "Identificación",
+  "zh-Hant": "鑑定",
+  "ko": "감정",
+  "zh-Hans": "鉴定"
+ }
+}

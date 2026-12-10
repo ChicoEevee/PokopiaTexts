@@ -1,0 +1,178 @@
+{
+ "Story_Event065_0000": {
+  "ja": "<$emotion(4,14)><$voicel(4,7)>ヤア　<$cdef(27)><pname;0></color><br>ステキな　スミカの　オ<礼:れい>に<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)><$cdef(27)><fqty(1)><$ifull(1922)></color>ノ　<作:つく>り<方:かた>ヲ<br><$pkkindsp;1(4)>に　<教:おし>エタイんだけど･･･",
+  "en": "<$emotion(4,14)><$voicel(4,7)><$cdef(27)><pname;0></color>. I thank you for the home.<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>I wish to teach you the method for making a<br><$cdef(27)><fqty(1)><$ifull(1922)> </color>in return.",
+  "fr": "<oneline><$emotion(4,14)><$voicel(4,7)>Salut, <$cdef(27)><pname;0></color>. Merci pour ce beau lieu<br>de vie.<slide><br>J'aimerais faire quelque chose pour te remercier.<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Par exemple, je pourrais t'apprendre à fabriquer<br>un <$cdef(27)><fqty(1)><$ifull(1922)></color>. Qu'en dis-tu ?",
+  "it": "<$emotion(4,14)><$voicel(4,7)>Ehilà, <$cdef(27)><pname;0></color>. Grazie della bella casa.<br>Quella che mi hai fatto.<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Voglio insegnarti a creare un <$cdef(27)><fqty(1)><$ifull(1922)></color>.",
+  "de": "<$emotion(4,14)><$voicel(4,7)>Große Freude über neue, prächtige Bleibe! Sehr groß, ja.<clear><br>Möchte <$cdef(27)><pname;0> </color>Freude zurückgeben.<br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Angebot! Du lernst von mir: Verfertigung.<clear><br>Verfertigung von <$cdef(27)><fqty(1)><$ifull(1922)></color>, jaja!",
+  "es": "<oneline><$emotion(4,14)><$voicel(4,7)>¡Salutaciones, <$cdef(27)><pname;0></color>! He aquí<br>una muestra<slide><br>de agradecimiento por el alojamiento.<$comeff(4,14)><$motion(4,805)><$voicel(4,5)><clear><br>Te mostraré el método de elaboración de un<br><$cdef(27)><fqty(1)><$ifull(1922)></color>.",
+  "zh-Hant": "<$emotion(4,14)><$voicel(4,7)>嗨，<$cdef(27)><pname;0></color>。<br>為了　感謝你　給我　很棒的住處，<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>我打算　告訴你<br><$cdef(27)><fqty(1)><$ifull(1922)></color>的　製作方法……",
+  "ko": "<$emotion(4,14)><$voicel(4,7)>안녕, <$cdef(27)><pname;0></color>.<br>멋진 보금자리의 답례로<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)><$cdef(27)><fqty(1)><$ifull(1922)></color>를 만드는 방법을<br>너에게 가르쳐 주고 싶은데...",
+  "zh-Hans": "<$emotion(4,14)><$voicel(4,7)>嗨，<$cdef(27)><pname;0></color>。<br>为了答谢你，帮忙打造了，这么棒的，住处，<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>我想把<$cdef(27)><fqty(1)><$ifull(1922)></color>的，制作方法<br>教给你……"
+ },
+ "Story_Event065_0001": {
+  "ja": "<$emotion(4,1)><$voicel(4,7)><$cdef(27)>でんちゅう</color>ノヨウに　<電気:デンキ>を　<遠:トオ>クまで<br><送:オク>リトドける　キカイだよ<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)>でんちゅう</color>より　<小:チー>サクて　<電線:デンセン>を<使:ツカ>ワナイから<br><街:マチ>ノ<景観:ケーカン>に　トテモ　ヨロシイのだ<clear><br><$emotion(4,31)><$voicel(4,3)>デモ　<残念:ザンネン>ナガラ　まだアタマのデータが<br><復元:フクゲン>デキてナイ･･･　ツマリ<忘:ワス>レテしまった",
+  "en": "<$emotion(4,1)><$voicel(4,7)>A machine. It sends electricity far away. It is like a<br><$cdef(27)>utility pole</color>.<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>But it is less large than a <$cdef(27)>utility pole</color>. And it does not use<br>wires. It can make the town look more nice.<clear><br><$emotion(4,31)><$voicel(4,3)>But there is a problem. The recipe data in my head is not<br>yet restored. To use other words—I forgot.",
+  "fr": "<$emotion(4,1)><$voicel(4,7)>Il s'agit d'un appareil qui achemine de l'électricité<br>sur de longues distances, un peu comme le font<slide><br>les <$cdef(27)>poteaux électriques</color>.<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Il est plus petit qu'un <$cdef(27)>poteau électrique</color> et n'a pas<br>de câble. C'est là tout son intérêt :<slide><br>il ne défigure pas le paysage.<clear><br><$emotion(4,31)><$voicel(4,3)>Malheureusement, j'ai perdu toutes les données<br>de ma mémoire... En d'autres termes : j'ai oublié.",
+  "it": "<$emotion(4,1)><$voicel(4,7)>Serve a trasmettere elettricità. Come un <$cdef(27)>traliccio</color>. <$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Ma è<br>più piccolo. Non ha fili elettrici. Non rovina il paesaggio.<clear><br><$emotion(4,31)><$voicel(4,3)>Però c'è un problema. Devo prima ripristinare i dati nella<br>mia testa. In altre parole, ho scordato come si crea.",
+  "de": "<$emotion(4,1)><$voicel(4,7)>Definition: Diese Maschine schickt Strom in die Ferne.<clear><br>So wie <$cdef(27)>Strommasten</color>. Ähnlichkeit? Besteht, ja!<br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Viel Nützlichkeit vorhanden: 1. Kleiner als <$cdef(27)>Strommasten</color>.<clear><br>2. Kabel? Völlig inexistent. Stadtbild bleibt schön für<br>Betrachtung. <$emotion(4,31)><$voicel(4,3)>Doch: Bedauern! Daten im Kopf nicht<slide><br>wiederhergestellt... Erinnerung: Fehlgeschlagen.",
+  "es": "<$emotion(4,1)><$voicel(4,7)>Es una máquina que permite transportar electricidad<br>sin <$cdef(27)>postes eléctricos</color>.<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Su tamaño es inferior al de los <$cdef(27)>postes eléctricos</color>.<br>No precisa de cables. No afecta al paisaje.<clear><br><$emotion(4,31)><$voicel(4,3)>Desgraciadamente, mi memoria permanece dañada.<br>No recuerdo los pasos a seguir.",
+  "zh-Hant": "<$emotion(4,1)><$voicel(4,7)>這種機器　跟<$cdef(27)>電線桿</color>　一樣，<br>可以把電　送到遠處。<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>它比　<$cdef(27)>電線桿</color>小，而且　不需　使用電線，<br>因此　有助於　維護城鎮景觀。<clear><br><$emotion(4,31)><$voicel(4,3)>但可惜的是　我腦中的　資料<br>還沒　復原……換句話說　就是　我忘了。",
+  "ko": "<$emotion(4,1)><$voicel(4,7)><$cdef(27)>전봇대</color>처럼 전기를 먼 곳까지<br>보내는 기계다.<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)>전봇대</color>보다 작고 전선을 사용하지 않아서<br>마을 경관에 매우 좋다.<clear><br><$emotion(4,31)><$voicel(4,3)>하지만 아쉽게도 아직 머릿속의 데이터가<br>복원되지 않았다... 즉, 까먹어 버린 것이다.",
+  "zh-Hans": "<$emotion(4,1)><$voicel(4,7)>那是像，<$cdef(27)>电线杆</color>一样，<br>把电送往，远方的，机器哦。<clear><br><$comeff(4,10)><$motion(4,661)><$voicel(4,5)>它比<$cdef(27)>电线杆</color>要小，也不会用到电线，<br>对街景非常友好。<clear><br><$emotion(4,31)><$voicel(4,3)>但遗憾的是，我脑袋里的数据，还没恢复……<br>简单来说，就是忘记了。"
+ },
+ "Story_Event065_0002": {
+  "ja": "<$emotion(4,31)><$voicel(4,3)>ソレが<残念:ザンネン>ナガラ　まだアタマの　データが<br><復元:フクゲン>デキてナイ･･･　ツマリ<忘:ワス>レテしまった<clear><br><$emotion(4,14)><$voicel(4,5)>チナミに　<$cdef(27)><fqty(1)><$ifull(1922)></color>トハ<br><$cdef(27)>でんちゅう</color>ノヨウに　<電気:デンキ>を　<遠:トオ>クまで<slide><br><$voicel(4,8)><送:オク>リトドける　キカイだよ<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)><$cdef(27)>でんちゅう</color>より　<小:チー>サクて　<電線:デンセン>を<使:ツカ>ワナイから<br><街:マチ>ノ<景観:ケーカン>に　トテモ　ヨロシイのだ",
+  "en": "<$emotion(4,31)><$voicel(4,3)>There is a problem. The recipe data in my head is not yet<br>restored. To use other words—I forgot.<clear><br><$emotion(4,14)><$voicel(4,5)>I also must explain. A <$cdef(27)><fqty(1)><$ifull(1922)> </color>is a<br>machine. It sends electricity far away, <$voicel(4,8)>like a <$cdef(27)>utility pole</color>.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>But it is less large than a <$cdef(27)>utility pole</color>. And it does not use<br>wires. It can make the town look more nice.",
+  "fr": "<$emotion(4,31)><$voicel(4,3)>Malheureusement, j'ai perdu toutes les données<br>de ma mémoire... En d'autres termes : j'ai oublié<slide><br>comment on fait.<clear><br><$emotion(4,14)><$voicel(4,5)>En tout cas, un <$cdef(27)><fqty(1)><$ifull(1922)></color> est un appareil<br>qui permet <$voicel(4,8)>d'acheminer de l'électricité sur de longues<slide><br>distances, un peu comme le font les <$cdef(27)>poteaux électriques</color>.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Il est plus petit qu'un <$cdef(27)>poteau électrique</color> et n'a pas<br>de câble. C'est là tout son intérêt :<slide><br>il ne défigure pas le paysage.",
+  "it": "<$emotion(4,31)><$voicel(4,3)>Purtroppo, devo ancora ripristinare i dati nella mia testa.<br>In altre parole, ho scordato come si crea.<clear><br><$emotion(4,14)><$voicel(4,5)>Però posso dirti questo: l'<$cdef(27)><fqty(1)><$ifull(1922)></color> serve<br>a trasmettere elettricità. Come un <$cdef(27)>traliccio</color>.<clear><br><$voicel(4,8)>Ma è più piccolo. Non ha fili elettrici. <$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)><br>Non rovina il paesaggio.",
+  "de": "<$emotion(4,31)><$voicel(4,3)>Bedauern! Daten im Kopf nicht wiederhergestellt...<clear><br>Erinnerung: Fehlgeschlagen. <$emotion(4,14)><$voicel(4,5)>Rufe letzte Definition ab:<br><$cdef(27)><fqty(1)><$ifull(1922)></color> verschickt Strom. <$voicel(4,8)>In die Ferne, so wie<slide><br><$cdef(27)>Strommasten</color>. Ähnlichkeit? Besteht, ja!<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Viel Nützlichkeit vorhanden: 1. Kleiner als <$cdef(27)>Strommasten</color>.<clear><br>2. Kabel? Völlig inexistent. Stadtbild bleibt schön für<br>Betrachtung.",
+  "es": "<$emotion(4,31)><$voicel(4,3)>Desgraciadamente, mi memoria permanece dañada.<br>No recuerdo los pasos a seguir.<clear><br><$emotion(4,14)><$voicel(4,5)>Los <$cdef(27)><fqty(2)><$ifull(1922)></color> son máquinas que permiten<br>transportar electricidad sin <$voicel(4,8)><$cdef(27)>postes eléctricos</color>.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Su tamaño es inferior al de los <$cdef(27)>postes eléctricos</color>.<br>No precisan de cables. No afectan al paisaje.",
+  "zh-Hant": "<$emotion(4,31)><$voicel(4,3)>但可惜的是　我腦中的　資料<br>還沒　復原……換句話說　就是　我忘了。<clear><br><$emotion(4,14)><$voicel(4,5)>順帶一提，<$cdef(27)><fqty(1)><$ifull(1922)></color><br>跟<$cdef(27)>電線桿</color>　一樣，<slide><br><$voicel(4,8)>可以把電　送到遠處。<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>它比　<$cdef(27)>電線桿</color>小，而且　不需　使用電線，<br>因此　有助於　維護城鎮景觀。",
+  "ko": "<$emotion(4,31)><$voicel(4,3)>그게 아쉽게도 아직 머릿속의 데이터가<br>복원되지 않았다... 즉, 까먹어 버린 것이다.<clear><br><$emotion(4,14)><$voicel(4,5)>참고로 <$cdef(27)><fqty(1)><$ifull(1922)></color>란<br><$cdef(27)>전봇대</color>처럼 전기를 먼 곳까지<slide><br><$voicel(4,8)>보내는 기계다.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)><$cdef(27)>전봇대</color>보다 작고 전선을 사용하지 않아서<br>마을 경관에 매우 좋다.",
+  "zh-Hans": "<$emotion(4,31)><$voicel(4,3)>很遗憾，我脑袋里的数据，还没恢复……<br>简单来说，就是忘记了。<clear><br><$emotion(4,14)><$voicel(4,5)>另外，<$cdef(27)><fqty(1)><$ifull(1922)></color>是，<br>像<$cdef(27)>电线杆</color>一样，<slide><br><$voicel(4,8)>把电送往，远方的，机器哦。<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>它比<$cdef(27)>电线杆</color>小，也不会用到电线，<br>对街景非常友好。"
+ },
+ "Story_Event065_0003": {
+  "ja": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>タブン　すてきナ　<音楽:オンガク>を<聴:キ>ケバ<br><頭:アタマ>スッキリで　<思:オモ>イ<出:ダ>セルと<思:オモ>ウンだよね",
+  "en": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>If I hear good music, my head will become clear. I will<br>remember. I think.",
+  "fr": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Si j'écoutais une douce musique, cela pourrait peut-être<br>m'éclaircir les idées... Ainsi, je m'en souviendrais.",
+  "it": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Potrei provare ad ascoltare della musica. Per sgombrare<br>la mente. Potrebbe aiutarmi a ripristinare la memoria.",
+  "de": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Kalkuliere Lösungsansatz... Lauschen von angenehmer<br>Musik könnte Kopferinnerung reparieren!",
+  "es": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Mis estimaciones indican un aumento en la probabilidad<br>de recuperación de memoria gracias a una dulce melodía.",
+  "zh-Hant": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>如果　能聽一些　好聽的　音樂，<br>讓頭腦　感到舒暢，我　或許就會　想起來了。",
+  "ko": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>왠지 멋진 음악을 들으면 머리가 상쾌해져서<br>떠올릴 수 있을 것 같다...",
+  "zh-Hans": "<$comeff(4,14)><$motion(4,805)><$voicel(4,5)>我觉得，只要听到，动听的音乐，<br>脑袋应该就能清醒，然后想起来。"
+ },
+ "Story_Event065_0004": {
+  "ja": "<$emotion(4,29)><$voicel(4,7)>ソンナわけデ　<$pkkindfp;0(4)>の　チカクで<br><$cdef(27)>CD</color>ヲ<再生:サイセー>して　<聴:キ>カセテ　クレナイか？",
+  "en": "<$emotion(4,29)><$voicel(4,7)>So I must ask. Can you play a <$cdef(27)>CD</color> nearby so that I can<br>hear it?",
+  "fr": "<$emotion(4,29)><$voicel(4,7)>Voici donc ma requête : pourrais-tu me faire écouter<br>un <$cdef(27)>CD</color> ?",
+  "it": "<$emotion(4,29)><$voicel(4,7)>Ecco la mia richiesta: potresti riprodurre un <$cdef(27)>CD<br></color>qua vicino? Così lo ascolto.",
+  "de": "<$emotion(4,29)><$voicel(4,7)>Wünsche Abspielung von <$cdef(27)>CD</color> in Hörreichweite.",
+  "es": "<$emotion(4,29)><$voicel(4,7)>Tengo una petición. ¿Podrías reproducir un <$cdef(27)>CD</color> en mi<br>proximidad para que yo lo oiga?",
+  "zh-Hant": "<$emotion(4,29)><$voicel(4,7)>事情　就是這樣，能不能　在我附近<br>播放<$cdef(27)>CD</color>　給我聽？",
+  "ko": "<$emotion(4,29)><$voicel(4,7)>그러니 나의 근처에서<br><$cdef(27)>CD</color>를 재생해서 들려줬으면 한다.",
+  "zh-Hans": "<$emotion(4,29)><$voicel(4,7)>所以，你能在，我附近，<br>播放<$cdef(27)>CD</color>，给我听吗？"
+ },
+ "Story_Event065_0005": {
+  "ja": "<$comeff(4,14)><$voicel(4,5)><$pkkindfp;0(4)>の　カンぴゅーたーに　ヨレバ<br>コノ<街:マチ>の　ドコかに<slide><br><$emotion(4,1)><$voicel(4,8)><$cdef(27)><fqty(1)><$ifull(1802)></color>が　<落:オ>チテいる<気:キ>ガするヨ<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>モシ　まだ<見:ミ>ツケてなかっタラ　<壊:コワ>レタ<建物:タテモノ>ガ<br>タクサンあるアタリを　<探:サガ>してミテ",
+  "en": "<$comeff(4,14)><$voicel(4,5)>My computations whisper to me. They tell me a<br><$emotion(4,1)><$voicel(4,8)><$cdef(27)><fqty(1)><$ifull(1802)> </color>exists on the ground in this town.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>If it has not been found, you must search. Search where<br>the many broken buildings are.",
+  "fr": "<$comeff(4,14)><$voicel(4,5)>Si mes données sont fiables, il devrait y avoir<br><$emotion(4,1)><$voicel(4,8)>un <$cdef(27)><fqty(1)><$ifull(1802)> </color>quelque part dans cette ville.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>Si tu n'en as pas encore trouvé un, va donc chercher dans<br>un endroit où l'on trouve de nombreux bâtiments<slide><br>en ruines.",
+  "it": "<$comeff(4,14)><$voicel(4,5)>Aspetta. Chiedo un attimo aiuto al mio sesto core. Ah, sì.<br>Ecco. Dovrebbe esserci un <$emotion(4,1)><$voicel(4,8)><$cdef(27)><fqty(1)><$ifull(1802)></color> in questa città.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>Se non lo hai ancora trovato, ascoltami: cerca tra<br>le macerie degli edifici.",
+  "de": "<$comeff(4,14)><$voicel(4,5)>Initialisiere Ortungsmodule... Extrahierte Daten hilfreich,<br>sehr hilfreich. <$emotion(4,1)><$voicel(4,8)>Aufregung überschreitet Normalwert!<clear><br><$cdef(27)><fqty(1)><$ifull(1802)> </color>in dieser Stadt geortet. Wo genau?<br>Informationen unvollständig, ja. <$comeff(4,9)><$motion(4,806)><$voicel(4,9)>Hypothese:<slide><br>Fundort eventuell bei Häuserruinen! Viele Ruinen, jaja!",
+  "es": "<$comeff(4,14)><$voicel(4,5)>Debería haber un <$cdef(27)><fqty(1)><$ifull(1802)></color> en alguna parte<br>del vecindario. <$emotion(4,1)><$voicel(4,8)>Si mis cálculos corazonales son correctos.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>Tal vez yazga entre los escombros de algún edificio.<br>Podría resultar conveniente buscar entre las ruinas.",
+  "zh-Hant": "<$comeff(4,14)><$voicel(4,5)>根據　我的　「感腦」，<br>在這個　城鎮的　某處，<slide><br><$emotion(4,1)><$voicel(4,8)>應該有　<$cdef(27)><fqty(1)><$ifull(1802)></color>　掉在地上。<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>如果你　還沒發現　這個東西，就去　有很多<br>毀壞建築的　地方　找找看吧。",
+  "ko": "<$comeff(4,14)><$voicel(4,5)>내 감퓨터에 의하면<br>이 마을 어딘가에<slide><br><$emotion(4,1)><$voicel(4,8)><$cdef(27)><fqty(1)><$ifull(1802)></color>가 있는 것 같다.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>만약 아직 발견하지 못했다면<br>부서진 건물이 많은 곳 근처를 찾아봐라.",
+  "zh-Hans": "<$comeff(4,14)><$voicel(4,5)>根据我的“田脑”显示，<br>这个城镇的，某处，<slide><br><$emotion(4,1)><$voicel(4,8)>似乎有一台<$cdef(27)><fqty(1)><$ifull(1802)></color>。<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,9)>如果还，没找到的话，<br>你可以去，探索有许多，破旧建筑的地方。"
+ },
+ "Story_Event065_0010": {
+  "ja": "<$emotion(4,29)><$voicel(4,5)><$pkkindfp;0(4)>の　チカクで<br><$cdef(27)>CD</color>ヲ<再生:サイセー>して　<聴:キ>カセテ　クレナイか？",
+  "en": "<$emotion(4,29)><$voicel(4,5)>Can you play a <$cdef(27)>CD</color> nearby so that I can hear it?",
+  "fr": "<$emotion(4,29)><$voicel(4,5)>Pourrais-tu me faire écouter un <$cdef(27)>CD</color>, s'il te plaît ?",
+  "it": "<$emotion(4,29)><$voicel(4,5)>Ho una richiesta: potresti riprodurre un <$cdef(27)>CD </color>qua vicino?<br>Così lo ascolto.",
+  "de": "<$emotion(4,29)><$voicel(4,5)>Verwunderung! Sind deine Erinnerungen auch kaputt?<br>Keine Komplikation, ich helfe. Rufe Aufzeichnung ab...<clear><br>„Wünsche Abspielung von <$cdef(27)>CD</color> in Hörreichweite.“",
+  "es": "<$emotion(4,29)><$voicel(4,5)>¿Podrías reproducir un <$cdef(27)>CD</color> en mi proximidad para que<br>yo lo oiga?",
+  "zh-Hant": "<$emotion(4,29)><$voicel(4,5)>能不能　在我附近<br>播放<$cdef(27)>CD</color>　給我聽？",
+  "ko": "<$emotion(4,29)><$voicel(4,5)>나의 근처에서<br><$cdef(27)>CD</color>를 재생해서 들려줬으면 한다.",
+  "zh-Hans": "<$emotion(4,29)><$voicel(4,5)>你能在，我附近，<br>播放<$cdef(27)>CD</color>，给我听吗？"
+ },
+ "Story_Event065_0011": {
+  "ja": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>ソースレば　<$cdef(27)><fqty(1)><$ifull(1922)></color>ノ<br><作:ツク>リ<方:カタ>を　<思:オモ>イ<出:ダ>セソーな　<気:キ>がスル",
+  "en": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>The music will help me remember. I will know how to make<br>a <$cdef(27)><fqty(1)><$ifull(1922)> </color>again. I think.",
+  "fr": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>Cela m'aiderait sans doute à me rappeler comment<br>on fabrique un <$cdef(27)><fqty(1)><$ifull(1922)></color>.",
+  "it": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>In questo modo recupererò i dati su come creare<br>un <$cdef(27)><fqty(1)><$ifull(1922)></color>. Me lo sento.",
+  "de": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>Erwartetes Resultat:<br>Erinnerung an Verfertigung von <$cdef(27)><fqty(1)><$ifull(1922)> </color>wird<slide><br>wiederhergestellt.",
+  "es": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>De esa manera, la probabilidad de recuperar recuerdos<br>sobre el <$cdef(27)><fqty(1)><$ifull(1922)> </color>podría aumentar.",
+  "zh-Hant": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>總覺得　這樣一來，我就能　想起<br><$cdef(27)><fqty(1)><$ifull(1922)></color>的　製作方法。",
+  "ko": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>그러면 <$cdef(27)><fqty(1)><$ifull(1922)></color>를 만드는 방법을<br>떠올릴 수 있을 것 같다.",
+  "zh-Hans": "<$comeff(4,14)><$motion(4,805)><$voicel(4,7)>我觉得，只要这样，就能想起，<br><$cdef(27)><fqty(1)><$ifull(1922)></color>的，制作方法了！"
+ },
+ "Story_Event065_0017": {
+  "ja": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>オー！　コレは！<br>トッテも　<心地:ココチ>ヨイ　みゅーじっく♪",
+  "en": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>Ah. This is it. The music is good.",
+  "fr": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>Oooh. Quelle... douce... musique ! ♪",
+  "it": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>Ooh! Che melodia gradevole.",
+  "de": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>Wohlklang! Ohrenschmaus! Positiv, positiv. Musik<br>entspricht ästhetischem Verständnis, jaja. Ja! Ja! ♪",
+  "es": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>¡Oh! ¡Esta melodía es altamente satisfactoria para mí!",
+  "zh-Hant": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>哦～！這是！<br>聽起來　很舒服的　音樂♪",
+  "ko": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>오! 이건!<br>무척 마음 편한 뮤직♪",
+  "zh-Hans": "<$emotion(4,50)><$voicel(4,9)><$kfacial(4)>哦～！这音乐！<br>真是让我，非常舒适♪"
+ },
+ "Story_Event065_0018": {
+  "ja": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>オカゲで　アタマすっきり！<br><$cdef(27)><fqty(1)><$ifull(1922)></color>ノ　<作:ツク>リ<方:カタ><slide><br><$voicel(4,10)><思:オモ>イ<出:ダ>シタよ！",
+  "en": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>My head is now clear. I remember. <$voicel(4,10)>I can teach you to make<br>a <$cdef(27)><fqty(1)><$ifull(1922)></color>.",
+  "fr": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>J'ai recouvré la mémoire. Je me souviens de la méthode<br>pour fabriquer un <$cdef(27)><fqty(1)><$ifull(1922)></color> <$voicel(4,10)> !",
+  "it": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>La mia mente è sgombra. Ho recuperato i dati in memoria.<br><$voicel(4,10)>So come creare un <$cdef(27)><fqty(1)><$ifull(1922)></color>.",
+  "de": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Arbeitsspeicher: Geleert! Frage Erinnerungen ab...<clear><br>Erinnerung an <$cdef(27)><fqty(1)><$ifull(1922)> </color>gefunden!<br><$voicel(4,10)>Lade Verfertigungsprozess... Erfolg!",
+  "es": "<$comeff(4,10)><$facial(4,4)><$cdef(27)><$motion(4,806)></color><$voicel(4,7)>La música me ha despejado los circuitos. Por fin recuerdo<br><$voicel(4,10)>el método de elaboración requerido.",
+  "zh-Hant": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>託你的福，<br>我的頭腦　舒暢多了！<slide><br><$voicel(4,10)>我想起　<$cdef(27)><fqty(1)><$ifull(1922)></color>的　製作方法了！",
+  "ko": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>덕분에 머릿속이 상쾌하다!<br><$cdef(27)><fqty(1)><$ifull(1922)></color>를 만드는 방법,<slide><br><$voicel(4,10)>떠올랐다!",
+  "zh-Hans": "<$comeff(4,10)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>托你的福，我彻底清醒了！<br>我想起，<$cdef(27)><fqty(1)><$ifull(1922)></color>的，<slide><br><$voicel(4,10)>制作方法了！"
+ },
+ "Story_Event065_0019": {
+  "ja": "<$cdef(27)><pname;0></color>は　<$cdef(27)><fqty(1)><$ifull(1848)></color>の<br><$cdef(27)>レシピ</color>を　<教:おそ>わった！",
+  "en": "You learned a <$cdef(27)>recipe </color>for a<br><$cdef(27)><fqty(1)><$ifull(1848)></color>!",
+  "fr": "Vous avez appris une <$cdef(27)>méthode</color> pour confectionner<br>un <$cdef(27)><fqty(1)><$ifull(1848)></color> !",
+  "it": "Hai ottenuto un <$cdef(27)>progetto </color>per creare<br>degli <$cdef(27)><fqty(2)><$ifull(1848)></color>!",
+  "de": "Du hast eine <$cdef(27)>Anleitung</color> für einen <$cdef(27)><fqty(1)><$ifull(1848)><br></color>erlernt!",
+  "es": "¡Has aprendido cómo fabricar <$cdef(27)>repetidores eléctricos</color><br><$cdef(27)>interrumpibles</color><nbs2><$iicon(1848)>!",
+  "zh-Hant": "<$cdef(27)><pname;0></color>學會了<br><$cdef(27)><fqty(1)><$ifull(1848)></color>的<$cdef(27)>材料單</color>！",
+  "ko": "<$cdef(27)><pname;0></color><ko(1)> <$cdef(27)><fqty(1)><$ifull(1848)></color>의<br><$cdef(27)>레시피</color>를 배웠다!",
+  "zh-Hans": "<$cdef(27)><pname;0></color>学会了<br><$cdef(27)><fqty(1)><$ifull(1848)></color>的<$cdef(27)>材料单</color>！"
+ },
+ "Story_Event065_0020": {
+  "ja": "<$emotion(4,1)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1922)></color>デ<br>マスマス　すてきナ<街:マチ>を　<作:ツク>ッテネ！",
+  "en": "<$emotion(4,1)><$voicel(4,7)>You may use the <$cdef(27)><fqty(1)><$ifull(1922)> </color>to make<br>the town more wonderful.",
+  "fr": "<$emotion(4,1)><$voicel(4,7)>Les <$cdef(27)><fqty(2)><$ifull(1922)></color> sont des appareils bien<br>pratiques. Avec eux, tu pourras créer une ville encore<slide><br>plus belle ! Bip bip bip !",
+  "it": "<$emotion(4,1)><$voicel(4,7)>Con questo <$cdef(27)><fqty(1)><$ifull(1922)></color> la città sarà<br>più gradevole. Alla vista.",
+  "de": "<$emotion(4,1)><$voicel(4,7)>Verwendung von <$cdef(27)><fqty(1)><$ifull(1922)></color> bringt große Nützlichkeit.<br>Empfehlenswert, um noch tollere Stadt zu bauen!<slide><br>Akute Empfehlung, jaja!",
+  "es": "<$cdef(27)><$emotion(4,1)></color><$voicel(4,7)>Espero que te sirva para amenizar el vecindario aún más.",
+  "zh-Hant": "<$emotion(4,1)><$voicel(4,7)>用<$cdef(27)><fqty(1)><$ifull(1922)></color><br>打造出　更加美好的　城鎮吧！",
+  "ko": "<$emotion(4,1)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1922)></color>로<br>더더욱 멋진 마을을 만들어 보아라!",
+  "zh-Hans": "<$emotion(4,1)><$voicel(4,7)>你就用，<$cdef(27)><fqty(1)><$ifull(1922)></color>，<br>打造出，更加棒的，城镇吧！"
+ },
+ "Story_Event065_0021": {
+  "ja": "<$cdef(27)><pname;0></color>は　<$cdef(27)><fqty(1)><$ifull(1922)></color>の<br>レシピを　<教:おそ>わった！",
+  "en": "You learned a <$cdef(27)>recipe</color> for a <$cdef(27)><fqty(1)><$ifull(1922)></color>!",
+  "fr": "Vous avez appris une <$cdef(27)>méthode</color> pour confectionner<br>un <$cdef(27)><fqty(1)><$ifull(1922)></color> !",
+  "it": "Hai ottenuto un progetto per creare<br>degli <$cdef(27)><fqty(2)><$ifull(1922)></color>!",
+  "de": "Du hast eine <$cdef(27)>Anleitung</color> für einen <$cdef(27)><fqty(1)><$ifull(1922)> </color>erlernt!",
+  "es": "¡Has aprendido cómo fabricar <$cdef(27)><fqty(2)><$ifull(1922)></color>!",
+  "zh-Hant": "<$cdef(27)><pname;0></color>學會了<br><$cdef(27)><fqty(1)><$ifull(1922)></color>的材料單！",
+  "ko": "<$cdef(27)><pname;0></color><ko(1)><br><$cdef(27)><fqty(1)><$ifull(1922)></color>의 <$cdef(27)>레시피</color>를 배웠다!",
+  "zh-Hans": "<$cdef(27)><pname;0></color>学会了<br><$cdef(27)><fqty(1)><$ifull(1922)></color>的材料单！"
+ },
+ "Story_Event065_0025": {
+  "ja": "ブーッ　ブーッ　この<図鑑:ずかん>では<br>ゲートのロックを　<解除:かいじょ>できません",
+  "en": "*bzzz zzzt*<br>That Pokédex cannot unlock this gate.",
+  "fr": "Bzzzt... Bzzzt... Votre Pokédex ne vous permet pas<br>encore de déverrouiller cette porte.",
+  "it": "Bzzt! Bzzt! Non puoi sbloccare il portale con questo<br>Pokédex.",
+  "de": "*bzzzt*<br>Das Tor lässt sich mit deinem Pokédex noch nicht öffnen.",
+  "es": "Bzzzt... bzzzt... Con el progreso actual de esta Pokédex<br>no es posible desbloquear la puerta.",
+  "zh-Hant": "嘟～嘟～這個圖鑑<br>無法解開閘門門鎖。",
+  "ko": "삐 삐 이 도감으로는<br>게이트의 잠금을 해제할 수 없습니다.",
+  "zh-Hans": "噗～噗～该图鉴<br>无法解锁大门。"
+ },
+ "Story_Event065_0026": {
+  "ja": "ロックを　<解除:かいじょ>するためには<br>すべてのポケモンが　<登録:とうろく>されたポケモン<図鑑:ずかん>を<slide><br>パネルにかざしてください",
+  "en": "To unlock the gate, please place a completed Pokédex<br>with all Pokémon registered in it over the panel.",
+  "fr": "Pour déverrouiller la porte, placez votre Pokédex devant<br>le panneau de commande une fois que vous aurez<slide><br>enregistré tous les Pokémon.",
+  "it": "Per sbloccare il portale, passa il Pokédex sopra il pannello<br>una volta che avrai registrato tutti i Pokémon.",
+  "de": "Um es zu öffnen, musst du deinen Pokédex noch einmal<br>vor das blaue Feld halten, nachdem du alle Pokémon darin<slide><br>registriert hast.",
+  "es": "Si quieres entrar, deberás registrar a todos los Pokémon<br>antes de acercar la Pokédex al panel.",
+  "zh-Hant": "若要解開門鎖，<br>請用已登錄所有寶可夢的圖鑑<slide><br>感應面板。",
+  "ko": "잠금을 해제하기 위해서는<br>모든 포켓몬이 등록된 포켓몬 도감을<slide><br>패널에 태그해 주십시오.",
+  "zh-Hans": "如需解锁大门，<br>请将登录了所有宝可梦的宝可梦图鉴<slide><br>置于面板上。"
+ },
+ "Story_Event065_0032": {
+  "ja": "<完成済:かんせいず>み　ポケモン<図鑑:ずかん>を　<確認:かくにん>しました<br>ロックを　<解除:かいじょ>します",
+  "en": "Completed Pokédex confirmed. Unlocking gate.",
+  "fr": "Vous avez enregistré tous les Pokémon<br>dans votre Pokédex. La porte se déverrouille.",
+  "it": "Rilevato Pokédex completo. Il portale verrà sbloccato.",
+  "de": "Die erfolgreiche Vervollständigung deines Pokédex wurde<br>bestätigt. Die Sperrung des Tores wird aufgehoben.",
+  "es": "Pokédex completa detectada. Desbloqueando puerta.",
+  "zh-Hant": "確認到已完成的寶可夢圖鑑。<br>即將解開門鎖。",
+  "ko": "완성된 포켓몬 도감을 확인했습니다.<br>잠금을 해제합니다.",
+  "zh-Hans": "已确认完成的宝可梦图鉴。<br>即将解锁大门。"
+ }
+}

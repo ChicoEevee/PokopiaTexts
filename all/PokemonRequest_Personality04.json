@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality04_0001": {
+  "ja": "<$ctpkkindfp;0(lnum1)>ねー　こーゆうプレゼント<br>もらえたら　うれしーな！",
+  "en": "Y’know, I’d be SUPER happy if somebody got me a<br>present like this!",
+  "fr": "Oh là là ! J'veux trop ce genre de cadeau !",
+  "it": "Se mi fai un regalo così sono molto felice!",
+  "de": "Alsooo ich würde mich ja superdoll darüber freuen!",
+  "es": "¡Me haría mucha ilu que me regalases estooo!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>啊～<br>要是收到這樣的禮物，<$ctpkkindfp;1(lnum1)>會很開心！",
+  "ko": "나 있지, 이런 선물을<br>받으면 기쁠 거 같아!",
+  "zh-Hans": "要是能收到这样的礼物，<br><$ctpkkindfp;0(lnum1)>会很高兴的～！"
+ },
+ "PokemonRequest_Personality04_0002": {
+  "ja": "<新:あたら>しいお<家:うち>　<見:み>たいなー！",
+  "en": "I wanna see a brand-new house!",
+  "fr": "J'aimerais TROP voir une maison toute neuve !",
+  "it": "Voglio un sacco vedere una casa nuovaaa!",
+  "de": "Ein neues Haus wär SPITZE!",
+  "es": "¡Qué ganas de ver una casita nuevaaa!",
+  "zh-Hant": "好想看看新家喔～！",
+  "ko": "새집이 보고 싶어!",
+  "zh-Hans": "好想看看新家～！"
+ },
+ "PokemonRequest_Personality04_0003": {
+  "ja": "こーいうの　いい<感:かん>じだよね！",
+  "en": "I’d love something like this!",
+  "fr": "Ça s'rait trop cool, un endroit comme ça !",
+  "it": "Bello un posto così, veeero?",
+  "de": "So ein Ort wäre MEGAPERFEKT für mich!!",
+  "es": "¡Hala, qué sitio tan chachi! ¡Lo quierooo!",
+  "zh-Hant": "這樣的，感覺很不錯吧！",
+  "ko": "이런 게 느낌 좋지 않아!?",
+  "zh-Hans": "这里感觉真不错！"
+ },
+ "PokemonRequest_Personality04_0004": {
+  "ja": "めっちゃ　<食:た>べたいー！",
+  "en": "I wanna eat that SO BAD!",
+  "fr": "J'veux goûter !",
+  "it": "Mi fai assaggiareee?",
+  "de": "Ich hab SO einen Kohldampf!",
+  "es": "¡Qué antojo tengooo!",
+  "zh-Hant": "超想吃的～！",
+  "ko": "너무 먹고 싶어!",
+  "zh-Hans": "好想吃～！"
+ },
+ "PokemonRequest_Personality04_0009": {
+  "ja": "<行:い>こうとしたけど<br>ムリだったのー",
+  "en": "I tried to go that way but I couldn’t...",
+  "fr": "J'ai essayé de passer, mais j'ai pas réussi !<br>Tu te rends compte ?!",
+  "it": "Volevo passare ma non ci sono riuscit<gen;-3(o,a)>...",
+  "de": "Ich wollte VOLL GERNE dahin. Hab es auch versucht,<br>aber keine Chance!",
+  "es": "¡He intentado ir, pero es que me canso muchooo!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想過去，<br>但就是過不去呀～",
+  "ko": "가려고 했는데<br>무리였어",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>很想过去，<br>但是过不去呀～"
+ },
+ "PokemonRequest_Personality04_0017": {
+  "ja": "あれ　<大好:だいす>き！",
+  "en": "I LOVE this!",
+  "fr": "J'ADORE !",
+  "it": "Mi piacerebbe davvero un mondo!",
+  "de": "So was zu haben, das wär suuupidupi!",
+  "es": "¡Me encantaaa!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>超喜歡那個！",
+  "ko": "그게 정말 좋아!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>最喜欢那个了！"
+ },
+ "PokemonRequest_Personality04_0018": {
+  "ja": "<$ctpkkindfp;0(lnum1)>　<会:あ>ってみたい！",
+  "en": "I wanna meet up with them!",
+  "fr": "Je veux trop qu'on se voie !",
+  "it": "Voglio incontrare quel Pokémon!",
+  "de": "Ich würd es sooo gern treffen!",
+  "es": "¿Cómo será?",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想見見他！",
+  "ko": "나 만나 보고 싶어!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想见见他！"
+ },
+ "PokemonRequest_Personality04_0019": {
+  "ja": "<$ctpkkindfp;0(lnum1)>と<$ctpkkindsp;1(lnum1)>の<写真:しゃしん>　<見:み>たい！",
+  "en": "I wanna see a picture of you and me together!",
+  "fr": "J'veux une photo de toi et moi !",
+  "it": "Voglio una foto di noi due!",
+  "de": "Ein Foto von dir und mir, das wär MEGA!",
+  "es": "¡Quiero una foto en la que salgamos tú y yo!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想看看跟<$ctpkkindsp;1(lnum1)>的合照！",
+  "ko": "나랑 네 사진이 보고 싶어!",
+  "zh-Hans": "想看看我们的合照！"
+ },
+ "PokemonRequest_Personality04_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

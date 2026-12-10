@@ -1,0 +1,112 @@
+{
+ "Professor_Research_0000": {
+  "ja": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>なるほど　わかったぞ！<br>どれも　ニンゲンが<使:つか>っていた　<道具:どうぐ>じゃな！",
+  "en": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Oho! I’ve got it! These are all items that were used by<br>humans long ago!",
+  "fr": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Eurêka ! Je sais de quoi il s'agit ! Ce sont tous des objets<br>dont se servaient les êtres humains !",
+  "it": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Ma certo, ho capito! Sono tutti strumenti che usavano<br>gli esseri umani.",
+  "de": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Hoho! Natürlich! Hierbei handelt es sich um Gegenstände,<br>von denen die Menschen früher Gebrauch gemacht haben.",
+  "es": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>¡Eureka! En su día, los humanos hacían uso de objetos<br>como estos con mucha frecuencia, ¿sabes?",
+  "zh-Hant": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原來如此，我知道了！<br>這都是過去人類用的道具哪！",
+  "ko": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>아하, 알겠네!<br>전부 인간이 쓰던 도구일세!",
+  "zh-Hans": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原来如此，我知道了！<br>全都是人类使用过的道具！"
+ },
+ "Professor_Research_0001": {
+  "ja": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>ふむ　<何:なん>コか　まとめて<調:しら>べられそうじゃな<br>いくつ　<$cdef(27)><$spwfull(25)></color>すればいいかのう？",
+  "en": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>Hmm, I think I could research a few things for you at once.<br>How many things would you like me to <$cdef(27)><$spwfull(25)></color>?",
+  "fr": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>Hmmm, je pense pouvoir <$cdef(27)>expertiser<nbs2><$spwicon(25)> </color>plusieurs objets<br>à la fois. Combien veux-tu m'en montrer ?",
+  "it": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>Uhm... Dovrei poterne analizzare vari insieme.<br>Quanti vuoi che ne <$cdef(27)>identifichi</color><$spwicon(25)> per te?",
+  "de": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>Hm... Es wäre durchaus machbar, mehrere auf einmal zu<br><$cdef(27)><$spwicon(25)>begutachten</color>. Wie viele möchtest du mir denn zeigen?",
+  "es": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>Hmm, has reunido unas cuantas, si no me falla la vista.<br>Si gustas, las puedo <$cdef(27)><$spwfull(25)></color> todas al mismo tiempo.",
+  "zh-Hant": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>嗯，感覺可以一次鑑定不少個哪。<br>閣下要我<$cdef(27)><$spwfull(25)></color>幾個哪？",
+  "ko": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>음, 한 번에 조사해 줄 수도 있네만<br>몇 개 <$cdef(27)><$spwfull(25)></color>하면 되겠는가?",
+  "zh-Hans": "<$voicel(1,1)><$comeff(1,6)><$motion(1,666)>唔，感觉可以一次鉴定多个。<br>你想让我<$cdef(27)><$spwfull(25)></color>几个呢？"
+ },
+ "Professor_Research_0002": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)><使:つか>い<道:みち>は　よく<分:わ>からんが<br>そういうモノを　<好:この>むポケモンも　おるじゃろう",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I’ve no clue how to use them, but I suppose there must<br>have been Pokémon who liked these sorts of things.",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne sais pas comment on s'en sert, mais il est fort<br>possible que cela plaise à certains Pokémon.",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Non ho idea di come questi strumenti venissero utilizzati,<br>ma suppongo che piacciano a certi Pokémon.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Doch wozu man sie verwendet...<br>Nun, da ist meinereiner leider überfragt.<clear><br>Aber es gibt sicherlich so manches Pokémon, das an<br>diesen Gegenständen Gefallen finden wird!",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirven...<clear><br>Aunque quizá haya por ahí algún Pokémon con afán<br>de coleccionista a quien le interesen.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然不曉得能用在哪裡，<br>但應該也有喜歡這種東西的寶可夢吧。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만<br>이런 걸 좋아하는 포켓몬도 있을 것이네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我不清楚它们的用途，<br>但应该也有喜欢这些东西的宝可梦吧。"
+ },
+ "Professor_Research_0003": {
+  "ja": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)><小:ちい>さなものじゃから　<$cdef(27)><fqty(1)><$ifull(1832)></color>に<入:い>れて<br><飾:かざ>ってみるのも　<面白:おもしろ>そうじゃのう！",
+  "en": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>They’re rather small... They would probably look<br>interesting displayed in <$cdef(27)><fqty(2)><$ifull(1832)></color>.",
+  "fr": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Étant donné leur petite taille, je pense que tu pourrais les<br>mettre dans des <$cdef(27)><fqty(2)><$ifull(1832)></color>. Ce serait du plus bel effet !",
+  "it": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Sono piccini: se li metti in una <$cdef(27)><fqty(1)><$ifull(1832)></color>, potrebbero<br>servirti da decorazione. Sarebbe divertente, non trovi?",
+  "de": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Wie wäre es, wenn du sie in einen <$cdef(27)><fqty(1)><$ifull(1832)></color> packst und<br>irgendwo aufhängst? Klein genug sind sie ja immerhin.",
+  "es": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Además, al tener un tamaño tan compacto, algo me dice<br>que quedarían divinamente dentro de un <$cdef(27)><fqty(1)><$ifull(1832)></color>.",
+  "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因為是小東西，放進<$cdef(27)><fqty(1)><$ifull(1832)></color>裡展示<br>說不定也很有趣哪！",
+  "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>크기가 작으니 <$cdef(27)><fqty(1)><$ifull(1832)></color>에 넣어<br>장식해 보는 것도 즐거울 것 같구먼!",
+  "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因为是小件的东西，所以放进<$cdef(27)><fqty(1)><$ifull(1832)></color>里<br>装饰起来应该也挺有趣的！"
+ },
+ "Professor_Research_0004": {
+  "ja": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>なるほど　わかったぞ！<br>どれも　ニンゲンが<使:つか>っていた　<道具:どうぐ>じゃな！",
+  "en": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Oho! I’ve got it! These are all items that were used by<br>humans long ago!",
+  "fr": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Eurêka ! Je sais de quoi il s'agit ! Ce sont tous des objets<br>dont se servaient les êtres humains !",
+  "it": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Ma certo, ho capito! Sono tutti strumenti che usavano<br>gli esseri umani.",
+  "de": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Hoho! Natürlich! Hierbei handelt es sich um Gegenstände,<br>von denen die Menschen früher Gebrauch gemacht haben.",
+  "es": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>¡Eureka! En su día, los humanos hacían uso de objetos<br>como estos con mucha frecuencia, ¿sabes?",
+  "zh-Hant": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原來如此，我知道了！<br>這都是過去人類用的道具哪！",
+  "ko": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>아하, 알겠네!<br>전부 인간이 쓰던 도구일세!",
+  "zh-Hans": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原来如此，我知道了！<br>全都是人类使用过的道具！"
+ },
+ "Professor_Research_0005": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<clear><br><$emotion(1,8)><$voicel(1,7)><家:いえ>の<中:なか>の　<飾:かざ>りつけに　<使:つか>ってみるのが<br><面白:おもしろ>いかもしれんのう！<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>ポケモンの　すみかの<近:ちか>くに　<置:お>いてやっても<br><喜:よろこ>んでもらえるかもしれん",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>I haven’t the foggiest idea how to use them, though...<clear><br><$emotion(1,8)><$voicel(1,7)>It could be fun to use them as decorations in your house!<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Or you could place them near Pokémon’s homes. They<br>might really like these!",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>Je ne saurais pas dire exactement à quoi ils servent...<clear><br><$emotion(1,8)><$voicel(1,7)>Mais il me semble que l'on pourrait s'en servir pour<br>décorer une maison !<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Certains Pokémon se réjouiraient peut-être si tu les<br>déposais à proximité de leur lieu de vie.",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>Non ho idea di come venissero usati...<clear><br><$emotion(1,8)><$voicel(1,7)>Ma potrebbero servirti per decorare gli alloggi.<br>Sarebbe divertente, non trovi?<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Oppure potresti lasciarli nei pressi delle case di alcuni<br>Pokémon. Chissà, magari gradiscono!",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>Doch wozu man sie verwendet, ist mir leider auch nicht<br>bekannt...<clear><br><$emotion(1,8)><$voicel(1,7)>Was hältst du zum Beispiel davon, damit ein Haus<br>zu dekorieren? Das wäre gewiss hübsch anzusehen!<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Oder aber du legst sie einfach nahe der Bleibe eines<br>Pokémon ab? Vielleicht freut es sich ja darüber!",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>No tengo la más remota idea de para qué sirven... <$emotion(1,8)><$voicel(1,7)>Eso sí,<br>¡le darían un toque muy interesante a cualquier casa!<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>También podrían colocarse en la vivienda de algún<br>Pokémon, y con suerte quizá sean de su agrado.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>雖然我也不太清楚用途……<clear><br><$emotion(1,8)><$voicel(1,7)>但如果試著拿來當作房子裡的裝飾，<br>或許會很有趣哪！<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>或者擺在寶可夢的住處附近，<br>說不定對方也會很高興。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>어떻게 쓰는 것인지는 잘 모르겠네만...<clear><br><$emotion(1,8)><$voicel(1,7)>집 안을 장식하는 용도로 써 보면<br>재미있을지도 모르겠구먼!<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>포켓몬의 보금자리 근처에 놓으면<br>기뻐할지도 모르겠네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,6)>虽然我也不清楚它们的用途……<clear><br><$emotion(1,8)><$voicel(1,7)>但如果用它们来装饰家里，<br>应该会挺有趣的！<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>摆放在宝可梦的住处附近，<br>他们应该也会很高兴。"
+ },
+ "Professor_Research_0006": {
+  "ja": "<$voicel(1,5)><$motion(1,666)>ふむ･･･　ふむふむ･･･<br>もうちょっと　カメラから<離:はな>して･･･そうそう",
+  "en": "<$voicel(1,5)><$motion(1,666)>Hmmm... Hmmhmm... Can you move them a little farther<br>away from the camera? Yes, just like that.",
+  "fr": "<$voicel(1,5)><$motion(1,666)>Hmmm... Oui, je vois... Intéressant...<br>Pas trop près de la caméra... Oui, voilà, comme ça...",
+  "it": "<$voicel(1,5)><$motion(1,666)>Mh... Mmmh... Prova ad allontanarli un tantino dalla<br>fotocamera... Così, bene...",
+  "de": "<$voicel(1,5)><$motion(1,666)>Hrm... Tja... Könntest du sie noch etwas weiter...<br>Ja, genau so...",
+  "es": "<$voicel(1,5)><$motion(1,666)>Hmm... A ver... Aléjalos un pellizco de la cámara...<wait(0.5)><br>Así, muy bien.",
+  "zh-Hant": "<$voicel(1,5)><$motion(1,666)>嗯……嗯嗯……<br>離鏡頭再稍微遠一點……對對對。",
+  "ko": "<$voicel(1,5)><$motion(1,666)>흠... 흠흠...<br>조금 더 카메라에서 떨어뜨려 주게나... 그렇지.",
+  "zh-Hans": "<$voicel(1,5)><$motion(1,666)>嗯……嗯嗯……<br>再离镜头远一点……对对。"
+ },
+ "Professor_Research_0007": {
+  "ja": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>なるほど　わかったぞ！<br>どれも　ニンゲンが<使:つか>っていた　<道具:どうぐ>じゃな！",
+  "en": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Oho! I’ve got it! These are all items that were used by<br>humans long ago!",
+  "fr": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Eurêka ! Je sais de quoi il s'agit ! Ce sont tous des objets<br>dont se servaient les êtres humains !",
+  "it": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Ma certo, ho capito! Sono tutti strumenti che usavano<br>gli esseri umani.",
+  "de": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Hoho! Natürlich! Hierbei handelt es sich um Gegenstände,<br>von denen die Menschen früher Gebrauch gemacht haben.",
+  "es": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>¡Eureka! En su día, los humanos hacían uso de objetos<br>como estos con mucha frecuencia, ¿sabes?",
+  "zh-Hant": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原來如此，我知道了！<br>這都是過去人類用的道具哪！",
+  "ko": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>아하, 알겠네!<br>전부 인간이 쓰던 도구일세!",
+  "zh-Hans": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原来如此，我知道了！<br>全都是人类使用过的道具！"
+ },
+ "Professor_Research_0008": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)><使:つか>い<道:みち>は　よく<分:わ>からんが<br>そういうモノを　<好:この>むポケモンも　おるじゃろう",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I’ve no clue how to use them, but I suppose there must be<br>Pokémon who like these sorts of things.",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne sais pas comment on s'en sert, mais il est fort<br>possible que cela plaise à certains Pokémon.",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Non ho idea di come questi strumenti venissero utilizzati,<br>ma suppongo che piacciano a certi Pokémon.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Doch wozu man sie verwendet...<br>Nun, da ist meinereiner leider überfragt.<clear><br>Aber es gibt sicherlich so manches Pokémon, das an<br>diesen Gegenständen Gefallen finden wird!",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirven...<clear><br>Aunque quizá haya por ahí algún Pokémon con afán<br>de coleccionista a quien le interesen.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然不曉得能用在哪裡，<br>但應該也有喜歡這種東西的寶可夢吧。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만<br>그런 걸 좋아하는 포켓몬도 있을 것이네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我不清楚它们的用途，<br>但应该也有喜欢这些东西的宝可梦吧。"
+ },
+ "Professor_Research_0009": {
+  "ja": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)><小:ちい>さなものじゃから　<$cdef(27)><fqty(1)><$ifull(1832)></color>に<入:い>れて<br><飾:かざ>ってみるのも　<面白:おもしろ>そうじゃのう！",
+  "en": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>They’re nice and compact... They would probably look<br>interesting displayed in <$cdef(27)><fqty(2)><$ifull(1832)></color>!",
+  "fr": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Étant donné leur petite taille, je pense que tu pourrais les<br>mettre dans des <$cdef(27)><fqty(2)><$ifull(1832)></color>. Ce serait du plus bel effet !",
+  "it": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Sono piccini: se li metti in una <$cdef(27)><fqty(1)><$ifull(1832)></color>, potrebbero<br>servirti da decorazione. Sarebbe divertente, non trovi?",
+  "de": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Wie wäre es, wenn du sie in einen <$cdef(27)><fqty(1)><$ifull(1832)></color> packst und<br>irgendwo aufhängst? Klein genug sind sie ja immerhin.",
+  "es": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Además, al tener un tamaño tan compacto, algo me dice<br>que quedarían divinamente dentro de un <$cdef(27)><fqty(1)><$ifull(1832)></color>.",
+  "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因為是小東西，放進<$cdef(27)><fqty(1)><$ifull(1832)></color>裡展示<br>說不定也很有趣哪！",
+  "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>크기가 작으니 <$cdef(27)><fqty(1)><$ifull(1832)></color>에 넣어<br>장식해 보는 것도 즐거울 것 같구먼!",
+  "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因为是小件的东西，所以放进<$cdef(27)><fqty(1)><$ifull(1832)></color>里<br>装饰起来应该也挺有趣的！"
+ }
+}

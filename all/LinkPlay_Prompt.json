@@ -1,0 +1,24 @@
+{
+ "LinkPlay_Prompt_0001": {
+  "ja": "なにをしますか",
+  "en": "What do you want to do?",
+  "fr": "Que souhaitez-vous faire ?",
+  "it": "Cosa vuoi fare?",
+  "de": "Was möchtest du tun?",
+  "es": "¿Qué quieres hacer?",
+  "zh-Hant": "要做什麼呢？",
+  "ko": "무엇을 하겠습니까?",
+  "zh-Hans": "打算做什么？"
+ },
+ "LinkPlay_Prompt_0002": {
+  "ja": "おまじないを入れますか",
+  "en": "Enter a magic number?",
+  "fr": "Voulez-vous saisir le code magique ?",
+  "it": "Vuoi inserire la sequenza magica?",
+  "de": "Möchtest du einen Zaubercode eingeben?",
+  "es": "¿Quieres introducir un número mágico?",
+  "zh-Hant": "要輸入幸運咒語嗎？",
+  "ko": "주문을 입력하겠습니까?",
+  "zh-Hans": "要输入幸运咒语吗？"
+ }
+}

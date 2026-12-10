@@ -1,0 +1,222 @@
+{
+ "Hairstyle_Name_0001": {
+  "ja": "ショート",
+  "en": "Short",
+  "fr": "Court",
+  "it": "Corti",
+  "de": "Kurz",
+  "es": "corto",
+  "zh-Hant": "短髮",
+  "ko": "쇼트",
+  "zh-Hans": "短发"
+ },
+ "Hairstyle_Name_0002": {
+  "ja": "おさげ",
+  "en": "Pigtails",
+  "fr": "Couettes",
+  "it": "Codini",
+  "de": "Seitenzöpfe",
+  "es": "coletas",
+  "zh-Hant": "雙馬尾",
+  "ko": "양갈래",
+  "zh-Hans": "低双马尾"
+ },
+ "Hairstyle_Name_0003": {
+  "ja": "ツインだんご",
+  "en": "Buns",
+  "fr": "Double chignon",
+  "it": "Doppio chignon",
+  "de": "Zwei Haarknoten",
+  "es": "moños",
+  "zh-Hant": "雙丸子",
+  "ko": "트윈 만두",
+  "zh-Hans": "双丸子头"
+ },
+ "Hairstyle_Name_0004": {
+  "ja": "かりあげ",
+  "en": "Two-block cut",
+  "fr": "Rasé sur les côtés",
+  "it": "Sfumatura alta",
+  "de": "Undercut",
+  "es": "rapado por debajo",
+  "zh-Hant": "推高",
+  "ko": "투블럭",
+  "zh-Hans": "剃边"
+ },
+ "Hairstyle_Name_0005": {
+  "ja": "みつあみ",
+  "en": "Braided pigtails",
+  "fr": "Tresses",
+  "it": "Trecce",
+  "de": "Geflochtene Seitenzöpfe",
+  "es": "trenzas",
+  "zh-Hant": "雙辮子",
+  "ko": "땋은 머리",
+  "zh-Hans": "麻花辫"
+ },
+ "Hairstyle_Name_0006": {
+  "ja": "ブレイズ",
+  "en": "Locs",
+  "fr": "Locks",
+  "it": "Treccine corte",
+  "de": "Dreadlocks",
+  "es": "rastas",
+  "zh-Hant": "雷鬼頭",
+  "ko": "브레이즈",
+  "zh-Hans": "脏辫"
+ },
+ "Hairstyle_Name_0007": {
+  "ja": "クルクル",
+  "en": "Curly",
+  "fr": "Boucles",
+  "it": "Ricci",
+  "de": "Locken",
+  "es": "rizado",
+  "zh-Hant": "捲髮",
+  "ko": "꼬불 머리",
+  "zh-Hans": "卷发"
+ },
+ "Hairstyle_Name_0008": {
+  "ja": "まるがり",
+  "en": "Shaved",
+  "fr": "Rasé",
+  "it": "Rasati",
+  "de": "Stoppelfrisur",
+  "es": "rapado",
+  "zh-Hant": "寸頭",
+  "ko": "까까머리",
+  "zh-Hans": "寸头"
+ },
+ "Hairstyle_Name_0009": {
+  "ja": "しちさん",
+  "en": "Parted",
+  "fr": "Raie au milieu",
+  "it": "Riga al centro",
+  "de": "Mittelscheitel",
+  "es": "raya en medio",
+  "zh-Hant": "三七分",
+  "ko": "가르마",
+  "zh-Hans": "三七分"
+ },
+ "Hairstyle_Name_0010": {
+  "ja": "フワフワ",
+  "en": "Fluffy",
+  "fr": "Carré rebiqué",
+  "it": "Vaporosi",
+  "de": "Fluffig",
+  "es": "pomposo",
+  "zh-Hant": "蓬鬆",
+  "ko": "폭신폭신",
+  "zh-Hans": "蓬松"
+ },
+ "Hairstyle_Name_0011": {
+  "ja": "おてんば",
+  "en": "Mermaid",
+  "fr": "Queue de sirène",
+  "it": "Coda laterale",
+  "de": "Meerjungfrau-Zopf",
+  "es": "cola de sirena",
+  "zh-Hant": "俏皮",
+  "ko": "말괄량이",
+  "zh-Hans": "淘气"
+ },
+ "Hairstyle_Name_0012": {
+  "ja": "ソトハネ",
+  "en": "Winged pigtails",
+  "fr": "Couettes relevées",
+  "it": "Codini all'insù",
+  "de": "Geschwungene Zöpfe",
+  "es": "coletas curvadas",
+  "zh-Hant": "外翹",
+  "ko": "뻗친 양갈래",
+  "zh-Hans": "外翘"
+ },
+ "Hairstyle_Name_0013": {
+  "ja": "まえがみながし",
+  "en": "Sideswept",
+  "fr": "Mèche sur le côté",
+  "it": "Ciuffo laterale",
+  "de": "Seitlicher Pony",
+  "es": "flequillo de lado",
+  "zh-Hant": "旁分瀏海",
+  "ko": "넘긴 앞머리",
+  "zh-Hans": "偏分"
+ },
+ "Hairstyle_Name_0014": {
+  "ja": "むぞうさ",
+  "en": "Simple",
+  "fr": "Simple",
+  "it": "Semplici",
+  "de": "Schlicht",
+  "es": "corte sencillo",
+  "zh-Hant": "隨興",
+  "ko": "내추럴",
+  "zh-Hans": "随性"
+ },
+ "Hairstyle_Name_0015": {
+  "ja": "まえがみロング",
+  "en": "Long bangs",
+  "fr": "Frange longue",
+  "it": "Frangia lunga",
+  "de": "Langer Pony",
+  "es": "flequillo largo",
+  "zh-Hant": "長瀏海",
+  "ko": "긴 앞머리",
+  "zh-Hans": "长刘海"
+ },
+ "Hairstyle_Name_0016": {
+  "ja": "ロング",
+  "en": "Long",
+  "fr": "Long",
+  "it": "Lunghi",
+  "de": "Lang",
+  "es": "largo",
+  "zh-Hant": "長髮",
+  "ko": "롱",
+  "zh-Hans": "长发"
+ },
+ "Hairstyle_Name_0017": {
+  "ja": "トサカ",
+  "en": "Crested",
+  "fr": "Crête",
+  "it": "Ciuffo spettinato",
+  "de": "Abstehend",
+  "es": "cresta",
+  "zh-Hant": "毛冠頭",
+  "ko": "볏 머리",
+  "zh-Hans": "鸡冠头"
+ },
+ "Hairstyle_Name_0018": {
+  "ja": "しっぽ",
+  "en": "Ponytail",
+  "fr": "Queue de cheval",
+  "it": "Coda lunga",
+  "de": "Pferdeschwanz",
+  "es": "coleta",
+  "zh-Hant": "長尾",
+  "ko": "포니테일",
+  "zh-Hans": "低马尾"
+ },
+ "Hairstyle_Name_0019": {
+  "ja": "ベリーショート",
+  "en": "Messy short",
+  "fr": "Court ébouriffé",
+  "it": "Ciuffo corto",
+  "de": "Zottelig kurz",
+  "es": "corto alborotado",
+  "zh-Hant": "超短髮",
+  "ko": "베리 쇼트",
+  "zh-Hans": "超短发"
+ },
+ "Hairstyle_Name_0020": {
+  "ja": "まえがみツイン",
+  "en": "Side tails",
+  "fr": "Frange rideau",
+  "it": "Frangia con ciocche laterali",
+  "de": "Geteilter langer Pony",
+  "es": "flequillo abierto",
+  "zh-Hant": "雙長瀏海",
+  "ko": "트윈 앞머리",
+  "zh-Hans": "双长刘海"
+ }
+}

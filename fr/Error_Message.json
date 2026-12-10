@@ -1,0 +1,6 @@
+{
+ "Error_Message_0001": "Une erreur de communication est survenue.<br>Veuillez patienter et réessayer.<br>Si cette erreur survient plusieurs fois, veuillez<br>vérifier votre connexion.",
+ "Error_Message_0002": "Le nombre maximal de personnes a été dépassé.",
+ "Error_Message_0003": "L'espace de stockage est insuffisant.<br>Impossible de sauvegarder.",
+ "Error_Message_0004": "La sauvegarde a échoué.<br>Si l'erreur persiste, veuillez contacter l'assistance."
+}

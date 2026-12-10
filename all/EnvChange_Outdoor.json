@@ -1,0 +1,68 @@
+{
+ "EnvChange_Outdoor_0005": {
+  "ja": "<暑:あつ>くなった",
+  "en": "It got hotter",
+  "fr": "Il fait trop chaud...",
+  "it": "È troppo caldo",
+  "de": "Es ist jetzt zu warm.",
+  "es": "Demasiado calor",
+  "zh-Hant": "變熱了",
+  "ko": "더워졌다",
+  "zh-Hans": "变炎热了"
+ },
+ "EnvChange_Outdoor_0006": {
+  "ja": "<寒:さむ>くなった",
+  "en": "It got colder",
+  "fr": "Il fait trop frais...",
+  "it": "È troppo freddo",
+  "de": "Es ist jetzt zu kalt.",
+  "es": "Demasiado frío",
+  "zh-Hant": "變寒冷了",
+  "ko": "추워졌다",
+  "zh-Hans": "变寒冷了"
+ },
+ "EnvChange_Outdoor_0007": {
+  "ja": "まぶしくなった",
+  "en": "It got brighter",
+  "fr": "Il y a trop de lumière...",
+  "it": "C'è troppa luce",
+  "de": "Es ist jetzt zu hell.",
+  "es": "Demasiada luz",
+  "zh-Hant": "變刺眼了",
+  "ko": "눈 부셔졌다",
+  "zh-Hans": "变刺眼了"
+ },
+ "EnvChange_Outdoor_0008": {
+  "ja": "<暗:くら>くなった",
+  "en": "It got darker",
+  "fr": "Il fait trop sombre...",
+  "it": "È troppo buio",
+  "de": "Es ist jetzt zu dunkel.",
+  "es": "Demasiado oscuro",
+  "zh-Hant": "變暗了",
+  "ko": "어두워졌다",
+  "zh-Hans": "变昏暗了"
+ },
+ "EnvChange_Outdoor_0009": {
+  "ja": "ジメジメした",
+  "en": "It got more humid",
+  "fr": "Il fait trop humide...",
+  "it": "È troppo umido",
+  "de": "Es ist jetzt zu feucht.",
+  "es": "Demasiado húmedo",
+  "zh-Hant": "變潮濕了",
+  "ko": "축축해졌다",
+  "zh-Hans": "变潮湿了"
+ },
+ "EnvChange_Outdoor_0010": {
+  "ja": "<乾:かん>そうした",
+  "en": "It got drier",
+  "fr": "Il fait trop sec...",
+  "it": "È troppo secco",
+  "de": "Es ist jetzt zu trocken.",
+  "es": "Demasiado seco",
+  "zh-Hant": "變乾燥了",
+  "ko": "건조해졌다",
+  "zh-Hans": "变干燥了"
+ }
+}

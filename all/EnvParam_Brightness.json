@@ -1,0 +1,24 @@
+{
+ "EnvParam_Brightness_0002": {
+  "ja": "あかるい",
+  "en": "Bright",
+  "fr": "Lumineux",
+  "it": "Luminoso",
+  "de": "Hell",
+  "es": "Iluminado",
+  "zh-Hant": "明亮",
+  "ko": "밝음",
+  "zh-Hans": "明亮"
+ },
+ "EnvParam_Brightness_0005": {
+  "ja": "くらい",
+  "en": "Dark",
+  "fr": "Sombre",
+  "it": "Buio",
+  "de": "Dunkel",
+  "es": "Oscuro",
+  "zh-Hant": "昏暗",
+  "ko": "어두움",
+  "zh-Hans": "昏暗"
+ }
+}

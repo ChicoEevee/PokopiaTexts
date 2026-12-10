@@ -1,0 +1,101 @@
+{
+ "TextInput_Prompt_0001": {
+  "ja": "街の　名前は？",
+  "en": "Please enter your town’s name.",
+  "fr": "Quel nom souhaitez-vous donner à la ville ?",
+  "it": "Inserisci il nome della città.",
+  "de": "Wie soll die Stadt heißen?",
+  "es": "¿Cómo quieres llamar a este vecindario?",
+  "zh-Hant": "城鎮的名稱是？",
+  "ko": "마을의 이름은?",
+  "zh-Hans": "城镇的名称是？"
+ },
+ "TextInput_Prompt_0002": {
+  "ja": "あなたの　名前は？　※あとから　変えられません",
+  "en": "What’s your name? (You can’t change this later.)",
+  "fr": "Quel est votre nom ? (Vous ne pourrez pas le modifier.)",
+  "it": "Inserisci il tuo nome (non potrai cambiarlo in seguito).",
+  "de": "Wie heißt du? (Du kannst deinen Namen später nicht mehr ändern.)",
+  "es": "¿Cómo te llamaba? (No podrás cambiarlo más adelante).",
+  "zh-Hant": "您的名字是？※之後無法變更。",
+  "ko": "당신의 이름은? ※나중에 변경할 수 없습니다.",
+  "zh-Hans": "你的名字是？　※之后无法变更。"
+ },
+ "TextInput_Prompt_0003": {
+  "ja": "住所は？",
+  "en": "Please enter an address to visit.",
+  "fr": "Veuillez entrer une adresse où vous rendre.",
+  "it": "Inserisci un indirizzo.",
+  "de": "Wie lautet die Adresse?",
+  "es": "Introduce la dirección.",
+  "zh-Hant": "地址是？",
+  "ko": "주소는?",
+  "zh-Hans": "地址是？"
+ },
+ "TextInput_Prompt_0004": {
+  "ja": "あいことば　は？",
+  "en": "Please enter the Link Code.",
+  "fr": "Veuillez saisir le mot de passe.",
+  "it": "Inserisci una password.",
+  "de": "Wie lautet das Passwort?",
+  "es": "Introduce la contraseña.",
+  "zh-Hant": "密語是？",
+  "ko": "암호는?",
+  "zh-Hans": "密语是？"
+ },
+ "TextInput_Prompt_0005": {
+  "ja": "島の　名前は？",
+  "en": "Please enter a name for this island.",
+  "fr": "Quel nom souhaitez-vous donner à l'île ?",
+  "it": "Inserisci il nome dell'isola.",
+  "de": "Wie soll die Insel heißen?",
+  "es": "¿Cómo quieres llamar a la isla?",
+  "zh-Hant": "島嶼名稱是？",
+  "ko": "섬의 이름은?",
+  "zh-Hans": "小岛的名字是？"
+ },
+ "TextInput_Prompt_0006": {
+  "ja": "理由を書いてください",
+  "en": "Please tell us the reason for your report.",
+  "fr": "Pour quelle raison souhaitez-vous envoyer ce rapport ?",
+  "it": "Spiega il motivo della segnalazione.",
+  "de": "Bitte gib den Grund für die Meldung an.",
+  "es": "Explica las razones de la denuncia.",
+  "zh-Hant": "請填寫理由。",
+  "ko": "이유를 기재해 주십시오.",
+  "zh-Hans": "请填写理由。"
+ },
+ "TextInput_Prompt_0007": {
+  "ja": "おまじないは？",
+  "en": "What’s the magic number?",
+  "fr": "Quel est le code magique ?",
+  "it": "Inserisci la sequenza magica.",
+  "de": "Wie lautet der Zaubercode?",
+  "es": "¿Cuál es el número mágico?",
+  "zh-Hant": "幸運咒語是？",
+  "ko": "주문은?",
+  "zh-Hans": "幸运咒语是？"
+ },
+ "TextInput_Prompt_0008": {
+  "ja": "バックアップデータに　メモを残せます",
+  "en": "You can add notes to backup data.",
+  "fr": "Vous pouvez ajouter une note à la sauvegarde de secours.",
+  "it": "Puoi inserire una nota da aggiungere al backup.",
+  "de": "Du kannst die Sicherungsdaten mit einer Notiz versehen.",
+  "es": "Puedes dejar una nota en la copia de seguridad.",
+  "zh-Hant": "可以為備份資料加上備註。",
+  "ko": "백업 데이터에 메모를 남깁니다.",
+  "zh-Hans": "可以为备份数据添加备注。"
+ },
+ "TextInput_Prompt_0009": {
+  "ja": "シリアルコード／あいことばは？",
+  "en": "What’s the code or password?",
+  "fr": "Quel est le code ou le mot de passe ?",
+  "it": "Inserisci il codice seriale o la password.",
+  "de": "Wie lautet der Seriencode bzw. das Passwort?",
+  "es": "¿Cuál es el código o la contraseña?",
+  "zh-Hant": "序號／密語是？",
+  "ko": "시리얼 코드/암호는?",
+  "zh-Hans": "序列号／密语是？"
+ }
+}

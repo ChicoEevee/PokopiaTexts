@@ -1,0 +1,12 @@
+{
+ "Story_Prologue_0000": "Guten Morgen! Da hat aber jemand tief und fest<br>geschlafen, wie? Zeit zum Aufwachen!",
+ "Story_Prologue_0001": "Hm? Suchst du etwas?",
+ "Story_Prologue_0002": "Oh, das ist ja ein <$cdef(27)>Pokédex</color>. Und dieses Modell hat sogar<br>eine Kamera!",
+ "Story_Prologue_0003": "Ist das die Stadt, in der du gelebt hast?<br>Ein schönes Örtchen!",
+ "Story_Prologue_0004": "Und das ist also ein Foto von dir, ja? Man sieht richtig,<br>wie du die Streicheleinheiten deines Menschen genießt!<clear><br>Erinnerst du dich noch daran, wie dieser Mensch aussah?",
+ "Story_Prologue_0005": "Verstehe...<br><gen;-2(Dein Trainer,Deine Trainerin,)> sah also in etwa so aus, stimmt’s?",
+ "Story_Prologue_0006": "Alles klar! Erzählst du mir noch ein bisschen mehr über<br><gen;-2(deinen Trainer,deine Trainerin,)>?",
+ "Story_Prologue_0007": "Wow, du kannst dich wirklich gut <$cdef(27)>verwandeln</color>!<br>Möchtest du dein Abenteuer in dieser Gestalt beginnen?",
+ "Story_Prologue_0008": "Oh... Möchtest du noch mal überlegen, wie <gen;-2(dein Trainer,deine Trainerin,)><br>aussah?",
+ "Story_Prologue_0009": "Da scheint jemand noch nicht ganz ausgeschlafen zu sein..."
+}

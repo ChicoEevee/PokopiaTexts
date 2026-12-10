@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality11_0001": {
+  "ja": "こんなのが　もらえたら　<嬉:うれ>しいのう！",
+  "en": "Sure would love somethin’ like this, I tell ya what!",
+  "fr": "Ça m'dirait bien d'avoir ça !",
+  "it": "Oh, con una cosa del genere sarei davvero felice!",
+  "de": "Damit würdest du mir eine große Freude bereiten,<br>Kindchen!",
+  "es": "Me harías más feliz que una perdiz si me das esto.",
+  "zh-Hant": "要是能收到這樣的東西，<br><$ctpkkindfp;0(lnum1)>可要高興啦！",
+  "ko": "이런 걸 받을 수 있다면 기쁠 거다!",
+  "zh-Hans": "如果收到这个，<$ctpkkindfp;0(lnum1)>会很高兴的！"
+ },
+ "PokemonRequest_Personality11_0002": {
+  "ja": "<建:た>ったばっかの<家:いえ>ってのは　イイもんだ",
+  "en": "There’s nothin’ quite like a newly built house!",
+  "fr": "Les maisons toutes neuves ont du cachet, j'trouve !",
+  "it": "Sarà la vecchiaia, ma per quanto mi riguarda non c'è<br>niente di meglio di un alloggio appena finito.",
+  "de": "Es geht nichts über ein frisch gebautes Haus!",
+  "es": "Donde esté una casa recién construida,<br>que se quite lo demás.",
+  "zh-Hant": "剛蓋好的家，<br>那可是很好的。",
+  "ko": "새로 지은 집이란 좋은 법이지.",
+  "zh-Hans": "刚建好的房子真不错啊。"
+ },
+ "PokemonRequest_Personality11_0003": {
+  "ja": "こういう<場所:ばしょ>が　あったら<良:よ>さそうじゃ！",
+  "en": "I do believe this sorta place would suit me nicely!",
+  "fr": "Ça a l'air bien peinard, ce genre d'endroit.",
+  "it": "Avercene di posti così!",
+  "de": "So ein nettes Fleckchen zu haben, wäre schon<br>allererste Sahne, gahaha!",
+  "es": "¡Quién tuviera un lugar así!",
+  "zh-Hant": "要是有這樣的地方，應該很不錯！",
+  "ko": "이런 장소가 있으면 좋겠군!",
+  "zh-Hans": "要是有这样的地方，应该不错！"
+ },
+ "PokemonRequest_Personality11_0004": {
+  "ja": "<愛情:あいじょう>たっぷりの<料理:りょうり>　<食:く>いたいのう",
+  "en": "I sure would like somethin’ scrumptious ’n’ made<br>with love!",
+  "fr": "Rien ne vaut un plat cuisiné avec amour !",
+  "it": "Ho proprio voglia di gustare qualche prelibatezza<br>preparata con tanto amore!",
+  "de": "Was gäbe ich doch für eine leckere Mahlzeit,<br>die mit viel Liebe zubereitet wurde...",
+  "es": "Ojalá pudiera meterme entre pecho y espalda<br>una pitanza preparada con mucho mimo.",
+  "zh-Hant": "真想吃吃<br>充滿愛心的料理啊。",
+  "ko": "애정이 가득 담긴 요리를 먹고 싶군.",
+  "zh-Hans": "真想吃饱含满满心意的料理啊。"
+ },
+ "PokemonRequest_Personality11_0009": {
+  "ja": "<$ctpkkindfp;0(lnum1)>は<br>あそこに<行:い>きたいんじゃ",
+  "en": "I tell ya what, I sure would love to get over there...",
+  "fr": "J'aimerais bien aller là-bas !",
+  "it": "Mi piacerebbe poter andare di là, eh già...",
+  "de": "Nun, ich würde ja gerne dorthin!",
+  "es": "Mozalbet<gen;-2(e,a)>, ¡quiero ir allí, pero no hay ningún<br>camino decente!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想去那裡啊。",
+  "ko": "그곳까지 가고 싶군.",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想去那里啊。"
+ },
+ "PokemonRequest_Personality11_0017": {
+  "ja": "すみかに　<置:お>いてくれんか！",
+  "en": "Could ya put this in my livin’ space?!",
+  "fr": "Si tu posais ce truc chez moi, je dirais pas non !",
+  "it": "Starebbe un incanto nella mia casetta, non trovi?",
+  "de": "Es wäre fabelhaft, wenn du das bei meiner Bleibe<br>platzieren könntest!",
+  "es": "Me vendría de perlas en mi hogar, la verdad.",
+  "zh-Hant": "幫<$ctpkkindfp;0(lnum1)>擺在住處吧！",
+  "ko": "보금자리에 놓아 주겠나!",
+  "zh-Hans": "能帮忙放在<$ctpkkindfp;0(lnum1)>的住处吗？"
+ },
+ "PokemonRequest_Personality11_0018": {
+  "ja": "<会:あ>うことはできんかのう？",
+  "en": "Do ya figure we could meet up sometime?",
+  "fr": "On va pouvoir se voir, j'espère !",
+  "it": "Sarebbe bello poter incontrare quel Pokémon...",
+  "de": "Ob wir uns wohl irgendwann treffen können...?",
+  "es": "Ayyy, lo que daría yo por vernos...",
+  "zh-Hant": "不知道能不能見上一面哪？",
+  "ko": "만날 수는 없나?",
+  "zh-Hans": "能不能见上一面呢？"
+ },
+ "PokemonRequest_Personality11_0019": {
+  "ja": "<$ctpkkindfp;0(lnum1)>らの<写真:しゃしん>を　<撮:と>るのはどうじゃ！",
+  "en": "How ’bout ya take a picture with me?!",
+  "fr": "Ça te dirait, une petite photo avec moi ?",
+  "it": "Facciamoci una bella foto ricordo, suvvia!",
+  "de": "Na, wie wäre es mit einem Schnappschuss von uns<br>zweien? Wie sagt man heute dazu... Ach ja, „Selfie“!",
+  "es": "¿Nos hacemos un \"selfis\" de esos?",
+  "zh-Hant": "來和<$ctpkkindfp;0(lnum1)>一起拍張照片吧！",
+  "ko": "우리의 사진을 찍는 건 어떠냐!",
+  "zh-Hans": "要不要合个影啊！"
+ },
+ "PokemonRequest_Personality11_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

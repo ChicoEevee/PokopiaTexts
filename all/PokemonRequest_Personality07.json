@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality07_0001": {
+  "ja": "マジか？<br>くれんのか？",
+  "en": "You’re gonna get me this? For real?",
+  "fr": "Yo, sérieux ? Ça t'dérange vraiment pas<br>de me trouver ça ?",
+  "it": "Allora, me lo daresti?",
+  "de": "Boah, das willste mir echt besorgen? Abgefahren!",
+  "es": "¿En serio me vas a conseguir eso? ¡Eres lo más!",
+  "zh-Hant": "真假？<br><$ctpkkindsp;0(lnum1)>要送<$ctpkkindfp;1(lnum1)>嗎？",
+  "ko": "진짜로?<br>주는 거냐?",
+  "zh-Hans": "真的假的？<br>要给<$ctpkkindfp;0(lnum1)>吗？"
+ },
+ "PokemonRequest_Personality07_0002": {
+  "ja": "<新:あたら>しい<建物:たてもの>って　キブン<上:あ>がるんだよな！",
+  "en": "Nothin’ pumps me up like a brand-new building!",
+  "fr": "Ça m'ferait bien plaiz de voir une maison toute neuve !",
+  "it": "Niente mi esalta di più di un edificio nuovo di pacca!",
+  "de": "Neubauten fetzen einfach voll!",
+  "es": "¡Los edificios nuevos tienen algo que me flipa!",
+  "zh-Hant": "新的建築，<br>就是會讓<$ctpkkindfp;0(lnum1)>心情超嗨的！",
+  "ko": "새 건물은 마음을 설레게 한다고!",
+  "zh-Hans": "新建筑会让<$ctpkkindfp;0(lnum1)>打起精神！"
+ },
+ "PokemonRequest_Personality07_0003": {
+  "ja": "やっぱ　こーいうトコじゃねーか？",
+  "en": "Hmm, maybe a spot kinda like this?",
+  "fr": "Ce genre d'endroit, c'est du lourd !",
+  "it": "Mmmh... Il mio posto ideale sarebbe così.",
+  "de": "So ’n Spot würde richtig abgehen...",
+  "es": "¡Buah, qué flipe de sitio, colega!",
+  "zh-Hant": "還是這種地方最舒服吧～？",
+  "ko": "역시 이런 곳이 좋지 않냐?",
+  "zh-Hans": "还是这种地方好啊，对吧？"
+ },
+ "PokemonRequest_Personality07_0004": {
+  "ja": "うまいもん　<食:く>いてー！",
+  "en": "Bring me somethin’ good to eat!",
+  "fr": "J'ai envie d'manger un truc bon, là !",
+  "it": "Ci starebbe qualcosa di buono!",
+  "de": "Boah, jetzt bräucht ich was zu futtern...",
+  "es": "¡Quiero zamparme algo rico!",
+  "zh-Hant": "好想吃美食啊～！",
+  "ko": "맛있는 거 먹고 싶어!",
+  "zh-Hans": "好想吃美食～！"
+ },
+ "PokemonRequest_Personality07_0009": {
+  "ja": "あそこまでの<道:みち><br>なんとか　できねぇか？",
+  "en": "Think you can work your magic on the path there?",
+  "fr": "Y a un souci avec le chemin qui va là-bas...<br>Faudrait faire quelque chose...",
+  "it": "Ehi, puoi far qualcosa per dare una sistemata alla<br>strada che porta lì?",
+  "de": "Sag ma’, kannste den Weg bis dahin nich’ ma’<br>’nen Tacken säubern...?",
+  "es": "¿Soy yo o el camino no me ajunta?",
+  "zh-Hant": "<$ctpkkindsp;0(lnum1)>能不能搞定一下<br>往那裡的路啊？",
+  "ko": "거기까지 가는 길을<br>어떻게 할 수 없냐?",
+  "zh-Hans": "能不能修整一下<br>通往那边的路呀？"
+ },
+ "PokemonRequest_Personality07_0017": {
+  "ja": "あれ　サイコーなんだよ",
+  "en": "These things rule SO hard!",
+  "fr": "C'est stylé, ce truc !",
+  "it": "Sarebbe il massimo!",
+  "de": "So ein Ding bei meiner Bleibe, das würd abgehen!",
+  "es": "¡Esto es lo más!",
+  "zh-Hant": "那個超棒的～",
+  "ko": "그거 최고라니까!",
+  "zh-Hans": "那个真的太棒了。"
+ },
+ "PokemonRequest_Personality07_0018": {
+  "ja": "<見:み>つかんねーんだ",
+  "en": "I can’t find ’em anywhere!",
+  "fr": "Je me demande jusqu'où on va devoir aller...",
+  "it": "Dove sarà...?",
+  "de": "Alter, wo is’ es denn...",
+  "es": "¿Dónde se habrá metido?",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>就是找不到他。",
+  "ko": "못 찾겠어.",
+  "zh-Hans": "就是找不到啊。"
+ },
+ "PokemonRequest_Personality07_0019": {
+  "ja": "ツーショット<撮:と>ろうぜ！",
+  "en": "Let’s get a shot of us together, pal!",
+  "fr": "Viens, on prend une photo !",
+  "it": "Toh, che ne dici di una foto assieme?",
+  "de": "Na los, lass uns ein Selfie zusammen machen!",
+  "es": "¡Venga, una fotillo o qué!",
+  "zh-Hant": "來合照吧！",
+  "ko": "같이 사진 찍자!",
+  "zh-Hans": "来合影吧！"
+ },
+ "PokemonRequest_Personality07_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

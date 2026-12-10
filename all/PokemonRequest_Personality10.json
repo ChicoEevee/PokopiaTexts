@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality10_0001": {
+  "ja": "これ　もらえたら･･･　うれしいかも･･･",
+  "en": "I-I’d be really happy if...if I could have this.",
+  "fr": "Ça... ça me ferait plaisir, je pense...",
+  "it": "Sarebbe bello ricevere una cosa così... Forse...",
+  "de": "Ich würde mich echt freuen, wenn ich s-so was hätte...",
+  "es": "M-me encantaría... tener esto...",
+  "zh-Hant": "如果能收到這個……<br><$ctpkkindfp;0(lnum1)>應該會很開心……",
+  "ko": "이거 받으면... 기쁠지도...",
+  "zh-Hans": "如果收到这个……<$ctpkkindfp;0(lnum1)>应该会很高兴……"
+ },
+ "PokemonRequest_Personality10_0002": {
+  "ja": "ピカピカの<家:いえ>　<憧:あこが>れるな･･･",
+  "en": "A shiny new house would be so nice...",
+  "fr": "J'adore les maisons toutes neuves et toutes propres...",
+  "it": "Gli alloggi nuovi di zecca m-mi affascinano, ecco...",
+  "de": "Ein funkelnagelneues Haus... Das wäre schön...",
+  "es": "Quién tuviera una casa recién terminada...",
+  "zh-Hant": "好嚮往閃亮亮的新家……",
+  "ko": "반짝반짝한 새집에 살고 싶어...",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>很向往亮闪闪的新家……"
+ },
+ "PokemonRequest_Personality10_0003": {
+  "ja": "こういう<場所:ばしょ>　<好:す>きだな･･･",
+  "en": "I like this kind of place...",
+  "fr": "J'aime beaucoup ce genre d'endroit...",
+  "it": "Non so, ecco... A me piacciono posti così...",
+  "de": "Ähm... Also... So ein Ort würde mir gefallen...",
+  "es": "Me gustan mucho los sitios como este...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>喜歡這樣的環境……",
+  "ko": "이런 장소가 좋아...",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>喜欢这种地方……"
+ },
+ "PokemonRequest_Personality10_0004": {
+  "ja": "<食:た>べたいなあ･･･",
+  "en": "I want a snack...",
+  "fr": "Ça donne envie d'en manger...",
+  "it": "Ehm... Come vorrei assaggiare quella meraviglia...",
+  "de": "Hach, würde ich das gern essen...",
+  "es": "Qué ganas tengo de comer algo así...",
+  "zh-Hant": "好想吃喔……",
+  "ko": "먹고 싶다...",
+  "zh-Hans": "好馋啊……"
+ },
+ "PokemonRequest_Personality10_0009": {
+  "ja": "キレイにしてくれると　うれしいな･･･！",
+  "en": "I’d really appreciate it if you could tidy it up...",
+  "fr": "Ça serait bien si tu déblayais un peu le chemin...",
+  "it": "Ehm... Forse bisognerebbe ripulire la strada...",
+  "de": "Ich würde mich, äh... sehr freuen, wenn du den Weg...<br>ähm... etwas auf V-Vordermann bringen könntest...",
+  "es": "S-si no te importa adecentar un poco el camino,<br>te lo agradecería un montón...",
+  "zh-Hant": "要是能整理好，<br><$ctpkkindfp;0(lnum1)>會很開心……！",
+  "ko": "깔끔하게 만들어 주면 기쁠 거야...!",
+  "zh-Hans": "如果能把路整理干净，<br><$ctpkkindfp;0(lnum1)>会很高兴的……！"
+ },
+ "PokemonRequest_Personality10_0017": {
+  "ja": "あれ　<気:き>になってるんだ･･･！",
+  "en": "I-I’ve been wondering about that...",
+  "fr": "Ça m'intéresse drôlement, ça...",
+  "it": "Un po' mi incuriosisce, ecco...",
+  "de": "D-Diese Sache fasziniert mich irgendwie...",
+  "es": "Tengo curiosidad por ver algo así de cerca...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>一直對那個很感興趣……！",
+  "ko": "그거 신경 쓰여...!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>一直对那个很感兴趣……！"
+ },
+ "PokemonRequest_Personality10_0018": {
+  "ja": "ちょっと<話:はな>すだけで　いいんだ",
+  "en": "I just wanna have a chat...",
+  "fr": "Je veux juste lui parler un peu, c'est tout...",
+  "it": "Vorrei solo parlarci un po', tutto qui...",
+  "de": "Ich will nur kurz mit ihm reden...",
+  "es": "Con que hablemos un poquito, me vale...",
+  "zh-Hant": "只要能跟他說說話就好。",
+  "ko": "잠깐 얘기만 해도 좋아.",
+  "zh-Hans": "只要和他说说话，就行了。"
+ },
+ "PokemonRequest_Personality10_0019": {
+  "ja": "<一緒:いっしょ>に<写:うつ>りたいんだ･･･！",
+  "en": "I’d love it if we could get a picture together...",
+  "fr": "Je... je voudrais qu'on se prenne en photo...",
+  "it": "Sarebbe carino farci una foto... No...?",
+  "de": "K-Könnten wir ein Foto zusammen machen?",
+  "es": "Me... me gustaría salir en una foto contigo...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想跟<$ctpkkindsp;1(lnum1)>合照……！",
+  "ko": "같이 사진 찍고 싶어...!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想和<$ctpkkindsp;1(lnum1)>一起拍照……！"
+ },
+ "PokemonRequest_Personality10_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

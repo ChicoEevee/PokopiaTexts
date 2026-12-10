@@ -1,0 +1,123 @@
+{
+ "Move_Name_0001": {
+  "ja": "このは",
+  "en": "Leafage",
+  "fr": "Feuillage",
+  "it": "Fogliame",
+  "de": "Blattwerk",
+  "es": "Follaje",
+  "zh-Hant": "樹葉",
+  "ko": "나뭇잎",
+  "zh-Hans": "树叶"
+ },
+ "Move_Name_0002": {
+  "ja": "たがやす",
+  "en": "Rototiller",
+  "fr": "Labourage",
+  "it": "Aracampo",
+  "de": "Pflüger",
+  "es": "Arar",
+  "zh-Hant": "耕地",
+  "ko": "일구기",
+  "zh-Hans": "耕地"
+ },
+ "Move_Name_0003": {
+  "ja": "みずでっぽう",
+  "en": "Water Gun",
+  "fr": "Pistolet à O",
+  "it": "Pistolacqua",
+  "de": "Aquaknarre",
+  "es": "Pistola Agua",
+  "zh-Hant": "水槍",
+  "ko": "물대포",
+  "zh-Hans": "水枪"
+ },
+ "Move_Name_0004": {
+  "ja": "いわくだき",
+  "en": "Rock Smash",
+  "fr": "Éclate-Roc",
+  "it": "Spaccaroccia",
+  "de": "Zertrümmerer",
+  "es": "Golpe Roca",
+  "zh-Hant": "碎岩",
+  "ko": "바위깨기",
+  "zh-Hans": "碎岩"
+ },
+ "Move_Name_0005": {
+  "ja": "いあいぎり",
+  "en": "Cut",
+  "fr": "Coupe",
+  "it": "Taglio",
+  "de": "Zerschneider",
+  "es": "Corte",
+  "zh-Hant": "居合斬",
+  "ko": "풀베기",
+  "zh-Hans": "居合劈"
+ },
+ "Move_Name_0006": {
+  "ja": "モノまね",
+  "en": "Camouflage",
+  "fr": "Copie",
+  "it": "Mimica",
+  "de": "Imitator",
+  "es": "Camuflaje",
+  "zh-Hant": "模仿",
+  "ko": "흉내내기",
+  "zh-Hans": "模仿"
+ },
+ "Move_Name_0007": {
+  "ja": "たがやす",
+  "en": "Rototiller",
+  "fr": "Labourage",
+  "it": "Aracampo",
+  "de": "Pflüger",
+  "es": "Arar",
+  "zh-Hant": "耕地",
+  "ko": "일구기",
+  "zh-Hans": "耕地"
+ },
+ "Move_Name_0010": {
+  "ja": "なみのり",
+  "en": "Surf",
+  "fr": "Surf",
+  "it": "Surf",
+  "de": "Surfer",
+  "es": "Surf",
+  "zh-Hant": "衝浪",
+  "ko": "파도타기",
+  "zh-Hans": "冲浪"
+ },
+ "Move_Name_0011": {
+  "ja": "かっくう",
+  "en": "Glide",
+  "fr": "Vol Plané",
+  "it": "Planata",
+  "de": "Gleiten",
+  "es": "Planeo",
+  "zh-Hant": "乘風",
+  "ko": "활공",
+  "zh-Hans": "乘风"
+ },
+ "Move_Name_0012": {
+  "ja": "ころがる",
+  "en": "Rollout",
+  "fr": "Roulade",
+  "it": "Rotolamento",
+  "de": "Walzer",
+  "es": "Rodar",
+  "zh-Hant": "滾動",
+  "ko": "구르기",
+  "zh-Hans": "滚动"
+ },
+ "Move_Name_0013": {
+  "ja": "でんじふゆう",
+  "en": "Magnet Rise",
+  "fr": "Vol Magnétik",
+  "it": "Magnetascesa",
+  "de": "Magnetflug",
+  "es": "Levitón",
+  "zh-Hant": "電磁飄浮",
+  "ko": "전자부유",
+  "zh-Hans": "电磁飘浮"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "PokemonMood_Bubble_0001": {
+  "ja": "ほしいもの",
+  "en": "I want something!",
+  "fr": "Ce Pokémon veut :",
+  "it": "Vorrei...",
+  "de": "Das wünsche ich mir:",
+  "es": "¡Me gustaría tener esto!",
+  "zh-Hant": "想要的東西",
+  "ko": "원하는 것",
+  "zh-Hans": "想要的东西"
+ },
+ "PokemonMood_Bubble_0002": {
+  "ja": "もっとほしいもの",
+  "en": "I want more of these!",
+  "fr": "J'en veux davantage :",
+  "it": "Vorrei più...",
+  "de": "Davon wünsche ich mir mehr:",
+  "es": "¡Ojalá tuviese más de esto!",
+  "zh-Hant": "想要更多的東西",
+  "ko": "더 원하는 것",
+  "zh-Hans": "想要更多的东西"
+ },
+ "PokemonMood_Bubble_0003": {
+  "ja": "ニガテなもの",
+  "en": "Less of this, please!",
+  "fr": "Je n'aime pas :",
+  "it": "Non vorrei...",
+  "de": "Das mag ich nicht:",
+  "es": "Preferiría no tener esto.",
+  "zh-Hant": "不喜歡的東西",
+  "ko": "싫어하는 것",
+  "zh-Hans": "不喜欢的东西"
+ },
+ "PokemonMood_Bubble_0004": {
+  "ja": "もとめる環境",
+  "en": "I would love this!",
+  "fr": "Mon environnement idéal :",
+  "it": "Vorrei...",
+  "de": "Meine ideale Umgebung:",
+  "es": "¡Quiero un entorno así!",
+  "zh-Hant": "想要的環境",
+  "ko": "원하는 환경",
+  "zh-Hans": "想要的环境"
+ },
+ "PokemonMood_Bubble_0006": {
+  "ja": "なくなって　うれしい",
+  "en": "Glad that’s gone!",
+  "fr": "C'est mieux sans ça !",
+  "it": "Sarei felice senza...",
+  "de": "Das vermisse ich nicht:",
+  "es": "¡Qué bien no tener esto ya!",
+  "zh-Hant": "消失了！好高興",
+  "ko": "없어져서 기쁜 것",
+  "zh-Hans": "希望清理掉"
+ },
+ "PokemonMood_Bubble_0007": {
+  "ja": "よくなった",
+  "en": "This is getting better...",
+  "fr": "C'est mieux comme ça !",
+  "it": "Sono felice perché...",
+  "de": "Das hat sich verbessert:",
+  "es": "¡El entorno así está mejor!",
+  "zh-Hant": "變好了",
+  "ko": "좋아졌다",
+  "zh-Hans": "变好了"
+ },
+ "PokemonMood_Bubble_0012": {
+  "ja": "たのしかった",
+  "en": "I’m having a blast!",
+  "fr": "Ce que j'ai trouvé amusant :",
+  "it": "Me la sono spassata con...",
+  "de": "Das hat mir Spaß gemacht:",
+  "es": "¡Me divierto mucho con esto!",
+  "zh-Hant": "好開心",
+  "ko": "즐거웠다",
+  "zh-Hans": "好开心"
+ },
+ "PokemonMood_Bubble_0013": {
+  "ja": "うれしかった",
+  "en": "This is making my day!",
+  "fr": "Ce qui m'a fait plaisir :",
+  "it": "Sono felice di aver ricevuto...",
+  "de": "Das hat mich froh gemacht:",
+  "es": "¡Esto me ha alegrado el día!",
+  "zh-Hant": "很高興",
+  "ko": "기뻤다",
+  "zh-Hans": "很高兴"
+ },
+ "PokemonMood_Bubble_0014": {
+  "ja": "おいしかった",
+  "en": "What a tasty treat!",
+  "fr": "Ce que j'ai trouvé délicieux :",
+  "it": "Ho apprezzato il sapore di...",
+  "de": "Das hat mir geschmeckt:",
+  "es": "¡Sabía muy bien!",
+  "zh-Hant": "很好吃",
+  "ko": "맛있었다",
+  "zh-Hans": "非常美味"
+ },
+ "PokemonMood_Bubble_0015": {
+  "ja": "よく　やすめた",
+  "en": "I’m so well rested now!",
+  "fr": "Ce que j'ai trouvé reposant :",
+  "it": "Ho dormito benissimo su...",
+  "de": "Das war erholsam:",
+  "es": "¡Descansé muy bien en esto!",
+  "zh-Hant": "好好休息了",
+  "ko": "편히 쉬었다",
+  "zh-Hans": "休息得很好"
+ }
+}

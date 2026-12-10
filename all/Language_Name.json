@@ -1,0 +1,101 @@
+{
+ "Language_Name_0001": {
+  "ja": "English",
+  "en": "English",
+  "fr": "English",
+  "it": "English",
+  "de": "English",
+  "es": "English",
+  "zh-Hant": "English",
+  "ko": "English",
+  "zh-Hans": "English"
+ },
+ "Language_Name_0002": {
+  "ja": "Español (España)",
+  "en": "Español (España)",
+  "fr": "Español (España)",
+  "it": "Español (España)",
+  "de": "Español (España)",
+  "es": "Español (España)",
+  "zh-Hant": "Español (España)",
+  "ko": "Español (España)",
+  "zh-Hans": "Español (España)"
+ },
+ "Language_Name_0004": {
+  "ja": "Français",
+  "en": "Français",
+  "fr": "Français",
+  "it": "Français",
+  "de": "Français",
+  "es": "Français",
+  "zh-Hant": "Français",
+  "ko": "Français",
+  "zh-Hans": "Français"
+ },
+ "Language_Name_0005": {
+  "ja": "Deutsch",
+  "en": "Deutsch",
+  "fr": "Deutsch",
+  "it": "Deutsch",
+  "de": "Deutsch",
+  "es": "Deutsch",
+  "zh-Hant": "Deutsch",
+  "ko": "Deutsch",
+  "zh-Hans": "Deutsch"
+ },
+ "Language_Name_0006": {
+  "ja": "Italiano",
+  "en": "Italiano",
+  "fr": "Italiano",
+  "it": "Italiano",
+  "de": "Italiano",
+  "es": "Italiano",
+  "zh-Hant": "Italiano",
+  "ko": "Italiano",
+  "zh-Hans": "Italiano"
+ },
+ "Language_Name_0007": {
+  "ja": "日本語",
+  "en": "日本語",
+  "fr": "日本語",
+  "it": "日本語",
+  "de": "日本語",
+  "es": "日本語",
+  "zh-Hant": "日本語",
+  "ko": "日本語",
+  "zh-Hans": "日本語"
+ },
+ "Language_Name_0008": {
+  "ja": "한국어",
+  "en": "한국어",
+  "fr": "한국어",
+  "it": "한국어",
+  "de": "한국어",
+  "es": "한국어",
+  "zh-Hant": "한국어",
+  "ko": "한국어",
+  "zh-Hans": "한국어"
+ },
+ "Language_Name_0009": {
+  "ja": "简体中文",
+  "en": "简体中文",
+  "fr": "简体中文",
+  "it": "简体中文",
+  "de": "简体中文",
+  "es": "简体中文",
+  "zh-Hant": "简体中文",
+  "ko": "简体中文",
+  "zh-Hans": "简体中文"
+ },
+ "Language_Name_0010": {
+  "ja": "繁體中文",
+  "en": "繁體中文",
+  "fr": "繁體中文",
+  "it": "繁體中文",
+  "de": "繁體中文",
+  "es": "繁體中文",
+  "zh-Hant": "繁體中文",
+  "ko": "繁體中文",
+  "zh-Hans": "繁體中文"
+ }
+}

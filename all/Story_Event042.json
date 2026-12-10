@@ -1,0 +1,167 @@
+{
+ "Story_Event042_0000": {
+  "ja": "…",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ },
+ "Story_Event042_0001": {
+  "ja": "<反応:はんのう>がない",
+  "en": "It’s not responding.",
+  "fr": "Aucune réaction...",
+  "it": "Nessuna reazione...",
+  "de": "Keine Reaktion...",
+  "es": "No reacciona...",
+  "zh-Hant": "沒有反應。",
+  "ko": "반응이 없다.",
+  "zh-Hans": "没有反应。"
+ },
+ "Story_Event042_0007": {
+  "ja": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>バァー！！</textsize>",
+  "en": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>BOO, YO!</textsize>",
+  "fr": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>Bouuuh !!</textsize>",
+  "it": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>BUUUUU!!</textsize>",
+  "de": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>Buh!</textsize>",
+  "es": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>¡¡CHUNDA!!</textsize>",
+  "zh-Hant": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>叭～！！</textsize>",
+  "ko": "<wait(0.3)><$voicel(3,10)><$comeff(3,5)><$textsize(2)>워!!</textsize>",
+  "zh-Hans": "<$voicel(3,10)><$comeff(3,5)><$textsize(2)>哇～！！</textsize>"
+ },
+ "Story_Event042_0008": {
+  "ja": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>へへへ！<br><驚:おどろ>いたっスか？<slide><br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>･･･<wait(1.8)><$voicel(3,5)>そうでもない　みたいっスね<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>ニンゲンを　おどかすの　<久:ひさ>しぶり<過:す>ぎて<br><腕:うで>が　ニブったっス",
+  "en": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>Ha-HA! You scared?!<br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>Huh. <wait(1.8)><$voicel(3,5)>I, uh...I guess not. Darn.<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>Maybe I’ve gotten rusty... It’s been a hot minute since<br>I tried to scare a human.",
+  "fr": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>Alors ? T'as eu peur, hein ?<br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>... <wait(1.8)><$voicel(3,5)>Pas vraiment, on dirait.<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>Ça fait tellement longtemps que j'ai pas essayé<br>d'effrayer un être humain que j'ai dû perdre la main...",
+  "it": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>Eh eh eh eh! Ti sei pres<gen;-2(o,a)> un bello spavento?<br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>...<wait(1.8)><$voicel(3,5)> No, eh? Esito negativo.<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>Era da tanto che non spaventavo umani.<br>Devo essere fuori forma.",
+  "de": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>Naaaa, hab ich dich erschreckt?<br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>... <wait(1.8)><$voicel(3,5)>Nich’ wirklich, was?<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>Pöööh! ’ne erschreckend schlechte Performance von mir...<br>Aber is’ auch ewig her, seit ich zuletzt ’nen Menschen zum<slide><br>Zusammenzucken gebracht hab.",
+  "es": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>Ja, ja. ¿Te he asustado?... <wait(0.5)><$comeff(3,14)><$motion(3,666)><$facial(3,9)>¿Hm?...<wait(1.8)><$voicel(3,5)> Buah, qué fail...<br>No tienes cara de asustad<gen;-2(o,a)>. Qué palo, tí<gen;-2(o,a)>, me deprimo...<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>Como hacía tanto que no me cruzaba con <gen;-2(un,una)> human<gen;-2(o,a)>,<br>se ve que me ha salido un susto nivel noob total...",
+  "zh-Hant": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>嘿嘿嘿！<br>你嚇到了嗎？<slide><br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>……<wait(1.8)><$voicel(3,5)>看樣子並沒有呢。<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>我太久沒有嚇人類，<br>技巧都生疏嘍。",
+  "ko": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>헤헤헤!<br>놀라셨슴까?<slide><br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>...<wait(1.8)><$voicel(3,5)>딱히 그렇진 않으신 것 같슴다.<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>인간을 깜짝 놀라게 하는 게 너무 오랜만이라<br>실력이 녹슬었슴다.",
+  "zh-Hans": "<$comeff(3,3)><$motion(3,803)><$voicel(3,7)>嘿嘿嘿！<br>吓到了吧？<slide><br><$comeff(3,14)><$motion(3,666)><$facial(3,9)>……<wait(1.8)><$voicel(3,5)>好像没被吓到啊。<clear><br><$voicel(3,3)><$comeff(3,17)><$motion(3,663)>太久没吓唬人类，<br>我身手都变生疏了哟。"
+ },
+ "Story_Event042_0009": {
+  "ja": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>あ　<失礼:しつれい>しましたっス！<br>ソイツは　<$pkkindfp;0(3)>が<流:なが>した　<$cdef(27)><音楽:おんがく></color>っスね！<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>で　<$pkkindsp;1(3)>は･･･？<br>え　ニンゲンじゃなくて　<$cdef(27)>メタモン</color>？<clear><br><$voicel(3,7)><$emotion(3,27)>ヘンシン　パネェっスね！<br>ホンモノの　ニンゲンかと<思:おも>ったっス！",
+  "en": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>Oh, yeah! I was bumpin’ some <$cdef(27)>tunes</color>!<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>And, uh... Who are you?<br>Wait, you’re...not a human?<clear><br>You’re...a <$cdef(27)>Ditto</color>?!<clear><br><$voicel(3,7)><$emotion(3,27)>Yoooooo! That transformation is WILD! I thought you were<br>actually a human!",
+  "fr": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>Ah, sérieux ? C'est sûrement parce que j'écoutais<br>de la <$cdef(27)>musique</color> !<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>Mais euh... Attends... T'es pas un être humain, toi ?<br>T'es un <$cdef(27)>Métamorph</color>, non ?!<clear><br><$voicel(3,7)><$emotion(3,27)>Trop stylé ! Ta transformation est incroyable !<br>J'croyais vraiment que t'étais un être humain !",
+  "it": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>Ah, sorry! A mettere questa <$cdef(27)>musica</color> è stat<gen;-3(o il,a la)> sottoscritt<gen;-3(o,a)>!<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>Ma tu... Cosa? Non sei un essere umano?! Ah, sei <$cdef(27)>Ditto</color>?<clear><br><$voicel(3,7)><$emotion(3,27)>Soci<gen;-2(o,a)>, la tua trasformazione spacca! Ci sono cascat<gen;-3(o,a)><br>in pieno: ti avevo proprio preso per un essere umano!",
+  "de": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>Boah, sorry!<br>Hab meine <$cdef(27)>Musik</color> wohl zu heftig aufgedreht.<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>Sag mal, wer bist du überhaupt?<br>Moment... Du bist gar kein Mensch, sondern ein <$cdef(27)>Ditto</color>?<clear><br><$voicel(3,7)><$emotion(3,27)>Wie krass is’ das denn?! Du bist ja hypergut im Verwandeln!<br>Ich dachte echt, du wärst ’n echter Mensch.",
+  "es": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>Bah, perdona, que me he puesto en plan musti<gen;-3(o,a)> y no te<br>he dicho lo que importa: ¡ese <$cdef(27)>musicote</color> lo he puesto yo!<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>Y tú, ¿qué...? <wait(0.5)>Eh, un momento, no fastidies que no eres<br>human<gen;-2(o,a)>...<wait(1.0)> ¿Eres un <$cdef(27)>Ditto</color>?<clear><br>¡Qué heavy, tí<gen;-2(o,a)>! ¡Esa transformación tuya es un locurón!<br><$voicel(3,7)><$emotion(3,27)>Te juro que pensaba que eras <gen;-2(un,una)> human<gen;-2(o,a)> cienpor.",
+  "zh-Hant": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>啊，不好意思！<br>那是我放的<$cdef(27)>音樂</color>嘍！<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>所以說你是……？<br>咦，你不是人類，是<$cdef(27)>百變怪</color>？<clear><br><$voicel(3,7)><$emotion(3,27)>你的變身真不是蓋的！<br>我都以為是真正的人類嘍！",
+  "ko": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>아, 실례했슴다!<br>그건 제가 튼 <$cdef(27)>음악</color>임다!<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>그런데 당신은...?<br>네? 인간이 아니라 <$cdef(27)>메타몽</color>이란 말임까?<clear><br><$voicel(3,7)><$emotion(3,27)>와, 변신 대박임다!<br>진짜 인간인 줄 알았슴다!",
+  "zh-Hans": "<$voicel(3,9)><$comeff(3,3)><$motion(3,661)>啊，不好意思！<br>那是我放的<$cdef(27)>音乐</color>哟！<clear><br><$voicel(3,5)><$comeff(3,6)><$motion(3,666)>所以你是……？<br>什么？你不是人类，而是<$cdef(27)>百变怪</color>？<clear><br><$voicel(3,7)><$emotion(3,27)>你这变身也太绝了吧！<br>我还以为是真的人类呢！"
+ },
+ "Story_Event042_0010": {
+  "ja": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>え？　ニンゲンじゃなくて　<$cdef(27)>メタモン</color>？<br>ワオ！<slide><br><$voicel(3,8)><$emotion(3,38)>ヘンシン　パネェっスね！<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>･･･で　ここから　<音:おと>が<聞:き>こえたから<br><調査:ちょうさ>しに<来:き>たンスか？<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)><失礼:しつれい>しましたっス！<br>ソイツは　<$pkkindfp;0(3)>が<流:なが>した　<$cdef(27)><音楽:おんがく></color>っスね！",
+  "en": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>Whaaat?! Yooo! You’re...a <$cdef(27)>Ditto</color>?! Whoa! <$voicel(3,8)><$emotion(3,38)>That transformation<br>is WILD!<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>So, uh... Anyway... I guess you came to check stuff out<br>’cause you heard some noise?<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>My bad, yo! I was just bumpin’ some <$cdef(27)>tunes</color>!",
+  "fr": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>Hein ? T'es pas un être humain ?<br>T'es un <$cdef(27)>Métamorph</color>, en fait ? Ouah !<clear><br><$voicel(3,8)><$emotion(3,38)>Ta transformation est incroyable !<br>J'croyais vraiment que t'étais un être humain !<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>Et t'es là parce que t'as entendu du bruit ?<br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>Ah, c'est sûrement parce que j'écoutais de la <$cdef(27)>musique </color>!",
+  "it": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>Eh? Non sei un essere umano?! Sei <$cdef(27)>Ditto</color>?<br><$voicel(3,8)><$emotion(3,38)>Soci<gen;-2(o,a)>, la tua trasformazione spacca!<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>Hai sentito dei suoni e sei venut<gen;-2(o,a)> a controllare?<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>Ah, sorry! Quella <$cdef(27)>musica</color> l'ho messa io!",
+  "de": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>Wie? Du bist gar kein Mensch, sondern ein <$cdef(27)>Ditto</color>?<br><$voicel(3,8)><$emotion(3,38)>Wie krass is’ das denn?! Du bist ja hypergut im Verwandeln!<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>Ah, du hast also aus der Richtung hier was gehört<br>und wolltest gucken, was das ist?<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>Boah, sorry! Hab wohl meine <$cdef(27)>Musik</color> zu heftig aufgedreht.",
+  "es": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>¿Eh? ¿Que no eres human<gen;-2(o,a)>, sino un <$cdef(27)>Ditto</color>? ¡Fli-po!<br><$voicel(3,8)><$emotion(3,38)>¡Esa transformación tuya es un locurón!<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>¿Qué pasa, que has oído movimiento por aquí y has<br>venido a cotillear? <$voicel(3,7)><$comeff(3,3)><$motion(3,661)>Pues te cuento lo más clave, tí<gen;-2(o,a)>:<slide><br>¡ese <$cdef(27)>musicote </color>que oyes lo he puesto yo!",
+  "zh-Hant": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>咦，你不是人類，是<$cdef(27)>百變怪</color>？<br>哇喔！<slide><br><$voicel(3,8)><$emotion(3,38)>你的變身真不是蓋的！<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>……所以說，你是聽到有聲音從這裡傳出去<br>才跑來調查的嗎？<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>真不好意思！<br>那是我放的<$cdef(27)>音樂</color>嘍！",
+  "ko": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>네? 인간이 아니라 <$cdef(27)>메타몽</color>이란 말임까?<br>와우!<slide><br><$voicel(3,8)><$emotion(3,38)>변신 대박임다!<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>...그러니까 여기서 소리가 들려와서<br>조사하러 오신 거란 말임까?<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>실례했슴다!<br>그건 제가 튼 <$cdef(27)>음악</color>임다!",
+  "zh-Hans": "<$voicel(3,9)><$comeff(3,5)><$motion(3,665)>什么？你不是人类，而是<$cdef(27)>百变怪</color>？<br>哇哦！<slide><br><$voicel(3,8)><$emotion(3,38)>你这变身也太绝了！<clear><br><$voicel(3,5)><$comeff(3,14)><$motion(3,666)>……所以你是听到这里的声音，<br>就跑来调查了呀？<clear><br><$voicel(3,7)><$comeff(3,3)><$motion(3,661)>真是不好意思！<br>那是我放的<$cdef(27)>音乐</color>哟！"
+ },
+ "Story_Event042_0011": {
+  "ja": "<$voicel(3,5)><$comeff(3,14)><$pkkindfp;0(3)>は　キカイに<入:はい>り<込:こ>むのが<br>トクイなんスけど<slide><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>このキカイ　<音楽:おんがく>を　<流:なが>せて<最高:さいこう>っス！<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>ずっと<待:ま>ってるのに　<誰:だれ>も<来:こ>ないから<br>たまに<音楽:おんがく>で　<気分:きぶん>アゲ↑てたっス！",
+  "en": "<$voicel(3,5)><$comeff(3,14)>I can go into all sorts of machines ’n’ electronics, y’know?<br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>This one is SUPER cool! It plays music!!!<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>I was waitin’ here alone hopin’ someone would come<br>along, but no one ever did... So I’ve been playin’ music<slide><br>to keep the mood high and the vibes right!",
+  "fr": "<$voicel(3,5)><$comeff(3,14)>Ma spécialité, c'est de m'infiltrer dans les machines !<br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>Et celle-là, elle est trop géniale, elle fait de la musique !<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>J'attends ici depuis des lustres, mais y a jamais personne<br>qui vient, alors des fois, j'écoute un peu de musique,<slide><br>et ça me remonte grave le moral !",
+  "it": "<$voicel(3,5)><$comeff(3,14)>Io sono espertissim<gen;-3(o,a)> di apparecchi, nel senso che mi ci<br>infilo dentro! Forte, no? Modestamente.<slide><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>E questo apparecchio, pensa te... sputa fuori musica!<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>Ero qui che aspettavo da un pezzo, ma collega...<br>non arrivava nessuno! Allora ogni tanto alzavo un po'<slide><br>i decibel per creare hype!",
+  "de": "<$voicel(3,5)><$comeff(3,14)>Ich hab übrigens auch ’n paar Tricks auf Lager.<br>Zum Beispiel kann ich mich in Maschinen quetschen!<clear><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>Die hier ist der Oberhammer, die kann Musik abspielen!<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>Ich warte hier schon seit Ewigkeiten auf Gesellschaft,<br>aber niemand kommt. Stinklangweilig, so ganz allein...<slide><br>Darum wollte ich ’n bisschen abrocken!",
+  "es": "<$voicel(3,5)><$comeff(3,14)>Soy especialista en colarme en toda clase de máquinas,<br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>¡y esta es una fantasía viva, porque reproduce temazos!<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>Pero llevo esperando aquí una eternidad, y aun así nadie<br>se anima a venir de fiesta, así que de vez en cuando subo<slide><br>el volumen a tope para manifestar una tarde loca.",
+  "zh-Hant": "<$voicel(3,5)><$comeff(3,14)>我很擅長<br>鑽進機器裡，<slide><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>而這個機器可以放音樂，真的讚爆了！<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>我一直在等，可是誰都沒來，<br>所以有時會用音樂讓心情嗨high高升！",
+  "ko": "<$voicel(3,5)><$comeff(3,14)>저는 기계에 들어가는 게<br>특기인데<slide><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>이 기계, 음악을 틀 수 있어서 최곰다!<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>계속 기다렸는데 아무도 안 와서<br>가끔 음악으로 기분 UP↑시키고 있었슴다!",
+  "zh-Hans": "<$voicel(3,5)><$comeff(3,14)>我很擅长<br>钻进机器里，<slide><br><$voicel(3,8)><$comeff(3,5)><$motion(3,659)>这台机器能放音乐，超棒的哟！<clear><br><$voicel(3,9)><$comeff(3,10)><$motion(3,806)>我一直在等待，但谁都不来，<br>所以偶尔会放点音乐让自己嗨一下！"
+ },
+ "Story_Event042_0012": {
+  "ja": "<$voicel(3,5)><$emotion(3,14)><$cdef(27)>メタモン</color>さん　せっかく　ここまで<来:き>たんスから<br>アガる<音楽:おんがく>　<聴:き>いてってください！",
+  "en": "<$voicel(3,5)><$emotion(3,14)>But, hey! Now that YOU’RE here, <$cdef(27)>Ditto</color>, how ’bout listenin’<br>to some hot tracks with me before you run off?!",
+  "fr": "<$voicel(3,5)><$emotion(3,14)>Et puisque t'es là, <$cdef(27)>Métamorph</color>, ça t'dirait d'écouter un bon<br>son avec moi ? Au fait, je m'appelle <$cdef(27)>DJ Motisma</color> !",
+  "it": "<$voicel(3,5)><$emotion(3,14)>Vabbè, visto che ti sei fatt<gen;-2(o,a)> tutta questa trafila per venire<br>fin qua, <$cdef(27)>Ditto</color>, lascia fare a <$cdef(27)>Discorotom</color> e ascoltiamoci<slide><br>qualche pezzo che spacca!",
+  "de": "<$voicel(3,5)><$emotion(3,14)>Oh, hey! Aber jetzt bist du ja hier, <$cdef(27)>Ditto</color>! Dufte, dann zieh<br>dir mal die fetten Beats von mir, <$cdef(27)>DJ Rotom</color>, rein!",
+  "es": "<$voicel(3,5)><$emotion(3,14)>Ey, <$cdef(27)>Ditto</color>, ya que estás aquí, quédate a escuchar un par<br>de temazos, ¡que mi música lo peta! ¡No me llamo<slide><br><$cdef(27)>DJ Rotom</color> por nada!",
+  "zh-Hant": "<$voicel(3,5)><$emotion(3,14)><$cdef(27)>百變怪</color>，你都難得來到這裡了，<br>就聽聽能嗨起來的音樂吧！",
+  "ko": "<$voicel(3,5)><$emotion(3,14)><$cdef(27)>메타몽</color> 님, 모처럼 여기까지 오셨으니<br>업되는 음악 함 들어 보시죠!",
+  "zh-Hans": "<$voicel(3,5)><$emotion(3,14)><$cdef(27)>百变怪</color>，你难得来到这里了，<br>那就请听听这嗨到爆的音乐吧！"
+ },
+ "Story_Event042_0013": {
+  "ja": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>･･･え？<br>それどころじゃないっス？<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>ニンゲンや　ポケモンが<br>いなくなって･･･　は？　マジっスか？<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>でもでも　ポケモンは<br>ちょっとずつ　<戻:もど>って<来:き>てて･･･？<slide><br><$voicel(3,6)><$comeff(3,3)>アガる<感:かん>じの<街:まち>を　<作:つく>り<直:なお>してるっスか<$motion(3,654)><$motion(0,652)>",
+  "en": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>Huh? You don’t have time for that?<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>Because all the humans and Pokémon disappeared?! Yooo!<br>Seriously?!<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>But the Pokémon are slowly comin’ back, you say? Hm...<br><$voicel(3,6)><$comeff(3,3)>And you’re tryin’ to make a new town with great vibes?<$motion(3,654)><$motion(0,652)>",
+  "fr": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>Quoi ? Comment ça, « c'est pas le moment » ?!<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>Parce que tous les êtres humains et tous les Pokémon<br>ont disparu... ? Sérieux ?!<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>Mais les Pokémon reviennent ici petit à petit, tu dis... ?<br><$voicel(3,6)><$comeff(3,3)>Et toi, tu veux rebâtir une ville où il fait bon vivre ? <$motion(3,654)><$motion(0,652)>",
+  "it": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>... Eh? Me lo posso sognare l'hype?!<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>Sono spariti tutti gli umani? E pure i Pokémon...?<br>Ma dici sul serio, collega?<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>Ah, però i Pokémon stanno tornando un po' alla volta?<clear><br><$voicel(3,6)><$comeff(3,3)>E così ti dai da fare per riportare l'ambiente giusto<br>in città?<$motion(3,654)><$motion(0,652)>",
+  "de": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>Hä? Wieso ist die Lage zu ernst für so was?<br>Was soll das heißen?<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>Weil die Menschen und viele Pokémon spurlos<br>verschwunden sind? Is’ nich’ dein Ernst... Echt jetzt?!<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>Ach so, die Pokémon kehren also allmählich<br>wieder zurück... <$voicel(3,6)><$comeff(3,3)>Sie bauen gerade ’ne Stadt auf?<$motion(3,654)><$motion(0,652)>",
+  "es": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>¿Eh? ¿Cómo que no está el ánimo para fiestas?<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>¿Que no hay ni rastro de los humanos ni de un montón<br>de Pokémon? Vaya tela.<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>¿Y dices que los Pokémon están volviendo poco a poco?<clear><br><$voicel(3,6)><$comeff(3,3)>¿Y por eso estás construyendo vecindarios que arrasen,<br>para crear buena vibra?<$motion(3,654)><$motion(0,652)>",
+  "zh-Hant": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>……咦？<br>你說現在不是做這種事的時候？<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>人類跟寶可夢都不見了……<br>啥？真的假的？<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>但現在寶可夢<br>慢慢回來了……？<slide><br><$voicel(3,6)><$comeff(3,3)>你正在重建<slide><br>會讓大家嗨起來的城鎮啊。<$motion(3,654)><$motion(0,652)>",
+  "ko": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>...네?<br>그럴 상황이 아니라니 무슨 말이심까?<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>인간이랑 포켓몬이 사라져서...<br>네? 진짬까?<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>하지만 포켓몬은<br>조금씩 돌아오고 있고...?<slide><br><$voicel(3,6)><$comeff(3,3)>기분 업되는 마을을 다시 만들고 있으신 검까?<$motion(3,654)><$motion(0,652)>",
+  "zh-Hans": "<$voicel(3,3)><$comeff(3,6)><$facial(3,9)>……什么？<br>你说现在不是干这种事的时候？<clear><br><$motion(0,824)><wait(1.0)><$voicel(3,5)><$comeff(3,14)><$motion(3,827)>人类和宝可梦都不见了……<br>啊？真的假的？<clear><br><$voicel(3,7)><$facial(3,1)><$comeff(3,6)>不过不过，<br>宝可梦慢慢回来了……？<slide><br><$voicel(3,6)><$comeff(3,3)>你正在重建一个充满活力的城镇啊。<$motion(3,654)><$motion(0,652)>"
+ },
+ "Story_Event042_0014": {
+  "ja": "<$comeff(3,14)>･････",
+  "en": "<$comeff(3,14)>... ... ...",
+  "fr": "<$comeff(3,14)>...",
+  "it": "<$comeff(3,14)>...",
+  "de": "<$comeff(3,14)>...",
+  "es": "<$comeff(3,14)>...",
+  "zh-Hant": "<$comeff(3,14)>……",
+  "ko": "<$comeff(3,14)>.....",
+  "zh-Hans": "<$comeff(3,14)>……"
+ },
+ "Story_Event042_0015": {
+  "ja": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>パネェー！</textsize>",
+  "en": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>YOOOOOO!!!</textsize>",
+  "fr": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>ÉNOOORME !!!</textsize>",
+  "it": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>Ma sei troppo oltre!!!</textsize>",
+  "de": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>Wie krass is’ das denn?!</textsize>",
+  "es": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>¡Te sales!</textsize>",
+  "zh-Hant": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>真不是蓋的～！</textsize>",
+  "ko": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>대박!</textsize>",
+  "zh-Hans": "<$voicel(3,10)><$comeff(3,5)><$motion(3,665)><$textsize(2)>太绝了～！</textsize>"
+ },
+ "Story_Event042_0016": {
+  "ja": "<$voicel(3,7)><$emotion(3,39)><何:なん>スかそれ！　アツいっス！<br><$pkkindfp;0(3)>も　<手伝:てつだ>いたいっス！",
+  "en": "<$voicel(3,7)><$emotion(3,39)>That is SO cool! Yo, I wanna help out too!",
+  "fr": "<$voicel(3,7)><$emotion(3,39)>Sérieux, c'est trop génial !<br>Vas-y, je veux t'aider !",
+  "it": "<$voicel(3,7)><$emotion(3,39)>Noooo! Che B-O-M-B-A! Collaboro anch'io, collega!",
+  "de": "<$voicel(3,7)><$emotion(3,39)>Heiße Aktion, sag ich mal. Da bin ich Feuer und Flamme<br>und helf natürlich auch mit!",
+  "es": "<$voicel(3,7)><$emotion(3,39)>¡Qué fantasía de plan te has marcado, tí<gen;-2(o,a)>! ¡Respeto!<br>¡Déjame que te eche un cable!",
+  "zh-Hant": "<$voicel(3,7)><$emotion(3,39)>怎樣回事！這太熱血了嘍！<br>我也想幫忙！",
+  "ko": "<$voicel(3,7)><$emotion(3,39)>뭠까, 그거! 완전 핫하잖슴까!<br>저도 돕고 싶슴다!",
+  "zh-Hans": "<$voicel(3,7)><$emotion(3,39)>搞什么啊！这也太热血了吧！<br>我也想帮忙哟！"
+ },
+ "Story_Event042_0017": {
+  "ja": "<$voicel(3,5)><$emotion(3,49)>そうと<決:き>まったら　こんなトコで<br>じっとしてられないっス！",
+  "en": "<$voicel(3,5)><$emotion(3,49)>Guess I won’t waste any more time just sittin’ around here!",
+  "fr": "<$voicel(3,5)><$emotion(3,49)>J'suis tellement à fond que j'tiens plus en place !",
+  "it": "<$voicel(3,5)><$emotion(3,49)>E adesso chi mi ferma più!? L'hype chiama all'azione!",
+  "de": "<$voicel(3,5)><$emotion(3,49)>Lass uns keine Zeit verschwenden!<br>Ich spring mal so richtig dynamisch gleich in Aktion!",
+  "es": "<$voicel(3,5)><$emotion(3,49)>¡Venga, está decidido! ¡Ahora toca ponerme las pilas y<br>dejar de estar aquí plantado!",
+  "zh-Hant": "<$voicel(3,5)><$emotion(3,49)>既然這麼決定了，<br>我也不能待在這種地方動也不動嘍！",
+  "ko": "<$voicel(3,5)><$emotion(3,49)>이렇게 된 거,<br>이런 곳에서 가만은 못 있겠슴다!",
+  "zh-Hans": "<$voicel(3,5)><$emotion(3,49)>既然这么决定了，<br>可就不能在这里浪费时间了哟！"
+ },
+ "Story_Event042_0018": {
+  "ja": "<$voicel(3,8)><$emotion(3,14)>じゃあ　いったん<失礼:しつれい>しまっス！",
+  "en": "<$voicel(3,8)><$emotion(3,14)>I’ll see ya again in a bit!",
+  "fr": "<$voicel(3,8)><$emotion(3,14)>Pardon, mais faut que j'bouge ! À plus !",
+  "it": "<$voicel(3,8)><$emotion(3,14)>Ti saluto, per adesso! Ci aggiorniamo!",
+  "de": "<$voicel(3,8)><$emotion(3,14)>Tschö, man sieht sich!",
+  "es": "<$voicel(3,8)><$emotion(3,14)>Bye-bye, ¡estamos en contacto!",
+  "zh-Hant": "<$voicel(3,8)><$emotion(3,14)>那我先失陪嘍！",
+  "ko": "<$voicel(3,8)><$emotion(3,14)>그럼 일단 실례하겠슴다!",
+  "zh-Hans": "<$voicel(3,8)><$emotion(3,14)>那么我先失陪了哟！"
+ },
+ "Story_Event042_0025": {
+  "ja": "<$voicel(3,7)><$emotion(3,49)><$pkkindfp;0(3)>も　<街:まち>づくり　<手伝:てつだ>いたいっス！<br>まずは　<他:ほか>のみなさんに　アイサツっス！",
+  "en": "<$voicel(3,7)><$emotion(3,49)>I wanna help you make the town a vibe, yo! But lemme go<br>meet everybody else first!",
+  "fr": "<$voicel(3,7)><$emotion(3,49)>Moi aussi, j'veux t'aider à construire une ville de ouf !<br>J'vais commencer par aller dire bonjour aux autres !",
+  "it": "<$voicel(3,7)><$emotion(3,49)>Mi aggrego anch'io al progetto di ricostuzione della città,<br>collega! Ma prima fammi andare a presentare agli altri!",
+  "de": "<$voicel(3,7)><$emotion(3,49)>Ich will auch helfen, die Stadt so richtig zum Brummen<br>zu bringen. Aber erst muss ich allen Hallöchen sagen!",
+  "es": "<$voicel(3,7)><$emotion(3,49)>¡Quiero echarte un cable con el flow del vecindario!<clear><br>Pero antes de nada, debería pasar a saludar a los demás,<br>para ver la vibra.",
+  "zh-Hant": "<$voicel(3,7)><$emotion(3,49)>我也想幫忙打造城鎮！<br>首先要跟大家打個招呼嘍！",
+  "ko": "<$voicel(3,7)><$emotion(3,49)>저도 마을을 다시 만드는 거, 돕고 싶슴다!<br>우선 다른 분들께 인사해야겠죠!",
+  "zh-Hans": "<$voicel(3,7)><$emotion(3,49)>我也想帮忙建设城镇！<br>我先去跟大家打个招呼哟！"
+ }
+}

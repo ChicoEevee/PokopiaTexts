@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality05_0001": {
+  "ja": "ほしいもの～？<br>これだね～",
+  "en": "This is what I, um...want.",
+  "fr": "Ce que je veux ?<br>Oui... c'est ça, je crois...",
+  "it": "Cosa vorrei? Uhm... Ah, certo! Questa cosa qui!",
+  "de": "Was ich gerne hätte...? Oh, ääääh...<br>So was hier... Genau.",
+  "es": "¿Que qué quiero? Esto...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想要的東西～？<br>這個吧～",
+  "ko": "갖고 싶은 거?<br>이거야",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想要的东西～？<br>应该是这个吧～"
+ },
+ "PokemonRequest_Personality05_0002": {
+  "ja": "できたてのお<家:うち>　いいよねぇ～",
+  "en": "New houses are always so nice, right?",
+  "fr": "J'trouve les maisons toutes neuves... ultra claaasses...",
+  "it": "Che belli gli alloggi appena costruiti...!",
+  "de": "Hach jaaa, ein neues Haus, das wär was...",
+  "es": "Buaaah, nada como estrenar casa...",
+  "zh-Hant": "剛建造好的新家真棒～",
+  "ko": "새로 지은 집은 참 좋지",
+  "zh-Hans": "新建的房子真不错～"
+ },
+ "PokemonRequest_Personality05_0003": {
+  "ja": "こんな<感:かん>じのトコが　いいなぁ～",
+  "en": "A place like this would be sooo nice... ♪",
+  "fr": "Ce genre d'endroiiit, c'est pas maaal...",
+  "it": "Il mio posto ideale sarebbe così!",
+  "de": "Ideaaal wäre ja so ein Örtchen...",
+  "es": "Me flipa este sitio, colega...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>覺得這樣的地方很棒耶～",
+  "ko": "이런 느낌의 장소가 좋겠어",
+  "zh-Hans": "这种地方感觉真不错～"
+ },
+ "PokemonRequest_Personality05_0004": {
+  "ja": "あの<食:た>べもの<br><本当:ほんとう>に　おいしいんだよね～",
+  "en": "I really love that little treat...",
+  "fr": "J'aime trop manger çaaa...",
+  "it": "Certo che quella cosa è strabuona...!",
+  "de": "Mmmh... Lecker...",
+  "es": "Ufff, qué riiico está esto...",
+  "zh-Hant": "那個食物<br>真的很好吃耶～",
+  "ko": "그 음식<br>정말 맛있지",
+  "zh-Hans": "那个食物，真的很好吃～"
+ },
+ "PokemonRequest_Personality05_0009": {
+  "ja": "あそこまでの<道:みち><br><通:とお>りやすくなったらなぁ～",
+  "en": "I’d really like that path to be easier to walk on...",
+  "fr": "Comment aller là-baaas ? ...<br>Si seulement on pouvait passer sur ce chemiiin...",
+  "it": "Uuuhm... Spero che prima o poi qualcuno libererà<br>la strada che porta là in fondo...",
+  "de": "Hm... Wär echt schön, wenn der Weg dorthin etwas<br>leichter wäre... *seufz*",
+  "es": "Si hubiera un camino bueno para ir de aquí hasta<br>allí... Buaaah, colegui, eso sería lo máaas.",
+  "zh-Hant": "要是往那裡的路<br>能變得更順就好了～",
+  "ko": "거기까지 가는 길이<br>지나가기 편해졌으면 좋겠어",
+  "zh-Hans": "希望通往那边的道路<br>能变得好走一些啊～"
+ },
+ "PokemonRequest_Personality05_0017": {
+  "ja": "あれ　<気:き>になるかも～",
+  "en": "Oh, something like this might be nice... ♪",
+  "fr": "Ah... ça, j'aime bien...",
+  "it": "Uhm... Sarebbe bello!",
+  "de": "Hach... So was wäre echt toll...",
+  "es": "Hala, qué pasada...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>對那個有點興趣～",
+  "ko": "그게 신경 쓰이는 것 같아",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>对那个可能有点兴趣～"
+ },
+ "PokemonRequest_Personality05_0018": {
+  "ja": "<気:き>になるなぁ～",
+  "en": "Where oh where could they be? ♪",
+  "fr": "Oh là lààà... J'ai hâte.",
+  "it": "Mmmh... Chissà...",
+  "de": "Hmmm... Wie es ihm wohl geht?",
+  "es": "¿Cómo será?...",
+  "zh-Hant": "好好奇啊～",
+  "ko": "신경 쓰이네",
+  "zh-Hans": "好在意啊～"
+ },
+ "PokemonRequest_Personality05_0019": {
+  "ja": "<$ctpkkindsp;0(lnum1)>と<写:うつ>るの　<楽:たの>しそう～",
+  "en": "Being in a picture with you sounds fun!",
+  "fr": "Ça serait marrant de prendre une photo avec toi...",
+  "it": "Sai che vorrei...? Una foto con te!",
+  "de": "Ein Foto mit dir wäre toooll...",
+  "es": "Sería divertido salir en una foto contigo...",
+  "zh-Hant": "跟<$ctpkkindsp;0(lnum1)>合照應該很有趣吧～",
+  "ko": "너랑 사진 찍으면 재밌겠다",
+  "zh-Hans": "和<$ctpkkindsp;0(lnum1)>一起拍照应该很有意思～"
+ },
+ "PokemonRequest_Personality05_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

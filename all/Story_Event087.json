@@ -1,0 +1,46 @@
+{
+ "Story_Event087_0000": {
+  "ja": "<$voicel(2,5)><$emotion(2,65)>あの<子:こ>は　よく<砂:すな>の<中:なか>に<隠:かく>れてたなー<br><草:くさ>の<中:なか>で　<眠:ねむ>っていることもあったっけ",
+  "en": "<$voicel(2,5)><$emotion(2,65)>That Pokémon was always hiding in the sand—oh, and I<br>might’ve seen them sleeping in the grass, too!",
+  "fr": "<$voicel(2,5)><$emotion(2,65)>Je vois souvent ce Pokémon se cacher dans le sable !<br>Ou bien dormir dans l'herbe, parfois !",
+  "it": "<$voicel(2,5)><$emotion(2,65)>Ah, sì! Lui si nasconde spesso nella sabbia! Però a volte<br>va a farsi un pisolino nell'erba, mi pare...",
+  "de": "<$voicel(2,5)><$emotion(2,65)>Es hat sich immer im Sand versteckt! OH, manchmal<br>hat es auch im Gras geschlafen!",
+  "es": "<$voicel(2,5)><$emotion(2,65)>Solía esconderse en la arena... ¡Ah! ¡Y a veces se echaba<br>la siesta entre la hierba alta!",
+  "zh-Hant": "<$voicel(2,5)><$emotion(2,65)>人家記得他常常躲在沙子裡喔～<br>有時候也會睡在草叢裡。",
+  "ko": "<$voicel(2,5)><$emotion(2,65)>걔는 모래 속에 자주 숨어 있었어!<br>풀숲에서 잘 때도 있었을걸!?",
+  "zh-Hans": "<$voicel(2,5)><$emotion(2,65)>那孩子经常躲在沙子里～<br>有时候好像也会在草丛中睡觉。"
+ },
+ "Story_Event087_0001": {
+  "ja": "<$voicel(2,2)><$comeff(2,3)>あっちのほうとか　いたりするかな？",
+  "en": "<$voicel(2,2)><$comeff(2,3)>Maybe you’ll find them over here!",
+  "fr": "<$voicel(2,2)><$comeff(2,3)>Je te conseille de commencer tes recherches par là-bas !",
+  "it": "<$voicel(2,2)><$comeff(2,3)>Magari si trova da quella parte?",
+  "de": "<$voicel(2,2)><$comeff(2,3)>Vielleicht ist es ja da drüben oder so?",
+  "es": "<$voicel(2,2)><$comeff(2,3)>Puede que lo encuentres por esa zona.",
+  "zh-Hant": "<$voicel(2,2)><$comeff(2,3)>會不會在那邊？",
+  "ko": "<$voicel(2,2)><$comeff(2,3)>저런 곳에 있으려나!?",
+  "zh-Hans": "<$voicel(2,2)><$comeff(2,3)>他会不会在那边呢？"
+ },
+ "Story_Event087_0007": {
+  "ja": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>おぉ　<$cdef(27)><$cname(573)></color>に<会:あ>えたんだね！<br>もし<何:なに>か<困:こま>ってたら　<助:たす>けてあげてー！",
+  "en": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>Oooh, you met <$cdef(27)><$cname(573)></color>? YAY! If they need anything,<br>make sure to help ’em out!",
+  "fr": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>Oooh, t'as rencontré <$cdef(27)><$cname(573)></color> ? C'est super !<br>Offre-lui ton aide en cas de besoin, d'accord ?",
+  "it": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>Ooh! Hai trovato <$cdef(27)><$cname(573)></color>! Mi raccomando, se ha qualche<br>problema cerca di risolverlo!",
+  "de": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>Du hast <$cdef(27)><$cname(573)></color> getroffen? Wie schön!!! Wenn es<br>irgendwas braucht, musst du ihm helfen, ja?",
+  "es": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>Anda, ¡has encontrado a <$cdef(27)><$cname(573)></color>, qué guay! Si necesita<br>ayuda, ¡échale un cableee!",
+  "zh-Hant": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>太好了，你見到<$cdef(27)><$cname(573)></color>了！<br>要是他有什麼煩惱，你就幫幫他吧～！",
+  "ko": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>앗, <$cdef(27)><$cname(573)></color>을 만났구나!<br>뭔가 고민이 있는 것 같다면 도와줘!",
+  "zh-Hans": "<$voicel(2,9)><$facial(2,5)><$motion(2,839)><$comeff(2,21)>哦～你见到<$cdef(27)><$cname(573)></color>啦！<br>要是他有什么困难的话，就帮帮他吧～！"
+ },
+ "Story_Event087_0013": {
+  "ja": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)></color>って　カッコイイ<建物:たてもの>が<br><好:す>きなんだよねー<clear><br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>もし　<$cdef(27)><$spwfull(1)></color>したがってたら<br><手伝:てつだ>ってあげてー！",
+  "en": "<$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cdef(27)><$cname(573)></color> really loves cool-looking buildings.<clear><br><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)>Maybe you could help ’em out if they’re itching to<br><$cdef(27)><$spwfull(1)> </color>something!",
+  "fr": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)></color> adore <$cdef(27)>construire<nbs2><$spwicon(1)></color> des trucs cool !<br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>Alors je compte sur toi pour l'aider, si besoin !",
+  "it": "<$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cdef(27)><$cname(573)></color> adora gli edifici belli tosti.<clear><br><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)>Se ha voglia di <$cdef(27)>costruirne<$spwicon(1)></color> uno, magari puoi dare<br>una mano!",
+  "de": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)> </color>liiiebt coole Gebäude!<clear><br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>Hilf ihm doch beim <$cdef(27)><$spwfull(1)></color>, wenn es da mal wieder Lust<br>drauf hat, ja?",
+  "es": "<$cdef(27)><$voicel(2,4)></color><$facial(2,1)><$motion(2,827)><$comeff(2,14)>¿Sabías que <$cdef(27)><$cname(573)></color> es todo un manitas, o un pincitas,<br>más bien?<clear><br><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)>¡Si te pide <$cdef(27)><$spwfull(1)> </color>algo chulo, aprovecha y ayúdale!",
+  "zh-Hant": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)></color>喜歡帥氣的建築物喔～<clear><br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>如果他想<$cdef(27)><$spwfull(1)></color>什麼的話，<br>你就幫幫他吧～！",
+  "ko": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)></color>은 멋진 건물을<br>좋아한단 말이지!<clear><br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>만약 <$cdef(27)><$spwfull(1)></color>을 하고 싶어 한다면<br>도와줘!",
+  "zh-Hans": "<$cdef(27)><$voicel(2,4)><$facial(2,1)><$motion(2,827)><$comeff(2,14)><$cname(573)></color>喜欢帅气的建筑物哦～<clear><br><$cdef(27)><$voicel(2,8)><$facial(2,4)><$motion(2,654)><$comeff(2,10)></color>如果他想要进行<$cdef(27)><$spwfull(1)></color>的话，<br>就帮帮他吧～！"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "Photo_Caption_0001": {
+  "ja": "ポケモンが<写:うつ>っている<br>かわいらしい<写真:しゃしん>だ！",
+  "en": "A cute photo of Pokémon!",
+  "fr": "Une adorable photo de Pokémon.",
+  "it": "Una graziosa fotografia che ritrae dei Pokémon.",
+  "de": "Ein niedliches Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy adorable con Pokémon en ella!",
+  "zh-Hant": "寶可夢的可愛照片！",
+  "ko": "포켓몬이 찍혀 있는<br>귀여운 사진이다!",
+  "zh-Hans": "一张宝可梦的可爱照片！"
+ },
+ "Photo_Caption_0002": {
+  "ja": "ポケモンが<写:うつ>っている<br><楽:たの>しげな<写真:しゃしん>だ！",
+  "en": "A fun photo of Pokémon!",
+  "fr": "Une amusante photo de Pokémon.",
+  "it": "Un'allegra fotografia che ritrae dei Pokémon.",
+  "de": "Ein lustiges Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy divertida con Pokémon en ella!",
+  "zh-Hant": "寶可夢的歡樂照片！",
+  "ko": "포켓몬이 찍혀 있는<br>즐거워 보이는 사진이다!",
+  "zh-Hans": "一张宝可梦的欢乐照片！"
+ },
+ "Photo_Caption_0003": {
+  "ja": "ポケモンが<写:うつ>っている<br><美:うつく>しい<写真:しゃしん>だ！",
+  "en": "A pretty photo of Pokémon!",
+  "fr": "Une jolie photo de Pokémon.",
+  "it": "Una splendida fotografia che ritrae un Pokémon.",
+  "de": "Ein schönes Foto, auf dem ein Pokémon zu sehen ist.",
+  "es": "¡Una foto muy bonita con un Pokémon en ella!",
+  "zh-Hant": "寶可夢的美麗照片！",
+  "ko": "포켓몬이 찍혀 있는<br>아름다운 사진이다!",
+  "zh-Hans": "一张宝可梦的美丽照片！"
+ },
+ "Photo_Caption_0004": {
+  "ja": "ポケモンが<写:うつ>っている<br><美:うつく>しい<写真:しゃしん>だ！",
+  "en": "A pretty photo of Pokémon!",
+  "fr": "Une jolie photo de Pokémon.",
+  "it": "Una splendida fotografia che ritrae dei Pokémon.",
+  "de": "Ein schönes Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy bonita con Pokémon en ella!",
+  "zh-Hant": "寶可夢的美麗照片！",
+  "ko": "포켓몬이 찍혀 있는<br>아름다운 사진이다!",
+  "zh-Hans": "一张宝可梦的美丽照片！"
+ },
+ "Photo_Caption_0005": {
+  "ja": "ポケモンが<写:うつ>っている<br><楽:たの>しげな<写真:しゃしん>だ！",
+  "en": "A fun photo of Pokémon!",
+  "fr": "Une amusante photo de Pokémon.",
+  "it": "Un'allegra fotografia che ritrae dei Pokémon.",
+  "de": "Ein lustiges Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy divertida con Pokémon en ella!",
+  "zh-Hant": "寶可夢的歡樂照片！",
+  "ko": "포켓몬이 찍혀 있는<br>즐거워 보이는 사진이다!",
+  "zh-Hans": "一张宝可梦的欢乐照片！"
+ }
+}

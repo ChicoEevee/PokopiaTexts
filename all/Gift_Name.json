@@ -1,0 +1,167 @@
+{
+ "Gift_Name_0002": {
+  "ja": "早期購入特典",
+  "en": "Early-Purchase Bonus",
+  "fr": "Bonus d'achat anticipé",
+  "it": "Dono per l'acquisto entro una certa data",
+  "de": "Frühkaufbonus",
+  "es": "Regalo por compra temprana",
+  "zh-Hant": "搶先購買特典",
+  "ko": "조기 구입 특전",
+  "zh-Hans": "抢先购买特典"
+ },
+ "Gift_Name_0003": {
+  "ja": "<$iname;0(lnum1)>　プレゼント",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)> Gift",
+  "fr": "<fcap><fqty(1)><$iname;0(lnum1)> en cadeau",
+  "it": "Dono: <fqty(1)><$iname;0(lnum1)>",
+  "de": "Geschenk: <fqty(1)><$iname;0(lnum1)>",
+  "es": "Regalo: <fqty(1)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>　禮物",
+  "ko": "<$iname;0(lnum1)> 선물",
+  "zh-Hans": "<$iname;0(lnum1)>　礼物"
+ },
+ "Gift_Name_0004": {
+  "ja": "アイテムセット　プレゼント",
+  "en": "Item Set Gift",
+  "fr": "Lot d'objets en cadeau",
+  "it": "Dono: set di oggetti",
+  "de": "Geschenk: Item-Set",
+  "es": "Regalo: conjunto de objetos",
+  "zh-Hant": "道具組合　禮物",
+  "ko": "아이템 세트 선물",
+  "zh-Hans": "物品组合　礼物"
+ },
+ "Gift_Name_0005": {
+  "ja": "アイテム　プレゼント",
+  "en": "Item Gift",
+  "fr": "Objet en cadeau",
+  "it": "Dono: oggetto",
+  "de": "Geschenk: Item",
+  "es": "Regalo: objeto",
+  "zh-Hant": "道具　禮物",
+  "ko": "아이템 선물",
+  "zh-Hans": "物品　礼物"
+ },
+ "Gift_Name_0006": {
+  "ja": "クラフトセット　プレゼント",
+  "en": "Crafting Set Gift",
+  "fr": "Lot d'objets de fabrication en cadeau",
+  "it": "Dono: set di materiali",
+  "de": "Geschenk: Materialien-Set",
+  "es": "Regalo: conjunto de construcción",
+  "zh-Hant": "加工組合　禮物",
+  "ko": "크래프트 세트 선물",
+  "zh-Hans": "制作组合　礼物"
+ },
+ "Gift_Name_0007": {
+  "ja": "きのみセット プレゼント",
+  "en": "Berry Set Gift",
+  "fr": "Lot de Baies en cadeau",
+  "it": "Dono: set di bacche",
+  "de": "Geschenk: Beeren-Set",
+  "es": "Regalo: conjunto de bayas",
+  "zh-Hant": "樹果組合　禮物",
+  "ko": "나무열매 세트 선물",
+  "zh-Hans": "树果组合　礼物"
+ },
+ "Gift_Name_0008": {
+  "ja": "ライフコイン　プレゼント",
+  "en": "Life Coin Gift",
+  "fr": "Pièces Poké Vie en cadeau",
+  "it": "Dono: Monete Life",
+  "de": "Geschenk: Life-Münzen",
+  "es": "Regalo: monevitas",
+  "zh-Hant": "優活幣　禮物",
+  "ko": "라이프 코인 선물",
+  "zh-Hans": "生活币　礼物"
+ },
+ "Gift_Name_0009": {
+  "ja": "家具セット　プレゼント",
+  "en": "Furniture Set Gift",
+  "fr": "Lot de meubles en cadeau",
+  "it": "Dono: set di elementi d'arredo",
+  "de": "Geschenk: Möbel-Set",
+  "es": "Regalo: conjunto de muebles",
+  "zh-Hant": "家具組合　禮物",
+  "ko": "가구 세트 선물",
+  "zh-Hans": "家具组合　礼物"
+ },
+ "Gift_Name_0010": {
+  "ja": "生活おうえんセット　プレゼント",
+  "en": "Daily Support Gift",
+  "fr": "Lot d'objets du quotidien en cadeau",
+  "it": "Dono: set utile per la vita di tutti i giorni",
+  "de": "Geschenk: Alltagsbedarf-Set",
+  "es": "Regalo: set imprescindible para el día a día",
+  "zh-Hant": "貼心生活組合　禮物",
+  "ko": "생활 응원 세트 선물",
+  "zh-Hans": "生活加油组合　礼物"
+ },
+ "Gift_Name_0011": {
+  "ja": "店舗別購入特典",
+  "en": "Store Purchase Bonus",
+  "fr": "Bonus d'achat en magasin",
+  "it": "Dono per l'acquisto in negozio",
+  "de": "Handelsversion-Kaufbonus",
+  "es": "Regalo especial por compra en tienda",
+  "zh-Hant": "合作店鋪購買特典",
+  "ko": "구매처별 구입 특전",
+  "zh-Hans": "不同店铺购买特典"
+ },
+ "Gift_Name_0012": {
+  "ja": "ダウンロード版購入特典",
+  "en": "Downloadable Version Purchase Bonus",
+  "fr": "Bonus d'achat de la version téléchargeable",
+  "it": "Dono per l'acquisto della versione scaricabile",
+  "de": "Downloadversion-Kaufbonus",
+  "es": "Regalo por compra de la versión descargable",
+  "zh-Hant": "下載版購買特典",
+  "ko": "다운로드 버전 구입 특전",
+  "zh-Hans": "下载版购买特典"
+ },
+ "Gift_Name_0013": {
+  "ja": "攻略本購入特典",
+  "en": "Strategy Guide Purchase Bonus",
+  "fr": "Bonus d'achat du guide de stratégie",
+  "it": "Dono per l'acquisto della guida strategica",
+  "de": "Strategieguide-Kaufbonus",
+  "es": "Regalo por compra de la guía de estrategia",
+  "zh-Hant": "攻略書購買特典",
+  "ko": "공략집 구입 특전",
+  "zh-Hans": "攻略书购买特典"
+ },
+ "Gift_Name_0014": {
+  "ja": "お誕生日　おめでとう！",
+  "en": "Happy Birthday!",
+  "fr": "Joyeux anniversaire !",
+  "it": "Buon compleanno!",
+  "de": "Alles Gute zum Geburtstag!",
+  "es": "¡Feliz cumpleaños!",
+  "zh-Hant": "生日快樂！",
+  "ko": "생일 축하합니다!",
+  "zh-Hans": "生日快乐！"
+ },
+ "Gift_Name_0015": {
+  "ja": "購入特典",
+  "en": "Purchase Bonus",
+  "fr": "Bonus d'achat",
+  "it": "Dono per l'acquisto",
+  "de": "Kaufbonus",
+  "es": "Regalo por compra",
+  "zh-Hant": "購買特典",
+  "ko": "구입 특전",
+  "zh-Hans": "购买特典"
+ },
+ "Gift_Name_0016": {
+  "ja": "<$iname;0(lnum1)>　プレゼント",
+  "en": "<fcap><fqty(2)><$iname;0(lnum1)> Gift",
+  "fr": "<fcap><fqty(2)><$iname;0(lnum1)> en cadeau",
+  "it": "Dono: <fqty(2)><$iname;0(lnum1)>",
+  "de": "Geschenk: <fqty(2)><$iname;0(lnum1)>",
+  "es": "Regalo: <fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>　禮物",
+  "ko": "<$iname;0(lnum1)> 선물",
+  "zh-Hans": "<$iname;0(lnum1)>　礼物"
+ }
+}

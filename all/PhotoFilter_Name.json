@@ -1,0 +1,90 @@
+{
+ "PhotoFilter_Name_0001": {
+  "ja": "ビビッド",
+  "en": "Vivid",
+  "fr": "Vif",
+  "it": "Vivace",
+  "de": "Sättigung",
+  "es": "Saturación alta",
+  "zh-Hant": "鮮豔",
+  "ko": "비비드",
+  "zh-Hans": "鲜艳"
+ },
+ "PhotoFilter_Name_0002": {
+  "ja": "クール",
+  "en": "Cool",
+  "fr": "Froid",
+  "it": "Intenso",
+  "de": "Kühl",
+  "es": "Frío",
+  "zh-Hant": "冷色",
+  "ko": "쿨",
+  "zh-Hans": "冷色"
+ },
+ "PhotoFilter_Name_0003": {
+  "ja": "モノクロ",
+  "en": "Monochrome",
+  "fr": "Monochrome",
+  "it": "Bianco e nero",
+  "de": "Graustufen",
+  "es": "Blanco y negro",
+  "zh-Hant": "黑白",
+  "ko": "흑백",
+  "zh-Hans": "黑白"
+ },
+ "PhotoFilter_Name_0004": {
+  "ja": "ソフト",
+  "en": "Soft",
+  "fr": "Doux",
+  "it": "Seppia",
+  "de": "Weich",
+  "es": "Colores suaves",
+  "zh-Hant": "柔和",
+  "ko": "소프트",
+  "zh-Hans": "柔和"
+ },
+ "PhotoFilter_Name_0005": {
+  "ja": "ふわっと",
+  "en": "Dreamy",
+  "fr": "Pastel",
+  "it": "Delicato",
+  "de": "Pastell",
+  "es": "Contraste bajo",
+  "zh-Hant": "朦朧",
+  "ko": "포근",
+  "zh-Hans": "朦胧"
+ },
+ "PhotoFilter_Name_0006": {
+  "ja": "トイカメラ",
+  "en": "Toy Camera",
+  "fr": "Contrasté",
+  "it": "Fotocamera giocattolo",
+  "de": "Spielzeugkamera",
+  "es": "Contraste alto",
+  "zh-Hant": "玩具相機",
+  "ko": "토이 카메라",
+  "zh-Hans": "玩具相机"
+ },
+ "PhotoFilter_Name_0007": {
+  "ja": "シルエット",
+  "en": "Silhouette",
+  "fr": "Brumeux",
+  "it": "Silhouette",
+  "de": "Nebel",
+  "es": "Siluetas",
+  "zh-Hant": "剪影",
+  "ko": "실루엣",
+  "zh-Hans": "剪影"
+ },
+ "PhotoFilter_Name_0008": {
+  "ja": "ノスタルジック",
+  "en": "Retro",
+  "fr": "Nostalgique",
+  "it": "Nostalgico",
+  "de": "Retro",
+  "es": "Nostálgico",
+  "zh-Hant": "懷舊",
+  "ko": "노스탤직",
+  "zh-Hans": "怀旧"
+ }
+}

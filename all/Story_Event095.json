@@ -1,0 +1,46 @@
+{
+ "Story_Event095_0000": {
+  "ja": "<$emotion(2,13)><$voicel(2,4)>あのコは　<探検:たんけん>が<好:す>きだったんだよねー",
+  "en": "<$emotion(2,13)><$voicel(2,4)>That Pokémon loves to explore!",
+  "fr": "<$emotion(2,13)><$voicel(2,4)>Ce Pokémon adore partir en exploration !",
+  "it": "<$emotion(2,13)><$voicel(2,4)>Ah, sì! Lei ha il pallino dell'esplorazione!",
+  "de": "<$emotion(2,13)><$voicel(2,4)>Dieses Pokémon geht VOLL gerne auf Entdeckungsreisen!",
+  "es": "<$emotion(2,13)><$voicel(2,4)>A ella le encantaba explorar...",
+  "zh-Hant": "<$emotion(2,13)><$voicel(2,4)>人家記得他很喜歡探險喔～",
+  "ko": "<$emotion(2,13)><$voicel(2,4)>걔는 탐험을 좋아했지...!",
+  "zh-Hans": "<$emotion(2,13)><$voicel(2,4)>那孩子很喜欢探险～"
+ },
+ "Story_Event095_0001": {
+  "ja": "<$voicel(2,7)>あっちにあった<洞:どう>くつとかに　いないかな？<br><探険:たんけん>したら　<楽:たの>しそうなトコだし！",
+  "en": "<$voicel(2,7)>Maybe they’re in the cave back there or something? It<br>looks like a fun place to explore!",
+  "fr": "<$voicel(2,7)>T'as essayé d'aller voir dans la grotte, là-bas ?<br>Perso, c'est là que j'irais pour faire de l'exploration !",
+  "it": "<$voicel(2,7)>Magari si trova in quella grotta laggiù... Sembra un bel<br>posto da esplorare!",
+  "de": "<$voicel(2,7)>HM! Vielleicht ist es ja in dieser einen Höhle da drüben?<br>Dadrin hätte es bestimmt viel zu erkunden!",
+  "es": "<$voicel(2,7)>¿Y si está en aquella cueva de allí? ¡Parece buen lugar<br>para explorar!",
+  "zh-Hant": "<$voicel(2,7)>會不會在那邊的洞窟裡面呢？<br>感覺那是個探險起來很開心的地方！",
+  "ko": "<$voicel(2,7)>저쪽에 있던 동굴에 없으려나?<br>탐험해 보면 재밌을 것 같은 곳이니까!",
+  "zh-Hans": "<$voicel(2,7)>他会不会在那边的洞窟里呢？<br>感觉那地方探险起来会很有趣！"
+ },
+ "Story_Event095_0008": {
+  "ja": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>おぉ　<$cdef(27)><$cname(580)></color>に<会:あ>えたんだね！<br>もし<何:なに>か<困:こま>ってたら　<助:たす>けてあげてー！",
+  "en": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>Oooh, you met <$cdef(27)><$cname(580)></color>? YAY! If they need anything, make<br>sure to help ’em out!",
+  "fr": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>Oooh, t'as rencontré <$cdef(27)><$cname(580)></color> ? C'est super !<br>Offre-lui ton aide en cas de besoin, d'accord ?",
+  "it": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>Ooh! Hai incontrato <$cdef(27)><$cname(580)></color>! Mi raccomando, se ha<br>qualche problema cerca di risolverlo!",
+  "de": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>Du hast <$cdef(27)><$cname(580)></color> getroffen? Wie schön!!! Wenn es<br>irgendwas braucht, musst du ihm helfen, ja?",
+  "es": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>¡Oh, oh, oooh! ¡Qué chachi que hayas encontrado<br>a <$cdef(27)><$cname(580)></color>! Si necesita ayuda, échale una manitaaa.",
+  "zh-Hant": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>太好了，你見到<$cdef(27)><$cname(580)></color>了！<br>要是他有什麼煩惱，你就幫幫他吧～！",
+  "ko": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>앗, <$cdef(27)><$cname(580)></color>을 만났구나!<br>뭔가 고민이 있는 것 같다면 도와줘!",
+  "zh-Hans": "<$voicel(2,10)><$facial(2,5)><$motion(2,661)><$comeff(2,21)>哦～你见到<$cdef(27)><$cname(580)></color>了呀！<br>如果他遇到什么困难的话，就帮帮他吧～！"
+ },
+ "Story_Event095_0014": {
+  "ja": "<$cdef(27)><$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)><$cname(580)></color>と　<探検:たんけん>したの？　いいねー！<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>もし　まだ<困:こま>ってたら<slide><br><$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>お<話:はなし>　<聞:き>いてあげてー！",
+  "en": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>You went exploring with <$cdef(27)><$cname(580)></color>? That sounds SO FUN!<wait(2.3)> <$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>If<br>they’ve still got any problems, <$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)>make sure to hear ’em out!",
+  "fr": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>T'as fait de l'exploration avec <$cdef(27)><$cname(580)> </color>? C'est génial, ça !<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>Je compte sur toi pour l'aider encore <$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>en cas de besoin !",
+  "it": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>Hai fatto un'esplorazione con <$cdef(27)><$cname(580)></color>?! Che bellooo!<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>Senti, se ha qualche altro problema, <$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)>aiutala, per piacere!",
+  "de": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>Ihr wart gemeinsam unterwegs? VOLL TOLL!<wait(2.3)><clear><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>Wenn <$cdef(27)><$cname(580)></color> immer noch Hilfe bei etwas braucht,<br><$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>kümmer dich bitte darum, ja?",
+  "es": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>¿Te has ido a explorar con <$cdef(27)><$cname(580)></color>? ¡Halaaa, qué chuli!<clear><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>Si ves que necesita alguna otra cosa, ayúdala, ¿vale?<br><$cdef(27)><wait(1.0)></color><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)>¡Gracias, graciaaas!",
+  "zh-Hant": "<$cdef(27)><$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)></color>你和<$cdef(27)><$cname(580)></color>一起去探險了？好棒喔～！<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>要是他還有什麼煩惱的話，<slide><br><$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>你就聽他說說吧～！",
+  "ko": "<$cdef(27)><$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)><$cname(580)></color>이랑 탐험했어!? 좋은걸!<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>만약 아직 고민이 남아 있는 것 같다면<slide><br><$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>이야기를 들어 봐!",
+  "zh-Hans": "<$voicel(2,10)><$facial(2,5)><$motion(2,668)><$comeff(2,9)>你和<$cdef(27)><$cname(580)></color>一起去探险了？真不错啊～！<wait(2.3)><br><$voicel(2,4)><$facial(2,2)><$motion(2,805)><$comeff(2,14)>如果他还有什么困难的话，<slide><br><$cdef(27)><$voicel(2,10)><$facial(2,4)><$motion(2,661)><$comeff(2,10)></color>就听他说说吧！"
+ }
+}

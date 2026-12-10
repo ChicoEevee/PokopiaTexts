@@ -1,0 +1,24 @@
+{
+ "EnvParam_Temperature_0004": {
+  "ja": "あたたかい",
+  "en": "Warm",
+  "fr": "Chaud",
+  "it": "Caldo",
+  "de": "Warm",
+  "es": "Calentito",
+  "zh-Hant": "溫暖",
+  "ko": "따뜻함",
+  "zh-Hans": "温暖"
+ },
+ "EnvParam_Temperature_0006": {
+  "ja": "すずしい",
+  "en": "Cool",
+  "fr": "Frais",
+  "it": "Fresco",
+  "de": "Kühl",
+  "es": "Fresquito",
+  "zh-Hant": "涼爽",
+  "ko": "시원함",
+  "zh-Hans": "凉爽"
+ }
+}

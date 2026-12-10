@@ -1,0 +1,20 @@
+{
+ "Story_Event056_0000": "<$emotion(2,8)><$voicel(2,9)>Wenn hier ’ne <$cdef(27)><fqty(1)><$ifull(1457)> </color>wäre, könnte man<br>ganz fix zur Insel mit dem <$cdef(27)>Pokémon-Center</color> düsen!",
+ "Story_Event056_0001": "<$emotion(2,37)><$voicel(2,7)>Und darum? Ganz genau! Darum bring ich dir natürlich<br>bei, wie man so ’ne <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>herstellt.",
+ "Story_Event056_0002": "Du hast eine <$cdef(27)>Anleitung</color> für eine<br><$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>erlernt!",
+ "Story_Event056_0005": "<$emotion(2,1)><$voicel(2,7)>Na los, worauf wartest du? Probier gleich mal,<br><$cdef(27)>eine</color> <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>herzustellen!",
+ "Story_Event056_0010": "<$emotion(2,37)><$voicel(2,8)>Probier doch gleich mal, selbst <$cdef(27)>eine <fqty(1)><acc><$ifull(1457)><br></color>zu bauen!",
+ "Story_Event056_0014": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>Hey, gar nicht mal so übel geworden! Bist halt ’n echtes<br>Naturtalent, was, <$cdef(27)><pname;0></color>?",
+ "Story_Event056_0018": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>So, jetzt musst du die <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>nur noch so<br>aufstellen, dass man zur Insel mit dem <$cdef(27)>Pokémon-Center</color><slide><br>kommt. <$voicel(2,8)>Schaffst du!",
+ "Story_Event056_0019": "<$emotion(2,60)><$voicel(2,10)>Hier wär eigentlich ’ne richtig gute Stelle, meinst du nicht?",
+ "Story_Event056_0023": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Stell die <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>so auf, dass man zur Insel<br>mit dem <$cdef(27)>Pokémon-Center</color> kommt, ja?<slide><br><$emotion(2,60)><$voicel(2,10)>Hier in der Gegend wär gut, denke ich.",
+ "Story_Event056_0027": "<$emotion(2,8)><$voicel(2,10)>Jawoll! Erste Sahne, richtig gute Stelle!",
+ "Story_Event056_0031": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>Wenn nix schiefgegangen ist, sollte die <$cdef(27)>Seilbahn </color>jetzt zur<br>Insel mit dem <$cdef(27)>Pokémon-Center </color>gondeln können.",
+ "Story_Event056_0032": "<$voicel(2,5)>Ey, ich brenn schon total darauf, endlich diese coole Stadt<br>zu sehen, die du baust!<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Also nimm mich schnell mit zum <$cdef(27)>Pokémon-Center</color>, ja?",
+ "Story_Event056_0037": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Nimm mich schnell mit zum <$cdef(27)>Pokémon-Center</color>, ja?<br>Bin schon gespannt wie ’n Flitzebogen!",
+ "Story_Event056_0041": "<$emotion(2,60)><$voicel(2,8)>Und schon sind wir da! Praktisch, oder?",
+ "Story_Event056_0042": "<$emotion(1,14)><$voicel(1,5)>Hohooo! Wie gut, nun auch <$cdef(27)>Granforgita</color> unter uns zu<br>wissen. Dein Talent fürs Bauen wird sehr nützlich sein.<clear><br><$emotion(1,8)><$voicel(1,7)>Hoffentlich greifst du <$cdef(27)><pname;0></color> auch in<br>Zukunft unter die Arme!",
+ "Story_Event056_0043": "<$emotion(2,8)><$voicel(2,7)>Klar doch! Denkst du, ich lass es mir nehmen, beim Bauen<br>einer Stadt mitzumischen? Nee!",
+ "Story_Event056_0044": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>Also denn! Ich werd gleich mal gucken, wo ich mich<br>nützlich machen kann! Man sieht sich!",
+ "Story_Event056_0045": "Wenn du eine <$cdef(27)>Seilbahn</color> baust, werden andere Pokémon<br>dich auch an ferne Orte begleiten können.<clear><br>Sollten dir die benötigten <$cdef(27)><fqty(2)><$ifull(119)></color><br>fehlen, überreiche <$cdef(27)>Granforgita</color> einfach <$cdef(27)><fqty(2)><$ifull(115)></color>,<slide><br>damit es dir welche anfertigt."
+}

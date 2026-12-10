@@ -1,0 +1,222 @@
+{
+ "Story_Event079_0000": {
+  "ja": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>パチッ♪　<高:たか>い<空:そら>　<新鮮:しんせん>な<空気:くうき>･･･<br>ソシテ　ポケモン！<slide><br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>ナンモカモ　<久々:ひさびさ>ダ～！",
+  "en": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>Bzt! ♪ The open sky. The fresh air. The Pokémon. <$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>It has<br>been a time since I saw them all.",
+  "fr": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>Zzzt ! ♪ Le ciel, l'air frais et des... Pokémon.<br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>Cela faisait bien longtemps que je n'avais pas vu tout cela.",
+  "it": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>Fzzt! L'aria fresca. Il cielo. E poi i Pokémon!<br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>Mi era mancato tutto questo.",
+  "de": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>Vzzzt! ♪ Euphorie! Verzückung! Himmelssphäre bietet viel<br>Freiheit und frische Luft, jaja! Andere Pokémon besonders<slide><br>begrüßenswert!<clear><br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>Langes Zeitintervall ohne diese Eindrücke verbracht!",
+  "es": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>♪¡Mite!♪ Cielo azul, aire puro e incluso Pokémon...<br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>Ha transcurrido tiempo. Mucho desde la última vez...",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>劈啪♪高空的　新鮮空氣……<br>以及　寶可夢！<slide><br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>一切都　好久不見～！",
+  "ko": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>파칙♪ 높은 하늘 신선한 공기...<br>그리고 포켓몬!<slide><br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>전부 오랜만이다!",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,805)><$voicel(1,7)>噼啪♪高空中的，新鲜空气……<br>再加上，宝可梦！<slide><br><$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,10)>都好久不见了～！"
+ },
+ "Story_Event079_0001": {
+  "ja": "<$emotion(1,29)><$voicel(1,7)>ナアナア　ヨカッタら<br><$pkkindfp;0(1)>ト　ともだちにナラナイか？<slide><br><$emotion(1,38)><$voicel(1,10)>イッショに　オ<話:はなし>シよー！",
+  "en": "<$emotion(1,29)><$voicel(1,7)>Hello. Hello. Will you be a friend of mine? <$emotion(1,38)><$voicel(1,10)>Let us<br>talk together.",
+  "fr": "<$emotion(1,29)><$voicel(1,7)>Je n'ai pas le plaisir de te connaître, il me semble.<br><$emotion(1,38)><$voicel(1,10)>Et si nous discutions un peu ?",
+  "it": "<$emotion(1,29)><$voicel(1,7)>Senti. Ti piacerebbe diventare mi<gen;-2(o,a)> amic<gen;-2(o,a)>?<br><$emotion(1,38)><$voicel(1,10)>Potremmo chiacchierare insieme.",
+  "de": "<$emotion(1,29)><$voicel(1,7)>Hervorragender Einfall, empfehle Einverständnis:<br>Lass uns Freundschaft schließen!<clear><br><$emotion(1,38)><$voicel(1,10)>Großer Gesprächsbedarf zwischen uns, jaja!",
+  "es": "<$emotion(1,29)><$voicel(1,7)>Saludos. Es un placer. ¿Quieres que seamos amigos?<br><$emotion(1,38)><$voicel(1,10)>Entablemos conversación.",
+  "zh-Hant": "<$emotion(1,29)><$voicel(1,7)>那個那個，你不介意　的話，<br>要不要　和我　當朋友？<slide><br><$emotion(1,38)><$voicel(1,10)>一起　聊天吧～！",
+  "ko": "<$emotion(1,29)><$voicel(1,7)>이봐, 괜찮다면<br>나랑 친구가 되지 않겠는가?<slide><br><$emotion(1,38)><$voicel(1,10)>함께 이야기하자!",
+  "zh-Hans": "<$emotion(1,29)><$voicel(1,7)>那个那个，你愿意的话，<br>能不能，和我交个朋友？<slide><br><$emotion(1,38)><$voicel(1,10)>一起，来聊天吧～！"
+ },
+ "Story_Event079_0007": {
+  "ja": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>ナア　コノ<上:うえ>にアッタ<br><大:オー>キナ<建物:たてもの>を　<知:し>ラナイか？",
+  "en": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>Hello. Hello. There was a big building above here. Why is<br>it gone?",
+  "fr": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>Sais-tu ce qui est arrivé au grand bâtiment qui se trouvait<br>là-haut ?",
+  "it": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>Ah. Sai che fine ha fatto? Il grande edificio.<br>Si trovava qui sopra.",
+  "de": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>Wissbegierde groß, dringliche Erfragung...<clear><br>Hier droben befand sich große Baulichkeit: Was geschah<br>damit? Weißt du es? Ja? Nein?",
+  "es": "<$motion(1,805)><$voicel(1,5)>Disculpa. La gran estructura que se hallaba aquí...<br><$comeff(1,6)>¿Sabes qué le sucedió?",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>你知道　本來　在這上面的<br>大型　建築物　嗎？",
+  "ko": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>이봐, 이 위에 있던<br>커다란 건물 모르는가?",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,805)><$voicel(1,5)>那个，你知不知道，<br>这上面的，巨大建筑？"
+ },
+ "Story_Event079_0008": {
+  "ja": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>･･･<空:そら>ニ<飛:と>ンデイッた！？",
+  "en": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>It flew to the sky? It is difficult to believe.",
+  "fr": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>Il s'est... envolé ?",
+  "it": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>È volato in cielo?!",
+  "de": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>Baulichkeit entschwand in Himmelssphäre?!",
+  "es": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>¡¿Salió volando?!",
+  "zh-Hant": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>……飛上天空　不見了！？",
+  "ko": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>...하늘로 날아갔다고!?",
+  "zh-Hans": "<$comeff(1,5)><$facial(1,13)><$motion(1,803)><$voicel(1,10)>……飞到，天上去了！？"
+ },
+ "Story_Event079_0009": {
+  "ja": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>ハー･･･<br>アノにんげんタチ　トンデモナイもの<slide><br><$voicel(1,8)><作:つく>ッテタンダな～",
+  "en": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>Incredible. Those humans were making a thing of<br>amazement. <$voicel(1,8)>I now understand.",
+  "fr": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>Ah. Ces homo sapiens... Ils fabriquaient des engins<br><$voicel(1,8)>tout à fait incroyables.",
+  "it": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>Ah. Quegli umani hanno costruito qualcosa di incredibile.<br><$voicel(1,8)>Davvero.",
+  "de": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>Oh... Diese Konstruktion der Menschen – ungeheuer!<br><$voicel(1,8)>Tiefe Beeindruckung!",
+  "es": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>Oh... Algo se traían entre manos aquellos humanos...<br><$voicel(1,8)>¿Por qué construirían algo así?",
+  "zh-Hant": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>哇～……<br>那些人類　還真是　做了個<slide><br><$voicel(1,8)>不得了的　東西呢～",
+  "ko": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>하아...<br>그 인간들, 엄청난 것을<slide><br><$voicel(1,8)>만들고 있었던 것이로군",
+  "zh-Hans": "<$comeff(1,14)><$facial(1,1)><$motion(1,827)><$voicel(1,5)>哇……<br>那些人类，真是做了，<slide><br><$voicel(1,8)>很不得了的，东西呢～"
+ },
+ "Story_Event079_0010": {
+  "ja": "<$emotion(1,14)><$voicel(1,5)>ガラの<悪:わる>ソウなヤツらが<br>アノ<建物:たてもの>の<周:まわ>りヲ　ウロツイテてさー",
+  "en": "<$emotion(1,14)><$voicel(1,5)>There were many humans. They looked “sketchy.” They<br>did things around the building.",
+  "fr": "<$emotion(1,14)><$voicel(1,5)>J'ai vu des personnes louches s'affairer autour de<br>ce bâtiment.",
+  "it": "<$emotion(1,14)><$voicel(1,5)>Brutti ceffi. Gironzolavano intorno all'edificio.",
+  "de": "<$emotion(1,14)><$voicel(1,5)>Damals häufiges Herumlungern von rüpelig aussehenden<br>Menschen, jaja. In der Nähe der Baulichkeit!",
+  "es": "<$emotion(1,14)><$voicel(1,5)>Merodeaban alrededor de la estructura. Unos individuos<br>de mala apariencia.",
+  "zh-Hant": "<$emotion(1,14)><$voicel(1,5)>之前　有一群　看起來　不懷好意的　傢伙<br>一直在　那棟建築物附近　徘徊～",
+  "ko": "<$emotion(1,14)><$voicel(1,5)>질이 나빠 보이는 녀석들이<br>그 건물 주위를 어슬렁거렸었다",
+  "zh-Hans": "<$emotion(1,14)><$voicel(1,5)>之前，有一群看起来，不好惹的家伙，<br>在那栋建筑附近，徘徊～"
+ },
+ "Story_Event079_0011": {
+  "ja": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>イツノ<間:ま>ニカ　イナクナッテタから<br><入:はい>ッテミタラ･･･<slide><br><$emotion(1,37)><$voicel(1,8)><閉:と>ジ<込:こ>メラレちゃっタ！",
+  "en": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>One day, they disappeared. I went inside to investigate.<br><$emotion(1,37)><$voicel(1,8)>But I was unable to exit.",
+  "fr": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>Quand elles ont disparu subitement, j'ai voulu<br>entrer dans cet édifice pour y jeter un oeil...<slide><br><$emotion(1,37)><$voicel(1,8)>C'est alors que les portes se sont refermées sur moi !",
+  "it": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>Avevo provato a entrarci. Perché a un certo punto se<br>n'erano andati. Ma <$emotion(1,37)><$voicel(1,8)>sono rimast<gen;-3(o,a)> chius<gen;-3(o,a)> dentro!",
+  "de": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>Doch plötzlich: Rüpelhafte Wesen verschwunden...<clear><br><$emotion(1,37)><$voicel(1,8)>Als ich Baulichkeit betrete... Schock!<br>Auf einmal war ich eingesperrt!",
+  "es": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>Desaparecieron. De un día para otro. Así que aproveché<br>para entrar. <$emotion(1,37)><$voicel(1,8)>Pero me quedé encerrad<gen;-3(o,a)>.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>但他們　不知道什麼時候　不見了，<br>於是　我　進到裡面……<slide><br><$emotion(1,37)><$voicel(1,8)>結果被　關起來了！",
+  "ko": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>어느샌가 사라졌길래<br>들어가 보니...<slide><br><$emotion(1,37)><$voicel(1,8)>그대로 갇혀 버렸었다!",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,805)><$voicel(1,3)>然后不知什么时候起，他们不见了。<br>于是我就，跑到里面看看……<slide><br><$emotion(1,37)><$voicel(1,8)>结果，我被关在里面了！"
+ },
+ "Story_Event079_0012": {
+  "ja": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)><出:で>ラレナイシ　<仕方:しかた>ナク<寝:ね>て･･･<br>ドノクライ　<時間:じかん>ガ<経:た>ッタのカナー？<slide><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)><気:き>ヅイタラ　ココニイタンだ",
+  "en": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>I could not exit and had no things to do, so I slept. How<br>long did I sleep? I do not know. <$facial(1,9)><$motion(1,807)><$voicel(1,4)>When I woke, I was here.",
+  "fr": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>Je ne pouvais plus sortir, alors j'ai décidé de m'accorder<br>une petite sieste. Combien de temps s'est écoulé ?<slide><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>À mon réveil, j'ai vu que j'étais ici.",
+  "it": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>Non riuscendo a uscire ho preferito dormire. Ma quanto<br>tempo è passato? <$facial(1,9)><$motion(1,807)><$voicel(1,4)>Poi al mio risveglio ero qui.",
+  "de": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>Ausweg? Unmöglich! Einzige Alternative: Schlaf.<br>Dauer der Ruhephase: Ungewiss!<clear><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>Als Bewusstsein zurückkehrte, befand ich mich hier.",
+  "es": "<$motion(1,666)><$voicel(1,5)>No fui capaz de salir. Así que decidí dormir para ahorrar<br>recursos. <$comeff(1,6)>Me pregunto cuánto tiempo pasé durmiendo...<clear><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>Cuando desperté, estaba aquí.",
+  "zh-Hant": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>我　因為　出不去，只好　睡覺……<br>後來　過了　多久呢～？<slide><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>等我　回過神來，就在　這裡了。",
+  "ko": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>나갈 수 없길래 어쩔 수 없이 잠을 잤다...<br>얼마나 시간이 지났을까...?<slide><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>정신이 드니 여기에 있었다.",
+  "zh-Hans": "<$comeff(1,6)><$motion(1,666)><$voicel(1,5)>我出不去，实在没办法，就睡了……<br>后来，不知道过了多久～<slide><br><$facial(1,9)><$motion(1,807)><$voicel(1,4)>回过神，已经在这里了。"
+ },
+ "Story_Event079_0013": {
+  "ja": "<$emotion(1,37)><$voicel(1,7)>モシカシタラ<br><建物:たてもの>ガ<飛:と>ンデク<時:とき>に　<落:お>ッコチタのカモ！",
+  "en": "<$emotion(1,37)><$voicel(1,7)>When the building flew, maybe I fell out.",
+  "fr": "<$emotion(1,37)><$voicel(1,7)>Je suppose que j'ai dû chuter ici quand le bâtiment<br>a décollé.",
+  "it": "<$emotion(1,37)><$voicel(1,7)>Devo essere cadut<gen;-3(o,a)> di sotto. Quando l'edificio<br>è volato via.",
+  "de": "<$emotion(1,37)><$voicel(1,7)>Hypothetische Theorie: Baulichkeit erhob sich in die Luft,<br>aber ich? Absturz in die Tiefe?!",
+  "es": "<$emotion(1,37)><$voicel(1,7)>A lo mejor caí. Cuando la estructura salió volando.",
+  "zh-Hant": "<$emotion(1,37)><$voicel(1,7)>說不定　我是在<br>建築物飛走時　掉下來的！",
+  "ko": "<$emotion(1,37)><$voicel(1,7)>어쩌면 건물이 날아갈 때<br>떨어진 것일지도 모르겠다!",
+  "zh-Hans": "<$emotion(1,37)><$voicel(1,7)>难不成，我是在，<br>建筑飞走的时候，掉下来的！？"
+ },
+ "Story_Event079_0014": {
+  "ja": "<$emotion(1,51)><$voicel(1,4)>あの<建物:たてもの>　<寝心地:ねごこち>ハ<悪:わる>クナカッタし<br>キット　いいスミカに　ナッタダロウに･･･<slide><br><$emotion(1,31)><$voicel(1,2)>チョット　<残念:ざんねん>ダナー",
+  "en": "<$emotion(1,51)><$voicel(1,4)>The building was a comfortable space for sleeping.<br>It would have been a good home. <$emotion(1,31)><$voicel(1,2)>This is unfortunate.",
+  "fr": "<$emotion(1,51)><$voicel(1,4)>C'était un endroit confortable pour dormir.<br>Cela aurait fait un bon lieu de vie... <$emotion(1,31)><$voicel(1,2)>Quel dommage !",
+  "it": "<$emotion(1,51)><$voicel(1,4)>In quell'edificio non si dormiva male. Sarebbe stata<br>una bella casa. <$emotion(1,31)><$voicel(1,2)>Un po' mi dispiace.",
+  "de": "<$emotion(1,51)><$voicel(1,4)>Fazit: Erholsamer Schlaf in der Baulichkeit, ja.<br>Eigentlich optimaler Kandidat für eigene Bleibe!<clear><br><$emotion(1,31)><$voicel(1,2)>Mittelgroßes Bedauern. Schade, jaja.",
+  "es": "<$emotion(1,51)><$voicel(1,4)>Aquel edificio no estaba tan mal. Era buena residencia.<br><$emotion(1,31)><$voicel(1,2)>Me apena su desaparición...",
+  "zh-Hant": "<$emotion(1,51)><$voicel(1,4)>那棟建築物　睡起來　還不賴，<br>本來還想說　一定會是個　不錯的住處……<slide><br><$emotion(1,31)><$voicel(1,2)>有點　可惜～",
+  "ko": "<$emotion(1,51)><$voicel(1,4)>그 건물, 잠자기에는 나쁘지 않았기 때문에<br>분명 좋은 보금자리로 삼을 수 있었을 텐데...<slide><br><$emotion(1,31)><$voicel(1,2)>조금 아쉽다",
+  "zh-Hans": "<$emotion(1,51)><$voicel(1,4)>那栋建筑，睡起来，还挺舒服的，<br>一定，能成为不错的，住处……<slide><br><$emotion(1,31)><$voicel(1,2)>有点，可惜呢～"
+ },
+ "Story_Event079_0015": {
+  "ja": "<$emotion(1,29)><$voicel(1,7)>エ？　モシカシテ　<$pkkindsp;0(1)><br><似:に>タヨウなスミカを　<作:つく>レルのか！？",
+  "en": "<$emotion(1,29)><$voicel(1,7)>You can make a home that is like the building. Is it<br>a possibility?",
+  "fr": "<$emotion(1,29)><$voicel(1,7)>Si cela est dans tes cordes... Pourrais-tu construire<br>un lieu de vie de ce type pour moi ?",
+  "it": "<$emotion(1,29)><$voicel(1,7)>Eh? Potresti farmi una casa simile?",
+  "de": "<$emotion(1,29)><$voicel(1,7)>Wie? Verdutzung! Du kannst ähnliche Bleibe konstruieren?!",
+  "es": "<$emotion(1,29)><$voicel(1,7)>¿Cómo dices? ¿Quizá puedas crear un lugar parecido?<br>¿Para mí?",
+  "zh-Hant": "<$emotion(1,29)><$voicel(1,7)>咦？難道你　能做出<br>類似的　住處！？",
+  "ko": "<$emotion(1,29)><$voicel(1,7)>음? 혹시 너, 그것과<br>비슷한 보금자리를 만들 수 있는 것인가!?",
+  "zh-Hans": "<$emotion(1,29)><$voicel(1,7)>什么？难道，你能打造出，<br>差不多的住处！？"
+ },
+ "Story_Event079_0016": {
+  "ja": "<$emotion(1,38)><$voicel(1,9)>ナラ　ゼヒ　お<願:ねが>イシたい！<br>コンナ<感:かん>ジだと　ウレシイぞ！",
+  "en": "<$emotion(1,38)><$voicel(1,9)>If so, I would like that a large amount. Something like this.<br>Please make it.",
+  "fr": "<$emotion(1,38)><$voicel(1,9)>Si cela te tente, je ne voudrais pas t'en priver.<br>Voici le genre d'endroit que j'affectionne.",
+  "it": "<$emotion(1,38)><$voicel(1,9)>Grazie mille. Allora! Mi piacerebbe se fosse fatta così.",
+  "de": "<$emotion(1,38)><$voicel(1,9)>Gut, hervorragend, fantastulös!<br>Dann Bitte von mir an dich: Wünsche gleichartige Bleibe!",
+  "es": "<$emotion(1,38)><$voicel(1,9)>Te lo agradezco. De veras. Querría vivir en un sitio así.",
+  "zh-Hant": "<$emotion(1,38)><$voicel(1,9)>那　請你　務必幫忙！<br>如果是　這種感覺的住處　就太好了！",
+  "ko": "<$emotion(1,38)><$voicel(1,9)>그러면 부디 부탁하고 싶다!<br>이런 느낌이면 좋을 것 같다!",
+  "zh-Hans": "<$emotion(1,38)><$voicel(1,9)>那就，拜托你了！<br>要是能打造成，这种感觉，我会很高兴的！"
+ },
+ "Story_Event079_0017": {
+  "ja": "<$emotion(1,50)><$voicel(1,8)>ヨロシク　<頼:たの>ムな！",
+  "en": "<$emotion(1,50)><$voicel(1,8)>I count on you.",
+  "fr": "<$emotion(1,50)><$voicel(1,8)>Je compte sur toi !",
+  "it": "<$emotion(1,50)><$voicel(1,8)>Mi raccomando. Ci conto.",
+  "de": "<$emotion(1,50)><$voicel(1,8)>Vorfreude steigt, jaja! Gutes Gelingen bei Erbauung!",
+  "es": "<$emotion(1,50)><$voicel(1,8)>¡Te ruego que me hagas el favor!",
+  "zh-Hant": "<$emotion(1,50)><$voicel(1,8)>那就　拜託你了！",
+  "ko": "<$emotion(1,50)><$voicel(1,8)>잘 부탁한다!",
+  "zh-Hans": "<$emotion(1,50)><$voicel(1,8)>拜托，你了！"
+ },
+ "Story_Event079_0027": {
+  "ja": "<$emotion(1,37)><$voicel(1,9)><$pkkindfp;0(1)>の　スミカを<br><作:つく>ッテホシイ！",
+  "en": "<$emotion(1,37)><$voicel(1,9)>I wish for you to make my home.",
+  "fr": "<$emotion(1,37)><$voicel(1,9)>Pourrais-tu créer un lieu de vie pour moi, s'il te plaît ?",
+  "it": "<$emotion(1,37)><$voicel(1,9)>Vorrei che mi facessi una casa.",
+  "de": "<$emotion(1,37)><$voicel(1,9)>Wunsch, Bitte, FORDERUNG! Benötige eigene Bleibe!",
+  "es": "<$emotion(1,37)><$voicel(1,9)>Quiero que me prepares una residencia.",
+  "zh-Hant": "<$emotion(1,37)><$voicel(1,9)>希望　你能<br>打造　我的住處！",
+  "ko": "<$emotion(1,37)><$voicel(1,9)>내 보금자리를<br>만들어 줬으면 좋겠다!",
+  "zh-Hans": "<$emotion(1,37)><$voicel(1,9)>希望你能，<br>帮忙打造，我的住处！"
+ },
+ "Story_Event079_0033": {
+  "ja": "<$emotion(1,8)><$voicel(1,9)><$pkkindfp;0(1)>の　スミカ　<作:つく>ッテクレタンダナ！<br>アリガトウ♪",
+  "en": "<$emotion(1,8)><$voicel(1,9)>You did it. You made my home. I thank you.",
+  "fr": "<$emotion(1,8)><$voicel(1,9)>Ainsi donc, tu as construit un lieu de vie pour moi ?<br>Merci. ♪",
+  "it": "<$emotion(1,8)><$voicel(1,9)>Mi hai fatto una casa. Grazie!",
+  "de": "<$emotion(1,8)><$voicel(1,9)>Wunsch nach Bleibe: Erfüllt! Viel Dankbarkeit! Ja! ♪",
+  "es": "<$emotion(1,8)><$voicel(1,9)>¡Me has conseguido una residencia! Te estoy agradecid<gen;-3(o,a)>.",
+  "zh-Hant": "<$emotion(1,8)><$voicel(1,9)>你幫忙把　我的住處　做好了啊！<br>謝謝你♪",
+  "ko": "<$emotion(1,8)><$voicel(1,9)>내 보금자리를 만들어 준 건가!<br>고맙다♪",
+  "zh-Hans": "<$emotion(1,8)><$voicel(1,9)>你帮我，打造好，住处了吗！<br>谢谢♪"
+ },
+ "Story_Event079_0034": {
+  "ja": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>ナニカ　お<礼:れい>シタイなー<br><$pkkindfp;0(1)>に　デキるコト･･･ウ～ム･･･････",
+  "en": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>I wish to repay you. What can I do. I must think.",
+  "fr": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>J'aimerais pouvoir te remercier dignement.<br>Que pourrais-je faire... ? Hmmm...",
+  "it": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Vorrei ringraziarti in qualche modo. Ma cosa posso fare?<br>Ci penso un po'. Attendi...",
+  "de": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Aber Worte nur Schall. Worte nur Rauch. Will Dankbarkeit<br>beweisen, jaja! Was kann ich nur tun? Was nur?",
+  "es": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>Quiero entregarte algo. Sí, mereces una recompensa.<br>He de procesar qué sería apropiado...",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>好想　送個什麼　當謝禮～<br>我　辦得到的事……唔～嗯…………",
+  "ko": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>무언가 답례를 하고 싶은데...<br>내가 해 줄 수 있는 것은... 으음.......",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>我好想，回个礼～<br>我能，做到的事……唔……"
+ },
+ "Story_Event079_0035": {
+  "ja": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>ソウダ！　<$cdef(27)><pname;0></color><br><$cdef(27)><$sklfull(13)></color>ニ　<興味:キョーミ>ハナイか？",
+  "en": "<oneline><$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Oh. <$cdef(27)><pname;0></color>. I have an idea. Do you<br>have<slide><br>interest<slide><br>in<slide><br><$cdef(27)><$sklfull(13)></color>?",
+  "fr": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Je sais ! Aimerais-tu apprendre <$cdef(27)><$sklfull(13)></color>,<br><$cdef(27)><pname;0></color> ?",
+  "it": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Trovato! Ti interesserebbe <$cdef(27)><$sklfull(13)></color>?",
+  "de": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Ah! Idee, Idee! Eventuell Interesse an <$cdef(27)><$sklfull(13)><br></color>vorhanden?",
+  "es": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>He tenido una idea. ¿Quizá te interese usar <$cdef(27)><$sklfull(13)></color>?",
+  "zh-Hant": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>對了！<$cdef(27)><pname;0></color>，<br>你對　<$cdef(27)><$sklfull(13)></color>　有興趣嗎？",
+  "ko": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>그렇지! <$cdef(27)><pname;0></color>,<br><$cdef(27)><$sklfull(13)></color>에 관심이 있는가?",
+  "zh-Hans": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>对了！<$cdef(27)><pname;0></color>。<br>你对，<$cdef(27)><$sklfull(13)></color>，感兴趣吗？"
+ },
+ "Story_Event079_0036": {
+  "ja": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><辺:あた>リを　フヨフヨするノは　<楽:たの>シイぞ～<br>ヨカッタラ　<試:ため>シテミテくれ！",
+  "en": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>It will let you float around. This is very fun. You must try.",
+  "fr": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>C'est amusant de léviter. Tu devrais essayer.",
+  "it": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>Fluttuare in giro è divertente. Se vuoi prova!",
+  "de": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>Freies Schweben durch Raum erhöht Vergnügen, ja!<br>Großer Spaß, große Freude! Bitte ausprobieren, jaja!",
+  "es": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>Es para flotar por el aire. Resulta divertido. Pruébalo.",
+  "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>讓　周遭的東西　飄起來　很有趣喔～<br>你願意的話　就　試試看吧！",
+  "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>주위를 둥둥 떠다니면 즐겁다<br>괜찮다면 시도해 보아라!",
+  "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)>让周围的东西，飘来飘去，很有意思的～<br>如果你，愿意的话，就试试看吧！"
+ },
+ "Story_Event079_0043": {
+  "ja": "<$emotion(1,37)><$voicel(1,9)>オオ！　<$cdef(27)><pname;0></color>　<上手:うま>イな～！<br>ナイス　フヨフヨダぞ！",
+  "en": "<$emotion(1,37)><$voicel(1,9)>Wow. <$cdef(27)><pname;0></color>. Your floating is skillful.",
+  "fr": "<$emotion(1,37)><$voicel(1,9)>Oooh. Tu as un talent inné, <$cdef(27)><pname;0></color> !<br>Tu lévites très bien !",
+  "it": "<oneline><$emotion(1,37)><$voicel(1,9)>Oooh! Sei brav<gen;-2(o,a)>, <$cdef(27)><pname;0></color>.<br>Fluttui bene.",
+  "de": "<oneline><$emotion(1,37)><$voicel(1,9)>Anerkennung! Beifall! <$cdef(27)><pname;0> </color>zu<br>begnadetem<slide><br>Schweben<slide><br>fähig!",
+  "es": "<$emotion(1,37)><$voicel(1,9)>Impresionante. ¡Se te da bien flotar! Mis felicitaciones.",
+  "zh-Hant": "<$emotion(1,37)><$voicel(1,9)>哦！<$cdef(27)><pname;0></color>你　好厲害～！<br>飄浮得　有模有樣喔！",
+  "ko": "<$emotion(1,37)><$voicel(1,9)>오오! <$cdef(27)><pname;0></color>, 잘한다!<br>나이스 둥둥이다!",
+  "zh-Hans": "<$emotion(1,37)><$voicel(1,9)>噢噢！<$cdef(27)><pname;0></color>，你好厉害～！<br>飘浮得，真棒！"
+ },
+ "Story_Event079_0044": {
+  "ja": "<$emotion(1,8)><$voicel(1,7)>ソノ<調子:チョーシ>デ<br>バッチリ　<$cdef(27)><$sklfull(13)></color>ヲ　<極:きわ>メテくれ！",
+  "en": "<$emotion(1,8)><$voicel(1,7)>You must continue to practice. You will master<br><$cdef(27)><$sklfull(13)></color>.",
+  "fr": "<$emotion(1,8)><$voicel(1,7)>Continue ainsi. Tu maîtriseras <$cdef(27)><$sklfull(13)><br></color>en un rien de temps !",
+  "it": "<$emotion(1,8)><$voicel(1,7)>Continua così. Padroneggerai <$cdef(27)><$sklfull(13)></color>.<br>Alla perfezione!",
+  "de": "<$emotion(1,8)><$voicel(1,7)>Kontinuierliches Exerzieren von <$cdef(27)><$sklfull(13)> </color>rückt<br>Meisterschaft in Reichweite, jaja!",
+  "es": "<$emotion(1,8)><$voicel(1,7)>Sigue practicando el uso de <$cdef(27)><$sklfull(13)></color>. Terminarás<br>flotando como quien respira.",
+  "zh-Hant": "<$emotion(1,8)><$voicel(1,7)>就　照這個步調，<br>把<$cdef(27)><$sklfull(13)></color>　鑽研到　極致吧！",
+  "ko": "<$emotion(1,8)><$voicel(1,7)>그 느낌으로 <$cdef(27)><$sklfull(13)></color>를<br>완벽히 마스터해 보아라!",
+  "zh-Hans": "<$emotion(1,8)><$voicel(1,7)>就照这样，<br>把<$cdef(27)><$sklfull(13)></color>，练到，极致吧！"
+ }
+}

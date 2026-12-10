@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality15_0001": {
+  "ja": "あら～　これもらえちゃうの？<br><待:ま>ってるわよ～！",
+  "en": "Oh my—would you really give this to me?<br>I’ll be waiting!",
+  "fr": "Quoi donc ? Tu acceptes de me faire ce cadeau ?<br>Dans ce cas, j'attendrai bien sagement !",
+  "it": "Oh cielo! Un regalo, per me? Che gentile!<br>Allora ci conto!",
+  "de": "Kleine Geschenke erhalten ja die Freundschaft...<br>Und das hier würde mich überglücklich machen!",
+  "es": "¿Me traes algo así? Que cuento contigo, ya sabes.",
+  "zh-Hant": "哎呀～<$ctpkkindsp;0(lnum1)>要送<$ctpkkindfp;1(lnum1)>這個？<br>那<$ctpkkindfp;2(lnum1)>等<$ctpkkindsp;3(lnum1)>喔～！",
+  "ko": "어머 이거 나한테 주려는 거니?<br>기다릴게!",
+  "zh-Hans": "哎呀～要送<$ctpkkindfp;0(lnum1)>这个吗？<br><$ctpkkindfp;1(lnum1)>会等着<$ctpkkindsp;2(lnum1)>的～！"
+ },
+ "PokemonRequest_Personality15_0002": {
+  "ja": "<新:あたら>しい<家:いえ>って　<輝:かがや>いて<見:み>えるのよね～！",
+  "en": "There’s something about a new house that feels<br>extra special!",
+  "fr": "Les maisons neuves sont resplendissantes !",
+  "it": "Gli alloggi nuovi sono un vero splendore!",
+  "de": "Hach, neue Häuser strahlen immer so herrlich!",
+  "es": "¡Qué relucientes quedan las casas nuevas!",
+  "zh-Hant": "新房子看起來就是閃閃發亮呢～！",
+  "ko": "새집이란 빛나 보이는구나!",
+  "zh-Hans": "新家看上去好耀眼～！"
+ },
+ "PokemonRequest_Personality15_0003": {
+  "ja": "こんな<場所:ばしょ>があったら　ステキだわ～！",
+  "en": "A place like this would be such a delight!",
+  "fr": "Un tel endroit serait fantastique !",
+  "it": "Non sarebbe bellissimo se ci fosse un posto così?",
+  "de": "Das Leben ist zwar kein Wunschkonzert, aber so ein<br>Plätzchen wäre einfach wundervoll!",
+  "es": "¡Un lugar así estaría fenomenal!",
+  "zh-Hant": "要是有這樣的地方，那可不是太美了～！",
+  "ko": "이런 장소가 있다면 멋지겠네!",
+  "zh-Hans": "要是有这样的地方，一定好极了～！"
+ },
+ "PokemonRequest_Personality15_0004": {
+  "ja": "あの<味:あじ>が　<恋:こい>しいわ～",
+  "en": "Ahhh, I miss that flavor...",
+  "fr": "J'aime tant ce goût !",
+  "it": "Quanto mi manca quel buon sapore!",
+  "de": "Mmmh, dieser Geschmack hat es mir angetan!",
+  "es": "Ay, cómo echo de menos su sabor...",
+  "zh-Hant": "好懷念那個味道呀～",
+  "ko": "그 맛이 그리워",
+  "zh-Hans": "好想念那个味道啊～"
+ },
+ "PokemonRequest_Personality15_0009": {
+  "ja": "あそこまでの<道:みち><br>ちょっと<汚:きたな>くって～",
+  "en": "The path that way is a little rough...",
+  "fr": "J'aimerais aller là-bas, mais le chemin est encombré...",
+  "it": "Alla strada per arrivare laggiù servirebbe una pulita...",
+  "de": "Der Weg bis dorthin ist leider etwas schmutzig...",
+  "es": "Ay, mi niñ<gen;-2(o,a)>... Algo hay que hacer para adecentar<br>el camino, que está hecho un desastre.",
+  "zh-Hant": "往那裡的路有點髒呢～",
+  "ko": "거기까지 가는 길이<br>조금 지저분해서 말이야",
+  "zh-Hans": "通往那边的路有点脏～"
+ },
+ "PokemonRequest_Personality15_0017": {
+  "ja": "<$ctpkkindfp;0(lnum1)>のすみかに　<置:お>いてくれない～？",
+  "en": "Would you mind placing this at my home?",
+  "fr": "Sois un amour et apporte ça chez moi,<br>tu veux bien ?",
+  "it": "Potresti mettere una cosa così nella mia casetta?<br>Sarebbe un amore!",
+  "de": "Sei ein Schatz und platziere das bitte bei meiner<br>Bleibe, ja?",
+  "es": "Quedaría de maravilla en mi casa...",
+  "zh-Hant": "放到<$ctpkkindfp;1(lnum1)>的住處吧～？",
+  "ko": "내 보금자리에 놔 줄래?",
+  "zh-Hans": "能不能帮忙放到<$ctpkkindfp;0(lnum1)>的住处里呀～？"
+ },
+ "PokemonRequest_Personality15_0018": {
+  "ja": "あの<子:こ>のこと　もっと<知:し>りたいのよ～",
+  "en": "I’d like to learn more about that darling.",
+  "fr": "J'aimerais qu'on fasse plus ample connaissance.",
+  "it": "Vorrei fare proprio amicizia con quel Pokémon!",
+  "de": "Neugier ist aller Laster Anfang, heißt es, doch ich<br>würde zu gern mehr über dieses Pokémon wissen!",
+  "es": "Quiero estrechar lazos.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想多了解那孩子啊～",
+  "ko": "그 아이에 대해 더 알고 싶어",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想多了解一下那只宝可梦～"
+ },
+ "PokemonRequest_Personality15_0019": {
+  "ja": "<$ctpkkindfp;0(lnum1)>たち　<一緒:いっしょ>に<撮:と>りましょ～！",
+  "en": "Let’s take a picture together, dear!",
+  "fr": "Et si nous prenions une photo ensemble ?",
+  "it": "Scattiamoci una foto, no? Sarebbe delizioso!",
+  "de": "Ein Foto in Ehren kann niemand verwehren, stimmt’s?<br>Also los, knipsen wir ein Foto von uns beiden!",
+  "es": "¡Saquémonos una foto, anda!",
+  "zh-Hant": "我們來合照吧～！",
+  "ko": "우리 같이 찍자!",
+  "zh-Hans": "我们一起拍张照吧～！"
+ },
+ "PokemonRequest_Personality15_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

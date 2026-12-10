@@ -1,0 +1,200 @@
+{
+ "Story_Event056_0000": {
+  "ja": "<$emotion(2,8)><$voicel(2,9)>このヘンに　<$cdef(27)><fqty(1)><$ifull(1457)></color>を　<設置:せっち>すりゃあ<br><$cdef(27)>ポケセン</color>のある<島:しま>まで　<繋:つな>がるってワケだ！",
+  "en": "<$emotion(2,8)><$voicel(2,9)>We just gotta set up a <$cdef(27)><fqty(1)><$ifull(1457)></color> around here, and<br>it’ll connect to the island where the <$cdef(27)>Pokémon Center </color>is!",
+  "fr": "<$emotion(2,8)><$voicel(2,9)>Regarde ! Si on installe une <$cdef(27)><fqty(1)><$ifull(1457)><br></color>par ici, on pourra aller sur l'île où y a le <$cdef(27)>Centre Pokémon</color> !",
+  "it": "<$emotion(2,8)><$voicel(2,9)>Se installi un <$cdef(27)><fqty(1)><$ifull(1457)></color> in questa zona,<br>ci collegheremo con l'isola dove si trova<slide><br>il <$cdef(27)>Centro Pokémon</color>!",
+  "de": "<$emotion(2,8)><$voicel(2,9)>Wenn hier ’ne <$cdef(27)><fqty(1)><$ifull(1457)> </color>wäre, könnte man<br>ganz fix zur Insel mit dem <$cdef(27)>Pokémon-Center</color> düsen!",
+  "es": "<$emotion(2,8)><$voicel(2,9)>¡Hay que colocar por aquí una <$cdef(27)><fqty(1)><$ifull(1457)></color><br>para poder llegar a la isla donde está el <$cdef(27)>Centro Pokémon</color>!",
+  "zh-Hant": "<$emotion(2,8)><$voicel(2,9)>在這一帶設置<$cdef(27)><fqty(1)><$ifull(1457)></color>，<br>就能和有<$cdef(27)>寶可夢中心</color>的島嶼相連啦！",
+  "ko": "<$emotion(2,8)><$voicel(2,9)>이 근처에 <$cdef(27)><fqty(1)><$ifull(1457)></color>을 설치하면<br><$cdef(27)>포켓몬센터</color>가 있는 섬까지 이어질 거다!",
+  "zh-Hans": "<$emotion(2,8)><$voicel(2,9)>在这附近设置<$cdef(27)><fqty(1)><$ifull(1457)></color>，<br>就能和<$cdef(27)>宝可梦中心</color>所在的岛相连了！"
+ },
+ "Story_Event056_0001": {
+  "ja": "<$emotion(2,37)><$voicel(2,7)>つーわけで　<$pkkindsp;0(2)>にも<br><$cdef(27)><fqty(1)><$ifull(1457)></color>の<作:つく>り<方:かた>を　<教:おし>えとくぜ！",
+  "en": "<$emotion(2,37)><$voicel(2,7)>Which means I should probably teach you how to make<br><$cdef(27)><fqty(2)><$ifull(1457)></color>!",
+  "fr": "<$emotion(2,37)><$voicel(2,7)>T'en fais pas, j'vais en profiter pour t'apprendre comment<br>fabriquer une <$cdef(27)><fqty(1)><$ifull(1457)></color> !",
+  "it": "<$emotion(2,37)><$voicel(2,7)>Perciò direi che è arrivato il momento di insegnarti come<br>si costruisce un <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "de": "<$emotion(2,37)><$voicel(2,7)>Und darum? Ganz genau! Darum bring ich dir natürlich<br>bei, wie man so ’ne <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>herstellt.",
+  "es": "<$emotion(2,37)><$voicel(2,7)>¡Y no te comas el tarro, que yo mism<gen;-3(o,a)> te voy a enseñar<br>cómo se fabrican!",
+  "zh-Hant": "<$emotion(2,37)><$voicel(2,7)>事情就是這樣，人家把<$cdef(27)><fqty(1)><$ifull(1457)></color>的<br>作法也告訴你吧！",
+  "ko": "<$emotion(2,37)><$voicel(2,7)>너에게도 <$cdef(27)><fqty(1)><$ifull(1457)></color>을<br>만드는 법을 알려 줄게!",
+  "zh-Hans": "<$emotion(2,37)><$voicel(2,7)>那么让人家把<$cdef(27)><fqty(1)><$ifull(1457)></color>的制作方法<br>也告诉你吧！"
+ },
+ "Story_Event056_0002": {
+  "ja": "<$cdef(27)><pname;0></color>は<br><$cdef(27)><fqty(1)><$ifull(1457)></color>の<$cdef(27)>レシピ</color>を　<教:おそ>わった！",
+  "en": "You learned a <$cdef(27)>recipe </color>for a <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "fr": "Vous avez mis au point une méthode pour confectionner<br>une <$cdef(27)><fqty(1)><$ifull(1457)> </color>!",
+  "it": "Hai ottenuto un <$cdef(27)>progetto </color>per creare<br>dei <$cdef(27)><fqty(2)><$ifull(1457)></color>!",
+  "de": "Du hast eine <$cdef(27)>Anleitung</color> für eine<br><$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>erlernt!",
+  "es": "¡Has aprendido cómo construir<br><$cdef(27)><fqty(2)><$ifull(1457)></color>!",
+  "zh-Hant": "<$cdef(27)><pname;0></color>學會了<br><$cdef(27)><fqty(1)><$ifull(1457)></color>的<$cdef(27)>材料單</color>！",
+  "ko": "<$cdef(27)><pname;0></color><ko(1)><br><$cdef(27)><fqty(1)><$ifull(1457)></color>의 <$cdef(27)>레시피</color>를 배웠다!",
+  "zh-Hans": "<$cdef(27)><pname;0></color>学会了<br><$cdef(27)><fqty(1)><$ifull(1457)></color>的<$cdef(27)>材料单</color>！"
+ },
+ "Story_Event056_0005": {
+  "ja": "<$emotion(2,1)><$voicel(2,7)>じゃあ　<$cdef(27)><pname;0></color>　さっそく<br><$cdef(27)><fqty(1)><$ifull(1457)></color>を　<$cdef(27)>１</color>つ　<作:つく>ってみてくれよ！",
+  "en": "<oneline><$emotion(2,1)><$voicel(2,7)>Well? Go on, <$cdef(27)><pname;0></color>! Try makin’ <$cdef(27)>one</color><br><$cdef(27)><fqty(1)><$ifull(1457)></color>,<slide><br>just<slide><br>like I<slide><br>taught ya!",
+  "fr": "<$emotion(2,1)><$voicel(2,7)>Bon, on a pas un instant à perdre !<clear><br><$cdef(27)><oneline><pname;0></color>, construis-nous<br><$cdef(27)>1</color> <$cdef(27)><fqty(1)><$ifull(1457)></color>, s'te plaît !",
+  "it": "<$emotion(2,1)><$voicel(2,7)>Allora, <$cdef(27)><pname;0></color>, è il momento!<br>Prova un po' a fabbricare <$cdef(27)>un</color> <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "de": "<$emotion(2,1)><$voicel(2,7)>Na los, worauf wartest du? Probier gleich mal,<br><$cdef(27)>eine</color> <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>herzustellen!",
+  "es": "<$emotion(2,1)><$voicel(2,7)>Ea, <$cdef(27)><pname;0></color>, ¡al lío! ¡Prueba a construir<br><$cdef(27)>1 <fqty(1)><$ifull(1457)></color>!",
+  "zh-Hant": "<$emotion(2,1)><$voicel(2,7)>那麼，<$cdef(27)><pname;0></color>，<br>你現在就做<$cdef(27)>1</color>個<$cdef(27)><fqty(1)><$ifull(1457)></color>看看吧！",
+  "ko": "<$emotion(2,1)><$voicel(2,7)>그럼 <$cdef(27)><pname;0></color>,<br>바로 <$cdef(27)><fqty(1)><$ifull(1457)></color> <$cdef(27)>1</color>개를 만들어 봐!",
+  "zh-Hans": "<$emotion(2,1)><$voicel(2,7)>好啦，<$cdef(27)><pname;0></color>。<br>赶紧做<$cdef(27)>1</color>个<$cdef(27)><fqty(1)><$ifull(1457)></color>试试吧！"
+ },
+ "Story_Event056_0010": {
+  "ja": "<$emotion(2,37)><$voicel(2,8)><$cdef(27)><fqty(1)><$ifull(1457)></color>を　<$cdef(27)>１</color>つ　<作:つく>ってみてくれよ！",
+  "en": "<$emotion(2,37)><$voicel(2,8)>Try makin’ <$cdef(27)>one</color> <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "fr": "<$emotion(2,37)><$voicel(2,8)>Construis-nous <$cdef(27)>1 <fqty(1)><$ifull(1457)></color>, s'te plaît !",
+  "it": "<$emotion(2,37)><$voicel(2,8)>Prova un po' a fabbricare <$cdef(27)>un</color> <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "de": "<$emotion(2,37)><$voicel(2,8)>Probier doch gleich mal, selbst <$cdef(27)>eine <fqty(1)><acc><$ifull(1457)><br></color>zu bauen!",
+  "es": "<$emotion(2,37)><$voicel(2,8)>¡Prueba a construir <$cdef(27)>1</color> <$cdef(27)><fqty(1)><$ifull(1457)></color>!",
+  "zh-Hant": "<$emotion(2,37)><$voicel(2,8)>做<$cdef(27)>1</color>個<$cdef(27)><fqty(1)><$ifull(1457)></color>看看吧！",
+  "ko": "<$emotion(2,37)><$voicel(2,8)><$cdef(27)><fqty(1)><$ifull(1457)></color> <$cdef(27)>1</color>개를 만들어 봐!",
+  "zh-Hans": "<$emotion(2,37)><$voicel(2,8)>做<$cdef(27)>1</color>个<$cdef(27)><fqty(1)><$ifull(1457)></color>试试吧！"
+ },
+ "Story_Event056_0014": {
+  "ja": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>おっ　イイ<出来:でき>だねぇ！<br>さすが　<$cdef(27)><pname;0></color>だ！",
+  "en": "<oneline><$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>Heyyy, that looks real good! You’ve got talent,<br><$cdef(27)><pname;0></color>!",
+  "fr": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>Oh ! C'est du beau travail, ça !<br>Tu m'régales, <$cdef(27)><pname;0></color> !",
+  "it": "<oneline><$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>Caspita, niente male! E brav<gen;-2(o,a)> <gen;-2(il,la)> nostr<gen;-2(o,a)><br><$cdef(27)><pname;0></color>!",
+  "de": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>Hey, gar nicht mal so übel geworden! Bist halt ’n echtes<br>Naturtalent, was, <$cdef(27)><pname;0></color>?",
+  "es": "<oneline><$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>¡Ole, lo has clavao! ¡Estás hech<gen;-2(o,a)> <gen;-2(un,una)> artista,<br><$cdef(27)><pname;0></color>!",
+  "zh-Hant": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>哦，做得挺不錯的嘛！<br><$cdef(27)><pname;0></color>你果然厲害！",
+  "ko": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>오, 잘 만들었는데!<br>역시 <$cdef(27)><pname;0></color><ko(6)>야!",
+  "zh-Hans": "<$comeff(2,3)><$facial(2,4)><$motion(2,803)><$voicel(2,7)>哦，做得不错嘛！<br>不愧是<$cdef(27)><pname;0></color>！"
+ },
+ "Story_Event056_0018": {
+  "ja": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>そんじゃ　<$cdef(27)>ポケモンセンター</color>のある<島:しま>と<br>つながるように　<$cdef(27)><fqty(1)><$ifull(1457)></color>を<slide><br><$voicel(2,8)><置:お>いてみてくれ",
+  "en": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>All right, try <$voicel(2,8)>placin’ a <$cdef(27)><fqty(1)><$ifull(1457)></color> so it connects to the<br>island where the <$cdef(27)>Pokémon Center</color> is!",
+  "fr": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>Bon, maintenant, installe ta <$cdef(27)><fqty(1)><$ifull(1457)><br></color>de façon à ce qu'elle nous <$voicel(2,8)>relie à l'île<slide><br>où y a le <$cdef(27)>Centre Pokémon</color> !",
+  "it": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>Bene, adesso prova a installare il <$cdef(27)><fqty(1)><$ifull(1457)></color><br><$voicel(2,8)>in modo da collegarci con l'isola del <$cdef(27)>Centro Pokémon</color>.",
+  "de": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>So, jetzt musst du die <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>nur noch so<br>aufstellen, dass man zur Insel mit dem <$cdef(27)>Pokémon-Center</color><slide><br>kommt. <$voicel(2,8)>Schaffst du!",
+  "es": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>Ahora solo queda lo más fácil: ¡que coloques<br>la <$cdef(27)><fqty(1)><$ifull(1457)></color> pa conectarnos con<slide><br><$voicel(2,8)>la isla donde está el <$cdef(27)>Centro Pokémon</color>!",
+  "zh-Hant": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>那麼，為了和<br>有<$cdef(27)>寶可夢中心</color>的島嶼相連，<slide><br><$voicel(2,8)>你設置<$cdef(27)><fqty(1)><$ifull(1457)></color>看看吧。",
+  "ko": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>그럼 <$cdef(27)>포켓몬센터</color>가 있는 섬과 이어지도록<br><$cdef(27)><fqty(1)><$ifull(1457)></color>을<slide><br><$voicel(2,8)>놓아 봐.",
+  "zh-Hans": "<$comeff(2,14)><$motion(2,824)><$voicel(2,5)>那么试试设置<$cdef(27)><fqty(1)><$ifull(1457)><br></color>来连接上<slide><br><$voicel(2,8)>有<$cdef(27)>宝可梦中心</color>的岛吧。"
+ },
+ "Story_Event056_0019": {
+  "ja": "<$emotion(2,60)><$voicel(2,10)>ちょうど　このあたりが　<良:い>いと<思:おも>うぜ！",
+  "en": "<$emotion(2,60)><$voicel(2,10)>Right around here should be perfect!",
+  "fr": "<$emotion(2,60)><$voicel(2,10)>Par exemple... par ici ! Ce serait par-fait !",
+  "it": "<$emotion(2,60)><$voicel(2,10)>Secondo me questo è il posto giusto!",
+  "de": "<$emotion(2,60)><$voicel(2,10)>Hier wär eigentlich ’ne richtig gute Stelle, meinst du nicht?",
+  "es": "<$emotion(2,60)><$voicel(2,10)>Mira, yo creo que se podría instalar por aquí mismo.",
+  "zh-Hant": "<$emotion(2,60)><$voicel(2,10)>這附近感覺正適合哩！",
+  "ko": "<$emotion(2,60)><$voicel(2,10)>이 근처가 좋을 것 같아!",
+  "zh-Hans": "<$emotion(2,60)><$voicel(2,10)>人家觉得放在这附近正适合！"
+ },
+ "Story_Event056_0023": {
+  "ja": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)><$cdef(27)>ポケモンセンター</color>のある<島:しま>と　つながるように<br><$cdef(27)><fqty(1)><$ifull(1457)></color>を　<置:お>いてみてくれ<slide><br><$emotion(2,60)><$voicel(2,10)>このあたりに<置:お>くのが　<良:い>いと<思:おも>うぜ！",
+  "en": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>All right, try placin’ a <$cdef(27)><fqty(1)><$ifull(1457)></color> so it connects to the<br>island where the <$cdef(27)>Pokémon Center</color> is!<clear><br><$emotion(2,60)><$voicel(2,10)>I think right around here would be perfect!",
+  "fr": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Installe ta <$cdef(27)><fqty(1)><$ifull(1457)> </color>de façon à ce<br>qu'elle nous relie à l'île où y a le <$cdef(27)>Centre Pokémon</color> !<slide><br><$emotion(2,60)><$voicel(2,10)>Juste ici, par exemple, ça serait nickel !",
+  "it": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Prova a installare il <$cdef(27)><fqty(1)><$ifull(1457)></color> in modo da<br>collegarci con l'isola del <$cdef(27)>Centro Pokémon</color>.<slide><br><$emotion(2,60)><$voicel(2,10)>Secondo me andrebbe bene qua!",
+  "de": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Stell die <$cdef(27)><fqty(1)><acc><$ifull(1457)> </color>so auf, dass man zur Insel<br>mit dem <$cdef(27)>Pokémon-Center</color> kommt, ja?<slide><br><$emotion(2,60)><$voicel(2,10)>Hier in der Gegend wär gut, denke ich.",
+  "es": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Coloca la <$cdef(27)><fqty(1)><$ifull(1457)></color> pa conectarnos<br>con la isla donde está el <$cdef(27)>Centro Pokémon</color>.<clear><br><$emotion(2,60)><$voicel(2,10)>¡Aquí mismo se podría instalar perfectamente!",
+  "zh-Hant": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>為了和有<$cdef(27)>寶可夢中心</color>的島嶼相連，<br>你設置<$cdef(27)><fqty(1)><$ifull(1457)></color>看看吧。<slide><br><$emotion(2,60)><$voicel(2,10)>擺在這附近應該不錯！",
+  "ko": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)><$cdef(27)>포켓몬센터</color>가 있는 섬과 이어지도록<br><$cdef(27)><fqty(1)><$ifull(1457)></color>을 놓아 봐.<slide><br><$emotion(2,60)><$voicel(2,10)>이 근처가 좋을 것 같아!",
+  "zh-Hans": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>试试设置<$cdef(27)><fqty(1)><$ifull(1457)><br></color>来连接上有<$cdef(27)>宝可梦中心</color>的岛吧。<slide><br><$emotion(2,60)><$voicel(2,10)>人家觉得放在这附近正适合！"
+ },
+ "Story_Event056_0027": {
+  "ja": "<$emotion(2,8)><$voicel(2,10)>よっしゃ！　そこでバッチリだぜ！",
+  "en": "<$emotion(2,8)><$voicel(2,10)>Perfect! That spot oughta do the trick!",
+  "fr": "<$emotion(2,8)><$voicel(2,10)>Parfait ! Ça claque !",
+  "it": "<$emotion(2,8)><$voicel(2,10)>Fantastico! Lì è perfetto!",
+  "de": "<$emotion(2,8)><$voicel(2,10)>Jawoll! Erste Sahne, richtig gute Stelle!",
+  "es": "<$emotion(2,8)><$voicel(2,10)>¡Ole! ¡Niquelao!",
+  "zh-Hant": "<$emotion(2,8)><$voicel(2,10)>很好！擺那裡非常完美！",
+  "ko": "<$emotion(2,8)><$voicel(2,10)>좋아! 바로 거기야!",
+  "zh-Hans": "<$emotion(2,8)><$voicel(2,10)>好！放那里非常完美！"
+ },
+ "Story_Event056_0031": {
+  "ja": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>これで　<$cdef(27)>リフト</color>が　<$cdef(27)>ポケモンセンター</color>のある<島:しま>と<br>つながったハズだ！",
+  "en": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>Now we’ve got a <$cdef(27)>lift</color> runnin’ between here and the<br><$cdef(27)>Pokémon Center </color>island!",
+  "fr": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>Maintenant, on peut utiliser le <$cdef(27)>téléphérique </color>pour aller<br>jusqu'à l'île du <$cdef(27)>Centre Pokémon</color> !",
+  "it": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>Adesso dovrebbe essere possibile andare sull'isola<br>del <$cdef(27)>Centro Pokémon</color> con la <$cdef(27)>funivia</color>!",
+  "de": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>Wenn nix schiefgegangen ist, sollte die <$cdef(27)>Seilbahn </color>jetzt zur<br>Insel mit dem <$cdef(27)>Pokémon-Center </color>gondeln können.",
+  "es": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>¡Ahora ya nos podemos ir en <$cdef(27)>teleférico</color> hasta el<br><$cdef(27)>Centro Pokémon</color>!",
+  "zh-Hant": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>這樣一來，<$cdef(27)>纜車</color>應該已經跟<br>有<$cdef(27)>寶可夢中心</color>的島嶼相連啦！",
+  "ko": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>이걸로 <$cdef(27)>리프트</color>가<br><$cdef(27)>포켓몬센터</color> 섬과 연결됐을 거야!",
+  "zh-Hans": "<$comeff(2,14)><$motion(2,824)><$voicel(2,7)>这样一来，<$cdef(27)>缆车</color>应该就和<br><$cdef(27)>宝可梦中心</color>所在的岛相连了！"
+ },
+ "Story_Event056_0032": {
+  "ja": "<$voicel(2,5)><$pkkindsp;0(2)>の　<作:つく>ってる<街:まち>も<br><見:み>てみてぇし<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)><$pkkindfp;1(2)>を　<$cdef(27)>ポケモンセンター</color>まで<br><連:つ>れてってくれよ！",
+  "en": "<$voicel(2,5)>Y’know, I’d love to check out the town you’re buildin’.<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Why don’t ya escort me to the <$cdef(27)>Pokémon Center</color>?",
+  "fr": "<$voicel(2,5)>J'voulais justement voir à quoi ressemble la ville<br>que t'es en train de construire !<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Allez, tu m'emmènes jusqu'au <$cdef(27)>Centre Pokémon </color>?!",
+  "it": "<$voicel(2,5)>Sono proprio curios<gen;-3(o,a)> di vedere come sta venendo la città<br>che stai sviluppando.<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Dai, portami al <$cdef(27)>Centro Pokémon</color>!",
+  "de": "<$voicel(2,5)>Ey, ich brenn schon total darauf, endlich diese coole Stadt<br>zu sehen, die du baust!<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Also nimm mich schnell mit zum <$cdef(27)>Pokémon-Center</color>, ja?",
+  "es": "<$voicel(2,5)>Estoy loc<gen;-3(o,a)> por ver cómo marcha ese vecindario tuyo.<br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>¡Llévame al <$cdef(27)>Centro Pokémon</color>, va!",
+  "zh-Hant": "<$voicel(2,5)>人家也想見識一下<br>你打造的城鎮。<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>帶人家去<$cdef(27)>寶可夢中心</color>吧！",
+  "ko": "<$voicel(2,5)>네가 만들고 있는 마을도<br>봐 보고 싶으니까<clear><br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>날 <$cdef(27)>포켓몬센터</color>까지<br>데려가 줘!",
+  "zh-Hans": "<$voicel(2,5)>人家想看看你打造的城镇。<br><$comeff(2,10)><$motion(2,664)><$voicel(2,9)>带人家去<$cdef(27)>宝可梦中心</color>吧！"
+ },
+ "Story_Event056_0037": {
+  "ja": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)><$pkkindfp;0(2)>を　<$cdef(27)>ポケモンセンター</color>まで<br><連:つ>れてってくれよ！",
+  "en": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Lead the way to the <$cdef(27)>Pokémon Center</color>!",
+  "fr": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Emmène-moi jusqu'au <$cdef(27)>Centre Pokémon</color>, s'te plaît !",
+  "it": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Dai, portami al <$cdef(27)>Centro Pokémon</color>!",
+  "de": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>Nimm mich schnell mit zum <$cdef(27)>Pokémon-Center</color>, ja?<br>Bin schon gespannt wie ’n Flitzebogen!",
+  "es": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>¡Llévame al <$cdef(27)>Centro Pokémon</color>!",
+  "zh-Hant": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>帶人家去<$cdef(27)>寶可夢中心</color>吧！",
+  "ko": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>날 <$cdef(27)>포켓몬센터</color>까지<br>데려가 줘!",
+  "zh-Hans": "<$comeff(2,10)><$motion(2,664)><$voicel(2,9)>带人家去<$cdef(27)>宝可梦中心</color>吧！"
+ },
+ "Story_Event056_0041": {
+  "ja": "<$emotion(2,60)><$voicel(2,8)>よっしゃ<到着:とうちゃく>だぁ！<br>",
+  "en": "<$emotion(2,60)><$voicel(2,8)>We made it! Awesome!",
+  "fr": "<$emotion(2,60)><$voicel(2,8)>On y est ! Ça fait plaisir !",
+  "it": "<$emotion(2,60)><$voicel(2,8)>Fantastico, eccoci qua!",
+  "de": "<$emotion(2,60)><$voicel(2,8)>Und schon sind wir da! Praktisch, oder?",
+  "es": "<$emotion(2,60)><$voicel(2,8)>¡Ya hemos llegao!",
+  "zh-Hant": "<$emotion(2,60)><$voicel(2,8)>好耶，到啦！",
+  "ko": "<$emotion(2,60)><$voicel(2,8)>좋아, 도착이다!",
+  "zh-Hans": "<$emotion(2,60)><$voicel(2,8)>好，我们到啦！"
+ },
+ "Story_Event056_0042": {
+  "ja": "<$emotion(1,14)><$voicel(1,5)>ほほっ！　おぬしが　けんちくの<得意:とくい>な<br><$cdef(27)>デカヌチャン</color>じゃな？<clear><br><$emotion(1,8)><$voicel(1,7)>これからも　<$cdef(27)><pname;0></color>を<br><手伝:てつだ>ってやっておくれ",
+  "en": "<oneline><$emotion(1,14)><$voicel(1,5)>Hoho! So you’re the great builder <$cdef(27)>Tinkaton</color>?<clear><br><$emotion(1,8)><$voicel(1,7)>I hope you’ll continue helping out our<br>friend <$cdef(27)><pname;0></color>!",
+  "fr": "<$emotion(1,14)><$voicel(1,5)>Ho ho ho ! C'est toi, <$cdef(27)>Cheffelina</color>, le Pokémon spécialiste<br>en construction ?<clear><br><$emotion(1,8)><$voicel(1,7)>J'espère que tu continueras d'apporter ton aide précieuse<br>à <$cdef(27)><pname;0> </color>dans le futur.",
+  "it": "<oneline><$emotion(1,14)><$voicel(1,5)>Perliana! E così tu sei <$cdef(27)>Capo Tinka</color>, grande specialista della<br>costruzione, vero?<clear><br><$emotion(1,8)><$voicel(1,7)>Spero che <$cdef(27)><pname;0></color> potrà continuare<br>a contare sul tuo aiuto.",
+  "de": "<$emotion(1,14)><$voicel(1,5)>Hohooo! Wie gut, nun auch <$cdef(27)>Granforgita</color> unter uns zu<br>wissen. Dein Talent fürs Bauen wird sehr nützlich sein.<clear><br><$emotion(1,8)><$voicel(1,7)>Hoffentlich greifst du <$cdef(27)><pname;0></color> auch in<br>Zukunft unter die Arme!",
+  "es": "<oneline><$emotion(1,14)><$voicel(1,5)>¡Jo, jo, jo! Corrígeme si me equivoco: tú eres <$cdef(27)>Tinkaton</color>,<br>la experta en construcción, ¿verdad?<clear><br><$emotion(1,8)><$voicel(1,7)>¡Seguro que a <$cdef(27)><pname;0> </color>le vendrá<br>de maravilla<slide><br>contar con tu ayuda!",
+  "zh-Hant": "<$emotion(1,14)><$voicel(1,5)>哦哦！閣下就是擅長建造的<br><$cdef(27)>巨鍛匠</color>吧？<clear><br><$emotion(1,8)><$voicel(1,7)>麻煩閣下以後也<br>多幫幫<$cdef(27)><pname;0></color>他了。",
+  "ko": "<$emotion(1,14)><$voicel(1,5)>오호! 자네가 건축을 잘한다는<br><$cdef(27)>두드리짱</color>인가?<clear><br><$emotion(1,8)><$voicel(1,7)>앞으로도 <$cdef(27)><pname;0></color><ko(2)><br>잘 도와주게나.",
+  "zh-Hans": "<$emotion(1,14)><$voicel(1,5)>呵呵！你就是<br>擅长建造的<$cdef(27)>巨锻匠</color>吗？<clear><br><$emotion(1,8)><$voicel(1,7)>今后也请你<br>多帮帮<$cdef(27)><pname;0></color>。"
+ },
+ "Story_Event056_0043": {
+  "ja": "<$emotion(2,8)><$voicel(2,7)>おっす！　もちろん<br><街:まち>づくり　<協力:きょうりょく>させてもらうよ！",
+  "en": "<$emotion(2,8)><$voicel(2,7)>Sure thing! Just say the word, and I’ll help build up this<br>town any way I can!",
+  "fr": "<$emotion(2,8)><$voicel(2,7)>T'inquiète ! J'suis là pour ça, et j'adore me rendre utile !",
+  "it": "<$emotion(2,8)><$voicel(2,7)>Ma certo! Sono appunto venut<gen;-3(o,a)> per dare manforte<br>con lo sviluppo della città!",
+  "de": "<$emotion(2,8)><$voicel(2,7)>Klar doch! Denkst du, ich lass es mir nehmen, beim Bauen<br>einer Stadt mitzumischen? Nee!",
+  "es": "<$emotion(2,8)><$voicel(2,7)>¡Pa eso estamos, pa echar un cable! ¡Estoy deseando<br>darle una puesta a punto a este vecindario!",
+  "zh-Hant": "<$emotion(2,8)><$voicel(2,7)>好！那當然，<br>人家也會幫忙打造城鎮的！",
+  "ko": "<$emotion(2,8)><$voicel(2,7)>그래! 그리고 물론<br>마을 정비도 도와줄게!",
+  "zh-Hans": "<$emotion(2,8)><$voicel(2,7)>好！那当然。<br>人家会帮忙建设城镇的！"
+ },
+ "Story_Event056_0044": {
+  "ja": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>さーて　<$pkkindfp;0(2)>が　やれることは<br><何:なに>があるかねえー",
+  "en": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>Now, let me see if there’s anything I can get started on...",
+  "fr": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>Bon, voyons voir un peu c'que j'peux faire, par ici.",
+  "it": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>Vediamo un po', da dove posso cominciare?",
+  "de": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>Also denn! Ich werd gleich mal gucken, wo ich mich<br>nützlich machen kann! Man sieht sich!",
+  "es": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>A ver, a ver... ¿Por dónde debería empezar?",
+  "zh-Hant": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>好～讓人家來瞧瞧有什麼事<br>是人家可以做的咧～",
+  "ko": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>그럼 내가 할 수 있는 건<br>뭐가 있으려나",
+  "zh-Hans": "<$comeff(2,10)><$facial(2,4)><$motion(2,806)><$voicel(2,9)>好了～让人家看看<br>还有什么人家能干的吧～"
+ },
+ "Story_Event056_0045": {
+  "ja": "<$cdef(27)>リフト</color>を<作:つく>れば　<離:はな>れた<場所:ばしょ>にも<br>ポケモンと<一緒:いっしょ>に　おでかけできますよ<clear><br><材料:ざいりょう>の　<$cdef(27)><fqty(1)><$ifull(119)></color>が<足:た>りなくなったら<br><$cdef(27)><fqty(1)><$ifull(115)></color>を<$cdef(27)>デカヌチャン</color>に<渡:わた>して<slide><br><作:つく>ってもらいましょう",
+  "en": "If you make <$cdef(27)>lifts</color>, you can have Pokémon follow you even<br>to far-off places.<clear><br>If you don’t have enough <$cdef(27)><fqty(2)><$ifull(119)> </color>to craft with, give<br><$cdef(27)>Tinkaton</color> <$cdef(27)><fqty(2)><$ifull(115)> </color>and have them make some!",
+  "fr": "Construisez un <$cdef(27)>téléphérique</color> et les Pokémon pourront<br>vous accompagner même dans les endroits éloignés.<clear><br>Si vous n'avez pas assez de <$cdef(27)><fqty(2)><$ifull(119)></color>, donnez<br>des <$cdef(27)><fqty(2)><$ifull(115)> </color>à<$cdef(27)> Cheffelina </color>pour qu'elle en fabrique.",
+  "it": "Creando <$cdef(27)>funivie</color>, potrai raggiungere anche luoghi molto<br>distanti insieme ad altri Pokémon.<clear><br>Se non hai abbastanza <$cdef(27)><fqty(2)><$ifull(119)></color>, porta a <$cdef(27)>Capo</color><br><$cdef(27)>Tinka</color> dei <$cdef(27)><fqty(2)><$ifull(115)></color> per fartene fabbricare altri.",
+  "de": "Wenn du eine <$cdef(27)>Seilbahn</color> baust, werden andere Pokémon<br>dich auch an ferne Orte begleiten können.<clear><br>Sollten dir die benötigten <$cdef(27)><fqty(2)><$ifull(119)></color><br>fehlen, überreiche <$cdef(27)>Granforgita</color> einfach <$cdef(27)><fqty(2)><$ifull(115)></color>,<slide><br>damit es dir welche anfertigt.",
+  "es": "Si construyes <$cdef(27)>teleféricos</color>, los Pokémon te acompañarán<br>también a lugares lejanos.<clear><br>En caso de que te falten <$cdef(27)><fqty(2)><$ifull(119)> </color>para construirlos,<br>entrégale algún<$cdef(27)> <fqty(1)><$ifull(115)> </color>a la <$cdef(27)>Tinkaton Manitas</color><slide><br>para que te los fabrique.",
+  "zh-Hant": "只要製作<$cdef(27)>纜車</color>，即使是有一段距離的地方，<br>也能和寶可夢一起前往。<clear><br>如果<$cdef(27)><fqty(1)><$ifull(119)></color>這個材料不夠了，<br>就把<$cdef(27)><fqty(1)><$ifull(115)></color>交給<$cdef(27)>巨鍛匠</color>，<slide><br>請他幫忙製作吧。",
+  "ko": "<$cdef(27)>리프트</color>를 만들면 떨어져 있는 장소로도<br>포켓몬과 함께 외출할 수 있습니다.<clear><br>재료인 <$cdef(27)><fqty(1)><$ifull(119)></color>가 부족하면<br><$cdef(27)><fqty(1)><$ifull(115)></color>를 <$cdef(27)>두드리짱</color>에게 건네서<slide><br>만들어 달라고 합시다.",
+  "zh-Hans": "只要制作<$cdef(27)>缆车</color>，即使是远处，<br>也能与宝可梦一起前往。<clear><br>如果<$cdef(27)><fqty(1)><$ifull(119)></color>这种材料不足，<br>就将<$cdef(27)><fqty(1)><$ifull(115)></color>交给<$cdef(27)>巨锻匠</color>，<slide><br>让他帮忙制作吧。"
+ }
+}

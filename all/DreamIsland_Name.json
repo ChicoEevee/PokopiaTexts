@@ -1,0 +1,68 @@
+{
+ "DreamIsland_Name_0001": {
+  "ja": "こうやのゆめしま",
+  "en": "Wasteland Dream Island",
+  "fr": "Île Rêve de la plaine",
+  "it": "Isola onirica della landa",
+  "de": "Welk-Wunderinsel",
+  "es": "Isla Ensueño Agreste",
+  "zh-Hant": "荒野夢島",
+  "ko": "황야 꿈섬",
+  "zh-Hans": "荒野梦岛"
+ },
+ "DreamIsland_Name_0002": {
+  "ja": "かざんのゆめしま",
+  "en": "Volcanic Dream Island",
+  "fr": "Île Rêve du volcan",
+  "it": "Isola onirica vulcanica",
+  "de": "Vulkan-Wunderinsel",
+  "es": "Isla Ensueño Volcánica",
+  "zh-Hant": "火山夢島",
+  "ko": "화산 꿈섬",
+  "zh-Hans": "火山梦岛"
+ },
+ "DreamIsland_Name_0003": {
+  "ja": "いわやまのゆめしま",
+  "en": "Rock Peak Dream Island",
+  "fr": "Île Rêve des collines",
+  "it": "Isola onirica rocciosa",
+  "de": "Felsenberg-Wunderinsel",
+  "es": "Isla Ensueño Montañosa",
+  "zh-Hant": "岩山夢島",
+  "ko": "바위산 꿈섬",
+  "zh-Hans": "岩山梦岛"
+ },
+ "DreamIsland_Name_0004": {
+  "ja": "うなばらのゆめしま",
+  "en": "Ocean Dream Island",
+  "fr": "Île Rêve de l'océan",
+  "it": "Isola onirica oceanica",
+  "de": "Meeresgefilde-Wunderinsel",
+  "es": "Isla Ensueño Marina",
+  "zh-Hant": "汪洋夢島",
+  "ko": "바다 꿈섬",
+  "zh-Hans": "汪洋梦岛"
+ },
+ "DreamIsland_Name_0005": {
+  "ja": "そらのゆめしま",
+  "en": "Sky Dream Island",
+  "fr": "Île Rêve du ciel",
+  "it": "Isola onirica del cielo",
+  "de": "Himmels-Wunderinsel",
+  "es": "Isla Ensueño Celestial",
+  "zh-Hant": "天空夢島",
+  "ko": "하늘 꿈섬",
+  "zh-Hans": "天空梦岛"
+ },
+ "DreamIsland_Name_0008": {
+  "ja": "うみぞこのゆめしま",
+  "en": "Basin Dream Island",
+  "fr": "Île Rêve des fonds marins",
+  "it": "Isola onirica del fondale",
+  "de": "Meeresgrund-Wunderinsel",
+  "es": "Isla Ensueño Acuática",
+  "zh-Hant": "海底夢島",
+  "ko": "해저 꿈섬",
+  "zh-Hans": "海底的梦岛"
+ }
+}

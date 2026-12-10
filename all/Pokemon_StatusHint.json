@@ -1,0 +1,24 @@
+{
+ "Pokemon_StatusHint_0001": {
+  "ja": "このポケモンに　<話:はな>しかけてみよう！",
+  "en": "Talk to this Pokémon!",
+  "fr": "Allez parler à ce Pokémon !",
+  "it": "Parla con questo Pokémon!",
+  "de": "Sprich dieses Pokémon an!",
+  "es": "¡Habla con este Pokémon!",
+  "zh-Hant": "和這隻寶可夢說說話吧！",
+  "ko": "이 포켓몬에게 말을 걸어 보자!",
+  "zh-Hans": "试着和这只宝可梦说说话吧！"
+ },
+ "Pokemon_StatusHint_0002": {
+  "ja": "おねがいごとを　かなえた！<br><今:いま>は　<困:こま>っていないようだ",
+  "en": "You’ve helped out this Pokémon! They don’t seem to<br>have any more requests at the moment.",
+  "fr": "Vous avez répondu aux requêtes de ce Pokémon !<br>Il n'a l'air d'avoir besoin de rien pour l'instant.",
+  "it": "Grazie al tuo aiuto, ora non ha bisogno di altro!",
+  "de": "Du hast diesem Pokémon sehr geholfen.<br>Im Moment hat es keine offenen Wünsche.",
+  "es": "Ya has completado todas las peticiones de este<br>Pokémon. Parece no tener más preocupaciones.",
+  "zh-Hant": "願望都實現了！<br>現在沒什麼煩惱了。",
+  "ko": "부탁을 들어줬다!<br>지금은 난처하지 않은 듯하다.",
+  "zh-Hans": "愿望实现了！<br>宝可梦目前似乎没有烦恼了。"
+ }
+}

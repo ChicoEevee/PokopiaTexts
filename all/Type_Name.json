@@ -1,0 +1,200 @@
+{
+ "Type_Name_0001": {
+  "ja": "ノーマル",
+  "en": "Normal",
+  "fr": "Normal",
+  "it": "Normale",
+  "de": "Normal",
+  "es": "Normal",
+  "zh-Hant": "一般",
+  "ko": "노말",
+  "zh-Hans": "一般"
+ },
+ "Type_Name_0002": {
+  "ja": "ほのお",
+  "en": "Fire",
+  "fr": "Feu",
+  "it": "Fuoco",
+  "de": "Feuer",
+  "es": "Fuego",
+  "zh-Hant": "火",
+  "ko": "불꽃",
+  "zh-Hans": "火"
+ },
+ "Type_Name_0003": {
+  "ja": "みず",
+  "en": "Water",
+  "fr": "Eau",
+  "it": "Acqua",
+  "de": "Wasser",
+  "es": "Agua",
+  "zh-Hant": "水",
+  "ko": "물",
+  "zh-Hans": "水"
+ },
+ "Type_Name_0004": {
+  "ja": "でんき",
+  "en": "Electric",
+  "fr": "Électrik",
+  "it": "Elettro",
+  "de": "Elektro",
+  "es": "Eléctrico",
+  "zh-Hant": "電",
+  "ko": "전기",
+  "zh-Hans": "电"
+ },
+ "Type_Name_0005": {
+  "ja": "くさ",
+  "en": "Grass",
+  "fr": "Plante",
+  "it": "Erba",
+  "de": "Pflanze",
+  "es": "Planta",
+  "zh-Hant": "草",
+  "ko": "풀",
+  "zh-Hans": "草"
+ },
+ "Type_Name_0006": {
+  "ja": "こおり",
+  "en": "Ice",
+  "fr": "Glace",
+  "it": "Ghiaccio",
+  "de": "Eis",
+  "es": "Hielo",
+  "zh-Hant": "冰",
+  "ko": "얼음",
+  "zh-Hans": "冰"
+ },
+ "Type_Name_0007": {
+  "ja": "かくとう",
+  "en": "Fighting",
+  "fr": "Combat",
+  "it": "Lotta",
+  "de": "Kampf",
+  "es": "Lucha",
+  "zh-Hant": "格鬥",
+  "ko": "격투",
+  "zh-Hans": "格斗"
+ },
+ "Type_Name_0008": {
+  "ja": "どく",
+  "en": "Poison",
+  "fr": "Poison",
+  "it": "Veleno",
+  "de": "Gift",
+  "es": "Veneno",
+  "zh-Hant": "毒",
+  "ko": "독",
+  "zh-Hans": "毒"
+ },
+ "Type_Name_0009": {
+  "ja": "じめん",
+  "en": "Ground",
+  "fr": "Sol",
+  "it": "Terra",
+  "de": "Boden",
+  "es": "Tierra",
+  "zh-Hant": "地面",
+  "ko": "땅",
+  "zh-Hans": "地面"
+ },
+ "Type_Name_0010": {
+  "ja": "ひこう",
+  "en": "Flying",
+  "fr": "Vol",
+  "it": "Volante",
+  "de": "Flug",
+  "es": "Volador",
+  "zh-Hant": "飛行",
+  "ko": "비행",
+  "zh-Hans": "飞行"
+ },
+ "Type_Name_0011": {
+  "ja": "エスパー",
+  "en": "Psychic",
+  "fr": "Psy",
+  "it": "Psico",
+  "de": "Psycho",
+  "es": "Psíquico",
+  "zh-Hant": "超能力",
+  "ko": "에스퍼",
+  "zh-Hans": "超能力"
+ },
+ "Type_Name_0012": {
+  "ja": "むし",
+  "en": "Bug",
+  "fr": "Insecte",
+  "it": "Coleottero",
+  "de": "Käfer",
+  "es": "Bicho",
+  "zh-Hant": "蟲",
+  "ko": "벌레",
+  "zh-Hans": "虫"
+ },
+ "Type_Name_0013": {
+  "ja": "いわ",
+  "en": "Rock",
+  "fr": "Roche",
+  "it": "Roccia",
+  "de": "Gestein",
+  "es": "Roca",
+  "zh-Hant": "岩石",
+  "ko": "바위",
+  "zh-Hans": "岩石"
+ },
+ "Type_Name_0014": {
+  "ja": "ゴースト",
+  "en": "Ghost",
+  "fr": "Spectre",
+  "it": "Spettro",
+  "de": "Geist",
+  "es": "Fantasma",
+  "zh-Hant": "幽靈",
+  "ko": "고스트",
+  "zh-Hans": "幽灵"
+ },
+ "Type_Name_0015": {
+  "ja": "ドラゴン",
+  "en": "Dragon",
+  "fr": "Dragon",
+  "it": "Drago",
+  "de": "Drache",
+  "es": "Dragón",
+  "zh-Hant": "龍",
+  "ko": "드래곤",
+  "zh-Hans": "龙"
+ },
+ "Type_Name_0016": {
+  "ja": "あく",
+  "en": "Dark",
+  "fr": "Ténèbres",
+  "it": "Buio",
+  "de": "Unlicht",
+  "es": "Siniestro",
+  "zh-Hant": "惡",
+  "ko": "악",
+  "zh-Hans": "恶"
+ },
+ "Type_Name_0017": {
+  "ja": "はがね",
+  "en": "Steel",
+  "fr": "Acier",
+  "it": "Acciaio",
+  "de": "Stahl",
+  "es": "Acero",
+  "zh-Hant": "鋼",
+  "ko": "강철",
+  "zh-Hans": "钢"
+ },
+ "Type_Name_0018": {
+  "ja": "フェアリー",
+  "en": "Fairy",
+  "fr": "Fée",
+  "it": "Folletto",
+  "de": "Fee",
+  "es": "Hada",
+  "zh-Hant": "妖精",
+  "ko": "페어리",
+  "zh-Hans": "妖精"
+ }
+}

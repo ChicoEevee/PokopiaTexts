@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Type_0001": {
+  "ja": "<$cdef(27)><$iname;0(lnum1)></color>を<$cdef(27)><dgt2;1(lnum2)></color>コ<br>あげよう！",
+  "en": "Give <$cdef(27)><dgt2;1(lnum2)></color> <$cdef(27)><class><$inamewithnum;0(lnum1,lnum2)></color>!",
+  "fr": "<oneline>Donnez <$cdef(27)><dgt2;1(lnum2)></color> <$cdef(27)><class><$inamewithnum;0(lnum1,lnum2)></color> !",
+  "it": "<oneline>Consegna<br><$cdef(27)><dgt2;1(lnum2)></color> <$cdef(27)><class><$inamewithnum;0(lnum1,lnum2)></color>!",
+  "de": "<oneline>Gib dem Pokémon<br><$cdef(27)><dgt2;1(lnum2)> <accclass><$inamewithnum;0(lnum1,lnum2)></color>.",
+  "es": "Dale <$cdef(27)><dgt2;1(lnum2)> </color><class><$cdef(27)><$inamewithnum;0(lnum1,lnum2)></color>.",
+  "zh-Hant": "送出<$cdef(27)><dgt2;0(lnum2)></color>個<br><$cdef(27)><$iname;1(lnum1)></color>吧！",
+  "ko": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)><br><$cdef(27)><dgt2;1(lnum2)></color>개 주자!",
+  "zh-Hans": "送出<$cdef(27)><dgt2;1(lnum2)></color>个<br><$cdef(27)><$iname;0(lnum1)></color>吧！"
+ },
+ "PokemonRequest_Type_0002": {
+  "ja": "<新:あたら>しく　<家:いえ>を<建:た>てよう！",
+  "en": "Build a new house!",
+  "fr": "Construisez une nouvelle maison !",
+  "it": "Costruisci un nuovo alloggio!",
+  "de": "Baue ein neues Haus.",
+  "es": "¡Construye una nueva casa humana!",
+  "zh-Hant": "建造新的房子吧！",
+  "ko": "새로 집을 짓자!",
+  "zh-Hans": "建造新房屋吧！"
+ },
+ "PokemonRequest_Type_0003": {
+  "ja": "<$cdef(27)><$hatname;0(lnum1)></color>を<作:つく>ろう！",
+  "en": "Make <iart;0()><$cdef(27)><$hatname;0(lnum1)></color> habitat!",
+  "fr": "Créez l'habitat « <$cdef(27)><$hatname;0(lnum1)></color> » !",
+  "it": "Crea <iart;0()><flow><$cdef(27)><$hatname;0(lnum1)></color>!",
+  "de": "Baue das Habitat <$cdef(27)><$hatname;0(lnum1)></color>.",
+  "es": "Crea el hábitat <$cdef(27)><$hatname;0(lnum1)></color>.",
+  "zh-Hant": "打造<$cdef(27)><$hatname;0(lnum1)></color>吧！",
+  "ko": "<$cdef(27)><$hatname;0(lnum1)></color><ko(2)> 만들자!",
+  "zh-Hans": "打造<$cdef(27)><$hatname;0(lnum1)></color>吧！"
+ },
+ "PokemonRequest_Type_0004": {
+  "ja": "<$cdef(27)><$iname;0(lnum1)></color>を　<作:つく>って<br><$cdef(27)><$cname;1(lnum4)></color>に　あげよう！",
+  "en": "<oneline>Make <iart;0()><$cdef(27)><fqty(1)><class><$iname;0(lnum1)> </color>for<br><$cdef(27)><$cname;1(lnum4)></color>!",
+  "fr": "<oneline>Préparez <iart;0()><$cdef(27)><fqty(1)><$iname;0(lnum1)></color><br>et donnez-<genqty;1(le,la,les,les)> <fra;1()><$cdef(27)><$cname;1(lnum4)> </color>!",
+  "it": "<oneline>Prepara <fqty(1)><iart;0()><$cdef(27)><$iname;0(lnum1)></color><br>per <$cdef(27)><$cname;1(lnum4)></color>!",
+  "de": "<oneline>Bereite <acciart;0()><$cdef(27)><accclass><fqty(1)><$iname;0(lnum1)></color> für<br><$cdef(27)><$cname;1(lnum4)></color> zu.",
+  "es": "<oneline>¡Prepara <iart;0()><$cdef(27)><fqty(1)><class><$iname;0(lnum1)> </color>y<br>dásel<genqty;0(o,a,os,as)> <esa;1()><$cdef(27)><$cname;1(lnum4)></color>!",
+  "zh-Hant": "製作<$cdef(27)><$iname;0(lnum1)></color><br>送給<$cdef(27)><$cname;1(lnum4)></color>吧！",
+  "ko": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)> 만들어서<br><$cdef(27)><$cname;1(lnum4)></color>에게 주자!",
+  "zh-Hans": "制作<$cdef(27)><$iname;0(lnum1)></color>，<br>交给<$cdef(27)><$cname;1(lnum4)></color>吧！"
+ },
+ "PokemonRequest_Type_0009": {
+  "ja": "<$cdef(27)><$gquestdest;0(lnum1)></color>までの<道:みち>を<br><歩:ある>きやすく　<整:ととの>えよう！",
+  "en": "Clear a path to the <$cdef(27)><$gquestdest;0(lnum1)></color>!",
+  "fr": "<oneline>Rendez praticable le chemin qui mène<br><fra;0()><$cdef(27)><$gquestdest;0(lnum1)></color> !",
+  "it": "<oneline>Rendi la strada che conduce <indirect><$cdef(27)><$gquestdest;0(lnum1)></color><br>più semplice da percorrere!",
+  "de": "<oneline>Mach den Weg zum <$cdef(27)><$gquestdest;0(lnum1)></color><br>leicht begehbar.",
+  "es": "Arregla el camino hasta <dart;0()><$cdef(27)><$gquestdest;0(lnum1)></color>.",
+  "zh-Hant": "整理通往<$cdef(27)><$gquestdest;0(lnum1)></color>的道路，<br>讓路變得更好行走吧！",
+  "ko": "<$cdef(27)><$gquestdest;0(lnum1)></color>까지 가는 길을<br>걷기 쉽게 정비하자!",
+  "zh-Hans": "将通往<$cdef(27)><$gquestdest;0(lnum1)></color>的道路<br>修整好吧！"
+ },
+ "PokemonRequest_Type_0017": {
+  "ja": "<$cdef(27)><$iname;0(lnum1)></color>を<br>すみかの<近:ちか>くに<置:お>こう！",
+  "en": "<oneline>Put <iart;0()><fqty(1)><class><$cdef(27)><$iname;0(lnum1)> </color>near their<br>home!",
+  "fr": "<oneline>Placez <iart;0()><$cdef(27)><class><fqty(1)><$iname;0(lnum1)><br></color>près de l'habitat du Pokémon !",
+  "it": "<oneline>Posiziona <fqty(1)><iart;0()><$cdef(27)><$iname;0(lnum1)></color><br>vicino a casa sua!",
+  "de": "<oneline>Platziere <acciart;0()><$cdef(27)><accclass><fqty(1)><$iname;0(lnum1)> </color>in der<br>Nähe<slide><br>der<slide><br>Bleibe<slide><br>des Pokémon.",
+  "es": "<oneline>Coloca <iart;0()><fqty(1)><class><$cdef(27)><$iname;0(lnum1)></color><br>cerca de su hogar.",
+  "zh-Hant": "把<$cdef(27)><$iname;0(lnum1)><br></color>擺放在住處的附近吧！",
+  "ko": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)><br>보금자리 근처에 두자!",
+  "zh-Hans": "把<$cdef(27)><$iname;0(lnum1)><br></color>摆放在住处附近吧！"
+ },
+ "PokemonRequest_Type_0018": {
+  "ja": "<$cdef(27)><$cname;0(lnum1)></color>の<近:ちか>くまで<br><$cdef(27)><$cname;1(lnum2)></color>を<連:つ>れて<行:い>こう！",
+  "en": "Bring <$cdef(27)><$cname;1(lnum2)></color> to <$cdef(27)><$cname;0(lnum1)></color>!",
+  "fr": "<oneline>Emmenez <dart;1()><$cdef(27)><$cname;1(lnum2)></color><br>voir <dart;0()><$cdef(27)><$cname;0(lnum1)></color> !",
+  "it": "<oneline>Accompagna <$cdef(27)><$cname;1(lnum2)><br></color>da <$cdef(27)><$cname;0(lnum1)></color>!",
+  "de": "<oneline>Bringe <$cdef(27)><$cname;1(lnum2)></color> in die Nähe von<br><$cdef(27)><$cname;0(lnum1)></color>.",
+  "es": "<oneline>Lleva <esa;1()><$cdef(27)><$cname;1(lnum2)></color> junto<br><esa;0()><$cdef(27)><$cname;0(lnum1)></color>.",
+  "zh-Hant": "帶<$cdef(27)><$cname;0(lnum2)></color>到<br><$cdef(27)><$cname;1(lnum1)></color>身邊吧！",
+  "ko": "<$cdef(27)><$cname;0(lnum1)></color>의 근처로<br><$cdef(27)><$cname;1(lnum2)></color><ko(2)> 데려가자!",
+  "zh-Hans": "将<$cdef(27)><$cname;1(lnum2)></color>带去<br><$cdef(27)><$cname;0(lnum1)></color>身边吧！"
+ },
+ "PokemonRequest_Type_0019": {
+  "ja": "<$cdef(27)><$cname;0(lnum1)></color>と<br><一緒:いっしょ>に<写:うつ>った<写真:しゃしん>を<撮:と>ろう！",
+  "en": "Take a selfie with <$cdef(27)><$cname;0(lnum1)></color>!",
+  "fr": "<oneline>Prenez une photo avec <dart;0()><$cdef(27)><$cname;0(lnum1)></color> !",
+  "it": "Fai una foto assieme <itad;0(1)><$cdef(27)><$cname;0(lnum1)></color>!",
+  "de": "<oneline>Mache ein Foto von dir und<br><$cdef(27)><$cname;0(lnum1)></color>.",
+  "es": "Sácate una foto con <dart;0()><$cdef(27)><$cname;0(lnum1)></color>.",
+  "zh-Hant": "拍張和<$cdef(27)><$cname;0(lnum1)></color>的合照吧！",
+  "ko": "<$cdef(27)><$cname;0(lnum1)></color><ko(4)><br>함께 나오도록 사진을 찍자!",
+  "zh-Hans": "拍摄与<$cdef(27)><$cname;0(lnum1)></color>的合照吧！"
+ },
+ "PokemonRequest_Type_0050": {
+  "ja": "<$cdef(27)><$cname;0(lnum1)></color>に<br><話:はな>しかけてみよう！",
+  "en": "Try talking to <$cdef(27)><$cname;0(lnum1)></color>!",
+  "fr": "Allez parler <fra;0()><$cdef(27)><$cname;0(lnum1)></color> !",
+  "it": "Parla con <dart;0()><$cdef(27)><$cname;0(lnum1)></color>!",
+  "de": "Sprich mit <$cdef(27)><$cname;0(lnum1)></color>.",
+  "es": "¡Habla con <dart;0()><$cdef(27)><$cname;0(lnum1)></color>!",
+  "zh-Hant": "向<$cdef(27)><$cname;0(lnum1)></color>搭話吧！",
+  "ko": "<$cdef(27)><$cname;0(lnum1)></color>에게<br>말을 걸어 보자!",
+  "zh-Hans": "试着和<$cdef(27)><$cname;0(lnum1)></color>搭话吧！"
+ }
+}

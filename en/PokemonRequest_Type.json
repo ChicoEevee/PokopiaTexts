@@ -1,0 +1,11 @@
+{
+ "PokemonRequest_Type_0001": "Give <$cdef(27)><dgt2;1(lnum2)></color> <$cdef(27)><class><$inamewithnum;0(lnum1,lnum2)></color>!",
+ "PokemonRequest_Type_0002": "Build a new house!",
+ "PokemonRequest_Type_0003": "Make <iart;0()><$cdef(27)><$hatname;0(lnum1)></color> habitat!",
+ "PokemonRequest_Type_0004": "<oneline>Make <iart;0()><$cdef(27)><fqty(1)><class><$iname;0(lnum1)> </color>for<br><$cdef(27)><$cname;1(lnum4)></color>!",
+ "PokemonRequest_Type_0009": "Clear a path to the <$cdef(27)><$gquestdest;0(lnum1)></color>!",
+ "PokemonRequest_Type_0017": "<oneline>Put <iart;0()><fqty(1)><class><$cdef(27)><$iname;0(lnum1)> </color>near their<br>home!",
+ "PokemonRequest_Type_0018": "Bring <$cdef(27)><$cname;1(lnum2)></color> to <$cdef(27)><$cname;0(lnum1)></color>!",
+ "PokemonRequest_Type_0019": "Take a selfie with <$cdef(27)><$cname;0(lnum1)></color>!",
+ "PokemonRequest_Type_0050": "Try talking to <$cdef(27)><$cname;0(lnum1)></color>!"
+}

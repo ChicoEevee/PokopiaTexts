@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality01_0001": {
+  "ja": "これが　ほしいんだ～",
+  "en": "I want this... Pretty please?",
+  "fr": "Je veux ça.",
+  "it": "Voglio questa cosa qui! ♪",
+  "de": "So was will ich haben!",
+  "es": "Quiero esto...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>好想要這個喔～",
+  "ko": "이게 갖고 싶어",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想要这个～"
+ },
+ "PokemonRequest_Personality01_0002": {
+  "ja": "<新:あたら>しいお<家:うち>って　イイなぁ",
+  "en": "I wish I had a new house...",
+  "fr": "J'aimerais bien voir une nouvelle maison...",
+  "it": "Che belle le case nuove! ♪",
+  "de": "Neue Häuser sind schön...",
+  "es": "Qué chulis son las casitas nuevas...",
+  "zh-Hant": "新家好好喔～",
+  "ko": "새로운 집은 좋은 것 같아",
+  "zh-Hans": "新家真好啊～"
+ },
+ "PokemonRequest_Personality01_0003": {
+  "ja": "こういうとこが　あると<br>いいんじゃないかなぁ～",
+  "en": "I think something like this would probably be good!",
+  "fr": "Ça serait génial d'avoir un endroit comme ça...",
+  "it": "Mi piacerebbe un sacchissimo un posto così! ♪",
+  "de": "So ein Ort wäre perfekt für mich. ♪",
+  "es": "Estaría bien un lugar así...",
+  "zh-Hant": "要是有這樣的地方，<br>應該很棒吧～",
+  "ko": "이런 곳이 있으면<br>좋지 않을까?",
+  "zh-Hans": "要是有这样的地方<br>就太棒了～"
+ },
+ "PokemonRequest_Personality01_0004": {
+  "ja": "あれ　<食:た>べたいなぁ",
+  "en": "I could really go for some...",
+  "fr": "Ça me donne faim...",
+  "it": "Voglio quella cosa buonissima!",
+  "de": "Ich hab so einen Appetit!",
+  "es": "Qué antojito tengo...",
+  "zh-Hant": "好想吃那個喔～",
+  "ko": "그거 먹고 싶다",
+  "zh-Hans": "好想吃那个～"
+ },
+ "PokemonRequest_Personality01_0009": {
+  "ja": "あそこまで　<行:い>きたいな～",
+  "en": "I wanna go over that way!",
+  "fr": "Je veux aller là-bas...",
+  "it": "Mmh... Voglio andare fin là... Come faccio?",
+  "de": "Ich will sooo gerne dahin!",
+  "es": "Ne-necesito un camino bueno para ir adonde<br>quiero...",
+  "zh-Hant": "真想去到那裡～",
+  "ko": "거기까지 가고 싶어",
+  "zh-Hans": "好想去那边啊～"
+ },
+ "PokemonRequest_Personality01_0017": {
+  "ja": "<大好:だいす>きなんだ～",
+  "en": "Um, I’d really love it...",
+  "fr": "Ça, j'adore. ♪",
+  "it": "Mi piacerebbe un sacco! ♪",
+  "de": "So was mag ich total! ♪",
+  "es": "Qué chuli...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>超喜歡這個的～",
+  "ko": "정말 좋아해",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>很喜欢～"
+ },
+ "PokemonRequest_Personality01_0018": {
+  "ja": "<見:み>てみたいなあ～",
+  "en": "Can you set up a playdate for us?",
+  "fr": "Je veux trop voir ce Pokémon. ♪",
+  "it": "Voglio vedere questo Pokémon! ♪",
+  "de": "Ich will bitte dieses Pokémon treffen!",
+  "es": "Tengo curiosidad...",
+  "zh-Hant": "好想見見他啊～",
+  "ko": "한번 보고 싶어",
+  "zh-Hans": "好想见见他呀～"
+ },
+ "PokemonRequest_Personality01_0019": {
+  "ja": "<$ctpkkindsp;0(lnum1)>と<写:うつ>りたい～",
+  "en": "I wanna take a picture together...",
+  "fr": "Je veux prendre une photo avec toi. ♪",
+  "it": "Facciamoci una foto! ♪",
+  "de": "Ich wünsch mir ein Foto mit dir!",
+  "es": "Quiero una foto contigo, porfi...",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想跟<$ctpkkindsp;1(lnum1)>合照～",
+  "ko": "너랑 찍고 싶어",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想和<$ctpkkindsp;1(lnum1)>一起拍照～"
+ },
+ "PokemonRequest_Personality01_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

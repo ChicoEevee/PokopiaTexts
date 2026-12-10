@@ -1,0 +1,12 @@
+{
+ "Story_Prologue_0000": "Rise and shine! You certainly look well rested!",
+ "Story_Prologue_0001": "Hm? Are you looking for something?",
+ "Story_Prologue_0002": "Oho! A <$cdef(27)>Pokédex</color>—and this model comes with a camera!",
+ "Story_Prologue_0003": "Is this the town where you used to live? It’s so pretty!",
+ "Story_Prologue_0004": "Aw, what a nice photo! Is that your Trainer petting you?<br>You look so happy!<clear><br>Do you remember what your Trainer looked like?",
+ "Story_Prologue_0005": "Interesting! So your Trainer looked like this?",
+ "Story_Prologue_0006": "I see... What else can you tell me about your Trainer?",
+ "Story_Prologue_0007": "Wow! You’re a natural at <$cdef(27)>transforming</color>! Ready to start your<br>adventure with your current look?",
+ "Story_Prologue_0008": "I see... Do you need more time to remember what your<br>Trainer looked like?",
+ "Story_Prologue_0009": "Oh dear... It looks like SOMEONE needs a bit more sleep!"
+}

@@ -1,0 +1,57 @@
+{
+ "Story_Event085_0000": {
+  "ja": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>どのコについて　<聞:き>きたい？",
+  "en": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>Who do you wanna know about?",
+  "fr": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>De qui tu veux que je te parle ?",
+  "it": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>Va bene! Quale ti interessa?",
+  "de": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>Über welches Pokémon willst du denn was wissen?",
+  "es": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>¿Sobre quién me quieres preguntar?",
+  "zh-Hant": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>你想問哪隻寶可夢的事呢？",
+  "ko": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>누구에 대해서 물어보고 싶어!?",
+  "zh-Hans": "<$comeff(2,6)><$motion(2,805)><$facial(2,2)><$kfacial(2)><$voicel(2,6)>你想打听哪只宝可梦的事情呢？"
+ },
+ "Story_Event085_0006": {
+  "ja": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>あの<子:こ>は　サンゴが　<大好:だいす>きで<br>いろんなサンゴが<集:あつ>まってるトコに　よくいたなー",
+  "en": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>That Pokémon LOVES coral, so I usually saw them in places<br>with lotsa different kinds of coral.",
+  "fr": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>Je vois souvent ce Pokémon dans les endroits où y a plein<br>de corail. Il adore ça !",
+  "it": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>Ah, sì! A lei piacciono tantissimo i coralli! La vedo spesso<br>nei posti pieni di coralli tutti diversi!",
+  "de": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>Dieses Pokémon LIEBT Korallen! Ich hab es oft an Orten<br>gesehen, wo es verschiedene Korallen gibt.",
+  "es": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>¡Ah, a ese Pokémon le gustan muchísimo los corales! Solía<br>verse en sitios donde hay muuuchos corales de todo tipo.",
+  "zh-Hant": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>人家記得他很喜歡珊瑚，<br>常常待在很多珊瑚聚在一起的地方呢～",
+  "ko": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>걔는 산호를 엄청 좋아해서<br>여러 산호가 모인 곳에 자주 있었지...!",
+  "zh-Hans": "<$comeff(2,14)><$motion(2,827)><$facial(2,1)><$voicel(2,4)>我记得那孩子很喜欢珊瑚，<br>经常会待在各种珊瑚聚集的地方～"
+ },
+ "Story_Event085_0007": {
+  "ja": "<$voicel(2,8)>あっちのほうとか　<探:さが>してみるといいかも！",
+  "en": "<$voicel(2,8)>Maybe try looking for ’em over that way!",
+  "fr": "<$voicel(2,8)>Tu devrais essayer de chercher par là-bas, pour voir !",
+  "it": "<$voicel(2,8)>Forse puoi provare a cercare da quella parte!",
+  "de": "<$voicel(2,8)>Such am besten da mal nach ihm!",
+  "es": "<$voicel(2,8)>¡Creo que podrías ir a buscar por allí!",
+  "zh-Hant": "<$voicel(2,8)>說不定可以去那邊找找看！",
+  "ko": "<$voicel(2,8)>저런 곳을 찾아보면 좋을지도 몰라!",
+  "zh-Hans": "<$voicel(2,8)>去那边找找看，或许会有发现哦！"
+ },
+ "Story_Event085_0013": {
+  "ja": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>おぉ　<$cdef(27)><$cname(567)></color>に<会:あ>えたんだね！<br>もし<何:なに>か<困:こま>ってたら　<助:たす>けてあげてー！",
+  "en": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>Oooh, you met <$cdef(27)><$cname(567)></color>? YAY! If they need anything, make<br>sure to help ’em out!",
+  "fr": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>Oooh, t'as rencontré <$cdef(27)><$cname(567)></color> ? C'est super !<br>Offre-lui ton aide en cas de besoin, d'accord ?",
+  "it": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>Ooh! Hai trovato <$cdef(27)><$cname(567)></color>! Mi raccomando, se ha qualche<br>problema cerca di risolverlo!",
+  "de": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>Du hast <$cdef(27)><$cname(567)></color> getroffen? Wie schön!!! Wenn es<br>irgendwas braucht, musst du ihm helfen, ja?",
+  "es": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>¡Qué bien que hayas conocido a <$cdef(27)><$cname(567)></color>! Si necesita algo,<br>ayúdala con lo que sea, ¿valeee?",
+  "zh-Hant": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>太好了，你見到<$cdef(27)><$cname(567)></color>了！<br>要是他有什麼煩惱，你就幫幫他吧～！",
+  "ko": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>앗, <$cdef(27)><$cname(567)></color>를 만났구나!<br>뭔가 고민이 있는 것 같다면 도와줘!",
+  "zh-Hans": "<$facial(2,5)><$motion(2,838)><$comeff(2,21)><$voicel(2,9)>哦～你见到<$cdef(27)><$cname(567)></color>啦！<br>如果他遇到什么烦恼，你就帮帮他吧～！"
+ },
+ "Story_Event085_0019": {
+  "ja": "<$cdef(27)><$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)><$cname(567)></color>のお<願:ねが>い　<聞:き>いてくれたんだね！<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>もし　まだ<困:こま>ってることがあったら<br>お<話:はなし>　<聞:き>いてあげてー！",
+  "en": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>Aw, you helped <$cdef(27)><$cname(567)></color> out with their request? Thanks!<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>If they’ve got any other problems, please help ’em out!",
+  "fr": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>T'as fait ce que <$cdef(27)><$cname(567)></color> voulait ! C'est super !<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>Si tu vois que tu peux encore faire quelque chose pour<br>l'aider, n'hésite pas, hein !",
+  "it": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>Allora, hai ascoltato la richiesta di <$cdef(27)><$cname(567)></color>?<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>Se ha qualche altro problema, senti di cosa ha bisogno!",
+  "de": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>DANKE, dass du <$cdef(27)><$cname(567)></color> geholfen hast!<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>Wenn es noch mal irgendwas braucht, kümmer dich bitte<br>darum, okay, <$cdef(27)><pname;0></color>?",
+  "es": "<oneline><$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>¡Muchas gracias por ayudar a <$cdef(27)><$cname(567)></color>,<br><$cdef(27)><pname;0></color>!<slide><br><wait(0.5)><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>Si tiene cualquier otro<slide><br>problema, échale una mano.",
+  "zh-Hant": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>你幫<$cdef(27)><$cname(567)></color>實現願望了呀！<clear><br>要是他還有什麼煩惱的話，<br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>你就聽他說說吧～！",
+  "ko": "<$cdef(27)><$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)><$cname(567)></color>의 부탁을 들어줬구나!<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>만약 아직 고민이 남아 있는 것 같다면<br>이야기를 들어 봐!",
+  "zh-Hans": "<$facial(2,5)><$motion(2,838)><$comeff(2,13)><$voicel(2,10)>你帮助<$cdef(27)><$cname(567)></color>实现愿望啦！<clear><br><$voicel(2,8)><$motion(2,655)><$facial(2,4)><$comeff(2,10)>如果他又遇到什么烦恼了，<br>你就听他说说吧～！"
+ }
+}

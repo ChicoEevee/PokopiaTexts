@@ -1,0 +1,112 @@
+{
+ "MainMenu_Tab_0001": {
+  "ja": "ポケモンずかん",
+  "en": "Pokédex",
+  "fr": "Pokédex",
+  "it": "Pokédex",
+  "de": "Pokédex",
+  "es": "Pokédex",
+  "zh-Hant": "寶可夢圖鑑",
+  "ko": "포켓몬 도감",
+  "zh-Hans": "宝可梦图鉴"
+ },
+ "MainMenu_Tab_0002": {
+  "ja": "生息地ずかん",
+  "en": "Habitat Dex",
+  "fr": "Habitadex",
+  "it": "Habitatdex",
+  "de": "Habitatdex",
+  "es": "Hábitatdex",
+  "zh-Hant": "棲息地圖鑑",
+  "ko": "서식지 도감",
+  "zh-Hans": "栖息地图鉴"
+ },
+ "MainMenu_Tab_0006": {
+  "ja": "コレクション",
+  "en": "Collection",
+  "fr": "Collections",
+  "it": "Collezioni",
+  "de": "Sammlung",
+  "es": "Colección",
+  "zh-Hant": "收藏",
+  "ko": "컬렉션",
+  "zh-Hans": "收藏"
+ },
+ "MainMenu_Tab_0007": {
+  "ja": "くらしのヒント",
+  "en": "Tips and Tricks",
+  "fr": "Astuces",
+  "it": "Consigli utili",
+  "de": "Tipps",
+  "es": "Pistas útiles",
+  "zh-Hant": "生活小提示",
+  "ko": "생활 힌트",
+  "zh-Hans": "生活指南"
+ },
+ "MainMenu_Tab_0008": {
+  "ja": "せってい",
+  "en": "Settings",
+  "fr": "Paramètres",
+  "it": "Opzioni",
+  "de": "Einstellungen",
+  "es": "Ajustes",
+  "zh-Hant": "設定",
+  "ko": "설정",
+  "zh-Hans": "设置"
+ },
+ "MainMenu_Tab_0009": {
+  "ja": "カメラ",
+  "en": "Camera",
+  "fr": "Photos et caméras",
+  "it": "Fotocamera",
+  "de": "Kamera",
+  "es": "Cámara",
+  "zh-Hant": "相機",
+  "ko": "카메라",
+  "zh-Hans": "相机"
+ },
+ "MainMenu_Tab_0010": {
+  "ja": "ポケモンずかん",
+  "en": "Pokédex",
+  "fr": "Pokédex",
+  "it": "Pokédex",
+  "de": "Pokédex",
+  "es": "Pokédex",
+  "zh-Hant": "寶可夢圖鑑",
+  "ko": "포켓몬 도감",
+  "zh-Hans": "宝可梦图鉴"
+ },
+ "MainMenu_Tab_0014": {
+  "ja": "おねがいごと",
+  "en": "Requests",
+  "fr": "Requêtes",
+  "it": "Richieste",
+  "de": "Wünsche",
+  "es": "Peticiones",
+  "zh-Hant": "願望",
+  "ko": "부탁",
+  "zh-Hans": "愿望"
+ },
+ "MainMenu_Tab_0015": {
+  "ja": "じたくナビ",
+  "en": "Return Home",
+  "fr": "Retourner chez soi",
+  "it": "Ritorna a casa",
+  "de": "Nach Hause zurückkehren",
+  "es": "Llévame a casa",
+  "zh-Hant": "回家導航",
+  "ko": "홈 내비",
+  "zh-Hans": "回家导航"
+ },
+ "MainMenu_Tab_0016": {
+  "ja": "追加コンテンツ",
+  "en": "Downloadable Content",
+  "fr": "Contenu téléchargeable",
+  "it": "Contenuti scaricabili",
+  "de": "Herunterladbare Inhalte",
+  "es": "Contenido descargable",
+  "zh-Hant": "新增內容",
+  "ko": "추가 콘텐츠",
+  "zh-Hans": "新增内容"
+ }
+}

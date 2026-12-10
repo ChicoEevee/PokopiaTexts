@@ -1,0 +1,46 @@
+{
+ "Error_Message_0001": {
+  "ja": "通信エラーが　発生しました<br>時間をあけて　お試しください<br>このエラーが何度も表示される場合は<br>通信環境を　ご確認ください",
+  "en": "Communication error. Please wait and try again.<br>If this error appears repeatedly, please check your<br>connection.",
+  "fr": "Une erreur de communication est survenue.<br>Veuillez patienter et réessayer.<br>Si cette erreur survient plusieurs fois, veuillez<br>vérifier votre connexion.",
+  "it": "Errore di comunicazione. Riprova più tardi.<br>Se l'errore dovesse comparire più volte,<br>verifica la connessione.",
+  "de": "Ein Verbindungsfehler ist aufgetreten.<br>Bitte versuche es später noch einmal.<br>Stelle im Falle von wiederholtem Scheitern bitte<br>sicher, dass eine stabile Internetverbindung vorliegt.",
+  "es": "Se ha producido un error de conexión.<br>Vuelve a intentarlo más tarde.<br>Si el error se sigue produciendo, comprueba<br>tu conexión a internet.",
+  "zh-Hant": "發生連線錯誤。<br>請稍後再次嘗試。<br>若會一再出現這項錯誤訊息，<br>請確認通訊環境。",
+  "ko": "통신 에러가 발생했습니다.<br>시간을 두고 다시 시도해 주십시오.<br>이 에러가 계속해서 표시될 경우에는<br>통신 환경을 확인해 주십시오.",
+  "zh-Hans": "发生连接错误，<br>请稍后重试。<br>若多次出现此错误，<br>请确认网络环境。"
+ },
+ "Error_Message_0002": {
+  "ja": "最大人数を　超えました",
+  "en": "Maximum number of players exceeded.",
+  "fr": "Le nombre maximal de personnes a été dépassé.",
+  "it": "Numero massimo di persone superato.",
+  "de": "Die maximale Spieleranzahl wurde überschritten.",
+  "es": "Se ha superado el número máximo de jugadores.",
+  "zh-Hant": "超過人數上限。",
+  "ko": "최대 인원수를 초과했습니다.",
+  "zh-Hans": "人数已超过上限。"
+ },
+ "Error_Message_0003": {
+  "ja": "レポートのかきこみに　失敗しました<br>空き容量が　不足しています",
+  "en": "Insufficient storage space. Failed to save the game.",
+  "fr": "L'espace de stockage est insuffisant.<br>Impossible de sauvegarder.",
+  "it": "Il salvataggio non è riuscito.<br>Non c'è abbastanza spazio libero in memoria.",
+  "de": "Fehler bei der Sicherung des Spielstandes.<br>Nicht genug Speicherplatz vorhanden.",
+  "es": "No se ha podido guardar la partida porque no hay<br>espacio suficiente.",
+  "zh-Hant": "紀錄儲存失敗。<br>剩餘容量不足。",
+  "ko": "리포트를 기록하지 못했습니다.<br>용량이 부족합니다.",
+  "zh-Hans": "记录写入失败。<br>存储空间不足。"
+ },
+ "Error_Message_0004": {
+  "ja": "レポートのかきこみに　失敗しました<br>連続で失敗する場合は<br>サポートセンターまで　ご連絡ください",
+  "en": "Failed to save the game. If this issue persists, please<br>contact Nintendo Customer Support.",
+  "fr": "La sauvegarde a échoué.<br>Si l'erreur persiste, veuillez contacter l'assistance.",
+  "it": "Il salvataggio non è riuscito.<br>Se l'errore persiste, contatta il servizio di assistenza<br>Nintendo.",
+  "de": "Fehler bei der Sicherung des Spielstandes.<br>Falls dieser Fehler fortbesteht, wende dich bitte<br>an den Kundenservice.",
+  "es": "No se ha podido guardar la partida.<br>Si este error persiste, contacta con el servicio<br>de atención al cliente.",
+  "zh-Hant": "紀錄儲存失敗。<br>若會連續失敗，請洽詢客戶服務。",
+  "ko": "리포트를 기록하지 못했습니다.<br>계속해서 실패할 경우에는<br>고객센터에 문의해 주시기 바랍니다.",
+  "zh-Hans": "记录写入失败。<br>若连续多次写入失败，<br>请咨询客户服务。"
+ }
+}

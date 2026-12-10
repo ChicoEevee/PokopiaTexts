@@ -1,0 +1,222 @@
+{
+ "Story_Event058_0000": {
+  "ja": "<$emotion(4,37)><$voicel(4,7)><$cdef(27)><pname;0></color>　<街:まち>づくり　がんばってるよね！<br><$pkkindfp;1(4)>のお<願:ねが>いも　<聞:き>いてほしいなー！",
+  "en": "<oneline><$emotion(4,37)><$voicel(4,7)>Wow, you’re working really hard on this town,<br><$cdef(27)><pname;0></color>!<slide><br>Can<slide><br>I<slide><br>ask<slide><br>for<slide><br>something too?",
+  "fr": "<$emotion(4,37)><$voicel(4,7)>C'est fou ce que tu travailles duuur pour cette ville,<br><$cdef(27)><pname;0></color> !<clear><br>D'ailleurs, j'voulais te demander un truc... T'aurais un peu<br>de temps pour m'écouter, là, tout de suite ?",
+  "it": "<$emotion(4,37)><$voicel(4,7)>Tu ti dai sempre un sacco da fare per migliorare la città,<br><$cdef(27)><pname;0></color>!<clear><br>Però pensavo... Potresti aiutare anche me con una cosa?",
+  "de": "<oneline><$emotion(4,37)><$voicel(4,7)>Duuu? <$cdef(27)><pname;0></color>? Du machst das SOOO<br>toll<slide><br>mit<slide><br>der<slide><br>Stadt!<slide><br>Kannst<slide><br>du<slide><br>mir<slide><br>auch<slide><br>einen<slide><br>Wunsch<slide><br>erfüllen?",
+  "es": "<oneline><$emotion(4,37)><$voicel(4,7)>¡<$cdef(27)><pname;0></color>! Siempre estás haciendo cosas<br>para mejorar<slide><br>el vecindario, ¿verdad que sí?<clear><br>¡Pues yo también quiero pedirte un favor! ¡¿Porfi?!",
+  "zh-Hant": "<$emotion(4,37)><$voicel(4,7)><$cdef(27)><pname;0></color>，你很努力在打造城鎮對吧！<br>希望你也聽聽我的願望～！",
+  "ko": "<$emotion(4,37)><$voicel(4,7)><$cdef(27)><pname;0></color>, 마을을 열심히 정비 중이지?<br>내 부탁도 들어줘!",
+  "zh-Hans": "<$emotion(4,37)><$voicel(4,7)><$cdef(27)><pname;0></color>，你很努力在建设城镇呢！<br>希望你也能听听我的请求～！"
+ },
+ "Story_Event058_0001": {
+  "ja": "<$emotion(4,8)><$voicel(4,9)>やったー！　<$cdef(27)><pname;0></color>　ありがとー！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>えっとねー　<$pkkindfp;1(4)><br><畑:はたけ>に　<野菜:やさい>を　<植:う>えてほしいの！<slide><br><$emotion(4,14)><$voicel(4,8)><野菜:やさい>は　なんでもいいよ！",
+  "en": "<$emotion(4,8)><$voicel(4,9)>Yayyy, thank you, <$cdef(27)><pname;0></color>!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>So, um, I want you to make a crop field and plant some<br>vegetables! <$emotion(4,14)><$voicel(4,8)>Any kind would work!",
+  "fr": "<$emotion(4,8)><$voicel(4,9)>Génial ! Merci, <$cdef(27)><pname;0></color> !<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Alors en fait, ça serait trop bien si tu faisais pousser<br>des légumes dans un potager...<slide><br><$emotion(4,14)><$voicel(4,8)>N'importe quels légumes !",
+  "it": "<$emotion(4,8)><$voicel(4,9)>Evvivaaa! Grazie, <$cdef(27)><pname;0></color>!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Allora, ehm... Voglio che coltivi delle piante in un campo!<br><$emotion(4,14)><$voicel(4,8)>Mi va bene qualunque tipo di pianta!",
+  "de": "<$emotion(4,8)><$voicel(4,9)>HURRA! Danke, <$cdef(27)><pname;0></color>!!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Aaalso... Du sollst Gemüse in einem Beet anbauen.<br><$emotion(4,14)><$voicel(4,8)>Egal, welches. Hauptsache Gemüse!",
+  "es": "<$emotion(4,8)><$voicel(4,9)>¡Chupi! ¡Eres <gen;-2(el,la)> mejooor!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Lo que quiero es... ¡que hagas un huertito de verdura!<clear><br>Puedes plantar las que más te gusten, <$emotion(4,14)><$voicel(4,8)>que a mí todas<br>me parecen bien.",
+  "zh-Hant": "<$emotion(4,8)><$voicel(4,9)>太好了～！<$cdef(27)><pname;0></color>，謝謝你～！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>就是呀～<br>我希望你在田裡種蔬菜！<slide><br><$emotion(4,14)><$voicel(4,8)>什麼蔬菜都可以喔！",
+  "ko": "<$emotion(4,8)><$voicel(4,9)>만세!<br><$cdef(27)><pname;0></color>, 고마워!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>부탁이 뭐냐면<br>밭에 채소를 심어 줬으면 좋겠어!<slide><br><$emotion(4,14)><$voicel(4,8)>채소의 종류는 뭐든 좋아!",
+  "zh-Hans": "<$emotion(4,8)><$voicel(4,9)>好耶～！<$cdef(27)><pname;0></color>，谢谢你～！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>其实我啊～<br>希望你能在田里种蔬菜！<slide><br><$emotion(4,14)><$voicel(4,8)>什么蔬菜都可以！"
+ },
+ "Story_Event058_0002": {
+  "ja": "<$emotion(4,8)><$voicel(4,9)>やったー！　<$cdef(27)><pname;0></color>　ありがとー！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>えっとねー　<$pkkindfp;1(4)><br><畑:はたけ>に　<野菜:やさい>を　<植:う>えてほしいの！<slide><br><$emotion(4,14)><$voicel(4,8)><野菜:やさい>は　なんでもいいよ！",
+  "en": "<$emotion(4,8)><$voicel(4,9)>Yayyy, thank you, <$cdef(27)><pname;0></color>!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>So, um, I want you to make a crop field and plant some<br>vegetables! <$emotion(4,14)><$voicel(4,8)>Any kind would work!",
+  "fr": "<$emotion(4,8)><$voicel(4,9)>Génial ! Merci, <$cdef(27)><pname;0></color> !<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Alors en fait, ça serait trop bien si tu faisais pousser<br>des légumes dans un potager...<slide><br><$emotion(4,14)><$voicel(4,8)>N'importe quels légumes !",
+  "it": "<$emotion(4,8)><$voicel(4,9)>Evvivaaa! Grazie, <$cdef(27)><pname;0></color>!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Allora, ehm... Voglio che coltivi delle piante in un campo!<br><$emotion(4,14)><$voicel(4,8)>Mi va bene qualunque tipo di pianta!",
+  "de": "<$emotion(4,8)><$voicel(4,9)>HURRA! Danke, <$cdef(27)><pname;0></color>!!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Aaalso... Du sollst Gemüse in einem Beet anbauen.<br><$emotion(4,14)><$voicel(4,8)>Egal, welches. Hauptsache, Gemüse!",
+  "es": "<$emotion(4,8)><$voicel(4,9)>¡Chupi! ¡Eres <gen;-2(el,la)> mejooor!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>Lo que quiero es... ¡que hagas un huertito de verdura!<clear><br>Puedes plantar las que más te gusten, <$emotion(4,14)><$voicel(4,8)>que a mí todas<br>me parecen bien.",
+  "zh-Hant": "<$emotion(4,8)><$voicel(4,9)>太好了～！<$cdef(27)><pname;0></color>，謝謝你～！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>就是呀～<br>我想請你在田裡種蔬菜！<slide><br><$emotion(4,14)><$voicel(4,8)>什麼蔬菜都可以喔！",
+  "ko": "<$emotion(4,8)><$voicel(4,9)>만세!<br><$cdef(27)><pname;0></color>, 고마워!<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>부탁이 뭐냐면<br>밭에 채소를 심어 줬으면 좋겠어!<slide><br><$emotion(4,14)><$voicel(4,8)>채소의 종류는 뭐든 좋아!",
+  "zh-Hans": "<$emotion(4,8)><$voicel(4,9)>好耶～！<$cdef(27)><pname;0></color>，谢谢你～！<clear><br><$comeff(4,14)><$facial(4,1)><$motion(4,666)><$voicel(4,5)>其实我啊～<br>希望你能在田里种蔬菜！<slide><br><$emotion(4,14)><$voicel(4,8)>什么蔬菜都可以！"
+ },
+ "Story_Event058_0003": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)><畑:はたけ>の<場所:ばしょ>は　<$cdef(27)>ポケモンセンター</color>から<br><歩:ある>いて<行:い>けるところが　いいな！<slide><br><$emotion(4,38)><$voicel(4,8)><同:おな>じ<島:しま>の<中:なか>なら　だいじょーぶ！",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Oh, and can you make the crop field somewhere close<br>enough to walk to from the <$cdef(27)>Pokémon Center</color>?<clear><br><$emotion(4,38)><$voicel(4,8)>Anywhere on the same island is OK!",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Ça serait chouette si c'était près du <$cdef(27)>Centre Pokémon</color>.<br>Comme ça, j'pourrais y aller en marchant !<slide><br><$emotion(4,38)><$voicel(4,8)>En fait, tant que c'est sur la même île, tout me vaaa !",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Per il posto, vorrei poterci arrivare a piedi dal<br><$cdef(27)>Centro Pokémon</color>! <$emotion(4,38)><$voicel(4,8)>Insomma, dev'essere sulla stessa isola!",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Aber man muss vom <$cdef(27)>Pokémon-Center </color>zum Beet laufen<br>können. <$emotion(4,38)><$voicel(4,8)>Aaalso... Hauptsache, Gemüse, und Hauptsache,<slide><br>hier auf der Insel!",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Eso sí, ¡quiero que se pueda ir andando al huerto desde<br>el <$cdef(27)>Centro Pokémon</color>! <$emotion(4,38)><$voicel(4,8)>O sea, que estén en la misma islita.",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>田的位置希望可以在<br>能從<$cdef(27)>寶可夢中心</color>走到的地方！<slide><br><$emotion(4,38)><$voicel(4,8)>只要在同一座島上就沒問題！",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>밭은 <$cdef(27)>포켓몬센터</color>에서<br>걸어갈 수 있는 곳에 있으면 좋겠어!<slide><br><$emotion(4,38)><$voicel(4,8)>같은 섬 안에 있다면 문제없을 거야!",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>希望田地可以在能从<br><$cdef(27)>宝可梦中心</color>走到的位置上！<slide><br><$emotion(4,38)><$voicel(4,8)>只要在同一个岛上就没问题！"
+ },
+ "Story_Event058_0004": {
+  "ja": "<$emotion(4,14)><$voicel(4,10)><野菜:やさい>の　<芽:め>が<出:で>てきたら　<教:おし>えてね！<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>てゆうか　タネを<植:う>えたトコに<br><連:つ>れてってくれたら<slide><br><$emotion(4,38)><$voicel(4,10)><$pkkindfp;0(4)>が　<芽:め>を<出:だ>す　お<手伝:てつだ>いしちゃうよ！",
+  "en": "<$emotion(4,14)><$voicel(4,10)>Come tell me when the veggies sprout, OK?<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Or actually, if you take me to where you planted the<br>seeds, <$emotion(4,38)><$voicel(4,10)>I can help make them sprout!",
+  "fr": "<$emotion(4,14)><$voicel(4,10)>Dis-moi quand les légumes auront commencé à pousser !<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Mais attends, maintenant que j'y pense...<br>Si tu m'emmènes là où tu plantes les graines,<slide><br><$emotion(4,38)><$voicel(4,10)>j'pourrai accélérer la croissance de tes plantes !",
+  "it": "<$emotion(4,14)><$voicel(4,10)>Fammi sapere quando le piante germogliano!<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Anzi! Se mi porti dove hai seminato, ti darò una mano<br><$emotion(4,38)><$voicel(4,10)>a farle germogliare!",
+  "de": "<$emotion(4,14)><$voicel(4,10)>Sag Bescheid, wenn das Grüne vom Gemüse aus der Erde<br>guckt, dann geh ich’s mir SOFORT ansehen!<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>Oder halt! Am besten, du bringst mich einfach zum Beet,<br>wenn du die Samen ausgesät hast, dann helfe ich dir,<slide><br><$emotion(4,38)><$voicel(4,10)>damit das Grüne rauskommt!",
+  "es": "<$emotion(4,14)><$voicel(4,10)>Cuando las semillas empiecen a dar brotes, ¡avísame!<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>O, bueno, mejor llévame adonde las hayas plantado,<br><$emotion(4,38)><$voicel(4,10)>¡y yo te ayudo a que crezcan!",
+  "zh-Hant": "<$emotion(4,14)><$voicel(4,10)>如果蔬菜的芽長出來了，要告訴我喔！<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>或者如果你帶我去<br>種了種子的地方，<slide><br><$emotion(4,38)><$voicel(4,10)>我就會幫忙讓種子發芽喔！",
+  "ko": "<$emotion(4,14)><$voicel(4,10)>채소의 싹이 돋아나면 알려 줘!<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>아니면 씨앗을 심은 곳에<br>데려가 줘.<slide><br><$emotion(4,38)><$voicel(4,10)>그럼 내가 싹이 돋아나게 도와줄게!",
+  "zh-Hans": "<$emotion(4,14)><$voicel(4,10)>等蔬菜发芽了，记得告诉我哦！<clear><br><$comeff(4,14)><$motion(4,805)><$voicel(4,5)>不如说，如果你带我去<br>种下种子的地方，<slide><br><$emotion(4,38)><$voicel(4,10)>我就会帮忙让种子发芽哦！"
+ },
+ "Story_Event058_0009": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)><畑:はたけ>に　<野菜:やさい>を　<植:う>えてほしいなー！<br>そんで　<芽:め>が<出:で>るところを　<見:み>たい！",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>I want you to make a crop field and plant some vegetables!<br>And then I wanna see the sprouts!",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>J'aimerais que tu plantes des légumes dans un potager !<br>J'veux voir c'que ça donnera quand ça commencera à<slide><br>germer !",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Coltiva delle piante in un campo, dai! E poi voglio anche<br>vedere come germogliano!",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Ich will, dass du Gemüse in einem Beet anpflanzt.<br>Und dann will ich sehen, wie es grün sprießt!",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>¡Haz un huerto de verdurita, porfiii! ¡Quiero ver cómo<br>salen los brotes de la tierra!",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>我想請你在田裡種蔬菜～！<br>然後我想看種子發芽！",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>밭에 채소를 심어 줬으면 좋겠어!<br>그리고 싹이 돋아나는 걸 보고 싶어!",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>希望你能在田里种蔬菜～！<br>然后我想看种子发芽！"
+ },
+ "Story_Event058_0010": {
+  "ja": "<$emotion(4,14)><$voicel(4,7)><畑:はたけ>の<場所:ばしょ>は　<$cdef(27)>ポケモンセンター</color>から<br><歩:ある>いて<行:い>けるところ！",
+  "en": "<$emotion(4,14)><$voicel(4,7)>Please make the crop field close enough to walk to<br>from the <$cdef(27)>Pokémon Center</color>!",
+  "fr": "<$emotion(4,14)><$voicel(4,7)>Faudrait que ce soit dans un endroit pas loin du <$cdef(27)>Centre<br>Pokémon</color>, comme ça j'aurais qu'à marcher pour y aller !",
+  "it": "<$emotion(4,14)><$voicel(4,7)>Il campo coltivato lo voglio in un posto che si può<br>raggiungere a piedi dal <$cdef(27)>Centro Pokémon</color>!",
+  "de": "<$emotion(4,14)><$voicel(4,7)>Und Hauptsache, ich kann vom <$cdef(27)>Pokémon-Center </color>aus zu<br>Fuß zum Beet hin.",
+  "es": "<$emotion(4,14)><$voicel(4,7)>Ah, y si se puede llegar caminando desde el <$cdef(27)>Centro<br>Pokémon</color>, ¡mejor que mejor!",
+  "zh-Hant": "<$emotion(4,14)><$voicel(4,7)>田的位置要在<br>能從<$cdef(27)>寶可夢中心</color>走到的地方！",
+  "ko": "<$emotion(4,14)><$voicel(4,7)>밭은 <$cdef(27)>포켓몬센터</color>에서<br>걸어갈 수 있는 곳!",
+  "zh-Hans": "<$emotion(4,14)><$voicel(4,7)>田地要在能从<$cdef(27)>宝可梦中心<br></color>走到的位置上！"
+ },
+ "Story_Event058_0011": {
+  "ja": "<$emotion(4,38)><$voicel(4,9)>タネを<植:う>えた　<畑:はたけ>まで　<連:つ>れてってくれたら<br><$pkkindfp;0(4)>が　<芽:め>を<出:だ>す　お<手伝:てつだ>いしちゃうよ！",
+  "en": "<$emotion(4,38)><$voicel(4,9)>And if you take me to where you planted the seeds, I can<br>help make them sprout!",
+  "fr": "<$emotion(4,38)><$voicel(4,9)>En fait, si tu m'emmènes voir l'endroit où tu auras planté<br>les graines, je pourrais même t'aider à les faire germer !",
+  "it": "<$emotion(4,38)><$voicel(4,9)>E se mi porti nel posto dove hai seminato le piante,<br>ti aiuto a farle germogliare!",
+  "de": "<$emotion(4,38)><$voicel(4,9)>Wenn du mich zu der Stelle bringst, wo du die Samen<br>ausgesät hast, dann helfe ich dir, damit das Gemüse<slide><br>VIIIEL schneller wächst!",
+  "es": "<$emotion(4,38)><$voicel(4,9)>Si me llevas a ver dónde has plantado las semillas,<br>¡yo te ayudo a que crezcan!",
+  "zh-Hant": "<$emotion(4,38)><$voicel(4,9)>如果你帶我去種了種子的田，<br>我就會幫忙讓種子發芽喔！",
+  "ko": "<$emotion(4,38)><$voicel(4,9)>씨앗을 심은 밭에 데려가 주면<br>내가 싹이 돋아나게 도와줄게!",
+  "zh-Hans": "<$emotion(4,38)><$voicel(4,9)>如果带我去种了种子的田里，<br>我就会帮忙让种子发芽哦！"
+ },
+ "Story_Event058_0014": {
+  "ja": "<$emotion(4,38)><$voicel(4,9)>わーい！　ステキな<畑:はたけ>が　できたねー！<br>やっぱり　<野菜:やさい>って　かわいいよねー！<slide><br><$emotion(4,50)><$voicel(4,8)><$cdef(27)><pname;0></color>　ありがとー！",
+  "en": "<$emotion(4,38)><$voicel(4,9)>Yippee! You made such a great crop field! Awww, the<br>veggies are so CUTE! <$emotion(4,50)><$voicel(4,8)>Thank you, thank you!",
+  "fr": "<$emotion(4,38)><$voicel(4,9)>Ouaaah ! Il est trop beau, ce potager !<br>Les légumes, ça me fait vraiment craquer !<slide><br><$emotion(4,50)><$voicel(4,8)>Merci, <$cdef(27)><pname;0></color> !",
+  "it": "<$emotion(4,38)><$voicel(4,9)>Sìììì! È venuto fuori un campo bellissimo! Le piante sono<br>proprio carine! <$emotion(4,50)><$voicel(4,8)>Grazie, <$cdef(27)><pname;0></color>!",
+  "de": "<$emotion(4,38)><$voicel(4,9)>BOAH! Da hast du ja ein tolles Beet angelegt!!<br>Ich liiiebe Gemüse! Gemüse ist einfach superniedlich!<slide><br><$emotion(4,50)><$voicel(4,8)>Danke, <$cdef(27)><pname;0></color>!!",
+  "es": "<$emotion(4,38)><$voicel(4,9)>¡Ualaaa! ¡Qué huerto más bonitooo! Es que no hay nada<br>más chuli que un montón de verduritas.<clear><br><$emotion(4,50)><$voicel(4,8)>¡Graciaaas, <$cdef(27)><pname;0></color>!",
+  "zh-Hant": "<$emotion(4,38)><$voicel(4,9)>哇～！你耕出了好棒的田～！<br>蔬菜果然好可愛呀～！<slide><br><$emotion(4,50)><$voicel(4,8)><$cdef(27)><pname;0></color>，謝謝你～！",
+  "ko": "<$emotion(4,38)><$voicel(4,9)>와! 멋진 밭이네!<br>역시 채소는 귀엽다니까!<slide><br><$emotion(4,50)><$voicel(4,8)><$cdef(27)><pname;0></color>, 고마워!",
+  "zh-Hans": "<$emotion(4,38)><$voicel(4,9)>哇～！你做出了好棒的田地～！<br>蔬菜果然好可爱呢～！<slide><br><$emotion(4,50)><$voicel(4,8)><$cdef(27)><pname;0></color>，谢谢你～！"
+ },
+ "Story_Event058_0036": {
+  "ja": "<$emotion(4,29)><$voicel(4,5)>あ　<$cdef(27)><pname;0></color>～<br>ちょっと　<聞:き>いてくれるかな～？",
+  "en": "<oneline><$emotion(4,29)><$voicel(4,5)>Oh, heyyy, <$cdef(27)><pname;0></color>. I wanted to talk<br>to<slide><br>you<slide><br>about something...",
+  "fr": "<$emotion(4,29)><$voicel(4,5)>Aaah, <$cdef(27)><pname;0></color> !<br>Je peux t'embêter un instant ?",
+  "it": "<$emotion(4,29)><$voicel(4,5)>Ah... <$cdef(27)><pname;0></color>, posso chiederti una cosa?",
+  "de": "<$emotion(4,29)><$voicel(4,5)>Huhuuu, <$cdef(27)><pname;0></color>.<br>Hast du gerade mal einen Moment Zeit für mich?",
+  "es": "<$emotion(4,29)><$voicel(4,5)>Ah, <$cdef(27)><pname;0></color>, ¿me escuchas una cosa?",
+  "zh-Hant": "<$emotion(4,29)><$voicel(4,5)>啊，<$cdef(27)><pname;0></color>～<br>可以聽我說一件事嗎～？",
+  "ko": "<$emotion(4,29)><$voicel(4,5)>아, <$cdef(27)><pname;0></color><br>잠깐 이야기 좀 들어 줄래?",
+  "zh-Hans": "<$emotion(4,29)><$voicel(4,5)>啊，<$cdef(27)><pname;0></color>～<br>能稍微听我说件事吗～？"
+ },
+ "Story_Event058_0037": {
+  "ja": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)><$pkkindfp;0(4)>ね～　お<日様:ひさま>を<見:み>ながら　<飛:と>ぶのが<br><好:す>きなんだけど　<早起:はやお>きが<苦手:にがて>で<slide><br><$emotion(4,51)><$voicel(4,4)>よく　<寝坊:ねぼう>しちゃうんだよね～",
+  "en": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>I really like to fly around while the sun’s out, but I always<br>oversleeeeeep because <$emotion(4,51)><$voicel(4,4)>I’m so bad at waking up earlyyy...",
+  "fr": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>Tu sais ce que j'aime, moi ? Bah c'est voler en admirant<br>le soleil ! Le problème, c'est que j'suis pas du matin !<slide><br><$emotion(4,51)><$voicel(4,4)>J'suis plutôt du genre à faire la grasse mat', même !",
+  "it": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>Sai, a me piace tanto guardare il sole mentre volo...<br>Però faccio fatica ad alzarmi presto, eh.<slide><br><$emotion(4,51)><$voicel(4,4)>Dormo spesso fino a tardi...",
+  "de": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>Weißt du... Ich hab echt voooll gern die Sonne im Blick,<br>wenn ich so durch die Lüfte segle. Und der frühe Drache<slide><br>fängt ja auch den Wurm und so...<clear><br><$emotion(4,51)><$voicel(4,4)>Aber früh aufstehen liegt mir einfach nicht, ich verschlafe<br>aaandauernd.",
+  "es": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>Verás, maj<gen;-2(o,a)>, tengo un problema. Yo es que soy muuuy<br>aficionad<gen;-3(o,a)> a ver el amanecer mientras surco los cielos.<clear><br><$emotion(4,51)><$voicel(4,4)>Pero me cuesta madrugar... La mitad de los días me paso<br>la mañana roncando, ¡y así no hay manera!",
+  "zh-Hant": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>我呀～很喜歡邊看太陽邊飛，<br>但我不擅長早起，<slide><br><$emotion(4,51)><$voicel(4,4)>常常會睡過頭～",
+  "ko": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>난 말이야 해님을 보면서 나는 걸 좋아하는데<br>일찍 일어나는 건 잘 못해서<slide><br><$emotion(4,51)><$voicel(4,4)>자주 늦잠을 자 버리거든",
+  "zh-Hans": "<$comeff(4,9)><$motion(4,806)><$voicel(4,5)>我呀～很喜欢望着太阳飞行，<br>但我不擅长早起，<slide><br><$emotion(4,51)><$voicel(4,4)>经常睡过头～"
+ },
+ "Story_Event058_0038": {
+  "ja": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)><$cdef(27)><fqty(1)><$ifull(1702)></color>っていう　キカイがあれば<br><早起:はやお>きできるって　<聞:き>いたんだけど･･･<clear><br><$emotion(4,29)><$voicel(4,7)><$cdef(27)><pname;0>　<fqty(1)><$ifull(1702)></color>を　<$cdef(27)>５</color><個:こ><br><手:て>に<入:い>れられないかな～？",
+  "en": "<oneline><$comeff(4,14)><$motion(4,666)><$voicel(4,5)>I heard those <$cdef(27)><fqty(1)><$ifull(1702)> </color>things the huuumans<br>used help you wake up earlyyy, so...<clear><br><$emotion(4,29)><$voicel(4,7)>Could you bring me <$cdef(27)>five</color> <$cdef(27)><fqty(2)><$ifull(1702)></color>,<br><$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>On m'a dit que si j'avais un <$cdef(27)><fqty(1)><$ifull(1702)></color>, ça pourrait m'aider<br>à me lever tôt...<clear><br><$emotion(4,29)><$voicel(4,7)>Alors, j'voulais te demander un service,<br><$cdef(27)><pname;0></color>...<clear><br>Tu veux bien m'aider à dégoter <$cdef(27)>cinq <fqty(2)><$ifull(1702)></color> ?<br>S'te plaît !",
+  "it": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Ho sentito che se usi una cosa chiamata <$cdef(27)><fqty(1)><$ifull(1702)> </color>riesci<br>a svegliarti presto...<clear><br><$emotion(4,29)><$voicel(4,7)>Quindi, non è che potresti procurarmi <$cdef(27)>cinque <fqty(2)><$ifull(1702)></color>?",
+  "de": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Also, ich hab gehört, es gibt da ein praktisches Ding,<br>das <$cdef(27)><fqty(1)><$ifull(1702)> </color>heißt. Das hilft einem, früh aufzustehen.<clear><br><$emotion(4,29)><$voicel(4,7)>Meinst du, du könntest mir <$cdef(27)>5</color> solcher <$cdef(27)><fqty(2)><$ifull(1702)><br></color>besorgen?",
+  "es": "<oneline><$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Me han contado por ahí que hay un trasto que se llama<br><$cdef(27)><fqty(1)><$ifull(1702)> </color>que viene que ni pintado para madrugar...<clear><br><$emotion(4,29)><$voicel(4,7)><$cdef(27)><pname;0></color>, tú que eres tan simpátic<gen;-2(o,a)> y<br>tienes de todo,<slide><br>¿no podrías conseguirme<slide><br><$cdef(27)>5 <fqty(2)><$ifull(1702)></color>?",
+  "zh-Hant": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>聽說如果有叫做<$cdef(27)><fqty(1)><$ifull(1702)></color>的機器，<br>就能夠早起了……<clear><br><$emotion(4,29)><$voicel(4,7)><$cdef(27)><pname;0></color>，你有辦法<br>拿到<$cdef(27)>5</color>個<$cdef(27)><fqty(1)><$ifull(1702)></color>嗎～？",
+  "ko": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)><$cdef(27)><fqty(1)><$ifull(1702)></color>라는 기계가 있으면<br>일찍 일어날 수 있다고 들었는데...<clear><br><$emotion(4,29)><$voicel(4,7)><$cdef(27)><pname;0> <fqty(1)><$ifull(1702)></color> <$cdef(27)>5</color>개를<br>손에 넣을 수 없으려나?",
+  "zh-Hans": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>我听说只要有名叫<$cdef(27)><fqty(1)><$ifull(1702)></color>的机器，<br>就能够早起了……<clear><br><$emotion(4,29)><$voicel(4,7)><$cdef(27)><pname;0></color>，你有办法<br>获得<$cdef(27)>5</color>个<$cdef(27)><fqty(1)><$ifull(1702)></color>吗～？"
+ },
+ "Story_Event058_0039": {
+  "ja": "<$emotion(4,38)><$voicel(4,9)>ありがとう　<$cdef(27)><pname;0></color>～！<br><$cdef(27)><fqty(1)><$ifull(1702)></color>が　<$cdef(27)>５</color><個:こ>もあれば<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>ぜったい　<早起:はやお>きできちゃうよ～！",
+  "en": "<oneline><$emotion(4,38)><$voicel(4,9)>Thaaanks, <$cdef(27)><pname;0></color>. With <$cdef(27)>five<br><fqty(2)><$ifull(1702)></color>,<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>I’ll<slide><br>never<slide><br>oversleep agaaaiiin...",
+  "fr": "<$emotion(4,38)><$voicel(4,9)>T'es une crème, <$cdef(27)><pname;0></color> !<br>Quand j'aurai mes <$cdef(27)>cinq <fqty(2)><$ifull(1702)></color> pour me tirer du lit,<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>je serai enfin du matin !",
+  "it": "<$emotion(4,38)><$voicel(4,9)>Ma grazie, <$cdef(27)><pname;0></color>!<clear><br>Con <$cdef(27)>cinque <fqty(2)><$ifull(1702)> </color><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>riuscirò ad alzarmi presto<br>di sicuuuro, eh...",
+  "de": "<$emotion(4,38)><$voicel(4,9)>Danke, <$cdef(27)><pname;0></color>!<br>Wenn ich <$cdef(27)>5</color> <$cdef(27)><fqty(2)><$ifull(1702)> </color>habe, wach ich gaaarantiert auf.<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>Doppelt hält besser und fünffach erst recht, hehe.",
+  "es": "<$emotion(4,38)><$voicel(4,9)>Ay, graaacias, ¡eres más maj<gen;-2(o,a)> que las monevitas!<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>A ver si con <$cdef(27)>5</color> <$cdef(27)><fqty(2)><$ifull(1702)> </color>consigo por fin abrir<br>los ojicos a una hora decente, que esto no puede ser.",
+  "zh-Hant": "<$emotion(4,38)><$voicel(4,9)>謝謝你，<$cdef(27)><pname;0></color>～！<br>只要<$cdef(27)><fqty(1)><$ifull(1702)></color>有<$cdef(27)>5</color>個這麼多，<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>我就一定能早起了～！",
+  "ko": "<$emotion(4,38)><$voicel(4,9)>고마워, <$cdef(27)><pname;0></color>!<br><$cdef(27)><fqty(1)><$ifull(1702)></color>가 <$cdef(27)>5</color>개나 있으면<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>반드시 일찍 일어날 수 있을 거야!",
+  "zh-Hans": "<$emotion(4,38)><$voicel(4,9)>谢谢你，<$cdef(27)><pname;0></color>～！<br>只要有<$cdef(27)>5</color>个<$cdef(27)><fqty(1)><$ifull(1702)></color>，<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>我一定就能早起了～！"
+ },
+ "Story_Event058_0040": {
+  "ja": "<$emotion(4,38)><$voicel(4,10)>うん　<念:ねん>には<念:ねん>を<入:い>れてね～<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1702)></color>が　<$cdef(27)>５</color><個:こ>もあれば<br>ぜったい　<早起:はやお>きできると<思:おも>うんだ～",
+  "en": "<$emotion(4,38)><$voicel(4,10)>Yeahhh, you know... Just to be saaafe...<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>With <$cdef(27)>five <fqty(2)><$ifull(1702)></color>, I’ll probably definitely be able<br>to wake up earlyyy...",
+  "fr": "<$emotion(4,38)><$voicel(4,10)>C'est juste au cas où j'aurais une petite panne d'oreiller.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Quand j'aurai <$cdef(27)>cinq <fqty(2)><$ifull(1702)></color>, je serai enfin du matin !",
+  "it": "<$emotion(4,38)><$voicel(4,10)>Eh, già! Non si è mai troppo previdenti, eh.<clear><br>Con <$cdef(27)>cinque <fqty(2)><$ifull(1702)> </color><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>riuscirò ad alzarmi presto<br>di sicuuuro...",
+  "de": "<$emotion(4,38)><$voicel(4,10)>Ja, ich will auf Nummer sicher gehen.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Wenn ich <$cdef(27)>5</color> <$cdef(27)><fqty(2)><$ifull(1702)> </color>habe, wach ich gaaarantiert auf.<br>Doppelt hält besser und fünffach erst recht, hehe.",
+  "es": "<$emotion(4,38)><$voicel(4,10)>Sí, <gen;-2(hombre,mujer)>, que más vale tener unos pocos de repuesto,<br>por lo que pueda pasar.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>A ver si con <$cdef(27)>5</color> <$cdef(27)><fqty(2)><$ifull(1702)> </color>consigo por fin abrir<br>los ojicos a una hora decente, que esto no puede ser.",
+  "zh-Hant": "<$emotion(4,38)><$voicel(4,10)>嗯，為了保險起見呀～<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>只要<$cdef(27)><fqty(1)><$ifull(1702)></color>有<$cdef(27)>5</color>個這麼多，<br>我就一定能早起了～！",
+  "ko": "<$emotion(4,38)><$voicel(4,10)>응, 만일의 만일을 대비해서 말이야<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1702)></color>가 <$cdef(27)>5</color>개나 있으면<br>반드시 일찍 일어날 수 있을 것 같아",
+  "zh-Hans": "<$emotion(4,38)><$voicel(4,10)>嗯，要万无一失才行嘛～<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,7)>只要有<$cdef(27)>5</color>个<$cdef(27)><fqty(1)><$ifull(1702)></color>，<br>我一定就能早起了～"
+ },
+ "Story_Event058_0041": {
+  "ja": "<$emotion(4,14)><$voicel(4,5)>そういえば　<$cdef(27)>ポケセン</color>の<近:ちか>くを　<飛:と>んでたときに<br><$cdef(27)><島:しま>の<裏:うら>がわの　<洞窟:どうくつ></color>から<slide><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>ヘンな<音:おと>が　<聞:き>こえたんだよね～<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>あれって　ひょっとしたら<br><$cdef(27)><fqty(1)><$ifull(1702)></color>の　<音:おと>かも～？",
+  "en": "<$emotion(4,14)><$voicel(4,5)>Actuallyyy, when I was flying over by the <$cdef(27)>Pokémon Center</color>,<br>I think I heard a weeeiiird noise coming from the <$comeff(4,10)><$motion(4,806)><$voicel(4,8)><$cdef(27)>cave<slide><br>on the back side of the island</color>...<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Do you think that could’ve been an <$cdef(27)><fqty(1)><$ifull(1702)></color>?",
+  "fr": "<$emotion(4,14)><$voicel(4,5)>Hé, mais j'y pense... ! L'autre jour, j'étais en train<br>de planer pas loin du <$cdef(27)>Centre Pokémon</color> quand j'ai entendu<slide><br>un bruit qui venait d'<$cdef(27)>une grotte en dessous de l'île</color> !<clear><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>C'était un son vraiment hyper bizarre...<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>C'était p'têt' la sonnerie d'un <$cdef(27)><fqty(1)><$ifull(1702)></color>... ?",
+  "it": "<$emotion(4,14)><$voicel(4,5)>Ora che ci penso... Mentre volavo vicino al <$cdef(27)>Centro<br>Pokémon</color>, mi è sembrato di sentire uno straaano suono<slide><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>provenire dalla <$cdef(27)>grotta dall'altra parte dell'isola</color>.<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Non è che magari era il suono di una <$cdef(27)><fqty(1)><$ifull(1702)></color>, eh?",
+  "de": "<$emotion(4,14)><$voicel(4,5)>Da fällt mir ein, als ich neulich am <$cdef(27)>Pokémon-Center<br></color>vorbeigeflogen bin, habe ich aus der <$cdef(27)>Höhle auf der<slide><br>Unterseite der Insel </color><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>ein seeeltsames Geräusch gehört.<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Weiß nicht, was das war, aber davon würde ich garantiiiert<br>aufwachen. Vielleicht war das ja so ein <$cdef(27)><fqty(1)><$ifull(1702)></color>?",
+  "es": "<$emotion(4,14)><$voicel(4,5)>Ay, a todo esto... Antes he pasado volando bien cerquica<br>del <$cdef(27)>Centro Pokémon</color> <$comeff(4,10)><$motion(4,806)><$voicel(4,8)>y he escuchado un ruido muuuy raro<slide><br>que salía de la <$cdef(27)>cueva que hay por detrás de la isla</color>.<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>¿Tú crees que ha podido ser el <$cdef(27)><fqty(1)><$ifull(1702)></color> de alguien<br>que se ha quedado sopa?",
+  "zh-Hant": "<$emotion(4,14)><$voicel(4,5)>對了，我飛到<$cdef(27)>寶可夢中心</color>附近的時候，<br>聽到有奇怪的聲音<slide><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>從<$cdef(27)>島嶼背面的洞窟</color>傳出來～<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>那說不定就是<br><$cdef(27)><fqty(1)><$ifull(1702)></color>的聲音～？",
+  "ko": "<$emotion(4,14)><$voicel(4,5)>그러고 보니 <$cdef(27)>포켓몬센터</color> 근처를 날고 있을 때<br><$cdef(27)>섬 뒤쪽의 동굴</color>에서<slide><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>이상한 소리를 들었는데<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>어쩌면 그게<br><$cdef(27)><fqty(1)><$ifull(1702)></color> 소리일지도 모르겠네?",
+  "zh-Hans": "<$emotion(4,14)><$voicel(4,5)>对了，记得飞过<$cdef(27)>宝可梦中心</color>附近的时候，<br>我从<$cdef(27)>岛背面的洞窟</color>里<slide><br><$comeff(4,10)><$motion(4,806)><$voicel(4,8)>听到了奇怪的声音～<clear><br><$comeff(4,6)><$motion(4,666)><$voicel(4,5)>那个说不定就是<br><$cdef(27)><fqty(1)><$ifull(1702)></color>的声音～？"
+ },
+ "Story_Event058_0042": {
+  "ja": "<$emotion(4,41)><$voicel(4,3)><$pkkindfp;0(4)>は　カラダが<大:おお>きすぎて<br><洞窟:どうくつ>に　<入:はい>れなかったけど<clear><br><$emotion(4,38)><$voicel(4,9)><$cdef(27)><pname;1></color>なら　<$cdef(27)><$sklfull(11)></color>を　うまく<使:つか>えば<br>きっと　<入:はい>れるから　<探:さが>してみてよ～<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)><洞窟:どうくつ>の　<近:ちか>くには　<滝:たき>が<流:なが>れてたよ～",
+  "en": "<$emotion(4,41)><$voicel(4,3)>I’m too biiig, so I couldn’t fit inside the cave...<clear><br><$emotion(4,38)><$voicel(4,9)>But I bet you could use <$cdef(27)><$sklfull(11)> </color>to get in. You should<br>go look fooor it...<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>It was over near a waterfall...",
+  "fr": "<$emotion(4,41)><$voicel(4,3)>Moi, avec la carrure que j'ai, j'ai pas pu entrer<br>dans la grotte pour vérifier.<clear><br><$emotion(4,38)><$voicel(4,9)>Mais toi, tu pourrais y aller en utilisant <$cdef(27)><$sklfull(11)></color>.<br>Tu veux pas aller y jeter un œil ?<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>C'était près d'une cascade, j'me souviens !",
+  "it": "<$emotion(4,41)><$voicel(4,3)>Io sono troppo gross<gen;-3(o,a)> e dentro la grotta non ci entro<br>manco per miracolo...<clear><br><$emotion(4,38)><$voicel(4,9)>Però tu sì che riusciresti a infilarti, con una bella<br><$cdef(27)><$sklfull(11)></color>, eh! Allora? Ci daresti un'occhiata?<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>Ricordo che c'era una cascata vicino...",
+  "de": "<$emotion(4,41)><$voicel(4,3)>Ich bin zu groß für die Höhle, darum konnte ich nicht<br>selbst nachsehen.<clear><br><$emotion(4,38)><$voicel(4,9)>Aber bei deiner Größe müsstest du durch geschicktes<br><$cdef(27)><$sklfull(11)> </color>eigentlich probleeemlos in die Höhle kommen.<clear><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>Ach, ganz in der Nähe ist übrigens auch ein voll<br>chilliger Wasserfall.",
+  "es": "<$emotion(4,41)><$voicel(4,3)>Yo, como soy bien grandot<gen;-3(e,a)>, no entro en esa cueva<br>ni con alguien empujándome, ya te lo digo.<clear><br><$emotion(4,38)><$voicel(4,9)>Pero tú podrías usar <$cdef(27)><$sklfull(11)></color> para colarte, así que ve<br>a echar un vistacico. <$comeff(4,9)><$motion(4,806)><$voicel(4,8)>¡Hay una cascada muy cerca de allí!",
+  "zh-Hant": "<$emotion(4,41)><$voicel(4,3)>我的體型太大了，<br>所以沒有進到洞窟裡面過。<clear><br><$emotion(4,38)><$voicel(4,9)>如果<$cdef(27)><pname;1></color>你能熟練使用<$cdef(27)><$sklfull(11)></color>，<br>一定進得去，你去找找看吧～<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>我記得洞窟附近有瀑布喔～",
+  "ko": "<$emotion(4,41)><$voicel(4,3)>나는 몸이 너무 커서<br>동굴에 들어가지 못했지만<clear><br><$emotion(4,38)><$voicel(4,9)><$cdef(27)><pname;1></color><ko(1)> <$cdef(27)><$sklfull(11)></color>을 잘 활용하면<br>분명 들어갈 수 있을 테니까 찾아봐<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>동굴 근처에는 폭포가 흐르고 있었어",
+  "zh-Hans": "<$emotion(4,41)><$voicel(4,3)>我的身体太大了，<br>进不了洞窟。<clear><br><$emotion(4,38)><$voicel(4,9)>但如果<$cdef(27)><pname;1></color>你能活用<$cdef(27)><$sklfull(11)></color>，<br>就一定能进去的，所以你去找找看吧～<slide><br><$comeff(4,9)><$motion(4,806)><$voicel(4,8)>在那洞窟的附近有瀑布哦～"
+ },
+ "Story_Event058_0048": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1702)></color>を　<$cdef(27)>５</color><個:こ>　<待:ま>ってるね～<clear><br><$emotion(4,38)><$voicel(4,10)><$cdef(27)>５</color><個:こ>とも　<$pkkindfp;0(4)>の　すみかの<近:ちか>くに<br><置:お>いてもらえると　<助:たす>かりま～す",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>I’ll be waiting patiently for my <$cdef(27)>five <fqty(2)><$ifull(1702)></color>...<clear><br><$emotion(4,38)><$voicel(4,10)>If you could put all <$cdef(27)>fiiive </color>near my home, that would be<br>really greeeaaat.",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Il me tarde d'avoir mes <$cdef(27)>cinq <fqty(2)><$ifull(1702)></color> !<clear><br><$emotion(4,38)><$voicel(4,10)>Tu pourras les déposer près de là où je vis quand tu les<br>auras trouvés, s'il te plaît ?",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Attendo con caaalma che mi porti quelle<br><$cdef(27)>cinque <fqty(2)><$ifull(1702)></color>!<clear><br><$emotion(4,38)><$voicel(4,10)>Mi faresti un graaan favore se me le lasciassi tutte<br>vicino casa, eh.",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Besorg mir <$cdef(27)>5</color> <$cdef(27)><fqty(1)><$ifull(1702)></color>, ja? Ich freu mich schooon.<clear><br><$emotion(4,38)><$voicel(4,10)>Ach, und kannst du alle <$cdef(27)>5 </color>in der Nähe meiner Bleibe<br>aufstelleeen? Dankeee...",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Aquí me tienes esperando esos <$cdef(27)>5</color> <$cdef(27)><fqty(2)><$ifull(1702)></color>.<clear><br><$emotion(4,38)><$voicel(4,10)>Cuando puedas, déjamelos cerca de mi casica, maj<gen;-2(o,a)>,<br>que así los tengo a mano.",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>我等你拿到<$cdef(27)>5</color>個<$cdef(27)><fqty(1)><$ifull(1702)></color>喔～<clear><br><$emotion(4,38)><$voicel(4,10)>如果<$cdef(27)>5</color>個都能放在我的住處附近，<br>那就幫大～忙了。",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)><$cdef(27)><fqty(1)><$ifull(1702)></color> <$cdef(27)>5</color>개, 기다리고 있을게<clear><br><$emotion(4,38)><$voicel(4,10)><$cdef(27)>5</color>개 전부 내 보금자리 근처에<br>놔 주면 고맙겠어",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>我等着你拿到<$cdef(27)>5</color>个<$cdef(27)><fqty(1)><$ifull(1702)></color>哦～<clear><br><$emotion(4,38)><$voicel(4,10)>要是能把<$cdef(27)>5</color>个都放到<br>我的住处附近就帮大忙了～"
+ },
+ "Story_Event058_0049": {
+  "ja": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>そういえば　<$cdef(27)>ポケセン</color>の<近:ちか>くを　<飛:と>んでたときに<br><$cdef(27)><島:しま>の<裏:うら>がわに　<洞窟:どうくつ>がある</color>のを<見:み>つけたんだ～<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>あの<洞窟:どうくつ>に　<$cdef(27)><fqty(1)><$ifull(1702)></color>が<br>あるんじゃないかな～",
+  "en": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>When I was flying near the <$cdef(27)>Pokémon Center</color>, I actually<br>found a <$cdef(27)>cave on the baaack side of the island</color>...<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>I bet you could find some <$cdef(27)><fqty(2)><$ifull(1702)> </color>in theeere...",
+  "fr": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>D'ailleurs, à ce propos... J'ai trouvé une <$cdef(27)>grotte en dessous<br>de l'île</color> quand je volais pas loin du <$cdef(27)>Centre Pokémon</color>.<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>C'est possible qu'il y ait des <$cdef(27)><fqty(2)><$ifull(1702)> </color>là-dedans...<br>Enfin, j'pense !",
+  "it": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Ora che ci penso, ho notato <$cdef(27)>una grotta dall'altra parte<br>dell'isola</color> mentre volavo nei pressi del <$cdef(27)>Centro Pokémon</color>...<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>Forse lì potrebbero esserci delle <$cdef(27)><fqty(2)><class><$ifull(1702)></color>, eh!",
+  "de": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Als ich neulich am <$cdef(27)>Pokémon-Center </color>vorbeigeflogen bin,<br>hab ich diese <$cdef(27)>Höhle auf der Unterseite der Insel </color>entdeckt.<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>Iiirgendwie hab ich den Verdacht, da könnten <$cdef(27)><fqty(2)><$ifull(1702)><br></color>drin sein...",
+  "es": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Al pasar volando bien cerquica del <$cdef(27)>Centro Pokémon</color><br>me percaté de que <$cdef(27)>hay una cueva al otro lado de la isla</color>.<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>Me pregunto si en sus profundidades habrá algún que<br>otro <$cdef(27)><fqty(1)><$ifull(1702)></color>...",
+  "zh-Hant": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>對了，我飛到<$cdef(27)>寶可夢中心</color>附近的時候，<br>發現<$cdef(27)>島嶼背面有個洞窟</color>喔～<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)><$cdef(27)><fqty(1)><$ifull(1702)></color>會不會<br>就在那個洞窟裡呀～",
+  "ko": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>그러고 보니 <$cdef(27)>포켓몬센터</color> 근처를 날고 있을 때<br><$cdef(27)>섬 뒤쪽에 동굴이 있는</color> 걸 발견했어<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>그 동굴에 <$cdef(27)><fqty(1)><$ifull(1702)></color>가<br>있지 않을까",
+  "zh-Hans": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>对了，记得飞过<$cdef(27)>宝可梦中心</color>附近的时候，<br>我发现<$cdef(27)>岛背面有个洞窟</color>～<clear><br><$comeff(4,14)><$motion(4,666)><$voicel(4,8)>那个洞窟里<br>说不定有<$cdef(27)><fqty(1)><$ifull(1702)></color>哦～"
+ },
+ "Story_Event058_0054": {
+  "ja": "<$emotion(4,1)><$voicel(4,9)><$cdef(27)><pname;0></color>　<$cdef(27)><fqty(1)><$ifull(1702)></color><br>ありがとね～！<slide><br><$emotion(4,60)><$voicel(4,8)>これでもう　<寝坊:ねぼう>しないぞ～",
+  "en": "<oneline><$emotion(4,1)><$voicel(4,9)>Wooow... Thanks for the <$cdef(27)><fqty(2)><$ifull(1702)></color>,<br><$cdef(27)><pname;0></color>.<clear><br><$emotion(4,60)><$voicel(4,8)>Now I’ll neeever oversleep again...",
+  "fr": "<$emotion(4,1)><$voicel(4,9)>Oh, des <$cdef(27)><fqty(2)><$ifull(1702)></color> rien que pour moi !! Merciii,<br><$cdef(27)><pname;0></color> !<slide><br><$emotion(4,60)><$voicel(4,8)>Avec ça, finies les grasses mat' !",
+  "it": "<$emotion(4,1)><$voicel(4,9)>Grazie per le <$cdef(27)><fqty(2)><$ifull(1702)></color>, <$cdef(27)><pname;0></color>!<br><$emotion(4,60)><$voicel(4,8)>Da oggi, niente più dormite fino a tardi, eh eh...",
+  "de": "<oneline><$emotion(4,1)><$voicel(4,9)>Heeey, vielen Dank für die <$cdef(27)><fqty(2)><$ifull(1702)></color>,<br><$cdef(27)><pname;0></color>!<slide><br><$emotion(4,60)><$voicel(4,8)>Jetzt verschlaf ich hoffentlich nicht mehr.",
+  "es": "<$emotion(4,1)><$voicel(4,9)>Muuuchas gracias por los <$cdef(27)><fqty(2)><$ifull(1702)></color>, majet<gen;-2(e,a)>.<br><$emotion(4,60)><$voicel(4,8)>Ahora ya me espabilaré a una hora decente, ¡digo yo!",
+  "zh-Hant": "<$emotion(4,1)><$voicel(4,9)><$cdef(27)><pname;0></color>，<br>謝謝你的<$cdef(27)><fqty(1)><$ifull(1702)></color>～！<slide><br><$emotion(4,60)><$voicel(4,8)>這樣一來我就不會睡過頭了～",
+  "ko": "<$emotion(4,1)><$voicel(4,9)><$cdef(27)><pname;0></color>,<br><$cdef(27)><fqty(1)><$ifull(1702)></color> 고마워!<slide><br><$emotion(4,60)><$voicel(4,8)>이제 늦잠 자지 않을 거야",
+  "zh-Hans": "<$emotion(4,1)><$voicel(4,9)><$cdef(27)><pname;0></color>，<br>谢谢你的<$cdef(27)><fqty(1)><$ifull(1702)></color>～！<slide><br><$emotion(4,60)><$voicel(4,8)>这样我就不会睡过头了～"
+ },
+ "Story_Event058_0055": {
+  "ja": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>あとは　<$cdef(27)>はかいこうせん</color>で　<止:と>めないように<br><気:き>をつけよ～",
+  "en": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>I just have to be careful to not turn them off with my<br><$cdef(27)>Hyyyper Beam</color>... Heheheee...",
+  "fr": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Faudra juste que je fasse gaffe à pas les éteindre<br>à coups d'<$cdef(27)>Ultralaseeer</color>...",
+  "it": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Ora però dovrò stare attent<gen;-3(o,a)> a non spegnerle con<br><$cdef(27)>Iper Raggio</color>, eh.",
+  "de": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Muss nur aufpassen, dass ich die Dinger im Halbschlaf<br>nicht mit ’nem <$cdef(27)>Hyperstrahl </color>zerdeppere...",
+  "es": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Eso sí, espero no lanzarle sin querer un <$cdef(27)>Hiperrayo</color> a uno<br>cuando empiece a hacer ruido.",
+  "zh-Hant": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>剩下的就是要注意<br>別用<$cdef(27)>破壞光線</color>關掉它們了～",
+  "ko": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>이제 <$cdef(27)>파괴광선</color>으로 끄지 않도록<br>조심하기만 하면 되겠다",
+  "zh-Hans": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>接下来我只要小心<br>别用<$cdef(27)>破坏光线</color>来关掉它们就好～"
+ }
+}

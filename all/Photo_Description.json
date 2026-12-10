@@ -1,0 +1,145 @@
+{
+ "Photo_Description_0001": {
+  "ja": "ポケモンが<写:うつ>っている<br>かわいらしい<写真:しゃしん>だ！",
+  "en": "A cute photo of Pokémon!",
+  "fr": "Une adorable photo de Pokémon.",
+  "it": "Una graziosa fotografia che ritrae dei Pokémon.",
+  "de": "Ein niedliches Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy adorable con Pokémon en ella!",
+  "zh-Hant": "寶可夢的可愛照片！",
+  "ko": "포켓몬이 찍혀 있는<br>귀여운 사진이다!",
+  "zh-Hans": "一张宝可梦的可爱照片！"
+ },
+ "Photo_Description_0002": {
+  "ja": "ポケモンが<写:うつ>っている<br><楽:たの>しげな<写真:しゃしん>だ！",
+  "en": "A fun photo of Pokémon!",
+  "fr": "Une amusante photo de Pokémon.",
+  "it": "Un'allegra fotografia che ritrae dei Pokémon.",
+  "de": "Ein lustiges Foto, auf dem Pokémon zu sehen sind.",
+  "es": "¡Una foto muy divertida con Pokémon en ella!",
+  "zh-Hant": "寶可夢的歡樂照片！",
+  "ko": "포켓몬이 찍혀 있는<br>즐거워 보이는 사진이다!",
+  "zh-Hans": "一张宝可梦的欢乐照片！"
+ },
+ "Photo_Description_0003": {
+  "ja": "ポケモンが<写:うつ>っている<br><美:うつく>しい<写真:しゃしん>だ！",
+  "en": "A pretty photo of Pokémon!",
+  "fr": "Une jolie photo de Pokémon.",
+  "it": "Una splendida fotografia che ritrae un Pokémon.",
+  "de": "Ein schönes Foto, auf dem ein Pokémon zu sehen ist.",
+  "es": "¡Una foto muy bonita con un Pokémon en ella!",
+  "zh-Hant": "寶可夢的美麗照片！",
+  "ko": "포켓몬이 찍혀 있는<br>아름다운 사진이다!",
+  "zh-Hans": "一张宝可梦的美丽照片！"
+ },
+ "Photo_Description_0004": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0005": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0006": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0007": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0008": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0009": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0010": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0011": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0012": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ },
+ "Photo_Description_0013": {
+  "ja": "ガラ<付:つ>きの<家具:かぐ>が　<写:うつ>っている<br>「ペイント」が　<得意:とくい>なポケモンに<br><見:み>せてみよう",
+  "en": "A photo of patterned furniture. Try showing it to a<br>Pokémon with the Paint specialty!",
+  "fr": "Une photo sur laquelle figure un motif.<br>Montrez-la à un Pokémon spécialisé en peinture.",
+  "it": "Ritrae un elemento d'arredo decorato con un certo<br>motivo. Mostralo a un Pokémon esperto di pittura.",
+  "de": "Ein Foto, auf dem etwas Gemustertes abgebildet ist.<br>Zeige es einem Pokémon mit dem Talent Anmalen.",
+  "es": "¡Una foto donde aparece un diseño muy chulo!<br>Enséñasela a un Pokémon especialista en <$cdef(27)>pintar</color>.",
+  "zh-Hant": "帶有花紋的家具的照片。<br>給專長是「彩繪」的寶可夢看看吧。",
+  "ko": "무늬가 있는 가구가 찍혀 있다.<br>'페인팅'이 특기인 포켓몬에게 보여 주자.",
+  "zh-Hans": "带有花纹的家具的照片。<br>给擅长“彩绘”的宝可梦看看吧。"
+ }
+}

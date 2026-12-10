@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality00_0001": {
+  "ja": "プレゼントを<渡:わた>そう！",
+  "en": "Presents, please!",
+  "fr": "Le plaisir d'offrir",
+  "it": "Consegna un regalo!",
+  "de": "Schenken macht Freude",
+  "es": "Un regalo por tu cara bonita",
+  "zh-Hant": "送出禮物吧！",
+  "ko": "선물을 주자!",
+  "zh-Hans": "送出礼物吧！"
+ },
+ "PokemonRequest_Personality00_0002": {
+  "ja": "<家:いえ>を<建:た>てよう！",
+  "en": "Build a house!",
+  "fr": "Une maison à constuire",
+  "it": "Un alloggio da costruire",
+  "de": "Unter Dach und Fach",
+  "es": "Otra casa humana",
+  "zh-Hant": "建造房屋吧！",
+  "ko": "집을 짓자!",
+  "zh-Hans": "建造房屋吧！"
+ },
+ "PokemonRequest_Personality00_0003": {
+  "ja": "<生息地:せいそくち>をつくってあげよう！",
+  "en": "New habitat, new home!",
+  "fr": "Créez un habitat !",
+  "it": "Crea un habitat!",
+  "de": "Ein schöner Ort zum Leben",
+  "es": "Estrenando hábitat",
+  "zh-Hant": "幫忙打造棲息地吧！",
+  "ko": "서식지를 만들어 주자!",
+  "zh-Hans": "帮忙打造栖息地吧！"
+ },
+ "PokemonRequest_Personality00_0004": {
+  "ja": "<料理:りょうり>したものを　あげよう！",
+  "en": "Cook up some smiles!",
+  "fr": "À manger pour tout le monde",
+  "it": "Del cibo da consegnare",
+  "de": "Freundschaft geht durch den Magen",
+  "es": "Haciendo de cocinillas",
+  "zh-Hant": "把料理送給寶可夢吧！",
+  "ko": "요리한 것을 주자!",
+  "zh-Hans": "把料理送给宝可梦吧！"
+ },
+ "PokemonRequest_Personality00_0009": {
+  "ja": "<道:みち>をキレイにしよう！",
+  "en": "Clear the path!",
+  "fr": "Un chemin plus praticable",
+  "it": "Una strada da sistemare",
+  "de": "Freie Bahn",
+  "es": "Un camino que arreglar",
+  "zh-Hant": "修整道路吧！",
+  "ko": "길을 깔끔하게 정비하자!",
+  "zh-Hans": "把道路整理干净吧！"
+ },
+ "PokemonRequest_Personality00_0017": {
+  "ja": "<欲:ほ>しがっているモノを<置:お>こう",
+  "en": "Decorations on demand!",
+  "fr": "Livraison à domicile",
+  "it": "L'oggetto dei desideri",
+  "de": "Lieferung frei Haus",
+  "es": "Envío a domicilio",
+  "zh-Hant": "擺放寶可夢想要的東西吧！",
+  "ko": "원하는 물건을 놓자!",
+  "zh-Hans": "帮忙摆放想要的东西吧！"
+ },
+ "PokemonRequest_Personality00_0018": {
+  "ja": "<気:き>になるポケモンに<会:あ>わせよう",
+  "en": "Where’s that Pokémon?",
+  "fr": "Retrouvailles",
+  "it": "Finalmente ci incontriamo!",
+  "de": "Ein ersehntes Treffen",
+  "es": "Yo te acompaño",
+  "zh-Hant": "讓寶可夢見到想見的對象吧！",
+  "ko": "포켓몬과 만나게 해 주자!",
+  "zh-Hans": "帮助宝可梦们见面吧！"
+ },
+ "PokemonRequest_Personality00_0019": {
+  "ja": "<一緒:いっしょ>に<写真:しゃしん>を<撮:と>ろう",
+  "en": "Snap a friendly photo!",
+  "fr": "Une petite photo ensemble ?",
+  "it": "Una foto insieme",
+  "de": "Ein gemeinsames Foto",
+  "es": "¿Una fotito?",
+  "zh-Hant": "拍張合照吧！",
+  "ko": "함께 사진을 찍자!",
+  "zh-Hans": "一起拍照吧！"
+ },
+ "PokemonRequest_Personality00_0050": {
+  "ja": "ポケモンに　<話:はな>しかけよう！",
+  "en": "Time to get chatty!",
+  "fr": "Une petite discussion",
+  "it": "Vieni a parlarmi!",
+  "de": "Plaudertasche",
+  "es": "De cháchara con los Pokémon",
+  "zh-Hant": "向寶可夢搭話吧！",
+  "ko": "포켓몬에게 말을 걸자!",
+  "zh-Hans": "和宝可梦搭话吧！"
+ }
+}

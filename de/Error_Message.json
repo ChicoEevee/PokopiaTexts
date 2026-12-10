@@ -1,0 +1,6 @@
+{
+ "Error_Message_0001": "Ein Verbindungsfehler ist aufgetreten.<br>Bitte versuche es später noch einmal.<br>Stelle im Falle von wiederholtem Scheitern bitte<br>sicher, dass eine stabile Internetverbindung vorliegt.",
+ "Error_Message_0002": "Die maximale Spieleranzahl wurde überschritten.",
+ "Error_Message_0003": "Fehler bei der Sicherung des Spielstandes.<br>Nicht genug Speicherplatz vorhanden.",
+ "Error_Message_0004": "Fehler bei der Sicherung des Spielstandes.<br>Falls dieser Fehler fortbesteht, wende dich bitte<br>an den Kundenservice."
+}

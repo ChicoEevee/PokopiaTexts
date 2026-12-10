@@ -1,0 +1,200 @@
+{
+ "Story_Event066_0000": {
+  "ja": "<$voicel(2,5)>ビルを　<建:た>て<直:なお>すためには　いろいろな<br><材料:ざいりょう>が　<必要:ひつよう>になる<clear><br><$voicel(2,7)>この<街:まち>には　<材料:ざいりょう>が　<手:て>に<入:はい>りそーな<島:しま>が<br>いくつか　あるからよ<slide><br><$voicel(2,10)>まずは　いろんな<島:しま>を　<探:さが>してみてくれ",
+  "en": "<$voicel(2,5)>To fix up the building, we’re gonna need lots of different<br>materials.<clear><br><$voicel(2,7)>You might have some luck finding what we need on the<br>islands in this town, <$voicel(2,10)>so I’d start by exploring those!",
+  "fr": "<$voicel(2,5)>Pour reconstruire ce bâtiment, j'vais avoir besoin de<br>plein de ressources différentes.<clear><br><$voicel(2,7)>Et ça tombe bien, parce qu'y a beaucoup d'îles<br>qui en regorgent, dans le coin !<clear><br><$voicel(2,10)>Tu veux bien commencer par faire le tour des îles ?",
+  "it": "<$voicel(2,5)>Per ricostruire l'edificio serviranno diversi materiali, e<$voicel(2,7)> in<br>questa zona ce ne sono di isole dove recuperarli!<clear><br><$voicel(2,10)>Quindi, per prima cosa, dovrai fare un bel lavoro<br>di esplorazione!",
+  "de": "<$voicel(2,5)>Erst mal is’ zu beachten, dass der Wiederaufbau von dem<br>Kasten ’nen Haufen verschiedener Materialien verschlingt.<clear><br><$voicel(2,7)>Die gute Nachricht is’, dass du den Kram auf den Inseln<br>dieser Stadt kriegen solltest.<clear><br><$voicel(2,10)>Ich schlag also vor, du klapperst mal ein paar Inseln ab!",
+  "es": "<$voicel(2,5)>Pa reconstruir el edificio vamos a necesitar un porrón<br>de cosas.<clear><br><$voicel(2,7)>¡Lo bueno es que en este vecindario hay varias islas que<br>parecen cargaditas hasta arriba de materiales!<clear><br><$voicel(2,10)>Date un voltio por ellas a ver qué se puede aprovechar.",
+  "zh-Hant": "<$voicel(2,5)>重建大樓需要<br>各種不同的材料。<clear><br><$voicel(2,7)>在這個城鎮有好幾座<br>應該能找到材料的島，<slide><br><$voicel(2,10)>你就先去各個不同的島找找看吧。",
+  "ko": "<$voicel(2,5)>빌딩을 재건하려면 다양한 재료가 필요하지.<clear><br><$voicel(2,7)>이 마을에는 재료를 획득할 수 있을 것 같은 섬이<br>몇 개 있으니까<slide><br><$voicel(2,10)>우선 다양한 섬을 찾아봐 줘.",
+  "zh-Hans": "<$voicel(2,5)>重建大楼<br>需要用到各种材料。<clear><br><$voicel(2,7)>这个城镇上有几座<br>能获得材料的岛。<slide><br><$voicel(2,10)>所以先去探索各种岛吧。"
+ },
+ "Story_Event066_0001": {
+  "ja": "<$voicel(2,5)><$emotion(2,9)>それでも　<必要:ひつよう>な<材料:ざいりょう>が　そろわねー<時:とき>は<br><$cdef(27)><pname;0></color>が　これまで　<探索:たんさく>してきた<街:まち>に<slide><br><$voicel(2,8)><戻:もど>って　<探:さが>してみてくれ！<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)><$cdef(27)>けんちく</color>を　<手伝:てつだ>ってくれる　ポケモンを<br><他:ほか>の<街:まち>から　<連:つ>れて<来:き>てくれてもいいぜ！",
+  "en": "<$voicel(2,5)><$emotion(2,9)>If that doesn’t getcha everything you need, then your best<br>bet would be <$voicel(2,8)>headin’ back to other towns and seein’<slide><br>what ya can find there!<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>And hey, if you happen to bring some Pokémon willin’ to<br>help with <$cdef(27)>building</color>, I won’t complain!",
+  "fr": "<$voicel(2,5)><$emotion(2,9)>Et si tu trouves pas tout ce que tu veux sur les îles,<br>essaie de chercher dans les villes que t'as visitées<slide><br><$voicel(2,8)>jusqu'à présent !<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>Hésite pas à ramener des Pokémon spécialisés dans<br>la <$cdef(27)>construction </color>ici, au passage !",
+  "it": "<$voicel(2,5)><$emotion(2,9)>Se anche così non dovessi trovarli tutti, torna a cercarli<br><$voicel(2,8)>nelle zone che hai già visitato!<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>Tra l'altro, già che sei lì, potresti anche portarmi Pokémon<br>di altri posti in grado di aiutarmi con la <$cdef(27)>costruzione</color>.",
+  "de": "<$voicel(2,5)><$emotion(2,9)>Wenn du trotzdem nich’ alles zusammengesammelt kriegst,<br>besuchst du am besten einfach Städte, <$voicel(2,8)>in denen du dich<slide><br>schon auskennst.<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>Verkehrt is’ auch nie, dort dann Pokémon aufzugabeln,<br>die sich prima aufs <$cdef(27)>Bauen</color> verstehen und dir helfen!",
+  "es": "<$voicel(2,5)><$emotion(2,9)>Si no consigues encontrar algún material, siempre puedes<br>visitar otros vecindarios <$voicel(2,8)>en los que ya hayas estado antes,<slide><br>a ver si tienes más suerte allí.<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>Y ya de paso, tráete a unos cuantos Pokémon ayudantes.<br>Cuantas más manos, mejor para <$cdef(27)>construir</color>.",
+  "zh-Hant": "<$voicel(2,5)><$emotion(2,9)>如果這樣還是找不齊需要的材料，<br><$cdef(27)><pname;0></color>你就回到之前探索過的城鎮<slide><br><$voicel(2,8)>找找看吧！<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>也可以把願意幫忙<$cdef(27)>建造</color>的寶可夢<br>從別的城鎮帶過來喔！",
+  "ko": "<$voicel(2,5)><$emotion(2,9)>그래도 필요한 재료가 모이지 않는다면<br><$cdef(27)><pname;0></color><ko(3)> 그간<slide><br><$voicel(2,8)>탐색해 온 마을에 돌아가서 찾아봐!<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)><$cdef(27)>건축</color>을 도와줄 포켓몬을<br>다른 마을에서 데려와도 좋아!",
+  "zh-Hans": "<$voicel(2,5)><$emotion(2,9)>如果这样也集不齐需要的材料，<br>那就回到<$cdef(27)><pname;0></color>你<slide><br><$voicel(2,8)>之前探索过的城镇去找找吧！<$motion(2,652)><clear><br><$voicel(2,9)><$emotion(2,1)>你也可以从其他城镇<br>带些愿意帮忙<$cdef(27)>建造</color>的宝可梦来！"
+ },
+ "Story_Event066_0002": {
+  "ja": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)><必要:ひつよう>な　<材料:ざいりょう>とポケモンが　そろったら<br>おっ<始:ぱじ>めるからよ！<slide><br><$voicel(2,10)><$comeff(2,10)><$pkkindfp;0(2)>に　<声:こえ>をかけてくれよな！",
+  "en": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>Once we’ve got all the materials we need and a good crew<br>of Pokémon, we’ll be ready to start! <$voicel(2,10)><$comeff(2,10)>Just say the word!",
+  "fr": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>Reviens m'voir dès que t'auras trouvé les ressources<$voicel(2,10)><$comeff(2,10)><br>nécessaires et des Pokémon qui pourront nous aider !",
+  "it": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>Una volta che avrai messo insieme tutti i materiali<br>e i Pokémon che ci servono, inizieremo i lavori!<clear><br><$voicel(2,10)><$comeff(2,10)>Quando hai fatto, avvisami!",
+  "de": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>Sobald du alle nötigen Materialien und Pokémon<br>beisammen hast, machen wir Nägel mit Köpfen!<slide><br><$voicel(2,10)><$comeff(2,10)>Sag einfach Bescheid, weißt ja, wo du mich findest!",
+  "es": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>Cuando tengamos todos los materiales y ayudantes, ¡nos<br>pondremos manos a la obra! <$voicel(2,10)><$comeff(2,10)>Avísame cuando estés list<gen;-2(o,a)>.",
+  "zh-Hant": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>等需要的材料和寶可夢都找齊之後，<br>就可以開始啦！<slide><br><$voicel(2,10)><$comeff(2,10)>記得要跟人家說一聲啊！",
+  "ko": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>필요한 재료와 포켓몬이 모이면<br>시작할게!<slide><br><$voicel(2,10)><$comeff(2,10)>준비되면 나한테 말을 걸어 줘!",
+  "zh-Hans": "<$voicel(2,7)><$emotion(2,23)><$comeff(2,9)>等需要的材料和宝可梦凑齐之后，<br>就能开始啦！<slide><br><$voicel(2,10)><$comeff(2,10)>到时就来跟人家说一声吧！"
+ },
+ "Story_Event066_0003": {
+  "ja": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>うむ！　いよいよ　このビルの<br><建:た>て<直:なお>しが　<始:はじ>まるんじゃのう！<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)><年寄:としよ>りは　ジャマにならんように<br><$cdef(27)>ポケモンセンター</color>に　<戻:もど>るとするわい",
+  "en": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>Yes! And then this building’s restoration will<br>finally begin!<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>But you don’t need an oldster like me getting in your<br>way, so I’ll head back to the<$cdef(27)> Pokémon Center</color>.",
+  "fr": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>Oh ! La reconstruction de cet édifice va enfin débuter !<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>Très bien, je sens que ma présence ici ne ferait que vous<br>gêner, donc je vais retourner au <$cdef(27)>Centre Pokémon</color>.",
+  "it": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>Poffarbacca! Finalmente comincia la ricostruzione<br>di questo enorme edificio!<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>Per il momento me ne starò al <$cdef(27)>Centro Pokémon</color>, così non<br>vi sarò d'intralcio. Sai com'è, vista la mia veneranda età...",
+  "de": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>Fein! Dann sollte dem Wiederaufbau dieses Gebäudes ja<br>nichts mehr im Wege stehen!<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>Meinereiner wird derweil seine in die Jahre gekommenen<br>Ranken zum <$cdef(27)>Pokémon-Center </color>schleppen – hier bin ich euch<slide><br>eh nur im Weg!",
+  "es": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>¡Veo que la reconstrucción del edificio ya está a punto<br>de comenzar!<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>En ese caso me retiro al <$cdef(27)>Centro Pokémon</color>. No querría<br>estorbar, habida cuenta de mi venerable edad.",
+  "zh-Hant": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>嗯！總算要開始<br>重建這棟大樓了哪！<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>我這上了年紀的就先回<$cdef(27)>寶可夢中心</color>了，<br>免得干擾到你們。",
+  "ko": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>음! 드디어 이 빌딩의 재건이<br>시작되는 거로구먼!<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>늙은이는 방해되지 않도록<br><$cdef(27)>포켓몬센터</color>에 돌아가겠네.",
+  "zh-Hans": "<$voicel(1,9)><$emotion(1,22)><$motion(2,656)>嗯！终于要开始<br>重建这栋大楼了！<clear><br><$voicel(1,7)><$motion(1,655)><$comeff(1,9)>我这上了年纪的就不妨碍你们了，<br>先回<$cdef(27)>宝可梦中心</color>啦。"
+ },
+ "Story_Event066_0004": {
+  "ja": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)><$cdef(27)><pname;0></color>に　<$cdef(27)>デカヌおやかた</color>！<br>ビルが<完成:かんせい>するのを　<楽:たの>しみにしとるぞ！",
+  "en": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)>I look forward to seeing this building completed,<br><$cdef(27)><pname;0></color> and <$cdef(27)>Tinkmaster</color>!",
+  "fr": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)><$cdef(27)><pname;0></color>, <$cdef(27)>Cheffelina </color>!<br>J'ai hâte de voir à quoi ressemblera ce bâtiment <slide><br>quand il sera terminé !",
+  "it": "<oneline><$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)>Sono davvero impaziente di vedere i lavori ultimati,<br><$cdef(27)><pname;0></color>.<clear><br>Con il tuo contributo e la direzione di <$cdef(27)>Capo Tinka</color>,<br>ne verrà di certo fuori un'opera mirabile!",
+  "de": "<oneline><$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)>Nun denn, <$cdef(27)><pname;0></color> und <$cdef(27)>Bauleiter<br>Granforgita</color>.<slide><br>Ich freue mich schon auf das fertige Gebäude!",
+  "es": "<oneline><$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)>¡No veo la hora de presenciar la compleción del edificio,<br><$cdef(27)><pname;0></color> y <$cdef(27)>capataza</color>!",
+  "zh-Hant": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)><$cdef(27)><pname;0></color>和<$cdef(27)>巨鍛頭頭</color>！<br>我很期待大樓完成哪！",
+  "ko": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)><$cdef(27)><pname;0></color><ko(4)> <$cdef(27)>두드리짱 거장</color>!<br>빌딩이 완성되기를 기대하고 있겠네!",
+  "zh-Hans": "<$comeff(1,10)><$facial(1,4)><$motion(1,801)><$voicel(1,9)><$cdef(27)><pname;0></color>，<$cdef(27)>巨锻头头</color>！<br>我很期待大楼完工的那一天！"
+ },
+ "Story_Event066_0012": {
+  "ja": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>あの<大:おお>きなビルが　よみがえるのか･･･<br>なんだか　ワクワクするのう！",
+  "en": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Will that huge building really regain its former glory? I’m<br>giddy just thinking about it!",
+  "fr": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Cet imposant édifice tout là-haut va retrouver sa gloire<br>d'antan... Rien que d'y penser, j'en frémis d'impatience !",
+  "it": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Quell'enorme edificio ritornerà ai suoi vecchi fasti...<br>Non posso nascondere una certa emozione!",
+  "de": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Schon bald erwacht das riesige Gebäude am Hügel also zu<br>neuem Leben... Hohooo, vor lauter Vorfreude kribbelt<slide><br>es mich in den Rankenspitzen!",
+  "es": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Solo de pensar que ese enorme edificio podría recobrar<br>su esplendor... ¡se me ponen las lianas como escarpias!",
+  "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>那棟大樓要復活了啊……<br>總覺得好興奮哪！",
+  "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>저 커다란 빌딩이 복원되는 것인가...<br>뭔가 가슴이 설레는구먼!",
+  "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>那栋巨型大楼要复活了吗……<br>总觉得好兴奋啊！"
+ },
+ "Story_Event066_0013": {
+  "ja": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)><材料:ざいりょう>や　<仲間:なかま>は　<他:ほか>の<街:まち>でも<br><集:あつ>める<必要:ひつよう>が　あるかもしれんぞ",
+  "en": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>You might need to return to other towns for materials<br>and helpers.",
+  "fr": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>Peut-être devras-tu te rendre dans d'autres villes pour<br>trouver les ressources nécessaires ainsi que des Pokémon<slide><br>qui pourront t'aider...",
+  "it": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>È possibile che tu debba cercare i materiali e degli<br>aiutanti in altre zone.",
+  "de": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>Die nötigen Materialien und helfenden Hände musst du<br>dir vermutlich auch in anderen Städten beschaffen.",
+  "es": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>Tal vez debas reunir materiales y ayudantes de otros<br>vecindarios, incluso.",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>材料和夥伴說不定也需要<br>到其他城鎮找找哪。",
+  "ko": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>재료나 동료는 다른 마을에서<br>모아야 할 수도 있다네.",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>材料和伙伴可能需要<br>去其他城镇寻找哦。"
+ },
+ "Story_Event066_0020": {
+  "ja": "<$emotion(2,14)><$voicel(2,7)>まずは　<$cdef(27)>２<階:かい></color>を　<建:た>て<直:なお>すからな！<br><$cdef(27)>けんちくキット</color>を　よく<見:み>て<clear><br><$emotion(2,38)><$voicel(2,9)><必要:ひつよう>な　<材料:ざいりょう>と　ポケモンを<br><集:あつ>めてきてくれ！",
+  "en": "<$emotion(2,14)><$voicel(2,7)>We’re gonna fix up the <$cdef(27)>second floor</color> first! Take a good<br>look at that<$cdef(27)> building kit</color>, then go <$emotion(2,38)><$voicel(2,9)>find us the materials<slide><br>and Pokémon we need!",
+  "fr": "<$emotion(2,14)><$voicel(2,7)>Bon, j'vais commencer par reconstruire le <$cdef(27)>premier étage </color>!<clear><br>Regarde bien ton <$cdef(27)>kit de construction </color><$emotion(2,38)><$voicel(2,9)>et va chercher<br>les ressources et les Pokémon dont nous aurons besoin !",
+  "it": "<$emotion(2,14)><$voicel(2,7)>Innanzitutto, c'è da ricostruire il <$cdef(27)>primo piano</color>! Butta<br>un occhio al <$cdef(27)>kit da costruzione</color>, mi raccomando.<slide><br><$emotion(2,38)><$voicel(2,9)>Devi trovarmi tutti i materiali e i Pokémon che servono!",
+  "de": "<$emotion(2,14)><$voicel(2,7)>Erst bauen wir den <$cdef(27)>ersten Stock</color> wieder auf.<br>Damit legen wir sozusagen den Grundstein!<clear><br>Schau dir den <$cdef(27)>Bausatz </color>gut an, <$emotion(2,38)><$voicel(2,9)>und hol dir dann an<br>Materialien und Pokémon, was du eben so brauchst!",
+  "es": "<$emotion(2,14)><$voicel(2,7)>¡Primero reconstruiremos la <$cdef(27)>primera planta</color>!<clear><br><$emotion(2,38)><$voicel(2,9)>Mira bien en el <$cdef(27)>kit de construcción</color> y tráeme todos<br>los materiales y ayudantes necesarios, ¡hale!",
+  "zh-Hant": "<$emotion(2,14)><$voicel(2,7)>就先從<$cdef(27)>2樓</color>開始重建吧！<br>仔細看看<$cdef(27)>建造套組</color>，<clear><br><$emotion(2,38)><$voicel(2,9)>把需要的材料和寶可夢<br>都找過來吧！",
+  "ko": "<$emotion(2,14)><$voicel(2,7)>우선 <$cdef(27)>2층</color>을 재건할 거니까!<br><$cdef(27)>건축 키트</color>를 잘 보고<clear><br><$emotion(2,38)><$voicel(2,9)>필요한 재료와 포켓몬을<br>모아 와 줘!",
+  "zh-Hans": "<$emotion(2,14)><$voicel(2,7)>先从<$cdef(27)>2楼</color>开始重建！<br>仔细查看<$cdef(27)>建造套组</color>的内容，<clear><br><$emotion(2,38)><$voicel(2,9)>集齐需要的材料和宝可梦吧！"
+ },
+ "Story_Event066_0028": {
+  "ja": "<$emotion(2,1)><$voicel(2,9)><$cdef(27)><pname;0></color>の　おかげで　ついに<br><$cdef(27)>２<階:かい></color>の　<$cdef(27)>けんちく</color>が　<始:はじ>まったぜ！",
+  "en": "<$emotion(2,1)><$voicel(2,9)>We’ve started <$cdef(27)>building</color> the <$cdef(27)>second floor</color>! Thanks for all the<br>hard work, <$cdef(27)><pname;0></color>!",
+  "fr": "<$emotion(2,1)><$voicel(2,9)>Grâce à toi, <$cdef(27)><pname;0></color>, la <$cdef(27)>construction<br></color>du <$cdef(27)>premier étage</color> peut enfin commencer !",
+  "it": "<$emotion(2,1)><$voicel(2,9)>Finalmente i lavori di <$cdef(27)>costruzione</color> del <$cdef(27)>primo piano</color> sono<br>cominciati! Tutto grazie a te, <$cdef(27)><pname;0></color>!",
+  "de": "<$emotion(2,1)><$voicel(2,9)>Dank dir kann’s jetzt endlich mit dem <$cdef(27)>Bau</color> vom<br><$cdef(27)>ersten Stock </color>losgehen!",
+  "es": "<$emotion(2,1)><$voicel(2,9)>¡Gracias a ti, la <$cdef(27)>construcción </color>de la <$cdef(27)>primera planta</color> ha<br>podido comenzar sin contratiempos!",
+  "zh-Hant": "<$emotion(2,1)><$voicel(2,9)>託<$cdef(27)><pname;0></color>你的福，<br><$cdef(27)>2樓</color>的<$cdef(27)>建造</color>總算開始啦！",
+  "ko": "<$emotion(2,1)><$voicel(2,9)><$cdef(27)><pname;0></color> 덕분에<br>드디어 <$cdef(27)>2층</color> <$cdef(27)>건축</color>이 시작됐어!",
+  "zh-Hans": "<$emotion(2,1)><$voicel(2,9)>多亏了<$cdef(27)><pname;0></color>你，<br><$cdef(27)>2楼</color>的<$cdef(27)>建造</color>终于开始了！"
+ },
+ "Story_Event066_0029": {
+  "ja": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)><$pkkindfp;0(2)>は　<$cdef(27)>けんちく</color>　<得意:とくい>だけど<br>さすがに　このデカさの　<建物:たてもの>は<slide><br><$emotion(2,51)><$voicel(2,4)>ちょっと　<時間:じかん>かかるかも　しれねぇ",
+  "en": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Now I’m pretty good at <$cdef(27)>building</color> stuff, <$emotion(2,51)><$voicel(2,4)>but a project this<br>size might take a while.",
+  "fr": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>La <$cdef(27)>construction</color>, c'est ma spécialité !<clear><br>Mais bon, pour un bâtiment giga grand comme celui-là,<br><$emotion(2,51)><$voicel(2,4)>j'vais quand même avoir besoin d'un peu de temps !",
+  "it": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Io sono un asso nella <$cdef(27)>costruzione</color>, tu lo sai, ma un edificio<br><$emotion(2,51)><$voicel(2,4)>così grosso mi porterà via un bel po' di tempo.",
+  "de": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>Ich bild mir zwar schon was auf mein Talent beim <$cdef(27)>Bauen<br></color>ein, <$emotion(2,51)><$voicel(2,4)>aber an so ’nem Riesenteil werd selbst ich ’ne Weile<slide><br>lang rumwerkeln.",
+  "es": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>La <$cdef(27)>construcción</color> es lo mío, pero este peazo proyecto es<br>tan grande que da vértigo... <$emotion(2,51)><$voicel(2,4)>Me va a tocar doblar el lomo.",
+  "zh-Hant": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>雖然人家很擅長<$cdef(27)>建造</color>，<br>但這麼巨大的建築物<slide><br><$emotion(2,51)><$voicel(2,4)>恐怕還是得花點時間哩。",
+  "ko": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>내가 <$cdef(27)>건축</color>엔 자신이 있지만<br>이 정도로 커다란 건물은<slide><br><$emotion(2,51)><$voicel(2,4)>시간이 조금 걸릴지도 모르겠다.",
+  "zh-Hans": "<$comeff(2,14)><$motion(2,661)><$voicel(2,5)>人家虽然擅长<$cdef(27)>建造</color>，<br>但毕竟是这么大的建筑，<slide><br><$emotion(2,51)><$voicel(2,4)>恐怕需要花点时间的。"
+ },
+ "Story_Event066_0030": {
+  "ja": "<$emotion(2,60)><$voicel(2,9)><終:お>わるまで　<好:す>きなことして<br><待:ま>っててくれよな！",
+  "en": "<$emotion(2,60)><$voicel(2,9)>So yeah, you can chill out or explore... Do whatever ya<br>feel like doin’ till we’re done!",
+  "fr": "<$emotion(2,60)><$voicel(2,9)>Tu peux faire c'que tu veux en attendant la fin<br>des travaux !",
+  "it": "<$emotion(2,60)><$voicel(2,9)>Tu nel mentre fai pure quello che ti pare, eh! Non c'è<br>bisogno di stare qui imbambolati a guardarmi!",
+  "de": "<$emotion(2,60)><$voicel(2,9)>Kannst gerne anderes Gedöns erledigen, bis ich hier was<br>zurechtgezimmert hab!",
+  "es": "<$emotion(2,60)><$voicel(2,9)>Tengo pa rato aquí. ¡Mientras tanto, haz lo que quieras!",
+  "zh-Hant": "<$emotion(2,60)><$voicel(2,9)>在完工之前，<br>你就先做自己的事等一等吧！",
+  "ko": "<$emotion(2,60)><$voicel(2,9)>끝날 때까지<br>할 일 하며 기다려 줘!",
+  "zh-Hans": "<$emotion(2,60)><$voicel(2,9)>在完工前，你就先去<br>做点喜欢的事等着吧！"
+ },
+ "Story_Event066_0039": {
+  "ja": "<$emotion(2,37)><$voicel(2,8)><終:お>わった<頃:ころ>に　また　<声:こえ>かけてくれ！",
+  "en": "<$emotion(2,37)><$voicel(2,8)>Come talk to me once we’re finished!",
+  "fr": "<$emotion(2,37)><$voicel(2,8)>Reviens me voir quand j'aurai fini, OK ?",
+  "it": "<$emotion(2,37)><$voicel(2,8)>Ripassa quando ho finito!",
+  "de": "<$emotion(2,37)><$voicel(2,8)>Quatsch mich einfach an, wenn ich hier fertig bin!",
+  "es": "<$emotion(2,37)><$voicel(2,8)>¡Ven a verme cuando esté listo!",
+  "zh-Hant": "<$emotion(2,37)><$voicel(2,8)>等完工後再和人家搭話吧！",
+  "ko": "<$emotion(2,37)><$voicel(2,8)>끝날 때쯤 다시 말 걸어 줘!",
+  "zh-Hans": "<$emotion(2,37)><$voicel(2,8)>等完工了再来找人家吧！"
+ },
+ "Story_Event066_0040": {
+  "ja": "けんちくが<終:お>わるまでに　かかる<時間:じかん>は<br><$cdef(27)>けんちくキット</color>を<見:み>れば　<確認:かくにん>できますよ！",
+  "en": "You can check out the <$cdef(27)>building kit</color> to see how much time is<br>left before construction is finished!",
+  "fr": "Pour savoir combien de temps il reste avant la fin des<br>travaux, consultez simplement le <$cdef(27)>kit de construction</color> !",
+  "it": "Per sapere quanto manca alla fine dei lavori,<br>controlla il <$cdef(27)>kit da costruzione</color>!",
+  "de": "Wenn du den <$cdef(27)>Bausatz </color>untersuchst, kannst du sehen,<br>wann der Bau fertig sein wird.",
+  "es": "Echa un vistazo al <$cdef(27)>kit de construcción</color> si quieres consultar<br>cuándo terminará la obra.",
+  "zh-Hant": "距離建造結束還需要多少時間，<br>只要看<$cdef(27)>建造套組</color>就能確認！",
+  "ko": "건축이 완료되는 시간은<br><$cdef(27)>건축 키트</color>에서 확인할 수 있습니다!",
+  "zh-Hans": "建造完成所需的时间<br>可以在<$cdef(27)>建造套组</color>上查看！"
+ },
+ "Story_Event066_0046": {
+  "ja": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>いよいよ　ビルの<建:た>て<直:なお>しが<br><始:はじ>まったんじゃな！",
+  "en": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>So you’ve finally begun rebuilding that building!",
+  "fr": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>Les travaux de reconstruction ont enfin commencé !",
+  "it": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>Finalmente sono cominciati i lavori di ricostruzione<br>dell'edificio!",
+  "de": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>Der Startschuss zum Wiederaufbau des Gebäudes<br>ist also wahrlich gefallen!",
+  "es": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>¡Así que ya ha comenzado la reconstrucción!",
+  "zh-Hant": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>總算開始重建大樓了哪！",
+  "ko": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>드디어 빌딩의 재건이<br>시작되었구먼!",
+  "zh-Hans": "<$emotion(1,38)><$voicel(1,7)><$kfacial(1)>终于开始重建大楼了啊！"
+ },
+ "Story_Event066_0047": {
+  "ja": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>あとは　<$cdef(27)>デカヌおやかた</color>たちに　<任:まか>せて<br><完成:かんせい>を　<楽:たの>しみに<待:ま>つとしよう！<slide><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>おぬしは　<街:まち>づくりを<進:すす>めると　<良:よ>いじゃろう",
+  "en": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>We can leave the rest to <$cdef(27)>Tinkmaster </color>and the others, so<br>let’s just wait in anticipation for the big finish!<clear><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>In the meantime, you might want to continue working on<br>the rest of this town.",
+  "fr": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Il ne reste plus qu'à laisser <$cdef(27)>Cheffelina</color> faire.<br>J'ai hâte de voir le résultat !<clear><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>Peut-être devrais-tu continuer à construire des bâtiments<br>dans la ville, en attendant.",
+  "it": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Ora non resta che affidarci a <$cdef(27)>Capo Tinka </color>e alla sua<br>squadra e attendere che sia tutto ultimato!<clear><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>Tu intanto potresti continuare con le tue attività per<br>migliorare l'ambiente cittadino, che ne dici?",
+  "de": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>Den Rest können wir in heller Vorfreude <$cdef(27)>Bauleiter<br>Granforgita</color> samt Team überlassen!<clear><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>Widme du dich bis zur Fertigstellung getrost weiter<br>dem Stadtbau.",
+  "es": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>¡Ahora solo queda esperar a que la <$cdef(27)>capataza</color> y su equipo<br>se encarguen del resto!<clear><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>Mientras tanto, ¿por qué no retomas tus labores diarias<br>en el vecindario?",
+  "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>再來就交給<$cdef(27)>巨鍛頭頭</color>他們，<br>期待完工吧！<slide><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>閣下可以繼續打造城鎮哪。",
+  "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>이제 <$cdef(27)>두드리짱 거장</color>과 포켓몬들에게 맡기고<br>완성되기를 기대해 보세나!<slide><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>자네는 마을 정비를 진행하면 될 것이네.",
+  "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,9)>接下来就交给<$cdef(27)>巨锻头头</color>他们，<br>然后期待大功告成吧！<slide><br><$comeff(1,3)><$facial(1,1)><$motion(1,661)><$voicel(1,8)>你的话，不如就继续打造城镇吧。"
+ },
+ "Story_Event066_0053": {
+  "ja": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>２<階:かい></color>が　<完成:かんせい>するまで<br>もう<少:すこ>し　<待:ま>っててくれよな！",
+  "en": "<$emotion(2,38)><$voicel(2,9)>Just gotta wait a bit longer till the <$cdef(27)>second floor</color> is finished!",
+  "fr": "<$emotion(2,38)><$voicel(2,9)>Attends encore un peu, OK ? La construction du <$cdef(27)>premier<br>étage</color> sera bientôt finie !",
+  "it": "<$emotion(2,38)><$voicel(2,9)>Aspetta ancora un po'! Non abbiamo ancora finito<br>con il <$cdef(27)>primo piano</color>!",
+  "de": "<$emotion(2,38)><$voicel(2,9)>Dauert noch ’n kleines Weilchen, bis ich mit dem <$cdef(27)>ersten<br>Stock </color>fertig bin! Nur Geduld, lang brauch ich nich’ mehr!",
+  "es": "<$emotion(2,38)><$voicel(2,9)>¡Ya queda menos para terminar la <$cdef(27)>primera planta</color>!",
+  "zh-Hant": "<$emotion(2,38)><$voicel(2,9)>在<$cdef(27)>2樓</color>完成之前，<br>你再等一會兒啊！",
+  "ko": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>2층</color>이 완성될 때까지<br>조금 더 기다려 줘!",
+  "zh-Hans": "<$emotion(2,38)><$voicel(2,9)>在<$cdef(27)>2楼</color>完成前，<br>你再等一会儿吧！"
+ },
+ "Story_Event066_0059": {
+  "ja": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>２<階:かい></color>は　ニンゲンの　<仕事場:しごとば>と<br>ポケモンの　<遊:あそ>び<場:ば>を　<融合:ゆうごう>してみたぜ！<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>これで　いつニンゲンたちが　<戻:もど>ってきても<br><楽:たの>しく<仕事:しごと>が　できるってモンだ！",
+  "en": "<$emotion(2,38)><$voicel(2,9)>For the <$cdef(27)>second floor</color>, I put in a human workspace and a<br>Pokémon playspace!<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>See, that way, when the humans come back, they can have<br>fun with us AND work at the same time!",
+  "fr": "<$emotion(2,38)><$voicel(2,9)>Le <$cdef(27)>premier étage</color> peut servir à la fois de salle de jeu<br>pour les Pokémon et d'espace de travail<slide><br>pour les êtres humains !<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>Comme ça, à leur retour, ils pourront travailler<br>tout en s'amusant !",
+  "it": "<$emotion(2,38)><$voicel(2,9)>Al <$cdef(27)>primo piano</color> ho provato a fondere un ufficio degli<br>umani con un'area di svago per i Pokémon!<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>Così, se un giorno dovessero tornare, gli umani<br>potranno lavorare qui comodamente!",
+  "de": "<$emotion(2,38)><$voicel(2,9)>Im <$cdef(27)>ersten Stock</color> hab ich ’n Arbeitszimmer für Menschen mit<br>’nem Spielplatz für Pokémon kombiniert!<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>Is’ schon klar, oder? Wenn sie wieder zurückkommen,<br>müssen sie sich damit nich’ mehr zwischen Arbeit und<slide><br>Vergnügen entscheiden!",
+  "es": "<$emotion(2,38)><$voicel(2,9)>En la <$cdef(27)>primera planta</color> he creado una zona de trabajo pa los<br>humanos y también una zona de juego pa los Pokémon.<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>¡Así, si algún día volvemos a verles el pelo por aquí,<br>al menos tendrán un lugar pa trabajar cómodamente!",
+  "zh-Hant": "<$emotion(2,38)><$voicel(2,9)>人家在<$cdef(27)>2樓</color>試著把人類工作的地方<br>和寶可夢的遊樂場結合在一起了！<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>這樣一來，就算哪天人類回來，<br>他們也能開開心心工作啦！",
+  "ko": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>2층</color>은 인간의 일터와<br>포켓몬의 놀이 공간을 합쳐 봤어!<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>이제 언제 인간들이 돌아오든<br>즐겁게 일할 수 있을 거다!",
+  "zh-Hans": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>2楼</color>把人类的工作场所<br>和宝可梦的游玩区融合在了一起！<clear><br><$comeff(2,9)><$facial(2,4)><$motion(2,806)><$voicel(2,7)>这样就算人类哪天回来了，<br>也能愉快地工作啦！"
+ },
+ "Story_Event066_0060": {
+  "ja": "<$emotion(2,14)><$voicel(2,6)>さて　お<次:つぎ>は　<$cdef(27)>３<階:かい></color>だな！",
+  "en": "<$emotion(2,14)><$voicel(2,6)>Next up, we gotta work on the <$cdef(27)>third floor</color>!",
+  "fr": "<$emotion(2,14)><$voicel(2,6)>Bon, il est temps d'enchaîner avec le <$cdef(27)>deuxième étage</color>,<br>maintenant !",
+  "it": "<$emotion(2,14)><$voicel(2,6)>E ora, via con il <$cdef(27)>secondo piano</color>!",
+  "de": "<$emotion(2,14)><$voicel(2,6)>Ha, läuft ja wie geschmiert.<br>Als Nächstes kommt der <$cdef(27)>zweite Stock </color>dran!",
+  "es": "<$emotion(2,14)><$voicel(2,6)>¡Ahora habrá que seguir con la <$cdef(27)>segunda planta</color>!",
+  "zh-Hant": "<$emotion(2,14)><$voicel(2,6)>好，接著是<$cdef(27)>3樓</color>！",
+  "ko": "<$emotion(2,14)><$voicel(2,6)>그럼 다음은 <$cdef(27)>3층</color>이군!",
+  "zh-Hans": "<$emotion(2,14)><$voicel(2,6)>那么接下来就轮到<$cdef(27)>3楼</color>了！"
+ }
+}

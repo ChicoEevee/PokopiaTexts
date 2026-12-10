@@ -1,0 +1,11 @@
+{
+ "TextInput_Prompt_0001": "Please enter your town’s name.",
+ "TextInput_Prompt_0002": "What’s your name? (You can’t change this later.)",
+ "TextInput_Prompt_0003": "Please enter an address to visit.",
+ "TextInput_Prompt_0004": "Please enter the Link Code.",
+ "TextInput_Prompt_0005": "Please enter a name for this island.",
+ "TextInput_Prompt_0006": "Please tell us the reason for your report.",
+ "TextInput_Prompt_0007": "What’s the magic number?",
+ "TextInput_Prompt_0008": "You can add notes to backup data.",
+ "TextInput_Prompt_0009": "What’s the code or password?"
+}

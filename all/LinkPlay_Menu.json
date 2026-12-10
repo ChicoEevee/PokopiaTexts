@@ -1,0 +1,79 @@
+{
+ "LinkPlay_Menu_0001": {
+  "ja": "ともだちの街を見に行く",
+  "en": "Visit a Friend",
+  "fr": "Visiter la ville de quelqu'un",
+  "it": "Fai visita a un amico",
+  "de": "Jemanden besuchen",
+  "es": "Visitar el mundo de alguien",
+  "zh-Hant": "拜訪好友的城鎮",
+  "ko": "친구의 마을을 보러 가기",
+  "zh-Hans": "拜访好友的城镇"
+ },
+ "LinkPlay_Menu_0002": {
+  "ja": "じぶんの街を見に来てもらう",
+  "en": "Invite Others to Visit",
+  "fr": "Inviter quelqu'un à visiter votre ville",
+  "it": "Invita qualcuno a farti visita",
+  "de": "Andere auf einen Besuch einladen",
+  "es": "Invitar a alguien a mi mundo",
+  "zh-Hant": "邀請別人來自己的城鎮",
+  "ko": "자기 마을로 초대하기",
+  "zh-Hans": "邀请别人来自己的城镇"
+ },
+ "LinkPlay_Menu_0003": {
+  "ja": "じぶんの街に帰る",
+  "en": "Go Back Home",
+  "fr": "Rentrer chez vous",
+  "it": "Torna nella tua città",
+  "de": "Nach Hause zurückkehren",
+  "es": "Volver a casa",
+  "zh-Hant": "返回自己的城鎮",
+  "ko": "자기 마을로 돌아가기",
+  "zh-Hans": "返回自己的城镇"
+ },
+ "LinkPlay_Menu_0004": {
+  "ja": "解散する",
+  "en": "Close the Connection",
+  "fr": "Mettre fin à la session",
+  "it": "Sciogli il gruppo",
+  "de": "Spiel-Session beenden",
+  "es": "Finalizar la sesión",
+  "zh-Hant": "解散",
+  "ko": "해산",
+  "zh-Hans": "解散"
+ },
+ "LinkPlay_Menu_0005": {
+  "ja": "せってい",
+  "en": "Check Settings",
+  "fr": "Paramètres",
+  "it": "Opzioni",
+  "de": "Einstellungen",
+  "es": "Ajustes",
+  "zh-Hant": "設定",
+  "ko": "설정",
+  "zh-Hans": "设置"
+ },
+ "LinkPlay_Menu_0006": {
+  "ja": "クラウド島であそぶ",
+  "en": "Play on a Cloud Island",
+  "fr": "Jouer sur une Île-Nuage",
+  "it": "Gioca su un'Isola Nebula",
+  "de": "Auf einer Online-Insel spielen",
+  "es": "Visitar una Isla Nube",
+  "zh-Hant": "在雲島遊玩",
+  "ko": "클라우드섬에서 플레이하기",
+  "zh-Hans": "在云岛游玩"
+ },
+ "LinkPlay_Menu_0007": {
+  "ja": "ともだちの荷物",
+  "en": "Get Friends’ Stuff",
+  "fr": "Objets des autres",
+  "it": "Oggetti degli amici",
+  "de": "Gepäck von anderen",
+  "es": "Objetos de amigos",
+  "zh-Hant": "好友的物品",
+  "ko": "친구의 짐",
+  "zh-Hans": "好友的物品"
+ }
+}

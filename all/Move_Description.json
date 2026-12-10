@@ -1,0 +1,90 @@
+{
+ "Move_Description_0001": {
+  "ja": "目の前に　草を生やす。<br>ひからびた土には　枯れた草を生やす。<br>砂地や岩場など　草を生やせない場所もある。",
+  "en": "Plants tall grass directly in front of you (or dry tall<br>grass if the ground is dried up). There are some<br>places where you can’t plant, such as sand or stone.",
+  "fr": "Fait pousser de l'herbe devant soi. L'herbe est fraîche<br>si la terre est humide, et sèche si la terre est aride.<br>Ne fonctionne pas sur le sable ou la roche.",
+  "it": "Fai crescere dell'erba davanti a te. Sui terreni aridi<br>crescerà erba secca. Non puoi far crescere l'erba<br>su alcuni terreni, come quelli sabbiosi o rocciosi.",
+  "de": "Lässt vor dir Gras wachsen. Lässt auf ausgetrocknetem<br>Boden vertrocknetes Gras wachsen. An manchen<br>Stellen wie Sand und Felsen ist dies nicht möglich.",
+  "es": "Hace crecer hierba alta delante de ti. Si la tierra está<br>seca, crecerá seca también. No tiene efecto en<br>terrenos como arena o roca.",
+  "zh-Hant": "會讓眼前的地面長出草。<br>若是乾涸的土，則會長出枯草。<br>有些地方無法長出草來，例如沙地或岩地等。",
+  "ko": "눈앞에 풀을 자라나게 한다.<br>바싹 마른 흙에는 마른 풀을 자라게 한다.<br>모래, 암석 지대 등, 풀이 자랄 수 없는 곳도 있다.",
+  "zh-Hans": "让眼前的地面长出青草。<br>如果是干旱的土，则会长出枯草。<br>也有些地方无法长草，例如沙地或岩地等。"
+ },
+ "Move_Description_0002": {
+  "ja": "土をたがやして　タネを植えられるようにする。<br>植物に使うと　植わっているものを引き抜ける。<br>ひからびた土には　使えない。",
+  "en": "Tills the ground so you can plant seeds in it. If you<br>use this on a plant, you’ll pull the plant up. You can’t<br>use this move on dried-up ground.",
+  "fr": "Laboure la terre pour y planter des graines,<br>ou pour retirer une plante déjà présente.<br>Inutilisable sur une terre aride.",
+  "it": "Dissodi il terreno per renderlo adatto a piantarci dei<br>semi. Se usi la mossa su una pianta, la sradicherai.<br>Non puoi usare la mossa sui terreni aridi.",
+  "de": "Pflügt den Boden, damit Samen angepflanzt werden<br>können. Pflückt Pflanzen aus dem Boden. Kann nicht<br>auf ausgetrocknetem Boden angewendet werden.",
+  "es": "Ara la tierra y la prepara para plantar semillas.<br>También te permite extraer plantas del suelo.<br>No se puede usar sobre tierra seca.",
+  "zh-Hant": "翻鬆土壤，讓種子能夠紮根。<br>對植物使用，則能夠將它連根拔起。<br>無法對乾涸的土使用。",
+  "ko": "흙을 일궈서 씨앗을 심을 수 있게 만든다.<br>심겨 있는 식물에 사용하면 뽑을 수 있다.<br>바싹 마른 흙에는 사용할 수 없다.",
+  "zh-Hans": "翻松土壤，使土地可以播种。<br>如果对植物使用，就能将其连根拔起。<br>无法对干旱的土使用。"
+ },
+ "Move_Description_0003": {
+  "ja": "水を勢いよく発射して　前方にかける。<br>枯れたもの　乾いたものが　うるおう。<br>火を消すこともできる。",
+  "en": "Blasts a shot of water in front of you, moistening dry<br>or withered things. This move can also put out fires.",
+  "fr": "Projette un puissant jet d'eau devant soi.<br>Permet d'humidifier ce qui est flétri<br>ou desséché, et d'éteindre les feux.",
+  "it": "Annaffi davanti a te con un potente getto d'acqua.<br>Inumidisci le cose secche e le cose asciutte.<br>Puoi anche spegnere il fuoco.",
+  "de": "Schießt einen starken Wasserstrahl direkt vor dich.<br>Bewässert Vertrocknetes und Ausgetrocknetes.<br>Kann auch Feuer löschen.",
+  "es": "Dispara un potente chorro de agua frente a ti.<br>Muy útil para regar o humedecer cosas resecas.<br>También sirve para apagar fuegos.",
+  "zh-Hant": "猛烈地向前方噴水。<br>能讓枯萎的東西、乾燥的東西變濕潤。<br>也能夠用來滅火。",
+  "ko": "물을 기세 좋게 발사하여 앞쪽에 뿌린다.<br>시들거나 마른 것들이 촉촉해진다.<br>불을 끌 수도 있다.",
+  "zh-Hans": "猛地向前方喷水。<br>可以滋润枯萎或干燥的东西，<br>还能用来灭火。"
+ },
+ "Move_Description_0004": {
+  "ja": "力強いパンチで　目の前のものを壊す。<br>すごくかたいものは　壊せない。<br>ジャンプしながらでも　使える。",
+  "en": "Breaks things directly in front of you with powerful<br>punches, but can’t break extremely hard things. You<br>can also use this move while jumping.",
+  "fr": "Détruit ce qui est devant soi d'un puissant coup<br>de poing, mais ne peut pas détruire les éléments<br>trop solides. Utilisable pendant un saut.",
+  "it": "Distruggi ciò che hai davanti con un potente pugno.<br>Non puoi distruggere cose estremamente dure.<br>Puoi usare la mossa anche in salto.",
+  "de": "Zerstört Dinge vor dir mit einem kräftigen Schlag.<br>Sehr harte Dinge können nicht zerstört werden.<br>Kann auch im Sprung eingesetzt werden.",
+  "es": "Poderosos puñetazos que pueden romper lo que<br>tengas delante, incluso mientras estás saltando.<br>No pueden romper cosas extremadamente duras.",
+  "zh-Hant": "以強而有力的拳擊破壞眼前的東西。<br>無法破壞非常堅硬的東西。<br>可以一邊跳躍一邊使用。",
+  "ko": "강력한 펀치로 눈앞에 있는 것을 부순다.<br>매우 단단한 것은 부술 수 없다.<br>점프하는 동안에도 사용할 수 있다.",
+  "zh-Hans": "挥出强力的拳击，破坏眼前的东西。<br>无法破坏太过坚硬的东西。<br>在跳跃中也能使用。"
+ },
+ "Move_Description_0005": {
+  "ja": "するどいカマで　目の前のものを切りさく。<br>木やツタを　切ることができる。<br>岩などの　かたくて大きいものは壊せない。",
+  "en": "Slices things directly in front of you with sharp<br>scythes. This move can cut trees and vines but can’t<br>break large, hard things, like boulders.",
+  "fr": "Tranche ce qui est devant soi grâce à des faux<br>acérées. Permet de couper les arbres et le lierre, mais<br>ne peut pas briser les rochers et autres objets massifs.",
+  "it": "Fendi ciò che hai davanti con delle falci affilate.<br>Puoi tagliare alberi e liane. Non puoi distruggere<br>rocce e altre cose dure e grosse.",
+  "de": "Zerschneidet Dinge vor dir mit scharfen Sicheln.<br>Kann Bäume und Ranken zerschneiden. Harte, große<br>Dinge wie Felsen können nicht zerstört werden.",
+  "es": "Afiladas guadañas que cortan lo que tengas delante.<br>Pueden cortar árboles y lianas, pero no podrán con<br>objetos grandes y duros, como por ejemplo rocas.",
+  "zh-Hant": "用鋒利的鐮刀劈斬眼前的東西。<br>能夠砍斷樹木或藤蔓。<br>無法破壞岩石等又硬又大的東西。",
+  "ko": "날카로운 낫으로 눈앞에 있는 것을 베어 가른다.<br>나무나 덩굴을 벨 수 있다.<br>바위처럼 크고 단단한 것은 부술 수 없다.",
+  "zh-Hans": "用锋利的镰刀劈斩眼前的东西。<br>能砍断树木或藤蔓。<br>无法破坏岩石等坚硬且巨大的物体。"
+ },
+ "Move_Description_0006": {
+  "ja": "目の前にあるものに　へんしんする。<br>そのまま動かないでいると<br>ポケモンたちが　本物と間違える。",
+  "en": "Transforms you into whatever’s right in front of you.<br>If you stay still, other Pokémon may mistake you for<br>the real thing.",
+  "fr": "Prend la forme de ce qui est devant soi.<br>Si l'on reste immobile, les autres Pokémon ne<br>soupçonneront pas qu'il s'agit d'une métamorphose.",
+  "it": "Ti trasformi in ciò che hai davanti.<br>Se rimani immobile, i Pokémon non si accorgeranno<br>del tuo camuffamento.",
+  "de": "Verwandelt dich in das, was direkt vor dir ist.<br>Solange du dich nicht bewegst, verwechseln dich<br>andere Pokémon mit dem echten Objekt.",
+  "es": "Te permite transformarte en el objeto que tengas<br>delante. Mientras no te muevas, los Pokémon te<br>confundirán con el objeto real.",
+  "zh-Hant": "變身為眼前的東西。<br>如果在原地靜止不動，<br>寶可夢們就會誤以為是真的。",
+  "ko": "눈앞에 있는 것으로 변신한다.<br>변신한 채로 가만히 있으면<br>포켓몬들이 진짜라고 착각한다.",
+  "zh-Hans": "变身成身前的东西。<br>如果保持静止不动，<br>宝可梦们会误以为是真的。"
+ },
+ "Move_Description_0012": {
+  "ja": "地面を転がって　素早く進める。<br>長く転がるほど　スピードが上がる。<br>ダッシュでぶつかれば　モノも壊せる。",
+  "en": "Lets you speedily roll along the ground. The longer<br>you roll, the faster you’ll go. You can even break<br>things by dashing into them!",
+  "fr": "Augmente progressivement la vitesse de déplacement<br>en faisant des roulades sur le sol. Les accélérations<br>peuvent également détruire des obstacles.",
+  "it": "Avanzi velocemente rotolando a terra. Più rotoli e<br>più andrai veloce. Se ti scontri con delle cose<br>a tutta velocità potrai romperle.",
+  "de": "Lässt dich schnell über den Boden rollen. Je länger<br>du rollst, desto schneller wirst du. Du kannst Dinge<br>zerstören, indem du in sie hineinrollst.",
+  "es": "Te permite rodar para ir más rápido. Cuanto más<br>ruedes, más velocidad ganarás. Puedes romper cosas<br>si arremetes contra ellas mientras estás acelerando.",
+  "zh-Hant": "在地上滾動，讓自己快速前進。<br>滾得越久，速度就會越快。<br>若是衝刺並撞向物品，還能將它破壞。",
+  "ko": "땅을 굴러 재빠르게 이동한다.<br>오래 구를수록 스피드가 오른다.<br>대시로 부딪치면 물체도 부술 수 있다.",
+  "zh-Hans": "在地面上滚动着快速前进。<br>滚得越久，速度就越快。<br>冲刺并撞击，就能破坏东西。"
+ },
+ "Move_Description_0013": {
+  "ja": "電気でつくった　磁力の力で　宙に浮かぶ。<br>そのまま空中を　ゆっくり進める。<br>素早く　モノを置いたり　拾ったりできる。",
+  "en": "Allows you to levitate using electrically generated<br>magnetism and slowly move forward through the air.<br>You can quickly pick things up or put them down.",
+  "fr": "Génère un champ magnétique qui permet de léviter<br>et de se déplacer dans les airs, ainsi que de ramasser<br>et déposer des objets rapidement.",
+  "it": "Ti sollevi in aria grazie a un campo elettromagnetico.<br>Puoi spostarti in aria lentamente. Puoi usare la mossa<br>per raccogliere e appoggiare cose velocemente.",
+  "de": "Lässt dich durch mit Elektrizität erzeugte Magnetkraft<br>langsam durch die Luft schweben. So kannst du<br>schnell Dinge aufheben und abstellen.",
+  "es": "Te permite valerte del electromagnetismo para levitar<br>y avanzar lentamente por el aire. Mientras levitas,<br>puedes recoger o colocar objetos fácilmente.",
+  "zh-Hant": "用電力產生磁力，藉此飄浮在空中。<br>能夠就這麼浮在空中緩慢前進。<br>能夠迅速置放或撿起物品。",
+  "ko": "전기로 만든 자력의 힘으로 허공에 뜬다.<br>그 상태로 공중을 천천히 나아간다.<br>재빠르게 물체를 놓거나 주울 수 있다.",
+  "zh-Hans": "借助电力产生的磁力浮在空中。<br>可以在空中缓慢前进。<br>能够迅速摆放或拾取东西。"
+ }
+}

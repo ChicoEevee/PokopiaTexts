@@ -1,0 +1,167 @@
+{
+ "ItemCategory_Name_0004": {
+  "ja": "家具",
+  "en": "Furniture",
+  "fr": "Ameublement",
+  "it": "Arredi",
+  "de": "Möbel",
+  "es": "Muebles",
+  "zh-Hant": "家具",
+  "ko": "가구",
+  "zh-Hans": "家具"
+ },
+ "ItemCategory_Name_0005": {
+  "ja": "たてもの",
+  "en": "Buildings",
+  "fr": "Construction",
+  "it": "Edilizia",
+  "de": "Gebäudeteile",
+  "es": "Estructuras",
+  "zh-Hant": "建築",
+  "ko": "건물",
+  "zh-Hans": "建筑"
+ },
+ "ItemCategory_Name_0006": {
+  "ja": "その他",
+  "en": "Other",
+  "fr": "Autres",
+  "it": "Altro",
+  "de": "Sonstiges",
+  "es": "Otros",
+  "zh-Hant": "其他",
+  "ko": "그 외",
+  "zh-Hans": "其他"
+ },
+ "ItemCategory_Name_0008": {
+  "ja": "ブロック",
+  "en": "Blocks",
+  "fr": "Blocs",
+  "it": "Blocchi",
+  "de": "Blöcke",
+  "es": "Bloques",
+  "zh-Hant": "方塊",
+  "ko": "블록",
+  "zh-Hans": "方块"
+ },
+ "ItemCategory_Name_0009": {
+  "ja": "明かり",
+  "en": "Lighting",
+  "fr": "Éclairage",
+  "it": "Illuminazione",
+  "de": "Lichtquellen",
+  "es": "Iluminación",
+  "zh-Hant": "光源",
+  "ko": "조명",
+  "zh-Hans": "照明"
+ },
+ "ItemCategory_Name_0010": {
+  "ja": "自然",
+  "en": "Nature",
+  "fr": "Nature",
+  "it": "Natura",
+  "de": "Natur",
+  "es": "Naturaleza",
+  "zh-Hant": "大自然",
+  "ko": "자연",
+  "zh-Hans": "自然"
+ },
+ "ItemCategory_Name_0011": {
+  "ja": "ざっか",
+  "en": "Misc.",
+  "fr": "Objets divers",
+  "it": "Complementi",
+  "de": "Verschiedenes",
+  "es": "Decoración",
+  "zh-Hant": "雜貨",
+  "ko": "잡화",
+  "zh-Hans": "杂货"
+ },
+ "ItemCategory_Name_0013": {
+  "ja": "べんり",
+  "en": "Utilities",
+  "fr": "Objets utiles",
+  "it": "Oggetti utili",
+  "de": "Nützliches",
+  "es": "Objetos útiles",
+  "zh-Hant": "實用",
+  "ko": "편리",
+  "zh-Hans": "实用"
+ },
+ "ItemCategory_Name_0014": {
+  "ja": "キット",
+  "en": "Kits",
+  "fr": "Kits",
+  "it": "Kit",
+  "de": "Bausätze",
+  "es": "Kits",
+  "zh-Hant": "套組",
+  "ko": "키트",
+  "zh-Hans": "套组"
+ },
+ "ItemCategory_Name_0015": {
+  "ja": "食べもの",
+  "en": "Food",
+  "fr": "Nourriture",
+  "it": "Cibo",
+  "de": "Nahrung",
+  "es": "Comida",
+  "zh-Hant": "食物",
+  "ko": "음식",
+  "zh-Hans": "食物"
+ },
+ "ItemCategory_Name_0016": {
+  "ja": "材料",
+  "en": "Materials",
+  "fr": "Ressources",
+  "it": "Materiali",
+  "de": "Materialien",
+  "es": "Materiales",
+  "zh-Hant": "材料",
+  "ko": "재료",
+  "zh-Hans": "材料"
+ },
+ "ItemCategory_Name_0017": {
+  "ja": "大切なもの",
+  "en": "Key Items",
+  "fr": "Objets rares",
+  "it": "Strum. chiave",
+  "de": "Wichtiges",
+  "es": "Objetos clave",
+  "zh-Hant": "重要的東西",
+  "ko": "중요한 물건",
+  "zh-Hans": "重要物品"
+ },
+ "ItemCategory_Name_0018": {
+  "ja": "レシピ",
+  "en": "Recipes",
+  "fr": "Méthodes",
+  "it": "Progetti",
+  "de": "Anleitungen",
+  "es": "Instrucciones",
+  "zh-Hant": "材料單",
+  "ko": "레시피",
+  "zh-Hans": "材料单"
+ },
+ "ItemCategory_Name_0019": {
+  "ja": "おくがい",
+  "en": "Outdoor",
+  "fr": "Extérieur",
+  "it": "Esterno",
+  "de": "Außenbereich",
+  "es": "Exteriores",
+  "zh-Hant": "戶外",
+  "ko": "야외",
+  "zh-Hans": "室外"
+ },
+ "ItemCategory_Name_0020": {
+  "ja": "全部",
+  "en": "All",
+  "fr": "Tout",
+  "it": "Tutto",
+  "de": "Alles",
+  "es": "Todo",
+  "zh-Hant": "全部",
+  "ko": "전부",
+  "zh-Hans": "全部"
+ }
+}

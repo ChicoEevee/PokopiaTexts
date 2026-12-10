@@ -1,0 +1,211 @@
+{
+ "Story_Event015_0000": {
+  "ja": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)><今:いま>の<声:こえ>･･･<br><海:うみ>の<方:ほう>から　<聞:き>こえたぞ！",
+  "en": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>That voice... I believe it was coming from the sea!",
+  "fr": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>Cette voix... Je crois bien qu'elle venait de la mer !",
+  "it": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>Quel ruggito... sembrava provenire dal mare!",
+  "de": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>Dieser Schrei eben... Wenn meinereiner sich nicht irrt,<br>kam er aus Richtung Meer.",
+  "es": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>Si no me equivoco, esa voz... procede del mar, ¿cierto?",
+  "zh-Hant": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>剛剛的聲音……<br>是從大海那個方向傳來的哪！",
+  "ko": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>방금 목소리...<br>바다 쪽에서 들려왔다네!",
+  "zh-Hans": "<$comeff(1,3)><$motion(1,803)><$voicel(1,7)>刚才的声音……<br>是从海那边传来的！"
+ },
+ "Story_Event015_0003": {
+  "ja": "<$emotion(4,60)><$voicel(4,7)><大:お>っきな<声:こえ>だったね～<br><目:め>が　<覚:さ>めちゃった～",
+  "en": "<$emotion(4,60)><$voicel(4,7)>That was LOUD. So much for my nap...",
+  "fr": "<$emotion(4,60)><$voicel(4,7)>Elle était fooorte, la voix... Impossible de dormiiir...",
+  "it": "<$emotion(4,60)><$voicel(4,7)>Che ruggito possente...! Mi ha dato proprio<br>una svegliata...",
+  "de": "<$emotion(4,60)><$voicel(4,7)>So ein laaauter Schrei... Jetzt bin ich hellwach.",
+  "es": "<$emotion(4,60)><$voicel(4,7)>¡Pos vaya pedazo de grito! Me ha pegao un susto que<br>pa qué...",
+  "zh-Hant": "<$emotion(4,60)><$voicel(4,7)>真大聲呢～<br>我都被吵醒了～",
+  "ko": "<$emotion(4,60)><$voicel(4,7)>커다란 소리였네<br>잠이 확 깼어",
+  "zh-Hans": "<$emotion(4,60)><$voicel(4,7)>好大的声音～<br>我都清醒了～"
+ },
+ "Story_Event015_0006": {
+  "ja": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)><誰:だれ>の<声:こえ>なんだろう？<br>ちょっとコワいけど･･･　<見:み>に<行:い>こう！",
+  "en": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>Who could have a cry like that? I’m kinda scared...<br>But...let’s go check it out!",
+  "fr": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>Je me demande à qui était cette voix... ?<br>Ça fait un peu peur, mais faudrait aller voir.",
+  "it": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>Chi sarà stato a fare un ruggito del genere?<br>Fa un po' paura... ma andiamo comunque a vedere!",
+  "de": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>Wer hat da bloß so geschrien? Ich hab zwar ein bisschen<br>Angst... aber ich bin auch neugierig! Gehen wir nachsehen!",
+  "es": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>¿De quién será esa voz? Me da un poco de miedo,<br>pero habría que ir a investigar.",
+  "zh-Hant": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>那會是誰的聲音啊？<br>感覺有點恐怖……但還是去看看吧！",
+  "ko": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>누구 소리지?<br>조금 무섭지만... 보러 가자!",
+  "zh-Hans": "<$comeff(2,6)><$motion(2,805)><$voicel(2,5)>那是谁的声音？<br>虽然有点可怕……但还是去看看吧！"
+ },
+ "Story_Event015_0009": {
+  "ja": "<$emotion(3,29)><$voicel(3,7)><今:いま>のって　ポケモンの<声:こえ>だよね？<br><誰:だれ>なんだろー？　ドキドキするねー？",
+  "en": "<$emotion(3,29)><$voicel(3,7)>That was a Pokémon’s voice just now, wasn’t it? Who could<br>it be? This is so EXCITING!",
+  "fr": "<$emotion(3,29)><$voicel(3,7)>C'était la voix d'un Pokémon, là, nan ?<br>J'ai l'cœur qui bat à toute vitesse !",
+  "it": "<$emotion(3,29)><$voicel(3,7)>Era la voce di un Pokémon, vero?! Chi sarà?<br>Che emozioneee!",
+  "de": "<$emotion(3,29)><$voicel(3,7)>Das war doch ein Pokémon, das da so geschrien hat, oder?<br>Welches wohl?? Ich bin TOTAL aufgeregt!",
+  "es": "<$emotion(3,29)><$voicel(3,7)>¡Hala! ¿Ha sido el grito de un Pokémon? ¡¿Quién será?!<br>¡¡Aaah, qué nervios!!",
+  "zh-Hant": "<$emotion(3,29)><$voicel(3,7)>剛剛那應該是寶可夢的叫聲吧？<br>會是誰呢～？好期待喔～？",
+  "ko": "<$emotion(3,29)><$voicel(3,7)>방금 그건 포켓몬의 목소리였지?<br>누굴까? 두근두근하지 않아?",
+  "zh-Hans": "<$emotion(3,29)><$voicel(3,7)>刚才那是宝可梦的声音吧？<br>究竟是谁～？好紧张啊～"
+ },
+ "Story_Event015_0012": {
+  "ja": "<$emotion(4,38)><$voicel(4,9)><今:いま>のでっけー<声:こえ>　なんなんだ？<br>ワクワクすんなー！",
+  "en": "<$emotion(4,38)><$voicel(4,9)>What the heck was that loud cry? We gotta go find out!",
+  "fr": "<$emotion(4,38)><$voicel(4,9)>C'était quoi c'te voix ? Ça fait trop flipper !",
+  "it": "<$emotion(4,38)><$voicel(4,9)>Che caspiterina era quel ruggito fortissimo?<br>Andiamo a scoprirlo!",
+  "de": "<$emotion(4,38)><$voicel(4,9)>Wooow, war das ein lauter Schrei! Ich will unbedingt<br>wissen, woher der kam! Du nicht auch?",
+  "es": "<$emotion(4,38)><$voicel(4,9)>Pero bueno, ¿y ese grito? ¡Qué ganas de saber quién es!",
+  "zh-Hant": "<$emotion(4,38)><$voicel(4,9)>剛剛那超～大的聲音是什麼？<br>好興奮啊～！",
+  "ko": "<$emotion(4,38)><$voicel(4,9)>방금 그 커다란 목소린 뭐지?<br>두근두근하는데!",
+  "zh-Hans": "<$emotion(4,38)><$voicel(4,9)>刚才那声巨响是怎么回事？<br>好兴奋啊～！"
+ },
+ "Story_Event015_0015": {
+  "ja": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>この<雨:あめ>が　やむ<前:まえ>に<br><洞窟:どうくつ>におる　<$cdef(27)>イワーク</color>を　<助:たす>けてやってくれ！",
+  "en": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Hurry and rescue <$cdef(27)>Onix </color>from the cave before this rain<br>lets up!",
+  "fr": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Il faudrait aider <$cdef(27)>Onix</color> dans sa grotte, avant que la pluie<br>ne cesse.",
+  "it": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Vai ad aiutare <$cdef(27)>Onix</color> prima che smetta di piovere!",
+  "de": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Beeilung! Du musst <$cdef(27)>Onix </color>aus der Höhle befreien,<br>bevor es wieder aufhört zu regnen!",
+  "es": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Has de ayudar a <$cdef(27)>Onix</color> a salir de la cueva antes de que<br>pare de llover, por favor.",
+  "zh-Hant": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>在這場雨停下來之前，<br>先去幫助在洞窟裡的<$cdef(27)>大岩蛇</color>吧！",
+  "ko": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>이 비가 그치기 전에<br>동굴의 <$cdef(27)>롱스톤</color>을 구해 주게나!",
+  "zh-Hans": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>在雨停之前，<br>去帮助洞窟里的<$cdef(27)>大岩蛇</color>吧！"
+ },
+ "Story_Event015_0018": {
+  "ja": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)><雨:あめ>だね～！<br><$cdef(27)>イワーク</color>も　<助:たす>かるかな～？",
+  "en": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>Yayyy! Rain! D’you think <$cdef(27)>Onix</color> can get out now?",
+  "fr": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>Il pleuuut... Ça pourrait aider <$cdef(27)>Onix</color>, non... ?",
+  "it": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>Piove...! Chissà se <$cdef(27)>Onix</color> se la caverà?",
+  "de": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>Es reeegnet... Kannst du <$cdef(27)>Onix </color>jetzt helfen?",
+  "es": "<$motion(4,803)><$voicel(4,7)>Está llovieeendo... <$comeff(4,6)>¿No tendrías que ir a ayudar a <$cdef(27)>Onix</color>?",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>下雨了耶～！<br>這樣就能幫到<$cdef(27)>大岩蛇</color>了吧～？",
+  "ko": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>비다!<br><$cdef(27)>롱스톤</color>도 나올 수 있으려나?",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,803)><$voicel(4,7)>下雨了～！<br>这样也就能帮到<$cdef(27)>大岩蛇</color>了吧～？"
+ },
+ "Story_Event015_0021": {
+  "ja": "<$emotion(2,1)><$voicel(2,9)><今:いま>なら　カベを　ボカーン！と<壊:こわ>して<br><$cdef(27)>イワーク</color>を　<助:たす>けてあげられるんじゃない！？",
+  "en": "<$emotion(2,1)><$voicel(2,9)>I bet you could just SMASH through those walls and get<br><$cdef(27)>Onix</color> out now!",
+  "fr": "<$emotion(2,1)><$voicel(2,9)>Est-ce que ce serait pas le moment d'aider <$cdef(27)>Onix<br></color>et de casser le mur qui le bloque ?",
+  "it": "<$emotion(2,1)><$voicel(2,9)>Per salvare <$cdef(27)>Onix</color> bisogna distruggere quella parete!<br>Secondo me adesso ce la puoi fare!",
+  "de": "<$emotion(2,1)><$voicel(2,9)>Jetzt ist deine Chance! Du musst die Wand mit richtig viel<br>Wumms kaputthauen, damit <$cdef(27)>Onix </color>aus der Höhle kann!",
+  "es": "<$emotion(2,1)><$voicel(2,9)>No sería mala idea aprovechar para echar abajo la pared<br>y liberar a <$cdef(27)>Onix</color>, ¿no crees?",
+  "zh-Hant": "<$emotion(2,1)><$voicel(2,9)>現在是不是就能砰～地弄壞牆壁，<br>幫上<$cdef(27)>大岩蛇</color>的忙了啊！？",
+  "ko": "<$emotion(2,1)><$voicel(2,9)>지금이라면 벽을 우지끈! 하고 부숴서<br><$cdef(27)>롱스톤</color>을 구해 줄 수 있는 거 아냐!?",
+  "zh-Hans": "<$emotion(2,1)><$voicel(2,9)>现在应该能把那道岩壁砰一声地破坏掉，<br>救出<$cdef(27)>大岩蛇</color>了吧！？"
+ },
+ "Story_Event015_0024": {
+  "ja": "<$emotion(3,14)><$voicel(3,7)><$cdef(27)>イワーク</color>のこと　<助:たす>けてあげてー！<br><洞窟:どうくつ>に　<閉:と>じ<込:こ>められてるんでしょ？",
+  "en": "<$emotion(3,14)><$voicel(3,7)>Go help <$cdef(27)>Onix</color>! They’re stuck in a cave, right?",
+  "fr": "<$emotion(3,14)><$voicel(3,7)>C'est le moment d'aider <$cdef(27)>Onix</color>, qui est toujours<br>dans sa grotte, nan ?",
+  "it": "<$emotion(3,14)><$voicel(3,7)>Vai a salvare <$cdef(27)>Onix</color>! Non riesce a uscire dalla grotta, no?",
+  "de": "<$emotion(3,14)><$voicel(3,7)>SCHNELL, du musst <$cdef(27)>Onix </color>retten! Es ist doch immer noch in<br>der Höhle eingesperrt, oder nicht?!",
+  "es": "<$emotion(3,14)><$voicel(3,7)>¡Vamooos, que hay que ayudar a <$cdef(27)>Onix</color>! Que está ahí<br>encerrado en la cueva, el pobre.",
+  "zh-Hant": "<$emotion(3,14)><$voicel(3,7)>幫幫<$cdef(27)>大岩蛇</color>～！<br>他被困在洞窟裡了吧？",
+  "ko": "<$emotion(3,14)><$voicel(3,7)><$cdef(27)>롱스톤</color>을 구해 줘!<br>동굴에 갇혀 있는 거지?",
+  "zh-Hans": "<$emotion(3,14)><$voicel(3,7)>去帮帮<$cdef(27)>大岩蛇</color>吧～！<br>他被关在洞窟里了对吧？"
+ },
+ "Story_Event015_0027": {
+  "ja": "<$emotion(4,29)><$voicel(4,7)><$cdef(27)>イワーク</color>が　<困:こま>ってんだろ？<br><$cdef(27)><pname;0></color>　<行:い>ってやれよ！",
+  "en": "<oneline><$emotion(4,29)><$voicel(4,7)><$cdef(27)>Onix</color> needs help, right? You should go see<br>’em, <$cdef(27)><pname;0></color>!",
+  "fr": "<oneline><$emotion(4,29)><$voicel(4,7)><$cdef(27)>Onix</color> a des soucis, non ? Faut y aller,<br><$cdef(27)><pname;0></color> !",
+  "it": "<$emotion(4,29)><$voicel(4,7)><$cdef(27)>Onix</color> è nei guai! Cosa aspetti?! Ha bisogno del tuo aiuto,<br><$cdef(27)><pname;0></color>!",
+  "de": "<oneline><$emotion(4,29)><$voicel(4,7)><$cdef(27)>Onix </color>steckt in der Klemme! Du musst ihm helfen,<br><$cdef(27)><pname;0></color>!",
+  "es": "<$emotion(4,29)><$voicel(4,7)>No creo que a <$cdef(27)>Onix</color> le haga mucha gracia estar encerrado<br>en la cueva... Venga, <$cdef(27)><pname;0></color>, ayúdalo.",
+  "zh-Hant": "<$emotion(4,29)><$voicel(4,7)><$cdef(27)>大岩蛇</color>碰到麻煩了吧？<br><$cdef(27)><pname;0></color>，去幫他吧！",
+  "ko": "<$emotion(4,29)><$voicel(4,7)><$cdef(27)>롱스톤</color>이 곤경에 빠져 있지?<br><$cdef(27)><pname;0></color>, 도와주러 가 줘!",
+  "zh-Hans": "<$emotion(4,29)><$voicel(4,7)><$cdef(27)>大岩蛇</color>不是遇到麻烦了吗？<br><$cdef(27)><pname;0></color>，你快去吧！"
+ },
+ "Story_Event015_0030": {
+  "ja": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>イワーク</color>　<助:たす>かって<良:よ>かったね～<br><$cdef(27)>ハカセ</color>にも　<教:おし>えてあげて～",
+  "en": "<$emotion(4,8)><$voicel(4,9)>I’m so glad <$cdef(27)>Onix</color> got out safely! Maybe you should, like,<br>let the <$cdef(27)>professor</color> know too?",
+  "fr": "<$emotion(4,8)><$voicel(4,9)>T'as aidé <$cdef(27)>Onix</color>... C'est choueeette.<br>Faut le dire au <$cdef(27)>Professeur</color>, maintenant...",
+  "it": "<$emotion(4,8)><$voicel(4,9)>Meno male che <$cdef(27)>Onix</color> se l'è cavata...! Dovresti farlo sapere<br>anche al <$cdef(27)>Professore</color>...",
+  "de": "<$emotion(4,8)><$voicel(4,9)>Du hast <$cdef(27)>Onix</color> gerettet? Das ist schööön... Erzähl das am<br>besten auch gleich dem <$cdef(27)>Professor</color>...",
+  "es": "<$emotion(4,8)><$voicel(4,9)>Qué bien que hayas ayudado a <$cdef(27)>Onix</color>. Ve a contárselo<br>al <$cdef(27)>profe</color>.",
+  "zh-Hant": "<$emotion(4,8)><$voicel(4,9)>幸好<$cdef(27)>大岩蛇</color>得救了呢～<br>記得也告訴<$cdef(27)>博士</color>一聲～",
+  "ko": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>롱스톤</color>을 무사히 구해 줬구나, 다행이다<br><$cdef(27)>박사</color>에게도 알려 줘",
+  "zh-Hans": "<$emotion(4,8)><$voicel(4,9)>太好了，<$cdef(27)>大岩蛇</color>获救了～<br>也去告诉<$cdef(27)>博士</color>吧～"
+ },
+ "Story_Event015_0033": {
+  "ja": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>イワーク</color>　<助:たす>かって<良:よ>かったね！<br><$cdef(27)>ハカセ</color>も　<心配:しんぱい>してたよ！",
+  "en": "<$emotion(2,38)><$voicel(2,9)>We did it! <$cdef(27)>Onix</color> is saved! The <$cdef(27)>professor</color> was so worried!",
+  "fr": "<$emotion(2,38)><$voicel(2,9)>C'est bien, tu as aidé <$cdef(27)>Onix</color> ! Le <$cdef(27)>Professeur</color> s'inquiétait,<br>lui aussi !",
+  "it": "<$emotion(2,38)><$voicel(2,9)>Meno male che <$cdef(27)>Onix</color> se l'è cavata! Anche il <$cdef(27)>Prof</color> era<br>in pensiero!",
+  "de": "<$emotion(2,38)><$voicel(2,9)>Toll, dass du <$cdef(27)>Onix </color>da rausgeholt hast! Jetzt muss sich<br>der <$cdef(27)>Professor </color>nicht mehr so Sorgen machen!",
+  "es": "<$emotion(2,38)><$voicel(2,9)>¡Qué bien que hayas salvado a <$cdef(27)>Onix</color>! Házselo saber al<br><$cdef(27)>profe</color>, ¿vale? Seguro que le quitas un peso de encima.",
+  "zh-Hant": "<$emotion(2,38)><$voicel(2,9)>幸好<$cdef(27)>大岩蛇</color>得救了！<br><$cdef(27)>博士</color>也很擔心喔！",
+  "ko": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>롱스톤</color>을 구해 준 거야? 다행이다!<br><$cdef(27)>박사</color>도 걱정하고 있었어!",
+  "zh-Hans": "<$emotion(2,38)><$voicel(2,9)><$cdef(27)>大岩蛇</color>能获救真是太好了！<br><$cdef(27)>博士</color>也很担心呢！"
+ },
+ "Story_Event015_0036": {
+  "ja": "<$emotion(3,38)><$voicel(3,9)><$cdef(27)>イワーク</color>　<助:たす>かったんだね！　さっすがー！<br><$cdef(27)>ハカセ</color>にも　<教:おし>えてあげなよー！",
+  "en": "<$emotion(3,38)><$voicel(3,9)>I KNEW you could rescue <$cdef(27)>Onix</color>! Yippee! You should go tell<br>the <$cdef(27)>professor</color>!",
+  "fr": "<$emotion(3,38)><$voicel(3,9)>Trop bien ! T'as aidé <$cdef(27)>Onix</color> ! Ça m'étonne même pas d'toi !<br>Oublie pas de le dire au <$cdef(27)>Prof</color>, hein !",
+  "it": "<$emotion(3,38)><$voicel(3,9)>Sei riuscit<gen;-2(o,a)> a salvare <$cdef(27)>Onix</color>! Che mito che sei!<br>Mi raccomando, dillo anche al <$cdef(27)>Prof</color>!",
+  "de": "<$emotion(3,38)><$voicel(3,9)>Du hast <$cdef(27)>Onix </color>gerettet? TOLL! Aber ich WUSSTE, du<br>schaffst das! Vergiss nicht, dem <$cdef(27)>Professor </color>alles zu erzählen!",
+  "es": "<$emotion(3,38)><$voicel(3,9)>¡Yupiii, has rescatado a <$cdef(27)>Onix</color>! Qué bien, el <$cdef(27)>profe</color> estará<br>muy contento también.",
+  "zh-Hant": "<$emotion(3,38)><$voicel(3,9)><$cdef(27)>大岩蛇</color>得救了吧！你真棒～！<br>記得也要告訴<$cdef(27)>博士</color>喔～！",
+  "ko": "<$emotion(3,38)><$voicel(3,9)><$cdef(27)>롱스톤</color>, 무사히 구한 거야? 역시!<br><$cdef(27)>박사</color>에게도 알려 줘!",
+  "zh-Hans": "<$emotion(3,38)><$voicel(3,9)>你救出<$cdef(27)>大岩蛇</color>了啊！真厉害～！<br>也去告诉<$cdef(27)>博士</color>吧～！"
+ },
+ "Story_Event015_0039": {
+  "ja": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>イワーク</color>　<助:たす>かって　<良:よ>かったな！<br><$cdef(27)>ハカセ</color>にも　<報告:ほうこく>だ！",
+  "en": "<$emotion(4,8)><$voicel(4,9)>I’m glad <$cdef(27)>Onix</color> is OK! You should tell the <$cdef(27)>professor</color>, too!",
+  "fr": "<$emotion(4,8)><$voicel(4,9)>C'est cool que t'aies aidé <$cdef(27)>Onix</color> ! Va tout raconter au <$cdef(27)>Prof</color><br>aussi, hein !",
+  "it": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>Onix</color> se l'è cavata, meno male! Devi dirlo anche al <$cdef(27)>Prof</color>!",
+  "de": "<$emotion(4,8)><$voicel(4,9)>Super, dass du <$cdef(27)>Onix</color> befreit hast. Erzähl das am besten<br>schnell dem <$cdef(27)>Professor</color>!",
+  "es": "<$emotion(4,8)><$voicel(4,9)>¡Genial que le hayas podido echar un cable a <$cdef(27)>Onix</color>!<br>No te olvides de decírselo al <$cdef(27)>profe</color>.",
+  "zh-Hant": "<$emotion(4,8)><$voicel(4,9)>幸好<$cdef(27)>大岩蛇</color>得救了！<br>記得跟<$cdef(27)>博士</color>回報一下喔！",
+  "ko": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>롱스톤</color>을 구해 주다니, 다행이다!<br><$cdef(27)>박사</color>에게도 보고해 봐!",
+  "zh-Hans": "<$emotion(4,8)><$voicel(4,9)><$cdef(27)>大岩蛇</color>获救了，太好啦！<br>也去和<$cdef(27)>博士</color>汇报吧！"
+ },
+ "Story_Event015_0040": {
+  "ja": "<$emotion(4,14)><$voicel(4,8)>よう　<$cdef(27)><pname;0></color>！<br>ひとつ　<相談:そうだん>させてもらっても　いいか？",
+  "en": "<oneline><$emotion(4,14)><$voicel(4,8)><$cdef(27)><pname;0></color>! Hey, bud! Got a sec? There’s<br>somethin’<slide><br>I<slide><br>wanna<slide><br>talk<slide><br>to<slide><br>you about...",
+  "fr": "<oneline><$emotion(4,14)><$voicel(4,8)>Salut, <$cdef(27)><pname;0></color> ! J'peux te demander<br>un service ?",
+  "it": "<oneline><$emotion(4,14)><$voicel(4,8)>Ehilà, <$cdef(27)><pname;0></color>! Hai un minuto? Volevo<br>parlarti.",
+  "de": "<oneline><$emotion(4,14)><$voicel(4,8)>Yooo, <$cdef(27)><pname;0></color>! Hast du mal einen<br>Moment<slide><br>Zeit<slide><br>zum<slide><br>Quatschen?",
+  "es": "<oneline><$emotion(4,14)><$voicel(4,8)>¡Ey, <$cdef(27)><pname;0></color>! ¿Te puedo preguntar<br>una cosilla?",
+  "zh-Hant": "<$emotion(4,14)><$voicel(4,8)>喲，<$cdef(27)><pname;0></color>！<br>能找你商量一件事嗎？",
+  "ko": "<$emotion(4,14)><$voicel(4,8)>이봐, <$cdef(27)><pname;0></color>!<br>얘기 좀 들어 주겠어?",
+  "zh-Hans": "<$emotion(4,14)><$voicel(4,8)>嗨，<$cdef(27)><pname;0></color>！<br>能找你商量个事吗？"
+ },
+ "Story_Event015_0041": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)><洞窟:どうくつ>のカベを<壊:こわ>すのに　<雨:あめ>を<降:ふ>らせちまうとは<br>まったく　<$pkkindsp;0(4)>は　スゲーやつだ<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>それについちゃ　ホントに<感謝:かんしゃ>してるぜ！<clear><br><$emotion(4,51)><$voicel(4,4)>･･･けど　<実:じつ>は　<$pkkindfp;1(4)><br>ジメジメしたのが　ちょっと<苦手:にがて>でよ",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>Making it rain to help me break outta that cave was pretty<br>wild! <$comeff(4,5)><$motion(4,803)><$voicel(4,10)>I can’t thank ya enough for the help!<clear><br><$emotion(4,51)><$voicel(4,4)>But, uh... To tell you the truth, I don’t do so great in real<br>damp environments...",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>Si on m'avait dit que tu ferais tomber la pluie pour<br>casser les parois de la grotte... Tu rigoles pas, toi.<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>J'ai pas les mots pour te remercier !<clear><br><$emotion(4,51)><$voicel(4,4)>Par contre, je suis pas fan de l'humidité qui règne,<br>maintenant...",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>Far piovere per distruggere la parete della grotta è stato<br>veramente un colpo di genio da parte tua.<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>Te ne sono davvero grat<gen;-3(o,a)>!<clear><br><$emotion(4,51)><$voicel(4,4)>Però... a essere sincer<gen;-3(o,a)> i luoghi umidi non sono<br>esattamente il mio forte!",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>Die Sache mit dem Regen, um die Wand zu zerstören,<br>weißt du? Coole Sache, echt beeindruckend.<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>Ich bin dir was schuldig.<clear><br><$emotion(4,51)><$voicel(4,4)>Aber... Na ja, ehrlich gesagt kann ich Feuchtigkeit<br>so gar nicht ab.",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>Eso de hacer que lloviera a mares para romper la pared<br>de la cueva fue tremendo, ¡eres lo más!<clear><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>¡Muchas gracias, tronc<gen;-2(o,a)>! <$emotion(4,51)><$voicel(4,4)>Aunque lo de estar mojad<gen;-3(o,a)> no<br>me mola ni un pelo...",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>能想到用降雨來破壞洞窟的牆壁，<br>你實在是個厲害的傢伙。<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>關於這件事，真的很感謝你！<clear><br><$emotion(4,51)><$voicel(4,4)>……不過，<br>其實我不太喜歡潮濕的環境。",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>동굴의 벽을 부수기 위해 비를 내리게 하다니<br>정말이지, 넌 엄청난 녀석이라니까.<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>그건 정말 고마웠어!<clear><br><$emotion(4,51)><$voicel(4,4)>...그런데 사실 난<br>축축한 걸 별로 안 좋아하거든.",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,661)><$voicel(4,9)>为了破坏洞窟的墙壁，<br>居然想到下雨这个方法，你真厉害。<slide><br><$comeff(4,5)><$motion(4,803)><$voicel(4,10)>关于这件事，我真的很感谢你！<clear><br><$emotion(4,51)><$voicel(4,4)>……只不过，其实<br>我不太喜欢潮湿的环境。"
+ },
+ "Story_Event015_0042": {
+  "ja": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)><助:たす>けついでに　<雨:あめ>が<降:ふ>ってもサラサラなすみかを<br><作:つく>ってもらえると　ウレシイんだけど･･･<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>そんなこと　<出来:でき>るか？",
+  "en": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>If you’re still in a helpin’-Pokémon mood, it’d be real<br>awesome if you could make me a home that stays nice<slide><br>’n’ dry even in the rain. <$comeff(4,6)><$motion(4,661)><$voicel(4,6)>That somethin’ you can do?",
+  "fr": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>Je sais que tu viens tout juste de m'filer un coup de main,<br>mais ça m'ferait plaisir si tu pouvais me construire<slide><br>un lieu de vie qui resterait sec même quand il pleut.<clear><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Tu crois qu'il y aurait moyen ?",
+  "it": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>Visto che ci sei, potresti farmi una casa che resta bella<br>asciutta anche quando piove? Mi faresti un favore...<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Pensi che ne saresti capace?",
+  "de": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>Darum wär’s stark, wenn ich ’ne Bleibe hätte, in der ich’s<br>immer schön trocken hab, selbst wenn’s regnet.<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Meinst du, du könntest mir so was bauen?",
+  "es": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>Oye, ya que estás... me alegrarías el día si me buscaras<br>una casa en la que estuviera sec<gen;-3(o,a)> por mucho que llueva.<clear><br>¡Que el agua y yo siempre nos hemos llevado mal!<br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>¿Crees que sería posible?",
+  "zh-Hant": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>既然你都幫了我，希望你能順便做個<br>下雨也會很乾爽的住處……<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>你有辦法嗎？",
+  "ko": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>도와주는 셈 치고 비가 내려도 보송보송한 보금자리를<br>만들어 주면 기쁠 것 같은데...<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>혹시 가능하겠어?",
+  "zh-Hans": "<$comeff(4,14)><$facial(4,9)><$motion(4,666)><$voicel(4,7)>既然你都帮我了，如果能顺便打造个即使下雨<br>也能保持干爽的住处，我会很高兴的……<slide><br><$comeff(4,6)><$motion(4,661)><$voicel(4,6)>能办得到吗？"
+ },
+ "Story_Event015_0046": {
+  "ja": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)><雨:あめ>が<降:ふ>っても　サラサラなすみか･･･<br><作:つく>れねーかな？",
+  "en": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>You wouldn’t happen to know how to make a home that<br>stays nice ’n’ dry even in the rain, would ya?",
+  "fr": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Tu pourrais me construire un lieu de vie qui resterait sec<br>même quand il pleut ?",
+  "it": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Vorrei una casa che rimane asciutta anche quando piove...<br>Non è che potresti farmene una così?",
+  "de": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>Kannst du mir ’ne Bleibe bauen, in der ich’s auch bei<br>Regen immer schön trocken hab?",
+  "es": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>¿Podrías buscarme una casa en la que estar tranqui y sec<gen;-3(o,a)><br>aunque esté diluviando? Sería tremendo.",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>下雨也會很乾爽的住處……<br>你做得出來嗎？",
+  "ko": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>비가 내려도 보송보송한 보금자리...<br>만들 수 있겠어?",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,661)><$voicel(4,6)>能不能打造一个即使下雨<br>也能保持干爽的住处……？"
+ },
+ "Story_Event015_0049": {
+  "ja": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)><$pkkindfp;0(4)><好:ごの>みの　サラサラなすみかを<br><作:つく>ってくれたんだな！<slide><br><$emotion(4,8)><$voicel(4,10)>ありがとう　<$cdef(27)><pname;1></color>！　<助:たす>かるぜ！",
+  "en": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>Hey, heyyy! You made me a home that’ll stay nice ’n’ dry—<br>just the way I like it! <$emotion(4,8)><$voicel(4,10)>Thanks a ton, bud! You’re the best!",
+  "fr": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>J'y crois pas ! Tu m'as construit le lieu de vie qu'je voulais !<br>Sec et tout, comme j'te l'avais demandé !<slide><br><$emotion(4,8)><$voicel(4,10)>Merci, <$cdef(27)><pname;1></color> !",
+  "it": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>Mi hai preparato una casa bella asciutta come piace a me!<br><$emotion(4,8)><$voicel(4,10)>Grazie, <$cdef(27)><pname;1></color>! Grandioso! ★",
+  "de": "<oneline><$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>Du hast mir so ’ne trockene Bleibe gebaut, wie ich sie<br>haben wollte? <$emotion(4,8)><$voicel(4,10)>Danke! Du bist wirklich schwer in Ordnung,<slide><br><$cdef(27)><pname;1></color>!",
+  "es": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>Buah, me has encontrado una casa a prueba de humedad.<br><$emotion(4,8)><$voicel(4,10)>En serio, eres genial, <$cdef(27)><pname;1></color>.",
+  "zh-Hant": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>你幫忙把我喜歡的乾爽住處<br>做好了嗎！<slide><br><$emotion(4,8)><$voicel(4,10)><$cdef(27)><pname;0></color>，謝謝你！幫大忙了！",
+  "ko": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>내 취향의 보송보송한 보금자리를<br>만들어 줬구나!<slide><br><$emotion(4,8)><$voicel(4,10)>고맙다, <$cdef(27)><pname;1></color>! 큰 도움이 됐어!",
+  "zh-Hans": "<$comeff(4,3)><$facial(4,4)><$motion(4,661)><$voicel(4,7)>你打造好我喜欢的<br>干爽住处了吗！<slide><br><$emotion(4,8)><$voicel(4,10)>谢谢你，<$cdef(27)><pname;0></color>！帮大忙了！"
+ }
+}

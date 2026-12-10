@@ -1,0 +1,46 @@
+{
+ "Location_Facility_0001_Name": {
+  "ja": "ポケモンセンター",
+  "en": "Pokémon Center",
+  "fr": "Centre Pokémon",
+  "it": "Centro Pokémon",
+  "de": "Pokémon-Center",
+  "es": "Centro Pokémon",
+  "zh-Hant": "寶可夢中心",
+  "ko": "포켓몬센터",
+  "zh-Hans": "宝可梦中心"
+ },
+ "Location_Facility_0001_AtLocation": {
+  "ja": "",
+  "en": "at the Pokémon Center",
+  "fr": "au Centre Pokémon",
+  "it": "al Centro Pokémon",
+  "de": "im Pokémon-Center",
+  "es": "en un Centro Pokémon",
+  "zh-Hant": "寶可夢中心",
+  "ko": "포켓몬센터",
+  "zh-Hans": "宝可梦中心"
+ },
+ "Location_Facility_0002_Name": {
+  "ja": "とりひき場",
+  "en": "trading post",
+  "fr": "point de troc",
+  "it": "mercatino del commercio",
+  "de": "Tauschladen",
+  "es": "zona de la caja registradora",
+  "zh-Hant": "交易地點",
+  "ko": "거래 장소",
+  "zh-Hans": "交易地点"
+ },
+ "Location_Facility_0002_AtLocation": {
+  "ja": "",
+  "en": "at the trading post",
+  "fr": "au point de troc",
+  "it": "al mercatino del commercio",
+  "de": "im Tauschladen",
+  "es": "en la zona de la caja registradora",
+  "zh-Hant": "交易地點",
+  "ko": "거래 장소",
+  "zh-Hans": "交易地点"
+ }
+}

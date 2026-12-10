@@ -1,0 +1,13 @@
+{
+ "TreasureMap_Hint_0001": {
+  "ja": "<目印:めじるし>の<場所:ばしょ>には　<何:なに>かがありそうだ<br>「<$spwname(11)>」が　<得意:とくい>なポケモンと<br><一緒:いっしょ>に<見:み>つけよう",
+  "en": "There must be something at the spot marked on the<br>map. Try getting a Pokémon with the <fcap><$spwname(11)> specialty<br>to help you find it!",
+  "fr": "Il doit y avoir quelque chose à l'endroit indiqué<br>sur la carte. Essayez de découvrir de quoi il s'agit<br>en demandant de l'aide à un Pokémon spécialisé<br>en <$spwname(11)>.",
+  "it": "Dev'esserci senz'altro qualcosa nel punto indicato<br>sulla mappa. Prova a scoprire di cosa si tratta con<br>l'aiuto di un Pokémon specializzato nella <$spwname(11)>.",
+  "de": "Am markierten Ort scheint sich etwas zu befinden.<br>Gehe der Sache gemeinsam mit einem Pokémon<br>mit dem Talent <$spwname(11)> auf den Grund.",
+  "es": "¡Debe de haber algo chulo en el lugar marcado en el<br>mapa! Pídele a un Pokémon especializado en <$spwname(11)><br>que te ayude a buscarlo.",
+  "zh-Hant": "畫了記號的地方似乎會有什麼東西。<br>和專長是「<$spwname(11)>」的寶可夢<br>一起去找找看吧。",
+  "ko": "표시된 장소에 무언가가 있을 것 같다.<br>'<$spwname(11)>'이 특기인 포켓몬과<br>함께 찾아보자.",
+  "zh-Hans": "标记的地方似乎有什么东西。<br>和擅长“<$spwname(11)>”的宝可梦<br>一起去找找看吧。"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality09_0001": {
+  "ja": "<$ctpkkindfp;0(lnum1)>　こういうのが　ほしいなー！",
+  "en": "I’m lookin’ for something like THIS!",
+  "fr": "Oooh, c'est trop ça qu'il me faut !",
+  "it": "Vorrei troppo una cosa così!",
+  "de": "Weißt du, was ich voooll gern hätte? Das hier!",
+  "es": "¡Yo quiero estooo!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想要這樣的～！",
+  "ko": "나 이런 게 갖고 싶어!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想要这样的～！"
+ },
+ "PokemonRequest_Personality09_0002": {
+  "ja": "できたての<家:いえ>のにおい　<大好:だいす>きー！",
+  "en": "I love the smell of a freshly built house!",
+  "fr": "J'aime trop l'odeur des maisons neuves !",
+  "it": "Adoro l'odore degli alloggi appena finiti!",
+  "de": "Ich liiiebe neu gebaute Häuser!!",
+  "es": "¡Cómo me mola el olor a casa nueva!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>超愛剛蓋好的<br>房子的味道耶～！",
+  "ko": "새로 지은 집의 냄새가 너무 좋아!",
+  "zh-Hans": "刚建好的房屋的味道，<$ctpkkindfp;0(lnum1)>最喜欢了～！"
+ },
+ "PokemonRequest_Personality09_0003": {
+  "ja": "こーいうトコ　あったらウレシイ！",
+  "en": "I’d be PSYCHED about a place like THIS!",
+  "fr": "J'aime trop, trop, trop ce genre d'endroit !",
+  "it": "Se potessi avere un posto così, sarei troppo felice!",
+  "de": "So ein Ort wäre DER Hammer!",
+  "es": "¡Me encantaría vivir en un sitio así!",
+  "zh-Hant": "要是有這樣的地方，就太讚了！",
+  "ko": "이런 곳이 있으면 좋겠어!",
+  "zh-Hans": "要是有这样的地方，<$ctpkkindfp;0(lnum1)>会很高兴的！"
+ },
+ "PokemonRequest_Personality09_0004": {
+  "ja": "ニンゲンの<食:た>べもの<br>おいしーんだよねー！",
+  "en": "Human food is SOOO tasty!",
+  "fr": "La nourriture des êtres humains, c'était TROP bon !",
+  "it": "Il cibo degli umani è troppo buono!",
+  "de": "Mjam!! Das Essen der Menschen ist sooo lecker!",
+  "es": "¡La comida humana tiene su punto también!",
+  "zh-Hant": "人類的食物<br>超好吃的喔～！",
+  "ko": "인간의 음식은<br>정말 맛있어!",
+  "zh-Hans": "人类的食物很好吃～！"
+ },
+ "PokemonRequest_Personality09_0009": {
+  "ja": "<道:みち>　もう<少:すこ>し<br>キレイになったらいいなー",
+  "en": "Someone’s GOTTA clear up the road a little!",
+  "fr": "Ça serait top si le chemin était plus praticable !",
+  "it": "Cioè, se la strada fosse un pelino più curata<br>sarebbe proprio top!",
+  "de": "Wär echt super, wenn der Weg hier ein biiisschen<br>besser wär!",
+  "es": "Lo que yo daría por tener un camino en condiciones...<br>¡¡Así no se puede vivir!!",
+  "zh-Hant": "要是路能變得<br>再漂亮點就好了～",
+  "ko": "길이 조금 더<br>깔끔해졌으면 좋겠어",
+  "zh-Hans": "希望路能再整洁一点就好了～"
+ },
+ "PokemonRequest_Personality09_0017": {
+  "ja": "<$ctpkkindfp;0(lnum1)>　すごい<好:す>きなのー！",
+  "en": "I super-duper love this!",
+  "fr": "OUI ! Ça, j'adore !",
+  "it": "Nooo, sarebbe troppo bello!",
+  "de": "Das hätte ich so, so, sooo gerne!",
+  "es": "¡Es que me muero de ganas de tener algo así!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>好～喜歡那個！",
+  "ko": "나 엄청 좋아해!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>很喜欢那个～！"
+ },
+ "PokemonRequest_Personality09_0018": {
+  "ja": "どっかに　かくれてるのかなあ？",
+  "en": "Time to play “WHERE’S that Pokémon?!”",
+  "fr": "Mais il se cache où, ce Pokémon ?",
+  "it": "Magari si nasconde da qualche parte...?",
+  "de": "Hmmm, versteckt es sich vielleicht irgendwo?",
+  "es": "Igual se está escondiendo por ahí...",
+  "zh-Hant": "他是不是躲在哪裡呀～？",
+  "ko": "어디 숨었나?",
+  "zh-Hans": "他是不是躲在哪里了呢？"
+ },
+ "PokemonRequest_Personality09_0019": {
+  "ja": "ツーショット<撮:と>ろー！",
+  "en": "Let’s take a DOUBLE SELFIE!",
+  "fr": "Allez, viens, on s'prend en photo !",
+  "it": "Facciamoci una foto, dai!",
+  "de": "Lass uns ein Selfie machen, ja? Bitteeee!",
+  "es": "Venga, leyenda, ¿nos sacamos una pedazo de foto?",
+  "zh-Hant": "來合照吧～！",
+  "ko": "같이 사진 찍자!",
+  "zh-Hans": "来合影吧～！"
+ },
+ "PokemonRequest_Personality09_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

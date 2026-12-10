@@ -1,0 +1,90 @@
+{
+ "CollectionCategory_Name_0001": {
+  "ja": "いにしえのもの",
+  "en": "Ancient Artifacts",
+  "fr": "Artefacts anciens",
+  "it": "Oggetti antichi",
+  "de": "Alte Artefakte",
+  "es": "Objetos antiguos",
+  "zh-Hant": "遠古之物",
+  "ko": "고대의 물건",
+  "zh-Hans": "远古之物"
+ },
+ "CollectionCategory_Name_0002": {
+  "ja": "ニンゲンのきろく",
+  "en": "Human Records",
+  "fr": "Écrits d'êtres humains",
+  "it": "Ricordi degli umani",
+  "de": "Menschendokumente",
+  "es": "Notas humanas",
+  "zh-Hant": "人類的紀錄",
+  "ko": "인간의 기록",
+  "zh-Hans": "人类的记录"
+ },
+ "CollectionCategory_Name_0003": {
+  "ja": "ベストショット",
+  "en": "Highlight Reel",
+  "fr": "Meilleurs moments",
+  "it": "Scatti memorabili",
+  "de": "Schnappschüsse",
+  "es": "Fotos destacadas",
+  "zh-Hant": "最佳瞬間",
+  "ko": "베스트 샷",
+  "zh-Hans": "最佳瞬间"
+ },
+ "CollectionCategory_Name_0004": {
+  "ja": "レシピ",
+  "en": "Recipes",
+  "fr": "Méthodes",
+  "it": "Progetti",
+  "de": "Anleitungen",
+  "es": "Instrucciones",
+  "zh-Hant": "材料單",
+  "ko": "레시피",
+  "zh-Hans": "材料单"
+ },
+ "CollectionCategory_Name_0005": {
+  "ja": "アイテム",
+  "en": "Items",
+  "fr": "Objets",
+  "it": "Oggetti",
+  "de": "Items",
+  "es": "Objetos",
+  "zh-Hant": "道具",
+  "ko": "아이템",
+  "zh-Hans": "物品"
+ },
+ "CollectionCategory_Name_0006": {
+  "ja": "さつえい",
+  "en": "Take Pictures",
+  "fr": "Prendre une photo",
+  "it": "Fotocamera",
+  "de": "Fotografieren",
+  "es": "Usar la cámara",
+  "zh-Hant": "拍攝",
+  "ko": "촬영",
+  "zh-Hans": "拍摄"
+ },
+ "CollectionCategory_Name_0007": {
+  "ja": "アルバム",
+  "en": "Album",
+  "fr": "Album",
+  "it": "Album",
+  "de": "Album",
+  "es": "Álbum",
+  "zh-Hant": "相簿",
+  "ko": "앨범",
+  "zh-Hans": "相册"
+ },
+ "CollectionCategory_Name_0008": {
+  "ja": "みまもりカメラ",
+  "en": "Security Cameras",
+  "fr": "Caméras de surveillance",
+  "it": "Telecamera di sicurezza",
+  "de": "Überwachungskamera",
+  "es": "Cámaras de seguridad",
+  "zh-Hant": "智慧攝影機",
+  "ko": "관찰 카메라",
+  "zh-Hans": "守护摄像头"
+ }
+}

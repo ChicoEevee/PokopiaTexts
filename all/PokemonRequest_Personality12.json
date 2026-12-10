@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality12_0001": {
+  "ja": "<今:いま>の<$ctpkkindfp;0(lnum1)>に　<必要:ひつよう>なものさ",
+  "en": "What I require right now is...",
+  "fr": "J'ai actuellement besoin de ceci.",
+  "it": "Necessiterei di un oggetto del genere.",
+  "de": "In meiner gegenwärtigen Situation ist so etwas für<br>mich einfach unerlässlich!",
+  "es": "En mis actuales circunstancias, me sería de provecho<br>contar con algo así.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>現在正需要這個東西。",
+  "ko": "지금 나에게 필요한 거야.",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>现在正需要这个东西。"
+ },
+ "PokemonRequest_Personality12_0002": {
+  "ja": "<新居:しんきょ>･･･　なんてステキな<響:ひび>きなんだ！",
+  "en": "A brand new house... I like the sound of that!",
+  "fr": "Admirer un nouveau logis... Quelle idée réjouissante !",
+  "it": "Una nuova dimora... Come suona bene!",
+  "de": "Eine neue Immobilie? Ein faszinierender Gedanke!",
+  "es": "\"Nueva morada\"... Son solo dos palabras, pero<br>su sola entonación ya es música para mis oídos.",
+  "zh-Hant": "新家……聽起來真是美妙！",
+  "ko": "새집이라... 이 얼마나 근사한 울림인지!",
+  "zh-Hans": "新家……听起来多么美妙啊！"
+ },
+ "PokemonRequest_Personality12_0003": {
+  "ja": "こういう<場所:ばしょ>が　<好:す>きだね",
+  "en": "I enjoy places like this.",
+  "fr": "Ce genre de lieu est à mon goût.",
+  "it": "Io prediligo luoghi di questo tipo.",
+  "de": "Ein solcher Ort wäre mein ganz persönlicher Favorit!",
+  "es": "Un lugar como este sería de mi agrado.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>喜歡這種環境。",
+  "ko": "이런 장소를 좋아해.",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>喜欢这样的地方。"
+ },
+ "PokemonRequest_Personality12_0004": {
+  "ja": "ニンゲンの<食:た>べものは<br>とても　<興味:きょうみ>ぶかいね",
+  "en": "I am quite interested in what humans used to eat.",
+  "fr": "La nourriture que consommaient les êtres humains<br>est fascinante.",
+  "it": "La cultura culinaria degli umani mi intriga.",
+  "de": "Höchst interessant, was die Menschen so alles<br>an Leckereien zu sich nahmen!",
+  "es": "La dieta de los humanos es una cuestión<br>sumamente fascinante.",
+  "zh-Hant": "人類的食物<br>相當有意思呢。",
+  "ko": "인간의 음식은<br>무척 흥미로워.",
+  "zh-Hans": "人类的食物<br>真的相当有意思呢。"
+ },
+ "PokemonRequest_Personality12_0009": {
+  "ja": "あそこまで　<行:い>けるようにしてくれたら<br>うれしいよ",
+  "en": "I’d be grateful if you could clear a path for me.",
+  "fr": "Je te saurais gré de faciliter mon accès à ce chemin.",
+  "it": "Se non è troppo disturbo, potresti fare in modo<br>che io riesca a raggiungere quel luogo?",
+  "de": "Ich wäre dir sehr verbunden, wenn du es mir<br>ermöglichen könntest, dorthin zu gelangen!",
+  "es": "Sería maravilloso que hubiera algún camino<br>en condiciones adecuadas para llegar hasta allí.",
+  "zh-Hant": "要是<$ctpkkindsp;0(lnum1)>開出到那裡的路，<br><$ctpkkindfp;1(lnum1)>會很高興的。",
+  "ko": "그곳까지 갈 수 있게<br>해 주면 기쁠 거야.",
+  "zh-Hans": "<$ctpkkindsp;0(lnum1)>要是能帮忙清理去那里的路，<br><$ctpkkindfp;1(lnum1)>会很开心的。"
+ },
+ "PokemonRequest_Personality12_0017": {
+  "ja": "<用意:ようい>してくれたら　うれしいな",
+  "en": "I’d be very pleased if you could prepare this for me.",
+  "fr": "Si tu pouvais me fournir cet objet, cela me ravirait.",
+  "it": "Ti sarei riconoscente se potessi fornirmi questo.",
+  "de": "Es wäre vortrefflich, wenn du mir dies vorsorglich<br>bereitstellen könntest.",
+  "es": "Me alegraría que pudieses conseguirme esto.",
+  "zh-Hant": "要是能幫<$ctpkkindfp;0(lnum1)>準備，<br><$ctpkkindfp;1(lnum1)>會很開心的。",
+  "ko": "준비해 주면 기쁠 거야.",
+  "zh-Hans": "如果能为<$ctpkkindfp;0(lnum1)>准备这个，<br><$ctpkkindfp;1(lnum1)>会很高兴的。"
+ },
+ "PokemonRequest_Personality12_0018": {
+  "ja": "あのポケモンに　<興味:きょうみ>があってね",
+  "en": "I find that Pokémon intriguing.",
+  "fr": "Ce Pokémon m'intrigue.",
+  "it": "Sarei felice di fare la conoscenza di quel Pokémon.",
+  "de": "Jenes Pokémon hat mein Interesse geweckt.",
+  "es": "Este Pokémon suscita mi interés.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>對那隻寶可夢很感興趣。",
+  "ko": "그 포켓몬에게 흥미가 있거든.",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>对那只宝可梦很感兴趣。"
+ },
+ "PokemonRequest_Personality12_0019": {
+  "ja": "ツーショット<写真:しゃしん>も　いいと<思:おも>うんだ",
+  "en": "I’d like a photo of the two of us.",
+  "fr": "Immortalisons ce moment ensemble avec une photo.",
+  "it": "Perché non immortalare questo bel momento con una<br>fotografia commemorativa?",
+  "de": "Was sagst du zu einer Lichtbildaufnahme mit uns<br>beiden als Motiv?",
+  "es": "Me seduce la idea de inmortalizarnos con una<br>instantánea para la posteridad.",
+  "zh-Hant": "和<$ctpkkindsp;0(lnum1)>拍張照應該很不錯。",
+  "ko": "같이 사진 찍어도 좋을 것 같군.",
+  "zh-Hans": "来张合影应该也不错。"
+ },
+ "PokemonRequest_Personality12_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

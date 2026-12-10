@@ -1,0 +1,178 @@
+{
+ "Story_Event070_0000": {
+  "ja": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>よー　<$cdef(27)><pname;0></color>　ちょっといいか？",
+  "en": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>Heya, <$cdef(27)><pname;0></color>. You got a sec?",
+  "fr": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>Yo, <$cdef(27)><pname;0></color> ! T'as cinq minutes ?",
+  "it": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>Yo, <$cdef(27)><pname;0></color>! Hai un momento?",
+  "de": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>Yooo, Ehrenmon! Na, alles fit?!<br>Haste mal kurz Zeit für mich?",
+  "es": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>¡Buenas, <$cdef(27)><pname;0></color>! ¿Tienes un momento?",
+  "zh-Hant": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>喲～<$cdef(27)><pname;0></color>，你有空嗎？",
+  "ko": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>이봐 <$cdef(27)><pname;0></color>,<br>잠깐 괜찮겠어?",
+  "zh-Hans": "<$comeff(4,3)><$motion(4,803)><$voicel(4,8)>嗨～<$cdef(27)><pname;0></color>，现在有空吗？"
+ },
+ "Story_Event070_0001": {
+  "ja": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>このビルの　<$cdef(27)>１<階:かい></color>のよ　<入口:いりぐち>っつーか･･･<br>エントランスっつーの？<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>ココって　もうちょっと　こう<br>コジャレた<感:かん>じに　できねーかな？",
+  "en": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>It’s about the <$cdef(27)>first floor</color> of this building and its...entrance?<br>Whaddya call it, a foyer?<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>Anyway, I was wonderin’ if we could jazz it up in here a<br>little. Right now it’s kinda meh.",
+  "fr": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>Le <$cdef(27)>rez-de-chaussée</color> de ce bâtiment, là, l'entrée...<br>Ou alors on appelle ça un « hall » ? Bref !<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>Tu crois pas qu'on pourrait relooker tout ça ?<br>Histoire que ça ait l'air plus stylé !",
+  "it": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>L'entrata del <$cdef(27)>piano terra</color> di questo palazzo...<br>Com'è che si chiama? Ingresso?<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>Ecco. Non potremmo farlo un po' più, come dire, stiloso?",
+  "de": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>Hier, Folgendes... Geht um den Eingang zum <$cdef(27)>Erdgeschoss<br></color>von dem Riesenkasten hier. Oder sagt man „Foyer“ dazu?<slide><br>Egal!<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>Kannste da nich’ für ’n bisschen freshere Vibes sorgen?<br>Könnte etwas mehr lit sein – checkst du?",
+  "es": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>¿Me explicas por qué llaman a esto <$cdef(27)>planta baja</color>?<br>¿Es porque esas plantas de ahí son más bajas que altas?<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>En fin, el caso es que ahora mismo se ve un poco triste.<br>¿No puedes darle más vida a este edificio, <gen;-2(bro,sis)>?",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>這棟大樓的<$cdef(27)>1樓</color>啊，是叫入口嗎……<br>還是叫大廳啊？<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>這個地方不能弄得<br>更有格調一點嗎～？",
+  "ko": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>이 빌딩 <$cdef(27)>1층</color>의 입구라 할지...<br>로비라 할지...<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>여기 조금 더 뭐랄까<br>멋들어진 느낌으로 만들 수 없으려나?",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,805)><$voicel(4,5)>这栋大楼的<$cdef(27)>1楼</color>入口……<br>还是大厅？<clear><br><$comeff(4,14)><$motion(4,802)><$voicel(4,3)>是不是能弄得再豪华一点？"
+ },
+ "Story_Event070_0002": {
+  "ja": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)><$pkkindsp;0(4)>　あれだろ？<br><$cdef(27)>ポケセン</color>の<$cdef(27)>パソコン</color>から　いろんな<家具:かぐ>を<slide><br><$comeff(4,6)><$motion(4,803)><$voicel(4,8)><手:て>に<入:い>れられるんだろ？",
+  "en": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>What about that machine? Y’know, the <$cdef(27)>PC</color> at the <$cdef(27)>Pokémon<br>Center</color>. You can <$comeff(4,6)><$motion(4,803)><$voicel(4,8)>get all kinds of items from it, right?",
+  "fr": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>C'est possible de se procurer plein de meubles grâce<br>aux <$comeff(4,6)><$motion(4,803)><$voicel(4,8)><$cdef(27)>PC </color>des <$cdef(27)>Centres Pokémon</color>, non ?",
+  "it": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>Sai come fare, no? Dal <$cdef(27)>PC </color>del <$cdef(27)>Centro Pokémon</color> puoi<br>procurarti <$comeff(4,6)><$motion(4,803)><$voicel(4,8)>un sacco di mobili diversi, giusto?",
+  "de": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>Du kannst dir ja easy über den <$cdef(27)>PC </color>beim <$cdef(27)>Pokémon-Center</color><br>’ne krasse Auswahl an Möbeln beschaffen!<clear><br><$comeff(4,6)><$motion(4,803)><$voicel(4,8)>Is’ doch so, ne?",
+  "es": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>Tú eres muy de esas cosas, ¿no? Te las apañas de lujo<br>con el cacharro ese del <$cdef(27)>Centro Pokémon</color>. <$comeff(4,6)>El <$cdef(27)>PC</color>, ¿era?<clear><br><$motion(4,803)><$voicel(4,8)>Te he visto yo usarlo para conseguir todo tipo de muebles.",
+  "zh-Hant": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>你不是能那個嗎？<br>可以從<$cdef(27)>寶可夢中心</color>的<$cdef(27)>電腦</color><slide><br><$comeff(4,6)><$motion(4,803)><$voicel(4,8)>拿到各種家具對吧？",
+  "ko": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>너, 그거지?<br><$cdef(27)>포켓몬센터</color>의 <$cdef(27)>PC</color>로 다양한 가구를<slide><br><$comeff(4,6)><$motion(4,803)><$voicel(4,8)>손에 넣을 수 있는 거지?",
+  "zh-Hans": "<$comeff(4,3)><$motion(4,806)><$voicel(4,7)>你不是能那个嘛？<br>能从<$cdef(27)>宝可梦中心</color>的<$cdef(27)>电脑</color>上<slide><br><$comeff(4,6)><$motion(4,803)><$voicel(4,8)>搞到各种家具。"
+ },
+ "Story_Event070_0003": {
+  "ja": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>もし<良:よ>かったらよ　<$cdef(27)><fqty(1)><$ifull(1654)></color>を　<$cdef(27)>２</color>つ<br>ビルの<$cdef(27)>１<階:かい></color>に　<置:お>いてみてもらえねーかな？",
+  "en": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Think you could nab <$cdef(27)>two</color> <$cdef(27)><fqty(2)><$ifull(1654)></color> and plonk ’em<br>down on the <$cdef(27)>first floor</color> of this building?",
+  "fr": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Alors, tu pourrais p'têt' installer <$cdef(27)>2 <fqty(2)><$ifull(1654)><br></color>au <$cdef(27)>rez-de-chaussée</color> de ce bâtiment ?",
+  "it": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Se ti va, non è che puoi piazzare <$cdef(27)>due <fqty(2)><$ifull(1654)><br></color>al <$cdef(27)>piano terra </color>del palazzo?",
+  "de": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Wär echt korrekt, wenn du <$cdef(27)><fqty(2)><$ifull(1654)></color> ins<br><$cdef(27)>Erdgeschoss</color> stellen könntest.<slide><br>Nur <$cdef(27)>zwei </color>Stück, mehr braucht es gar nich’!",
+  "es": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>¿Qué tal si pillas <$cdef(27)>2</color> <$cdef(27)><fqty(2)><$ifull(1654)> </color>y los colocas en la<br><$cdef(27)>planta baja </color>del edificio para que quede más decente?",
+  "zh-Hant": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>如果可以的話啦，能拜託你在大樓<$cdef(27)>1樓</color><br>擺<$cdef(27)>2</color>個<$cdef(27)><fqty(1)><$ifull(1654)></color>看看嗎？",
+  "ko": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>만약 괜찮다면 <$cdef(27)><fqty(1)><$ifull(1654)></color> <$cdef(27)>2</color>개를<br>빌딩 <$cdef(27)>1층</color>에 놔 주지 않겠어?",
+  "zh-Hans": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>方便的话，能不能在大楼的<$cdef(27)>1楼</color><br>放<$cdef(27)>2</color>个<$cdef(27)><fqty(1)><$ifull(1654)></color>？"
+ },
+ "Story_Event070_0004": {
+  "ja": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)><$pkkindfp;0(4)>のカンだけどよ<br>けっこー　いいカンジに　なると<思:おも>うぜ",
+  "en": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>I got a feelin’ that’ll make this space look real nice!",
+  "fr": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>C'est juste une idée, hein !<br>Mais à mon avis, ça rendra grave bien !",
+  "it": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Secondo me ci starebbero un sacco. Idea mia, eh.",
+  "de": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Mein Gespür sagt mir, dass das fett ballern würde.<br>So vom Aussehen her, mein ich!",
+  "es": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Igual es cosa mía, pero estoy segur<gen;-3(o,a)> de que esos sofás<br>encajarían bien con la decoración. ¡Tú hazme caso!",
+  "zh-Hant": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>雖然這是我的直覺啦，<br>但總覺得這樣會很不錯。",
+  "ko": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>내 감이지만<br>꽤 잘 어울릴 것 같아.",
+  "zh-Hans": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>就我的直觉来说，<br>这样应该会变得挺不错的。"
+ },
+ "Story_Event070_0011": {
+  "ja": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)><$cdef(27)><pname;0></color>って　<$cdef(27)>ポケセン</color>の<$cdef(27)>パソコン</color>から<br>いろんな<家具:かぐ>を　<手:て>に<入:い>れられるんだろ？",
+  "en": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)>You can get all kinds of items from the <$cdef(27)>PC</color> at the <$cdef(27)>Pokémon</color><br><$cdef(27)>Center</color>, right, <$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)>Tu peux récupérer plein de meubles grâce aux<$cdef(27)> PC<br></color>des <$cdef(27)>Centres Pokémon</color>, non ?",
+  "it": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)>Tu puoi procurarti vari tipi di mobili dal <$cdef(27)>PC<br></color>del <$cdef(27)>Centro Pokémon</color>, giusto?",
+  "de": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)>Du kannst dir über den <$cdef(27)>PC</color> beim <$cdef(27)>Pokémon-Center </color>doch<br>easy alle möglichen Möbel beschaffen, ne?",
+  "es": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)>Sabes usar el <$cdef(27)>PC</color> ese del <$cdef(27)>Centro Pokémon</color> para conseguir<br>todo tipo de muebles, ¿no, <$cdef(27)><pname;0></color>?",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)><$cdef(27)><pname;0></color>你可以<br>從<$cdef(27)>寶可夢中心</color>的<$cdef(27)>電腦</color>拿到各種家具對吧？",
+  "ko": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)><$cdef(27)><pname;0></color><ko(1)> <$cdef(27)>포켓몬센터</color>의 <$cdef(27)>PC</color>로<br>다양한 가구를 손에 넣을 수 있는 거지?",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,803)><$voicel(4,8)><$cdef(27)><pname;0></color>你不是能从<br><$cdef(27)>宝可梦中心</color>的<$cdef(27)>电脑</color>上搞到各种家具吗？"
+ },
+ "Story_Event070_0012": {
+  "ja": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>もし<良:よ>かったら　<$cdef(27)><fqty(1)><$ifull(1654)></color>を　<$cdef(27)>２</color>つ<br>ビルの<$cdef(27)>１<階:かい></color>に　<置:お>いてみてもらえねーかな？",
+  "en": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Think you could nab <$cdef(27)>two</color> <$cdef(27)><fqty(2)><$ifull(1654)></color> and plonk ’em<br>down on the <$cdef(27)>first floor</color> of the building?",
+  "fr": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Alors, tu pourrais p'têt' installer <$cdef(27)>2 <fqty(2)><$ifull(1654)><br></color>au <$cdef(27)>rez-de-chaussée</color> de ce bâtiment ?",
+  "it": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Se ti va, non è che puoi piazzare <$cdef(27)>due <fqty(2)><$ifull(1654)><br></color>al <$cdef(27)>piano terra </color>del palazzo?",
+  "de": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>Wär echt nice, wenn du <$cdef(27)>zwei</color> <$cdef(27)><fqty(2)><$ifull(1654)></color> ins<br><$cdef(27)>Erdgeschoss</color> stellen könntest.",
+  "es": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>¿Qué tal si pillas <$cdef(27)>2</color> <$cdef(27)><fqty(2)><$ifull(1654)> </color>y los colocas en la<br><$cdef(27)>planta baja </color>del edificio para que quede más decente?",
+  "zh-Hant": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>如果可以的話，能拜託你在大樓<$cdef(27)>1樓</color><br>擺<$cdef(27)>2</color>個<$cdef(27)><fqty(1)><$ifull(1654)></color>看看嗎？",
+  "ko": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>만약 괜찮다면 <$cdef(27)><fqty(1)><$ifull(1654)></color> <$cdef(27)>2</color>개를<br>빌딩 <$cdef(27)>1층</color>에 놔 주지 않겠어?",
+  "zh-Hans": "<$comeff(4,10)><$motion(4,805)><$voicel(4,7)>方便的话，能不能在大楼的<$cdef(27)>1楼</color><br>放<$cdef(27)>2</color>个<$cdef(27)><fqty(1)><$ifull(1654)></color>？"
+ },
+ "Story_Event070_0018": {
+  "ja": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)><$cdef(27)><pname;0></color>　<$cdef(27)><fqty(1)><$ifull(1654)></color><br>ありがとな！",
+  "en": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Dang, those <$cdef(27)><fqty(2)><$ifull(1654)></color> look great! Thanks a bunch,<br><$cdef(27)><pname;0></color>!",
+  "fr": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Merci pour les <$cdef(27)><fqty(2)><$ifull(1654)></color>,<br><$cdef(27)><pname;0> </color>!",
+  "it": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Grazie per i <$cdef(27)><fqty(2)><$ifull(1654)></color>, <$cdef(27)><pname;0></color>!",
+  "de": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Yo, fette Props für die <$cdef(27)><fqty(2)><$ifull(1654)></color>!<br>Danke dir, <$cdef(27)><pname;0></color>!",
+  "es": "<oneline><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>¡Ey, <$cdef(27)><pname;0></color>!<br>¡Gracias por los <$cdef(27)><fqty(2)><$ifull(1654)></color>, <gen;-2(bro,sis)>!",
+  "zh-Hant": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)><$cdef(27)><pname;0></color>，<br>謝謝你的<$cdef(27)><fqty(1)><$ifull(1654)></color>啊！",
+  "ko": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)><$cdef(27)><pname;0></color>,<br><$cdef(27)><fqty(1)><$ifull(1654)></color> 고맙다!",
+  "zh-Hans": "<$comeff(4,9)><$motion(4,801)><$voicel(4,9)><$cdef(27)><pname;0></color>，<br>谢谢你的<$cdef(27)><fqty(1)><$ifull(1654)></color>啦！"
+ },
+ "Story_Event070_0019": {
+  "ja": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>これで　ビルの<入口:いりぐち>が　コジャレた<感:かん>じに<br>なったと<思:おも>うぜ･･･　たぶんな！",
+  "en": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Now that’s how you make an entrance...for a building! Ha!<wait(0.8)><br>Or at least I think so!",
+  "fr": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Grâce à eux, l'entrée est bien plus tendance, maintenant !<br>Enfin, j'trouve !",
+  "it": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Ora sì che l'ingresso del palazzo è più stiloso... credo!",
+  "de": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Damit sollte der Eingang deutlich freshere Vibes<br>abgeben... Glaub ich jedenfalls!",
+  "es": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>Buah, ahora la entrada del edificio queda más resultona...<br>¡o eso me parece a mí!",
+  "zh-Hant": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>這樣一來，大樓的入口<br>就很有格調了……大概啦！",
+  "ko": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>이제 빌딩 입구가<br>멋들어진 느낌이 된 것 같아... 아마도!",
+  "zh-Hans": "<$comeff(4,9)><$motion(4,806)><$voicel(4,7)>这样大楼入口<br>应该就会豪华一点了……大概吧！"
+ },
+ "Story_Event070_0025": {
+  "ja": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)><$cdef(27)><pname;0></color><br>ちょっと　お<願:ねが>いしても　いいかしら？",
+  "en": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>May I ask you for a favor, <$cdef(27)><pname;0></color>?",
+  "fr": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Aurais-tu un instant à m'accorder, je te prie ?",
+  "it": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Posso farti una richiesta, <$cdef(27)><pname;0></color>?",
+  "de": "<oneline><$comeff(4,3)><$motion(4,803)><$voicel(4,7)>Hallo, <$cdef(27)><pname;0></color>! Hättest du einen<br>Augenblick<slide><br>Zeit<slide><br>für mich?",
+  "es": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)><$cdef(27)><pname;0></color>, ¿tendrías un momento?",
+  "zh-Hant": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)><$cdef(27)><pname;0></color>，<br>能麻煩你一下嗎？",
+  "ko": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)><$cdef(27)><pname;0></color>.<br>부탁 좀 해도 될까?",
+  "zh-Hans": "<$comeff(4,3)><$motion(4,803)><$voicel(4,7)><$cdef(27)><pname;0></color>，<br>能拜托稍微你件事吗？"
+ },
+ "Story_Event070_0026": {
+  "ja": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>このビルの<$cdef(27)>２<階:かい></color>って　とても<楽:たの>しそうな<br><雰囲気:ふんいき>じゃない？<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>だからもっと　ポケモンたちの　<遊:あそ>び<道具:どうぐ>を<br><置:お>いてみたら　どうかと<思:おも>ったの",
+  "en": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Doesn’t the <$cdef(27)>second floor</color> of this building seem like it<br>could be a fun place?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>I was thinking it might be a good spot to put out some<br>playthings for other Pokémon to enjoy.",
+  "fr": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Le <$cdef(27)>premier étage</color> de cet édifice est un endroit qui<br>donne envie de s'amuser, n'est-ce pas ?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>Alors, peut-être devrions-nous y installer quelque chose<br>qui divertirait les Pokémon ?",
+  "it": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Il <$cdef(27)>primo piano </color>di questo palazzo sembra un posto<br>molto divertente, non trovi?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>Mi piacerebbe portarci molti altri giochi per Pokémon!",
+  "de": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>Der <$cdef(27)>erste Stock</color> dieses Gebäudes erweckt schon einen<br>recht spaßigen Eindruck, meinst du nicht auch?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>Und genau deshalb finde ich, dass sich Spielgeräte für<br>Pokémon darin unheimlich gut machen würden!",
+  "es": "<$motion(4,666)><$voicel(4,5)>La <$cdef(27)>primera planta</color> de este edificio tiene un ambiente<br>de lo más alegre... <$comeff(4,6)>¿No estás de acuerdo, ricura?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>Sería divino que lo amueblaras con algún artículo que<br>permita a los Pokémon venir a jugar.",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>這棟大樓的<$cdef(27)>2樓</color>，<br>氣氛感覺非常歡樂對吧？<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>所以我在想或許可以<br>多擺點寶可夢的遊樂器材。",
+  "ko": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>이 빌딩의 <$cdef(27)>2층</color>은<br>엄청 재밌을 것 같은 느낌이잖아?<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>그래서 포켓몬들의 놀이 도구를<br>더 많이 놓아 보면 어떨까 싶어.",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,666)><$voicel(4,5)>这栋大楼的<$cdef(27)>2楼</color>，<br>感觉气氛非常快乐吧？<clear><br><$comeff(4,9)><$motion(4,668)><$voicel(4,9)>所以我在想多摆放一些<br>宝可梦们的游乐器材或许不错。"
+ },
+ "Story_Event070_0027": {
+  "ja": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)><pname;0></color>は　<$cdef(27)>ポケセン</color>の　<$cdef(27)>パソコン</color>で<br><色々:いろいろ>な<家具:かぐ>を　<手:て>に<入:い>れられるでしょ？",
+  "en": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)>You can obtain all kinds of items from the <$cdef(27)>PC</color> at the<br><$cdef(27)>Pokémon Center</color>, isn’t that right?",
+  "fr": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Il me semble que tu as la possibilité de te procurer des<br>objets grâce aux <$cdef(27)>PC </color>des <$cdef(27)>Centres Pokémon</color>, n'est-ce pas ?",
+  "it": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Puoi procurarti svariati tipi di mobili dal <$cdef(27)>PC<br></color>del <$cdef(27)>Centro Pokémon</color>, non è così?",
+  "de": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Wenn ich mich nicht irre, müsstest du doch über den <$cdef(27)>PC</color><br>beim <$cdef(27)>Pokémon-Center </color>an allerlei Einrichtungsgegenstände<slide><br>kommen, nicht wahr?",
+  "es": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)>Sabes utilizar el <$cdef(27)>PC</color> del <$cdef(27)>Centro Pokémon</color> para obtener<br>muebles y otros artículos, ¿verdad que sí?",
+  "zh-Hant": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)><pname;0></color>你可以用<$cdef(27)>寶可夢中心</color>的<$cdef(27)>電腦</color><br>拿到各種家具對吧？",
+  "ko": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)><pname;0></color><ko(1)> <$cdef(27)>포켓몬센터</color>의 <$cdef(27)>PC</color>로<br>다양한 가구를 손에 넣을 수 있잖아?",
+  "zh-Hans": "<$comeff(4,10)><$motion(4,661)><$voicel(4,5)><$cdef(27)><pname;0></color>你能从<$cdef(27)>宝可梦中心</color>的<$cdef(27)>电脑</color>上<br>获得各种家具对吧？"
+ },
+ "Story_Event070_0028": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>もし　<$cdef(27)><fqty(1)><$ifull(2055)></color>が　<手:て>に<入:はい>ったら<br>それを　<$cdef(27)>２<階:かい></color>に　<置:お>いてみてほしいわ",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>If you come across a <$cdef(27)><fqty(1)><$ifull(2055)></color>, I would appreciate it if you<br>could place it on the <$cdef(27)>second floor</color>.",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Je me disais qu'on pourrait installer un <$cdef(27)><fqty(1)><$ifull(2055)></color>.<br>Si tu t'en procurais un, cela égayerait le <$cdef(27)>premier étage </color>!",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Se potessi procurarti uno <$cdef(27)><fqty(1)><$ifull(2055)></color>, mi piacerebbe<br>che lo sistemassi al <$cdef(27)>primo piano</color>!",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Ich weiß ja nicht, ob du eine <$cdef(27)><fqty(1)><$ifull(2055)></color> so einfach<br>besorgen kannst, aber falls doch, dann stell sie bitte<slide><br>unbedingt in den <$cdef(27)>ersten Stock</color>!",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Si por casualidad pudieras conseguir un <$cdef(27)><fqty(1)><$ifull(2055)></color>,<br>te agradecería que lo colocaras en la <$cdef(27)>primera planta</color>.",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>如果你拿到了<$cdef(27)><fqty(1)><$ifull(2055)></color>，<br>希望你可以擺在<$cdef(27)>2樓</color>看看。",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>혹시 <$cdef(27)><fqty(1)><$ifull(2055)></color>을 손에 넣으면<br>그걸 <$cdef(27)>2층</color>에 놓아 줬으면 좋겠어.",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>如果你拿到<$cdef(27)><fqty(1)><$ifull(2055)></color>了，<br>希望你能放到<$cdef(27)>2楼</color>看看。"
+ },
+ "Story_Event070_0035": {
+  "ja": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>ビルの<$cdef(27)>２<階:かい></color>に　<$cdef(27)><fqty(1)><$ifull(2055)></color>を<br><置:お>いてもらえると　うれしいわ",
+  "en": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>I would appreciate it if you could place a <$cdef(27)><fqty(1)><$ifull(2055)></color> on<br>the <$cdef(27)>second floor</color> of the building.",
+  "fr": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>J'aimerais beaucoup que tu installes un <$cdef(27)><fqty(1)><$ifull(2055)><br></color>au premier étage de cet édifice.",
+  "it": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Mi piacerebbe che sistemassi uno <$cdef(27)><fqty(1)><$ifull(2055)><br></color>al <$cdef(27)>primo piano</color>!",
+  "de": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Du würdest mir eine Riesenfreude machen, wenn du eine<br><$cdef(27)><fqty(1)><$ifull(2055)></color> in den<$cdef(27)> ersten Stock</color> stellen könntest!",
+  "es": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>Me haría muy feliz que colocaras un <$cdef(27)><fqty(1)><$ifull(2055)><br></color>en la <$cdef(27)>primera planta</color> del edificio.",
+  "zh-Hant": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>希望你可以幫忙<br>在大樓的<$cdef(27)>2樓</color>擺放<$cdef(27)><fqty(1)><$ifull(2055)></color>。",
+  "ko": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>빌딩 <$cdef(27)>2층</color>에<br><$cdef(27)><fqty(1)><$ifull(2055)></color>을 놓아 주면 기쁠 거야.",
+  "zh-Hans": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,9)>希望你能在大楼<$cdef(27)>2楼</color><br>摆放<$cdef(27)><fqty(1)><$ifull(2055)></color>。"
+ },
+ "Story_Event070_0036": {
+  "ja": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)><$cdef(27)>ポケセン</color>の　<$cdef(27)>パソコン</color>で<br><手:て>に<入:はい>らないかしら？",
+  "en": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>Do you think you could get one from the <$cdef(27)>PC</color> at the<br><$cdef(27)>Pokémon Center</color>?",
+  "fr": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>Pourrais-tu t'en procurer un ? Pour cela, tu devras utiliser<br>le <$cdef(27)>PC </color>d'un <$cdef(27)>Centre Pokémon</color>.",
+  "it": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>Ce lo si può procurare dal <$cdef(27)>PC</color> del <$cdef(27)>Centro Pokémon</color>?",
+  "de": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>Vielleicht kannst du ja eine über den <$cdef(27)>PC </color>im<br><$cdef(27)>Pokémon-Center </color>besorgen?",
+  "es": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>¿Podrías conseguirlo a través del <$cdef(27)>PC</color> del <$cdef(27)>Centro Pokémon</color>?",
+  "zh-Hant": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>用<$cdef(27)>寶可夢中心</color>的<$cdef(27)>電腦</color><br>拿不到嗎？",
+  "ko": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)><$cdef(27)>포켓몬센터</color>의 <$cdef(27)>PC</color>로<br>손에 넣을 수 없으려나?",
+  "zh-Hans": "<$comeff(4,6)><$motion(4,666)><$voicel(4,8)>能不能从<$cdef(27)>宝可梦中心</color>的<$cdef(27)>电脑</color>上获得呢？"
+ },
+ "Story_Event070_0042": {
+  "ja": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>ビルの<$cdef(27)>２<階:かい></color>に　<$cdef(27)><fqty(1)><$ifull(2055)></color>を<br><置:お>いてくれたのね！<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>きっと　みんな　<楽:たの>しめると<思:おも>うわ！<br>ありがとう　<$cdef(27)><pname;0></color>♪",
+  "en": "<oneline><$comeff(4,3)><$motion(4,668)><$voicel(4,10)>I noticed you put a <$cdef(27)><fqty(1)><$ifull(2055)></color> on the <$cdef(27)>second floor</color>!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Thank you for doing that, <$cdef(27)><pname;0></color>. I’m<br>sure<slide><br>everyone<slide><br>will<slide><br>have<slide><br>such<slide><br>fun<slide><br>playing<slide><br>on it! ♪",
+  "fr": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>J'ai constaté que tu as installé un <$cdef(27)><fqty(1)><$ifull(2055)><br></color>au <$cdef(27)>premier étage </color>!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>J'ai hâte de voir tout le monde s'amuser avec !<br>Mille mercis, <$cdef(27)><pname;0></color> ! ♪",
+  "it": "<oneline><$comeff(4,3)><$motion(4,668)><$voicel(4,10)>Hai sistemato lo <$cdef(27)><fqty(1)><$ifull(2055)></color> al <$cdef(27)>primo piano</color>!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Sono cert<gen;-3(o,a)> che lo apprezzeranno tutti!<br>Grazie, <$cdef(27)><pname;0></color>! ♥",
+  "de": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>Oh, wie schön! Du hast den <$cdef(27)>ersten Stock</color> mit einer<br><$cdef(27)><fqty(1)><$ifull(2055)> </color>bestückt!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Ich habe keinen Zweifel daran, dass alle jede Menge Spaß<br>am Rutschen haben werden.<clear><br>Tausend Dank, <$cdef(27)><pname;0></color>! ♥",
+  "es": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>¡Chiqui, he visto que has colocado el <$cdef(27)><fqty(1)><$ifull(2055)> </color>en la<br><$cdef(27)>primera planta</color>!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>Todos los demás Pokémon se van a poner contentísimos.<br>¡Mil gracias, <$cdef(27)><pname;0></color>!",
+  "zh-Hant": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>你在大樓的<$cdef(27)>2樓</color><br>擺了<$cdef(27)><fqty(1)><$ifull(2055)></color>對吧！<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>我相信大家一定都能夠玩得愉快！<br>謝謝你，<$cdef(27)><pname;0></color>♪",
+  "ko": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>빌딩 <$cdef(27)>2층</color>에<br><$cdef(27)><fqty(1)><$ifull(2055)></color>을 놓아 줬구나!<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>분명 다들 재미있게 놀 수 있을 거야!<br>고마워, <$cdef(27)><pname;0></color>♪",
+  "zh-Hans": "<$comeff(4,3)><$motion(4,668)><$voicel(4,10)>你在大楼<$cdef(27)>2楼</color><br>放好<$cdef(27)><fqty(1)><$ifull(2055)></color>了啊！<clear><br><$comeff(4,9)><$motion(4,801)><$voicel(4,9)>大家一定会非常高兴的！<br>谢谢你，<$cdef(27)><pname;0></color>♪"
+ }
+}

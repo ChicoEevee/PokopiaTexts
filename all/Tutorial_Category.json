@@ -1,0 +1,101 @@
+{
+ "Tutorial_Category_0001": {
+  "ja": "<基本:きほん>そうさ",
+  "en": "Basic Controls",
+  "fr": "Commandes de base",
+  "it": "Comandi di base",
+  "de": "Grundlegende Steuerung",
+  "es": "Controles básicos",
+  "zh-Hant": "基本操作",
+  "ko": "기본 조작",
+  "zh-Hans": "基础操作"
+ },
+ "Tutorial_Category_0002": {
+  "ja": "わざ",
+  "en": "Moves",
+  "fr": "Capacités",
+  "it": "Mosse",
+  "de": "Attacken",
+  "es": "Movimientos",
+  "zh-Hant": "招式",
+  "ko": "기술",
+  "zh-Hans": "招式"
+ },
+ "Tutorial_Category_0004": {
+  "ja": "ポケモンとの<交流:こうりゅう>",
+  "en": "Interacting with Other Pokémon",
+  "fr": "Interactions avec les Pokémon",
+  "it": "Interazioni con gli altri Pokémon",
+  "de": "Mit anderen Pokémon interagieren",
+  "es": "Interacción con los Pokémon",
+  "zh-Hant": "與寶可夢的交流",
+  "ko": "포켓몬과의 교류",
+  "zh-Hans": "和宝可梦交流"
+ },
+ "Tutorial_Category_0008": {
+  "ja": "<得意:とくい>なこと",
+  "en": "Specialties",
+  "fr": "Spécialités",
+  "it": "Specialità",
+  "de": "Talente",
+  "es": "Especialidades",
+  "zh-Hant": "專長",
+  "ko": "특기",
+  "zh-Hans": "特长"
+ },
+ "Tutorial_Category_0009": {
+  "ja": "すみごこち",
+  "en": "Comfort Levels",
+  "fr": "Confort",
+  "it": "Qualità della vita",
+  "de": "Wohlbefinden",
+  "es": "Confort",
+  "zh-Hant": "居住舒適度",
+  "ko": "주거 만족도",
+  "zh-Hans": "居住舒适度"
+ },
+ "Tutorial_Category_0010": {
+  "ja": "<環境:かんきょう>",
+  "en": "Environment",
+  "fr": "Environnement",
+  "it": "Ambiente",
+  "de": "Umgebung",
+  "es": "Entorno",
+  "zh-Hant": "環境",
+  "ko": "환경",
+  "zh-Hans": "环境"
+ },
+ "Tutorial_Category_0011": {
+  "ja": "まちづくり",
+  "en": "Town Development",
+  "fr": "Aménagement de l'espace",
+  "it": "Migliorare una città",
+  "de": "Stadtentwicklung",
+  "es": "Modificar el vecindario",
+  "zh-Hant": "建造城鎮",
+  "ko": "마을 정비",
+  "zh-Hans": "建设城镇"
+ },
+ "Tutorial_Category_0012": {
+  "ja": "パソコン",
+  "en": "Using the PC",
+  "fr": "PC",
+  "it": "PC",
+  "de": "PC",
+  "es": "PC",
+  "zh-Hant": "電腦",
+  "ko": "PC",
+  "zh-Hans": "电脑"
+ },
+ "Tutorial_Category_0013": {
+  "ja": "<通信:つうしん>であそぶ",
+  "en": "Link Play",
+  "fr": "Jouer en réseau",
+  "it": "Comunicazione",
+  "de": "Spielen via Kommunikationsfunktionen",
+  "es": "Juego en conexión",
+  "zh-Hant": "連線遊玩",
+  "ko": "통신 플레이",
+  "zh-Hans": "连接游玩"
+ }
+}

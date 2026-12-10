@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality17_0001": {
+  "ja": "コレ　<欲:ほ>シイ！",
+  "en": "I want this.",
+  "fr": "Je souhaite ceci.",
+  "it": "Desidero quest'oggetto!",
+  "de": "Verlangen nach Objekt!",
+  "es": "Quiero esto.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>　想要　這個！",
+  "ko": "이거 갖고 싶다!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想要，这个！"
+ },
+ "PokemonRequest_Personality17_0002": {
+  "ja": "<建:た>ッタバカリのオ<家:うち>　<見:み>タイナー",
+  "en": "A new home. I want to see one.",
+  "fr": "J'aimerais voir une maison toute neuve.",
+  "it": "Vorrei vedere un alloggio edificato di recente.",
+  "de": "Wunschäußerung: Neubau.",
+  "es": "Una casa de reciente construcción. Me gustaría verla.",
+  "zh-Hant": "真想看看　剛　建好的　新家～",
+  "ko": "갓 지은 집이 보고 싶다.",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想，看看，刚建好的，房子～"
+ },
+ "PokemonRequest_Personality17_0003": {
+  "ja": "コーイウ　カンジの<場所:ばしょ>　スキダ",
+  "en": "I like places like this. I do.",
+  "fr": "Cette configuration topographique est optimale.",
+  "it": "Il mio luogo preferito ha le seguenti caratteristiche.",
+  "de": "Verlangen nach solch einem Ort, jaja!",
+  "es": "Un lugar de estas características sería satisfactorio.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>　喜歡　這種地方。",
+  "ko": "이런 느낌의 장소가 좋다.",
+  "zh-Hans": "这种地方，真棒。"
+ },
+ "PokemonRequest_Personality17_0004": {
+  "ja": "アノ<料理:りょうり>　<食:た>ベタイなー",
+  "en": "There is a flavor that I want to experience.",
+  "fr": "Je mangerais bien ce plat...",
+  "it": "Ho un gran desiderio di gustare una cosa.",
+  "de": "Essenswunsch vorhanden.",
+  "es": "Sería gratificante ingerir esa comida.",
+  "zh-Hant": "好想　吃　那道　料理　啊～",
+  "ko": "그 요리가 먹고 싶다.",
+  "zh-Hans": "好想吃，那道，料理啊～"
+ },
+ "PokemonRequest_Personality17_0009": {
+  "ja": "アソコまで　タドリ<着:つ>ケナイノだ！",
+  "en": "I cannot reach the area. But I wish to.",
+  "fr": "Mon objectif est de me rendre là-bas.",
+  "it": "Non riesco ad arrivare di là.",
+  "de": "Erreichen des Zielpunktes: nicht möglich!",
+  "es": "Requiero un camino de transitabilidad sencilla para<br>llegar hasta mi destino.",
+  "zh-Hant": "到不了　那裡啊！",
+  "ko": "그곳까지 갈 수가 없다!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>，到不了，那边啊！"
+ },
+ "PokemonRequest_Personality17_0017": {
+  "ja": "<住:す>ミカに　<欲:ほ>シイノだ！",
+  "en": "I would like it. I would like it in my home.",
+  "fr": "Cela enjoliverait mon espace personnel.",
+  "it": "Desidero questo oggetto nel mio luogo di abitazione.",
+  "de": "Benötigt für meine Bleibe!",
+  "es": "Mi residencia sería un lugar apto para esto.",
+  "zh-Hant": "想　放在　住處！",
+  "ko": "보금자리에 있었으면 좋겠다!",
+  "zh-Hans": "好想，放在，住处！"
+ },
+ "PokemonRequest_Personality17_0018": {
+  "ja": "<話:はな>シテミタイノだ！",
+  "en": "I want to talk.",
+  "fr": "Je souhaiterais que nous entrions<br>en communication.",
+  "it": "Desidero parlare con il seguente Pokémon.",
+  "de": "Wunsch nach Konversation!",
+  "es": "Querría entablar conversación con este Pokémon.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>想　和他　說說話！",
+  "ko": "이야기해 보고 싶다!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>想，和他，说说话！"
+ },
+ "PokemonRequest_Personality17_0019": {
+  "ja": "フタリの<写真:しゃしん>が　アッタラナー",
+  "en": "If we had a photograph together, it would be nice.",
+  "fr": "Que dirais-tu de nous immortaliser<br>photographiquement ?",
+  "it": "Sarebbe gradevole avere una fotografia di noi due.",
+  "de": "Wunsch nach Foto! Motiv: wir beide.",
+  "es": "Desearía una fotografía con dos sujetos: tú y yo.",
+  "zh-Hant": "好想　要　我們的　照片～",
+  "ko": "둘이 같이 찍은 사진이 있다면 좋을 것 같다.",
+  "zh-Hans": "好想，要张，合影呀～"
+ },
+ "PokemonRequest_Personality17_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

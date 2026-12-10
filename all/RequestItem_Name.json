@@ -1,0 +1,233 @@
+{
+ "RequestItem_Name_0001": {
+  "ja": "たくさんの　電気",
+  "en": "Lots of electricity",
+  "fr": "Beaucoup d'électricité",
+  "it": "Molta elettricità",
+  "de": "Viel Strom",
+  "es": "Mucha electricidad",
+  "zh-Hant": "大量的電力",
+  "ko": "많은 양의 전기",
+  "zh-Hans": "大量电力"
+ },
+ "RequestItem_Name_0002": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0003": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0004": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0005": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0006": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0007": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0008": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0009": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0010": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0011": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0012": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0013": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0014": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0015": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0016": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fqty(1)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(1)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0017": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(1)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0018": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "fr": "<fcap><fqty(1)><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(1)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0019": {
+  "ja": "お気に入りの　写真",
+  "en": "Your cherished photo",
+  "fr": "Votre photo préférée",
+  "it": "Foto del cuore",
+  "de": "Dein Lieblingsfoto",
+  "es": "Foto de recuerdo",
+  "zh-Hant": "喜歡的照片",
+  "ko": "마음에 드는 사진",
+  "zh-Hans": "心爱的照片"
+ },
+ "RequestItem_Name_0020": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ },
+ "RequestItem_Name_0022": {
+  "ja": "<$iname;0(lnum1)>",
+  "en": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "fr": "<fqty(2)><fcap><$iname;0(lnum1)>",
+  "it": "<fcap><fqty(2)><$iname;0(lnum1)>",
+  "de": "<fqty(2)><$iname;0(lnum1)>",
+  "es": "<fcap><fqty(2)><class><$iname;0(lnum1)>",
+  "zh-Hant": "<$iname;0(lnum1)>",
+  "ko": "<$iname;0(lnum1)>",
+  "zh-Hans": "<$iname;0(lnum1)>"
+ }
+}

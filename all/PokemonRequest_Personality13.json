@@ -1,0 +1,101 @@
+{
+ "PokemonRequest_Personality13_0001": {
+  "ja": "これ　もらえたら　うれしいねえ～",
+  "en": "Sure would looove this...",
+  "fr": "J'aimerais trooop avoir ça !",
+  "it": "Sai cosa mi farebbe felice? Una cosa del genere!",
+  "de": "Oooh... Wenn ich das kriege, raste ich totaaal<br>aus, hehe.",
+  "es": "Jo, anda que no estaría bien tener algo tan bonico.",
+  "zh-Hant": "要是能收到這個就太棒了～",
+  "ko": "이거 받을 수 있으면 좋겠다",
+  "zh-Hans": "如果能收到这个就好了～"
+ },
+ "PokemonRequest_Personality13_0002": {
+  "ja": "できたてホヤホヤの<家:いえ>･･･<br><見:み>たいキブン～",
+  "en": "I want to see a shiiiny new house...",
+  "fr": "Ça m'dirait bien de voir une maison toute neuve, là...",
+  "it": "Vorrei proprio vedere un alloggio nuovo nuovo!",
+  "de": "Mmmh, ein neues Haus wär groovy...",
+  "es": "Jo, lo feliz que me haría una casica nueva...",
+  "zh-Hant": "剛蓋好的新房子……<br>真想看看啊～",
+  "ko": "갓 지어서 따끈따끈한 집을...<br>보고 싶은 기분이야",
+  "zh-Hans": "刚建好的房子……<br><$ctpkkindfp;0(lnum1)>好想见识一下～"
+ },
+ "PokemonRequest_Personality13_0003": {
+  "ja": "<$ctpkkindfp;0(lnum1)>は　こーいうところ<br>ステキだと<思:おも>うんだ～",
+  "en": "Places like this sure are niiice.",
+  "fr": "On se sent vraiment relax dans ce genre de coin !",
+  "it": "Secondo me, i posti più belli sono quelli così!",
+  "de": "Mmmh... So ein Fleckchen zu haben, fänd ich<br>voooll dufte.",
+  "es": "Un sitio como este sería la repera.",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>覺得這樣的地方<br>感覺會很棒呢～",
+  "ko": "난 이런 곳이<br>멋진 것 같아",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>觉得这种地方非常棒～"
+ },
+ "PokemonRequest_Personality13_0004": {
+  "ja": "あれ　<食:た>べたいキブン～",
+  "en": "I’ve reeeaaally got a craving for something yummy...",
+  "fr": "Ça a l'air bien bon, ce truc...",
+  "it": "Avrei voglia di provare quella leccornia, eh!",
+  "de": "Mmmh, Hungeeeer...",
+  "es": "Qué ganas de echarme una ración a la panza...",
+  "zh-Hant": "好想吃那個喔～",
+  "ko": "그게 먹고 싶은 기분이야",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>好想吃那个～"
+ },
+ "PokemonRequest_Personality13_0009": {
+  "ja": "あそこまで　<行:い>けるように<br>してほしいんだぁ～",
+  "en": "I need your help to get somewhere...",
+  "fr": "Ça serait cool d'aller là-bas ! Mais j'peux pas passer...<br>Tu pourrais pas faire quelque chose, s'te plaaaaaît ?",
+  "it": "Vorrei che mi aiutassi a raggiungere quel posto là.",
+  "de": "Heeey... Wär echt voll groovy, wenn du es hinkriegst,<br>dass ich bis dorthin schlurfen kann...",
+  "es": "Ay, maj<gen;-2(o,a)>, ¿podrías arreglar el caminico pa llegar<br>hasta allí?",
+  "zh-Hant": "希望<$ctpkkindsp;0(lnum1)>能讓路通到那裡～",
+  "ko": "거기까지 갈 수 있게<br>해 주지 않을래?",
+  "zh-Hans": "真希望<$ctpkkindsp;0(lnum1)>能帮忙让路通到那边～"
+ },
+ "PokemonRequest_Personality13_0017": {
+  "ja": "すみかに　あったらなあ～",
+  "en": "This would be niiice in my home.",
+  "fr": "C'est ça qu'il me faudrait pour être relax<br>à la maison !",
+  "it": "Ah, se ce l'avessi nella mia casetta...",
+  "de": "Wär schon eeecht dufte, den Kram direkt bei meiner<br>Bleibe zu haben...",
+  "es": "Jo, quedaría estupendamente en mi casica...",
+  "zh-Hant": "真想擺在住處裡～",
+  "ko": "보금자리에 있으면 좋을 텐데",
+  "zh-Hans": "真希望<$ctpkkindfp;0(lnum1)>的住处也有～"
+ },
+ "PokemonRequest_Personality13_0018": {
+  "ja": "<$ctpkkindfp;0(lnum1)>　<気:き>になってるの～",
+  "en": "I reeeaaally wanna say hello...",
+  "fr": "Il m'intéresse, ce Pokémon...",
+  "it": "Come vorrei poterci chiacchierare!",
+  "de": "Dieses Pokémon ist eeecht ’ne coole Socke.",
+  "es": "¡Me pica mucho la curiosidad!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>很好奇呢～",
+  "ko": "나 신경 쓰여",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>有点在意呢～"
+ },
+ "PokemonRequest_Personality13_0019": {
+  "ja": "<$ctpkkindfp;0(lnum1)>　<写真:しゃしん><好:す>きなんだ～",
+  "en": "I love piiictures...",
+  "fr": "J'kiffe les photos !",
+  "it": "A me piacciono un sacco le foto, eh eh!",
+  "de": "Selfies sind genaaau mein Ding, voll groovy...",
+  "es": "¡Me encaaanta sacarme fotos!",
+  "zh-Hant": "<$ctpkkindfp;0(lnum1)>喜歡拍照～",
+  "ko": "나 사진을 좋아해",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>喜欢拍照～"
+ },
+ "PokemonRequest_Personality13_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

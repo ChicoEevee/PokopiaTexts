@@ -1,0 +1,233 @@
+{
+ "Pokemon_FormName_0119": {
+  "ja": "パルデアのすがた",
+  "en": "Paldean Form",
+  "fr": "Forme de Paldea",
+  "it": "Forma di Paldea",
+  "de": "Paldea-Form",
+  "es": "Forma de Paldea",
+  "zh-Hant": "帕底亞的樣子",
+  "ko": "팔데아의 모습",
+  "zh-Hans": "帕底亚的样子"
+ },
+ "Pokemon_FormName_0192": {
+  "ja": "にしのうみ",
+  "en": "West Sea",
+  "fr": "Mer Occident",
+  "it": "Mare Ovest",
+  "de": "Westliches Meer",
+  "es": "Mar Oeste",
+  "zh-Hant": "西海",
+  "ko": "서쪽바다",
+  "zh-Hans": "西海"
+ },
+ "Pokemon_FormName_0193": {
+  "ja": "にしのうみ",
+  "en": "West Sea",
+  "fr": "Mer Occident",
+  "it": "Mare Ovest",
+  "de": "Westliches Meer",
+  "es": "Mar Oeste",
+  "zh-Hant": "西海",
+  "ko": "서쪽바다",
+  "zh-Hans": "西海"
+ },
+ "Pokemon_FormName_0278": {
+  "ja": "ローなすがた",
+  "en": "Low Key Form",
+  "fr": "Forme Grave",
+  "it": "Forma Basso",
+  "de": "Tief-Form",
+  "es": "Forma Grave",
+  "zh-Hant": "低調的樣子",
+  "ko": "로우한 모습",
+  "zh-Hans": "低调的样子"
+ },
+ "Pokemon_FormName_0303": {
+  "ja": "そったすがた",
+  "en": "Curly Form",
+  "fr": "Forme Courbée",
+  "it": "Forma Arcuata",
+  "de": "Gebogene Form",
+  "es": "Forma Curvada",
+  "zh-Hant": "上弓姿勢",
+  "ko": "젖힌 모습",
+  "zh-Hans": "上弓姿势"
+ },
+ "Pokemon_FormName_0308": {
+  "ja": "はかせ",
+  "en": "Professor",
+  "fr": "Professeur",
+  "it": "Professore",
+  "de": "Professor",
+  "es": "Profesor",
+  "zh-Hant": "博士",
+  "ko": "박사",
+  "zh-Hans": "博士"
+ },
+ "Pokemon_FormName_0309": {
+  "ja": "うすいろ",
+  "en": "Pale",
+  "fr": "Pâle",
+  "it": "Pallido",
+  "de": "Blass",
+  "es": "Pálida",
+  "zh-Hant": "淺色",
+  "ko": "창백한 색",
+  "zh-Hans": "浅色"
+ },
+ "Pokemon_FormName_0310": {
+  "ja": "ペインター",
+  "en": "Decorator",
+  "fr": "Artiste",
+  "it": "Pittore",
+  "de": "Maler",
+  "es": "Artista",
+  "zh-Hant": "彩繪匠",
+  "ko": "페인터",
+  "zh-Hans": "彩绘匠"
+ },
+ "Pokemon_FormName_0311": {
+  "ja": "コック",
+  "en": "Cook",
+  "fr": "Cuisinière",
+  "it": "Chef",
+  "de": "Koch",
+  "es": "Chef",
+  "zh-Hant": "廚師",
+  "ko": "요리사",
+  "zh-Hans": "厨师"
+ },
+ "Pokemon_FormName_0312": {
+  "ja": "こけむし",
+  "en": "Mossy",
+  "fr": "Mousse",
+  "it": "Muschioso",
+  "de": "Moos",
+  "es": "Musgoso",
+  "zh-Hant": "萌苔",
+  "ko": "이끼투성이",
+  "zh-Hans": "萌苔"
+ },
+ "Pokemon_FormName_0313": {
+  "ja": "おやかた",
+  "en": "Supervisor",
+  "fr": "Cheffe de Chantier",
+  "it": "Capocantiere",
+  "de": "Bauleiter",
+  "es": "Manitas",
+  "zh-Hant": "頭頭",
+  "ko": "거장",
+  "zh-Hans": "头头"
+ },
+ "Pokemon_FormName_0327": {
+  "ja": "ハイなすがた",
+  "en": "Amped Form",
+  "fr": "Forme Aigüe",
+  "it": "Forma Melodia",
+  "de": "Hoch-Form",
+  "es": "Forma Aguda",
+  "zh-Hant": "高調的樣子",
+  "ko": "하이한 모습",
+  "zh-Hans": "高调的样子"
+ },
+ "Pokemon_FormName_0328": {
+  "ja": "ひがしのうみ",
+  "en": "East Sea",
+  "fr": "Mer Orient",
+  "it": "Mare Est",
+  "de": "Östliches Meer",
+  "es": "Mar Este",
+  "zh-Hant": "東海",
+  "ko": "동쪽바다",
+  "zh-Hans": "东海"
+ },
+ "Pokemon_FormName_0329": {
+  "ja": "ひがしのうみ",
+  "en": "East Sea",
+  "fr": "Mer Orient",
+  "it": "Mare Est",
+  "de": "Östliches Meer",
+  "es": "Mar Este",
+  "zh-Hant": "東海",
+  "ko": "동쪽바다",
+  "zh-Hans": "东海"
+ },
+ "Pokemon_FormName_0330": {
+  "ja": "たれたすがた",
+  "en": "Droopy Form",
+  "fr": "Forme Affalée",
+  "it": "Forma Adagiata",
+  "de": "Hängende Form",
+  "es": "Forma Lánguida",
+  "zh-Hant": "下垂姿勢",
+  "ko": "늘어진 모습",
+  "zh-Hans": "下垂姿势"
+ },
+ "Pokemon_FormName_0331": {
+  "ja": "のびたすがた",
+  "en": "Stretchy Form",
+  "fr": "Forme Raide",
+  "it": "Forma Tesa",
+  "de": "Gestreckte Form",
+  "es": "Forma Recta",
+  "zh-Hant": "平挺姿勢",
+  "ko": "뻗은 모습",
+  "zh-Hans": "平挺姿势"
+ },
+ "Pokemon_FormName_0332": {
+  "ja": "ステレオロトム",
+  "en": "Stereo Rotom",
+  "fr": "Motisma Chaîne HI-FI",
+  "it": "Rotom Stereo",
+  "de": "Stereo-Rotom",
+  "es": "Rotom Estéreo",
+  "zh-Hant": "立體音響洛托姆",
+  "ko": "스테레오로토무",
+  "zh-Hans": "立体音响洛托姆"
+ },
+ "Pokemon_FormName_0393": {
+  "ja": "オスのすがた",
+  "en": "Male Form",
+  "fr": "Mâle",
+  "it": "Maschio",
+  "de": "Männlich",
+  "es": "Macho",
+  "zh-Hant": "雄性的樣子",
+  "ko": "수컷의 모습",
+  "zh-Hans": "雄性的样子"
+ },
+ "Pokemon_FormName_0394": {
+  "ja": "メスのすがた",
+  "en": "Female Form",
+  "fr": "Femelle",
+  "it": "Femmina",
+  "de": "Weiblich",
+  "es": "Hembra",
+  "zh-Hant": "雌性的樣子",
+  "ko": "암컷의 모습",
+  "zh-Hans": "雌性的样子"
+ },
+ "Pokemon_FormName_0395": {
+  "ja": "オスのすがた",
+  "en": "Male Form",
+  "fr": "Mâle",
+  "it": "Maschio",
+  "de": "Männlich",
+  "es": "Macho",
+  "zh-Hant": "雄性的樣子",
+  "ko": "수컷의 모습",
+  "zh-Hans": "雄性的样子"
+ },
+ "Pokemon_FormName_0396": {
+  "ja": "メスのすがた",
+  "en": "Female Form",
+  "fr": "Femelle",
+  "it": "Femmina",
+  "de": "Weiblich",
+  "es": "Hembra",
+  "zh-Hant": "雌性的樣子",
+  "ko": "암컷의 모습",
+  "zh-Hans": "雌性的样子"
+ }
+}
