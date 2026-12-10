@@ -210,5 +210,13 @@
  "Tips_Text_0470": "擅长<$cdef(27)><$spwname(8)></color>的宝可梦<br>会帮忙给水中的<br>植物加上泡沫。",
  "Tips_Text_0471": "擅长<$cdef(27)><$spwname(15)></color>的宝可梦<br>会帮忙把<$cdef(27)><fqty(1)><$iname(520)><br></color>切成<$cdef(27)><fqty(1)><$iname(521)></color>。",
  "Tips_Text_0472": "学会<$cdef(27)>潜水</color>后，<br>在水中也能进行<$cdef(27)><$spwname(1)></color>。",
- "Tips_Text_0473": "海洋深处是一片漆黑。<br>一边用光照亮，一边前进吧。"
+ "Tips_Text_0473": "海洋深处是一片漆黑。<br>一边用光照亮，一边前进吧。",
+ "Tips_Text_0475": "在相机标志前按<$keyicon(6)><br><$cdef(27)>邀请宝可梦当模特</color>吧。",
+ "Tips_Text_0478": "放入饰品后，<br>宝可梦就会自行<br>戴上里面的饰品。",
+ "Tips_Text_0480": "给宝可梦展示饰品后，<br>选择“<$cdef(27)>想让你戴上！</color>”，<br>就能当场为宝可梦戴上。",
+ "Tips_Text_0481": "对戴着饰品的宝可梦<br>按<$keyicon(153)>搭话，<br>即可当场取下饰品。",
+ "Tips_Text_0482": "可以将相机安装到<br><$cdef(27)><fqty(1)><$ifull(2110)></color>上拍摄照片了。<br>长按<$keyicon(52)>即可启动。",
+ "Tips_Text_0483": "从相册中选择照片，<br>按<$keyicon(150)>即可用<$cdef(27)>贴纸</color>等<br>进行装饰。",
+ "Tips_Text_0484": "在收藏的<$cdef(27)>物品</color>中按<$keyicon(233)><br>即可寻找物品。",
+ "Tips_Text_0485": "使用后，无论在哪里，<br><$cdef(27)><$cname(206)></color>都会<br>被香味吸引过来。"
 }

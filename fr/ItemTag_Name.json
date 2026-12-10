@@ -42,6 +42,7 @@
  "ItemTag_Name_0044": "Poutre ou poteau en fer",
  "ItemTag_Name_0045": "<fcap><fqty(1)><class><$iname(1463)>",
  "ItemTag_Name_0046": "Plat",
+ "ItemTag_Name_0047": "Télévision",
  "ItemTag_Name_0048": "N'importe quel tapis musical",
  "ItemTag_Name_0049": "<fcap><fqty(1)><$iname(1375)>",
  "ItemTag_Name_0050": "<fcap><fqty(1)><$iname(1371)>",
@@ -72,5 +73,7 @@
  "ItemTag_Name_0076": "Eau de source",
  "ItemTag_Name_0077": "Lave",
  "ItemTag_Name_0078": "<fcap><fqty(1)><$iname(441)>",
- "ItemTag_Name_0079": "N'importe quel essentiel pour le thé"
+ "ItemTag_Name_0079": "N'importe quel essentiel pour le thé",
+ "ItemTag_Name_0080": "<fcap><fqty(1)><$iname(2485)>",
+ "ItemTag_Name_0081": "<fcap><fqty(1)><$iname(2655)>"
 }

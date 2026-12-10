@@ -977,5 +977,38 @@
   "zh-Hant": "先幫<$etpkkindfp;0(lnum1)>　裹上　<$cdef(27)>泡沫</color>～",
   "ko": "<$cdef(27)>거품</color>을 먼저 뿌려야 한다",
   "zh-Hans": "先裹上<$cdef(27)>泡沫</color>吧～"
+ },
+ "PokemonReaction_Personality16_0120": {
+  "ja": "写真　見セタのか？",
+  "en": "The picture. Did you show it off?",
+  "fr": "Tes photos... Les as-tu fait évaluer ?",
+  "it": "La foto. L'hai inoltrata? Per la valutazione.",
+  "de": "Wurde Foto zur Schau gestellt?",
+  "es": "¿Has presentado la fotografía?",
+  "zh-Hant": "照片　給他看　了嗎？",
+  "ko": "사진은 보여 준 것인가?",
+  "zh-Hans": "给他，看照片了吗？"
+ },
+ "PokemonReaction_Personality16_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>ダナ！",
+  "en": "Ah. It is an <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color>. Cela me plaît.",
+  "it": "Rilevo un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "de": "<$cdef(27)><fqty(1)><$ifull(2647)> </color>gesichtet!",
+  "es": "Percibo un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "zh-Hant": "是<$cdef(27)>　<fqty(1)><$ifull(2647)></color>啊！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>로군!",
+  "zh-Hans": "是，<$cdef(27)><fqty(1)><$ifull(2647)></color>！"
+ },
+ "PokemonReaction_Personality16_0124": {
+  "ja": "リョーカイ！",
+  "en": "Understood.",
+  "fr": "Compris.",
+  "it": "Comando ricevuto.",
+  "de": "Anweisung verstanden!",
+  "es": "Ejecutando instrucciones.",
+  "zh-Hant": "了解！",
+  "ko": "확인했다!",
+  "zh-Hans": "了解！"
  }
 }

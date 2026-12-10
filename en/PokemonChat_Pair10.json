@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>Oh, that’s good! So, can you tell me what you were saying<br>just now?",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>Um... I was saying “Help! Help me! I jammed way too many<br>berries in my cheeks!”",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Huh... Well, I was pretty much right!",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>You were WAY off!"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>You were WAY off!",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>Heyyy, <$cdef(27)>Delibird</color>... Can you teach me your secret for finding<br>food? <$voicel(1,8)><$motion(1,805)><$comeff(1,6)>You always find so muuuch.",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Huh? I don’t really HAVE a secret, you know.<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>I’m just always on the lookout for food so I can share it<br>with any hungry Pokémon I come across!",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>Ohhh... I guess the feeling behind the search is what’s<br>impooortant, right?<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>But... Isn’t it kind of hard on you doing sooo much work for<br>other Pokémon?",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Not at all! <$voicel(2,10)><$emotion(2,39)>Just being thanked makes it all worth it. And it’s<br>fun, too!",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>Hmmm... I think I get that...<clear><br><$voicel(1,5)><$motion(1,805)>Other Pokémon often ask me to caaarry them, <$voicel(1,8)><$comeff(1,10)>and it<br>always makes me so haaappy <$voicel(1,10)><$emotion(1,8)>when they thank me.",
+ "PokemonChat_Pair10_0385": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>See? You get it! Oh, wait—that’s right!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)>You help other Pokémon lots too, don’t you,<br><$cdef(27)><pname;0></color>?",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Is it fun for yooouuu too, <$cdef(27)><pname;0></color>?",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>Ahaha! Twinsies! Whenever you make others happy, don’t<br>you just get the BIGGEST feeling of accomplishment?!",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Hehehe... I understand. But that tired feeling just fliiieees<br>away <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>when I hear “thank you.”",
+ "PokemonChat_Pair10_0389": "<oneline><$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>! ♪ I guess that makes us a trio of<br>helper-outers!",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>Yayyy. Let’s keep doooing what we can to help others and<br>fill the town with gratitude."
 }

@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "A presto e buona <$cdef(27)>PokéLife</color>!",
  "PokemonCenter_Dialogue_0023": "Questo <$cdef(27)><fqty(1)><$ifull(2045)> </color>può contenere oggetti.",
  "PokemonCenter_Dialogue_0024": "Posizionalo dove preferisci, apri il coperchio e conserva<br>al suo interno ciò che non puoi portare con te!",
- "PokemonCenter_Dialogue_0030": "Nel <$cdef(27)><fqty(1)><$ifull(1802)> </color>c'è già un <$cdef(27)>CD</color>. Vuoi sostituirlo?",
- "PokemonCenter_Dialogue_0031": "Non ci sono <$cdef(27)>CD</color> nel <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Inseriscine uno.",
- "PokemonCenter_Dialogue_0032": "Nel <$cdef(27)><fqty(1)><$ifull(1802)> </color>c'è un <$cdef(27)>CD</color>.",
+ "PokemonCenter_Dialogue_0030": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)> </color>c'è già<br>un <$cdef(27)>CD</color>. Vuoi sostituirlo?",
+ "PokemonCenter_Dialogue_0031": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color> non ci sono<br><$cdef(27)>CD</color>. Prova a inserirne uno.",
+ "PokemonCenter_Dialogue_0032": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)> </color>c'è un <$cdef(27)>CD</color>.",
  "PokemonCenter_Dialogue_0038": "Hai recuperato gli oggetti che avevi conservato nel <$cdef(27)>PC</color>!",
  "PokemonCenter_Dialogue_0039": "<oneline>Gli oggetti conservati nel <$cdef(27)>PC </color>sono stati ritirati<br>da <wowner;0>.",
  "PokemonCenter_Dialogue_0045": "Questa <$cdef(27)><fqty(1)><$ifull(1471)> </color>serve a controllare<br>come stanno i Pokémon a distanza.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "È un materiale che serve a creare diversi oggetti,<br>perciò se ti capita di trovarlo nel <$cdef(27)>negozio</color> o altrove,<slide><br>non fartelo scappare!",
  "PokemonCenter_Dialogue_0087": "Questa... sembra una mappa del tesoro disegnata<br>da qualcuno!",
  "PokemonCenter_Dialogue_0088": "Dirigiti nel punto indicato sulla mappa e usa<br>il <$cdef(27)><fqty(1)><$ifull(2793)></color> per trovare il tesoro!",
- "PokemonCenter_Dialogue_0089": "Puoi controllare quando vuoi le mappe del tesoro che hai<br>ottenuto consultando la sezione \"<$cdef(27)>Ricordi degli umani</color>\"<slide><br>della schermata \"<$cdef(27)>Collezioni (fondale)</color>\"."
+ "PokemonCenter_Dialogue_0089": "Puoi controllare quando vuoi le mappe del tesoro che hai<br>ottenuto consultando la sezione \"<$cdef(27)>Ricordi degli umani</color>\"<slide><br>della schermata \"<$cdef(27)>Collezioni (Fondale Bolleblub)</color>\".",
+ "PokemonCenter_Dialogue_0090": "Ecco un piccolo consiglio per te che hai appena trovato<br>un accessorio!",
+ "PokemonCenter_Dialogue_0091": "Su un'<$cdef(27)><flow><$islandname;0(9)> </color>puoi ottenere<br>un sacco di accessori.",
+ "PokemonCenter_Dialogue_0092": "La tua <$cdef(27)>trasformazione </color>può includere degli accessori<br>anche se in realtà non li hai con te.<clear><br>Prova ad aggiungerli esaminando uno specchio, come<br>quando cambi la tua acconciatura o i tuoi vestiti!",
+ "PokemonCenter_Dialogue_0093": "Ecco un piccolo consiglio per te che ami la moda!<clear><br>Se vuoi che un Pokémon si tolga uno o più accessori,<br>avvicinati e premi <$keyicon(153)> per parlargli.<clear><br>Trova l'abbinamento perfetto, facendogli indossare<br>o togliere tanti accessori diversi!"
 }

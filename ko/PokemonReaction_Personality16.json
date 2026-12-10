@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "착각한 건가",
  "PokemonReaction_Personality16_0116": "이 소리는...?",
  "PokemonReaction_Personality16_0117": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>군!",
- "PokemonReaction_Personality16_0119": "<$cdef(27)>거품</color>을 먼저 뿌려야 한다"
+ "PokemonReaction_Personality16_0119": "<$cdef(27)>거품</color>을 먼저 뿌려야 한다",
+ "PokemonReaction_Personality16_0120": "사진은 보여 준 것인가?",
+ "PokemonReaction_Personality16_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>로군!",
+ "PokemonReaction_Personality16_0124": "확인했다!"
 }

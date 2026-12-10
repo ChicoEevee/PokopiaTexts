@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "まあ･･･！",
  "PokemonReaction_Personality18_0112": "別の場所が　いいですわ･･･",
  "PokemonReaction_Personality18_0113": "おかわりも　ありますよ",
- "PokemonReaction_Personality18_0117": "<$cdef(27)><$ifull;0(lnum1)></color>ですね！"
+ "PokemonReaction_Personality18_0117": "<$cdef(27)><$ifull;0(lnum1)></color>ですね！",
+ "PokemonReaction_Personality18_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>ですわ",
+ "PokemonReaction_Personality18_0124": "わかりましたわ"
 }

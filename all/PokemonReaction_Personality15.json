@@ -977,5 +977,49 @@
   "zh-Hant": "是<$cdef(27)><$ifull;0(lnum1)></color>啊！",
   "ko": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>잖아!",
   "zh-Hans": "是<$cdef(27)><$ifull;0(lnum1)></color>啊～！"
+ },
+ "PokemonReaction_Personality15_0120": {
+  "ja": "映え写真　なんだけどよお",
+  "en": "How’d that trendy pic turn out?",
+  "fr": "Alors, ces photos stylées ?",
+  "it": "Com'è finita con quella foto supertrendy?",
+  "de": "Yo, wegen dem Trendfoto...",
+  "es": "Oye, ¿de la foto se sabe algo?",
+  "zh-Hant": "那個吸睛照啊～",
+  "ko": "여어, 감성샷 말인데...",
+  "zh-Hans": "那张靓照啊～"
+ },
+ "PokemonReaction_Personality15_0121": {
+  "ja": "いっちょあがりィ！",
+  "en": "That’s a wrap!",
+  "fr": "C'est prêt ! Vise le travail d'artiste !",
+  "it": "E anche questa è fatta!",
+  "de": "So, das hätten wir!",
+  "es": "¡Olé yo! ¡Niquelao!",
+  "zh-Hant": "搞定啦！",
+  "ko": "완성이요!",
+  "zh-Hans": "大功告成！"
+ },
+ "PokemonReaction_Personality15_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だなあ！",
+  "en": "An <$cdef(27)><fqty(1)><$ifull(2647)></color>! Nice!",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Stylé !",
+  "it": "È indubbiamente un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "de": "Eine <$cdef(27)><fqty(1)><$ifull(2647)></color>, wie?",
+  "es": "A ver ese <$cdef(27)><fqty(1)><$ifull(2647)></color>...",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>잖아!",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>啊～！"
+ },
+ "PokemonReaction_Personality15_0124": {
+  "ja": "がってん承知！",
+  "en": "Roger that, bud!",
+  "fr": "Bien reçu !",
+  "it": "Certamente, ci mancherebbe!",
+  "de": "Logo!",
+  "es": "¡Al turrón!",
+  "zh-Hant": "沒問題！",
+  "ko": "그래, 알았다!",
+  "zh-Hans": "收到啦！"
  }
 }

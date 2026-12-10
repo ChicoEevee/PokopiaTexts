@@ -977,5 +977,38 @@
   "zh-Hant": "得先裹上<$cdef(27)>泡沫</color>才行喔～",
   "ko": "일단 <$cdef(27)>거품</color>을 뿌려야 하지 않겠니?",
   "zh-Hans": "首先得裹上<$cdef(27)>泡沫</color>哦～"
+ },
+ "PokemonReaction_Personality14_0120": {
+  "ja": "写真　見せたかしら！",
+  "en": "Have you shown off the photo?",
+  "fr": "Alors ? As-tu fait évaluer tes photos ?",
+  "it": "Tesoro, hai mostrato la mia foto?",
+  "de": "Hast du das Foto schon vorgezeigt?",
+  "es": "¿Le ha gustado la foto, criaturilla?",
+  "zh-Hant": "照片拿給他看過了嗎？",
+  "ko": "얘, 사진은 보여 줬니?",
+  "zh-Hans": "照片让他看过了吗？"
+ },
+ "PokemonReaction_Personality14_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>じゃない～！",
+  "en": "Oh, if it isn’t an <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "fr": "Ça alors ! C'est une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+  "it": "Oh cielo, un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "de": "Na so was, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "Oy, ¡qué hermosura de <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "zh-Hant": "這不是<$cdef(27)><fqty(1)><$ifull(2647)></color>嗎～！",
+  "ko": "어머머! <$cdef(27)><fqty(1)><$ifull(2647)></color>잖아!?",
+  "zh-Hans": "这不是<$cdef(27)><fqty(1)><$ifull(2647)></color>嘛～！"
+ },
+ "PokemonReaction_Personality14_0124": {
+  "ja": "わかったわ～！",
+  "en": "On it!",
+  "fr": "Bien sûr, trésor !",
+  "it": "Subito, tesoro!",
+  "de": "Aber natürlich!",
+  "es": "Oy, vale, vale.",
+  "zh-Hant": "<$etpkkindfp;0(lnum1)>知道啦～！",
+  "ko": "그래!",
+  "zh-Hans": "知道了～！"
  }
 }

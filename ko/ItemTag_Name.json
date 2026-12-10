@@ -42,6 +42,7 @@
  "ItemTag_Name_0044": "철골",
  "ItemTag_Name_0045": "<fqty(1)><$iname(1463)>",
  "ItemTag_Name_0046": "접시에 올린 음식",
+ "ItemTag_Name_0047": "TV",
  "ItemTag_Name_0048": "음표 매트(아무거나)",
  "ItemTag_Name_0049": "<fqty(1)><$iname(1375)>",
  "ItemTag_Name_0050": "<fqty(1)><$iname(1371)>",
@@ -72,5 +73,7 @@
  "ItemTag_Name_0076": "온천",
  "ItemTag_Name_0077": "마그마",
  "ItemTag_Name_0078": "<fqty(1)><$iname(441)>",
- "ItemTag_Name_0079": "티 세트(아무거나)"
+ "ItemTag_Name_0079": "티 세트(아무거나)",
+ "ItemTag_Name_0080": "<fqty(1)><$iname(2485)>",
+ "ItemTag_Name_0081": "<fqty(1)><$iname(2655)>"
 }

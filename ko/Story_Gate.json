@@ -20,6 +20,8 @@
  "Story_Gate_0030": "<$emotion(1,14)><$voicel(1,9)>오오, <$cdef(27)><pname;0></color>!<br>아무래도 엄청난 <$cdef(27)>레시피</color>를<slide><br><$emotion(1,8)><$voicel(1,8)>손에 넣은 것 같구먼.",
  "Story_Gate_0031": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>...그렇지! 그걸 만들면<br><$cdef(27)><$stgname;0(4)></color>에서<slide><br><$comeff(1,6)><$motion(1,666)><$voicel(1,8)>사용해 보는 건 어떻겠나?<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>그곳에는 희귀한 물건이<br>아주 많을 것 같으니 말이네.",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>만약 엄청난 보물을 발견하면<br>내게도 꼭 보여 주게나!",
- "Story_Gate_0033": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(해저)</color>에<br>모든 포켓몬이 등록되었습니다.",
- "Story_Gate_0034": "당신의 공적을 기리며<br>특별한 <$cdef(27)>레시피</color>를 선물로 드립니다."
+ "Story_Gate_0033": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(보글보글)</color>에<br>모든 포켓몬이 등록되었습니다.",
+ "Story_Gate_0034": "당신의 공적을 기리며<br>특별한 <$cdef(27)>레시피</color>를 선물로 드립니다.",
+ "Story_Gate_0035": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(두근두근)</color>에<br>모든 포켓몬이 등록되었습니다.",
+ "Story_Gate_0036": "당신의 공적을 기리며<br>특별한 <$cdef(27)>레시피</color>를 선물로 드립니다."
 }

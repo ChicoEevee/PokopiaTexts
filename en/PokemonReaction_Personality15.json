@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "That thing on top’s gettin’ in the way.",
  "PokemonReaction_Personality15_0115": "Ugh. I’m just imaginin’ things now, huh?",
  "PokemonReaction_Personality15_0116": "What’s that noise?",
- "PokemonReaction_Personality15_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality15_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality15_0120": "How’d that trendy pic turn out?",
+ "PokemonReaction_Personality15_0121": "That’s a wrap!",
+ "PokemonReaction_Personality15_0122": "An <$cdef(27)><fqty(1)><$ifull(2647)></color>! Nice!",
+ "PokemonReaction_Personality15_0124": "Roger that, bud!"
 }

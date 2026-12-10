@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "好像是上面的東西擋到了啊。",
  "PokemonReaction_Personality15_0115": "什麼嘛，是錯覺啊～",
  "PokemonReaction_Personality15_0116": "這是什麼聲音……？",
- "PokemonReaction_Personality15_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>啊！"
+ "PokemonReaction_Personality15_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>啊！",
+ "PokemonReaction_Personality15_0120": "那個吸睛照啊～",
+ "PokemonReaction_Personality15_0121": "搞定啦！",
+ "PokemonReaction_Personality15_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>！",
+ "PokemonReaction_Personality15_0124": "沒問題！"
 }

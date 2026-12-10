@@ -1,0 +1,24 @@
+{
+ "PokemonRequest_PhotoScore_0030": {
+  "ja": "<$cdef(27)><映:ば>え<写真:しゃしん></color>　<見:み>せてくれたら<br><$ctpkkindfp;0(lnum1)>が　バッチリ<採点:さいてん>しちゃうし！",
+  "en": "If you show me <$cdef(27)>trendy pics</color>, I’ll score them, ’kay?!",
+  "fr": "Montre-moi une <$cdef(27)>photo stylée</color> et je lui donnerai une note !",
+  "it": "Amo, fammi vedere una <$cdef(27)>foto supertrendy</color>, daaaiii!<br>Poi ti dico se merita!",
+  "de": "Wenn du mir ein <$cdef(27)>Trendfoto</color> zeigst, bewerte ich es für dich!",
+  "es": "¡Enséñame <$cdef(27)>superfotos</color> pa que les ponga nota, cari!",
+  "zh-Hant": "拿<$cdef(27)>吸睛照</color>給我看的話，<br><$ctpkkindfp;0(lnum1)>會幫忙好好打分數喔！",
+  "ko": "<$cdef(27)>감성샷</color>을 보여 주면<br>내가 진심 제대로 채점해 줄겡!",
+  "zh-Hans": "如果给<$ctpkkindfp;0(lnum1)>看<$cdef(27)>靓照</color>的话，<br><$ctpkkindfp;1(lnum1)>就会帮忙好好打分哦！"
+ },
+ "PokemonRequest_PhotoScore_0050": {
+  "ja": "･･･",
+  "en": "... ... ...",
+  "fr": "...",
+  "it": "...",
+  "de": "...",
+  "es": "...",
+  "zh-Hant": "……",
+  "ko": "...",
+  "zh-Hans": "……"
+ }
+}

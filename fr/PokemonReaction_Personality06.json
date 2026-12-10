@@ -87,5 +87,9 @@
  "PokemonReaction_Personality06_0115": "Attends, mais... ? Bon, j'ai dû rêver...",
  "PokemonReaction_Personality06_0116": "Quoi ? C'était quoi, ça ?",
  "PokemonReaction_Personality06_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
- "PokemonReaction_Personality06_0119": "Commence par l'arroser d'<$cdef(27)>écume</color>, s'te plaît !"
+ "PokemonReaction_Personality06_0119": "Commence par l'arroser d'<$cdef(27)>écume</color>, s'te plaît !",
+ "PokemonReaction_Personality06_0120": "T'as fait évaluer tes photos ?",
+ "PokemonReaction_Personality06_0121": "C'est prêt ! Vise un peu l'résultat !",
+ "PokemonReaction_Personality06_0122": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Le kiff !",
+ "PokemonReaction_Personality06_0124": "Pas d'souci !"
 }

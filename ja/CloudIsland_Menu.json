@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "行ったことがある島で　あそぶ",
  "CloudIsland_Menu_0007": "新しいクラウド島を　さがす",
  "CloudIsland_Menu_0008": "<$stgname;0(13)>の設定",
- "CloudIsland_Menu_0009": "クラウド島の設定"
+ "CloudIsland_Menu_0009": "クラウド島の設定",
+ "CloudIsland_Menu_0010": "きまった島から作る",
+ "CloudIsland_Menu_0011": "クラウド島<dgt1;0(lnum1)>の設定",
+ "CloudIsland_Menu_0012": "<$strsname;0(lstr1,lnum1)>の設定",
+ "CloudIsland_Menu_0013": "クラウド島<dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

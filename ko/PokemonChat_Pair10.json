@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>아, 잘됐다!<br>있지, 아까 뭐라고 한 거야?",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>볼에 나무열매를 너무 많이 넣어서<br>살려 달라고 한 거야!",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>그렇구나...<br>뭐... 대충 뜻은 통했네!",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>뭐가 통했다는 거야!!"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>뭐가 통했다는 거야!!",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>있지, <$cdef(27)>딜리버드</color>.<br>음식을 찾는 노하우 좀 알려 주지 않을래?<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>넌 항상 잔뜩 발견하잖아?",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>응? 노하우는 딱히 없는데?<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>배고파하는 애를 발견하면 나눠 주고 싶어서<br>항상 열심히 찾고 있는 것뿐이야!",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>그렇구나<br>그 마음이 중요한 걸지도 모르겠네<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>그런데 누군가를 위해서<br>그렇게 열심히 하는 거, 힘들지 않아?",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>하나도 안 힘들어!<br>모두에게 고맙다는 말을 들으면<slide><br><$voicel(2,10)><$emotion(2,39)>즐겁고 기쁘니까!",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>아, 나도 그 마음은 알 것 같아<clear><br><$voicel(1,5)><$motion(1,805)>나도 자주<br>자기를 태워 달라는 부탁을 받는데<slide><br><$voicel(1,8)><$comeff(1,10)>고맙다는 말을 들으면<slide><br><$voicel(1,10)><$emotion(1,8)>해 주길 잘했다는 생각이 들거든",
+ "PokemonChat_Pair10_0385": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>우리는 똑같네!<br>아, 그렇지!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>도<br>다른 아이들을 자주 도와주지?",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>어때?<br><$cdef(27)><pname;0></color>도 역시 즐거워?",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>기뻐하는 모습을 보면 성취감이 느껴지지!<br>후후, 우리랑 똑같다!",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>아하하 그건 그렇지<br>하지만 고맙다는 말을 들으면<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>힘이 나",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>우리는 남을 돕기 좋아하는 트리오네",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>그러게 앞으로도 남을 도우며<br>주위를 고마운 마음으로 가득하게 만들자"
 }

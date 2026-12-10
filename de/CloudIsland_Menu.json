@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "Zuvor besuchte Online-Insel besuchen",
  "CloudIsland_Menu_0007": "Neue Online-Insel suchen",
  "CloudIsland_Menu_0008": "<$stgname;0(13)>-Einstellungen",
- "CloudIsland_Menu_0009": "Online-Insel-Einstellungen"
+ "CloudIsland_Menu_0009": "Online-Insel-Einstellungen",
+ "CloudIsland_Menu_0010": "Mit einer Vorlage erstellen",
+ "CloudIsland_Menu_0011": "Einstellungen für Online-Insel <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0012": "<$strsname;0(lstr1,lnum1)>-Einstellungen",
+ "CloudIsland_Menu_0013": "Online-Insel <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

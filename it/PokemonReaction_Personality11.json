@@ -87,5 +87,9 @@
  "PokemonReaction_Personality11_0115": "Avrò preso un abbaglio...",
  "PokemonReaction_Personality11_0116": "Mi è parso di udire un rumore sospetto...",
  "PokemonReaction_Personality11_0117": "Splendido! <fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality11_0119": "Innanzitutto urgono delle <$cdef(27)>bolle</color>."
+ "PokemonReaction_Personality11_0119": "Innanzitutto urgono delle <$cdef(27)>bolle</color>.",
+ "PokemonReaction_Personality11_0120": "Hai presentato quella foto che mi ritrae?",
+ "PokemonReaction_Personality11_0121": "Il risultato mi sembra soddisfacente.",
+ "PokemonReaction_Personality11_0122": "Si tratta di un <$cdef(27)><fqty(1)><$ifull(2647)></color>, senza dubbio.",
+ "PokemonReaction_Personality11_0124": "Volentieri."
 }

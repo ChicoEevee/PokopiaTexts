@@ -334,7 +334,7 @@
   "en": "<$cdef(27)><$pkname;0(lnum1)> </color>was registered in your Cloud Island Pokédex.",
   "fr": "Enregistrement <frde;0(1)><$cdef(27)><$pkname;0(lnum1)></color> dans le Pokédex de l'Île-Nuage.",
   "it": "<$cdef(27)><$pkname;0(lnum1)></color> è stato registrato nel Pokédex dell'Isola Nebula.",
-  "de": "<$cdef(27)><$pkname;0(lnum1)></color> wurde im Pokédex der Online-Insel registriert.",
+  "de": "<$cdef(27)><$pkname;0(lnum1)></color> wurde im Online-Insel-Pokédex registriert.",
   "es": "<$cdef(27)><$pkname;0(lnum1)></color> registrad<gen;0(o,a)> en la Pokédex Nube.",
   "zh-Hant": "<$pkname;0(lnum1)>已登錄到雲島圖鑑。",
   "ko": "클라우드섬 도감에 <$pkname;0(lnum1)> 등록!",

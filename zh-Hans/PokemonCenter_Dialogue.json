@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "<$cdef(27)>宝可生活</color>，祝您能过上梦寐以求的生活！",
  "PokemonCenter_Dialogue_0023": "这个<$cdef(27)><fqty(1)><$ifull(2045)></color><br>可以存放持有物。",
  "PokemonCenter_Dialogue_0024": "把它摆在喜欢的地方，<br>将拿不下的物品都放进去吧！",
- "PokemonCenter_Dialogue_0030": "<$cdef(27)><fqty(1)><$ifull(1802)></color>里已有<$cdef(27)>CD</color>。<br>要替换成拿着的<$cdef(27)>CD</color>吗？",
- "PokemonCenter_Dialogue_0031": "<$cdef(27)><fqty(1)><$ifull(1802)></color>中没有<$cdef(27)>CD</color>。<br>把<$cdef(27)>CD</color>放进去吧。",
- "PokemonCenter_Dialogue_0032": "<$cdef(27)><fqty(1)><$ifull(1802)></color>里已有<$cdef(27)>CD</color>。",
+ "PokemonCenter_Dialogue_0030": "<$cdef(27)><$ifull;0(lnum1)></color>里已有<$cdef(27)>CD</color>。<br>要替换成拿着的<$cdef(27)>CD</color>吗？",
+ "PokemonCenter_Dialogue_0031": "<$cdef(27)><$ifull;0(lnum1)></color>中没有<$cdef(27)>CD</color>。<br>把<$cdef(27)>CD</color>放进去吧。",
+ "PokemonCenter_Dialogue_0032": "<$cdef(27)><$ifull;0(lnum1)></color>里已有<$cdef(27)>CD</color>。",
  "PokemonCenter_Dialogue_0038": "已接收回收至<$cdef(27)>电脑</color>的持有物！",
  "PokemonCenter_Dialogue_0039": "回收至<$cdef(27)>电脑</color>的持有物<br>似乎已被<wowner;0>接收。",
  "PokemonCenter_Dialogue_0045": "<$cdef(27)><fqty(1)><$ifull(1471)></color>，<br>是用于确认远处宝可梦的摄像头。",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "它可以成为各种物品的材料，<br>在<$cdef(27)>商店</color>等地方看到的话，<slide><br>请务必获取！",
  "PokemonCenter_Dialogue_0087": "这……看起来像是<br>谁画的藏宝图！",
  "PokemonCenter_Dialogue_0088": "尝试前往地图标示的地方，<br>用<$cdef(27)><fqty(1)><$ifull(2793)></color>寻宝吧！",
- "PokemonCenter_Dialogue_0089": "获得的地图可以随时在<br><$cdef(27)>收藏（海底）</color>的<$cdef(27)>人类的记录</color>中查看。"
+ "PokemonCenter_Dialogue_0089": "获得的地图可以随时在<br><$cdef(27)>收藏（冒泡泡）</color>的<$cdef(27)>人类的记录</color>中查看。",
+ "PokemonCenter_Dialogue_0090": "这里有个小建议<br>给捡到饰品的你～！",
+ "PokemonCenter_Dialogue_0091": "在这个<$cdef(27)><$islandname;0(9)></color>上，<br>可以获得很多饰品……",
+ "PokemonCenter_Dialogue_0092": "不过<$cdef(27)><$cname(74)></color>即使没持有饰品，<br>也能<$cdef(27)>变身</color>成佩戴着饰品的模样。<clear><br>就像更换服装一样，<br>试试在镜子前改变模样吧！",
+ "PokemonCenter_Dialogue_0093": "正在享受打扮乐趣的您，<br>这里有个小建议～！<clear><br>靠近戴了饰品的宝可梦，<br>按<$keyicon(153)>即可取下饰品。<clear><br>给宝可梦们戴上和取下饰品，<br>尝试找出最佳的搭配吧！"
 }

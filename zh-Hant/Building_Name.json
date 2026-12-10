@@ -85,6 +85,8 @@
  "Building_Name_0078_AtLocation": "海中神殿",
  "Building_Name_0080_Name": "白海獅鐘塔",
  "Building_Name_0080_AtLocation": "白海獅鐘塔",
+ "Building_Name_0081_Name": "派對蛋糕",
+ "Building_Name_0081_AtLocation": "派對蛋糕",
  "Building_Name_0100_Name": "療癒公園",
  "Building_Name_0100_AtLocation": "療癒公園",
  "Building_Name_0101_Name": "粉紅色小家",
@@ -118,5 +120,9 @@
  "Building_Name_0115_Name": "研究所",
  "Building_Name_0115_AtLocation": "研究所",
  "Building_Name_0116_Name": "超級市場",
- "Building_Name_0116_AtLocation": "超級市場"
+ "Building_Name_0116_AtLocation": "超級市場",
+ "Building_Name_0117_Name": "甜點小家",
+ "Building_Name_0117_AtLocation": "甜點小家",
+ "Building_Name_0118_Name": "服飾店",
+ "Building_Name_0118_AtLocation": "服飾店"
 }

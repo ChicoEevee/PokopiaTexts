@@ -8,5 +8,9 @@
  "Professor_Research_0006": "<$voicel(1,5)><$motion(1,666)>Mh... Mmmh... Prova ad allontanarli un tantino dalla<br>fotocamera... Così, bene...",
  "Professor_Research_0007": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>Ma certo, ho capito! Sono tutti strumenti che usavano<br>gli esseri umani.",
  "Professor_Research_0008": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Non ho idea di come questi strumenti venissero utilizzati,<br>ma suppongo che piacciano a certi Pokémon.",
- "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Sono piccini: se li metti in una <$cdef(27)><fqty(1)><$ifull(1832)></color>, potrebbero<br>servirti da decorazione. Sarebbe divertente, non trovi?"
+ "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>Sono piccini: se li metti in una <$cdef(27)><fqty(1)><$ifull(1832)></color>, potrebbero<br>servirti da decorazione. Sarebbe divertente, non trovi?",
+ "Professor_Research_0010": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del loro utilizzo, ma suppongo<br>che siano dei reperti alquanto stilosi.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+ "Professor_Research_0011": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del loro utilizzo, ma suppongo<br>che siano dei reperti alquanto stilosi.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+ "Professor_Research_0012": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del suo utilizzo, ma suppongo<br>che sia un reperto alquanto stiloso.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+ "Professor_Research_0013": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del suo utilizzo, ma suppongo<br>che sia un reperto alquanto stiloso.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto."
 }

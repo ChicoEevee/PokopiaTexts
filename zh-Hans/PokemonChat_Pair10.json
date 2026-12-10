@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>啊，太好了～！<br>所以，你刚刚说了什么呀？",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>我是说脸颊里塞了太多树果，<br>想让你帮帮我～！",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>这样啊……<br>嗯……人家差不多理解对啦！",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不对～！！"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不对～！！",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>我说，<$cdef(27)>信使鸟</color>，<br>可以教教我找食物的诀窍吗～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>你每次都能找到很多吧？",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>咦～？没什么诀窍呀～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>如果有其他宝可梦饿肚子，我就想分给他们，<br>所以每次都找得很用心，仅此而已哦～！",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>原来如此～<br>或许重要的正是你这份心意吧～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>但是，这么努力却<br>不是为了自己，不会很辛苦吗？",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>一点也不辛苦！<br>大家向我表达感谢的时候，<slide><br><$voicel(2,10)><$emotion(2,39)>我感觉很高兴、很快乐哦！",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>啊，这个我好像懂～<clear><br><$voicel(1,5)><$motion(1,805)>我也经常被大家拜托<br>帮忙载他们一程。<slide><br><$voicel(1,8)><$comeff(1,10)>只要听到一句谢谢，<slide><br><$voicel(1,10)><$emotion(1,8)>就会感觉拼命努力真是值得啊～",
+ "PokemonChat_Pair10_0385": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>我们的想法一样啊～！<br>啊，对了！<clear><br><$lookat(2,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>，你也经常<br>帮助其他宝可梦对吧？",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>怎么样～？<br><$cdef(27)><pname;0></color>你果然也感到很快乐对吗～？",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>看到他们开心，真的很有成就感～！<br>嘿嘿，我们一样！",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>啊哈哈～说的也是～<br>不过，听到谢谢的时候，<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>疲惫也会一扫而光啦。",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>我们真是喜欢帮忙的三只宝可梦～",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>是啊～今后也要多多帮忙，<br>让感谢充满四周吧～"
 }

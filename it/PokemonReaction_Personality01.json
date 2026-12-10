@@ -45,7 +45,7 @@
  "PokemonReaction_Personality01_0068": "Gah! Ma non si passa!",
  "PokemonReaction_Personality01_0069": "Da adesso vivo qui!",
  "PokemonReaction_Personality01_0070": "Questa casa è una forza!",
- "PokemonReaction_Personality01_0071": "Viene a vedere cos'ho qua, dai!",
+ "PokemonReaction_Personality01_0071": "Vieni a vedere cos'ho qua, dai!",
  "PokemonReaction_Personality01_0072": "Dici che è abbastanza grande?",
  "PokemonReaction_Personality01_0073": "Bene, si parte!",
  "PokemonReaction_Personality01_0074": "Ci si vede!",
@@ -87,5 +87,9 @@
  "PokemonReaction_Personality01_0115": "Me lo sarò immaginato...",
  "PokemonReaction_Personality01_0116": "Mi è sembrato di sentire un rumore...",
  "PokemonReaction_Personality01_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>! Sììì!",
- "PokemonReaction_Personality01_0119": "Ma senza <$cdef(27)>bolle</color> come faccio?"
+ "PokemonReaction_Personality01_0119": "Ma senza <$cdef(27)>bolle</color> come faccio?",
+ "PokemonReaction_Personality01_0120": "Beh? L'hai mostrata la foto?",
+ "PokemonReaction_Personality01_0121": "Guarda che abbiamo finito!",
+ "PokemonReaction_Personality01_0122": "Un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Grande!",
+ "PokemonReaction_Personality01_0124": "Vabbene, vado!"
 }

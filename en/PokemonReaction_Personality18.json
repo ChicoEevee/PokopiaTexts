@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "Amazing!",
  "PokemonReaction_Personality18_0112": "I’d prefer it be somewhere else...",
  "PokemonReaction_Personality18_0113": "There’s plenty for everyone!",
- "PokemonReaction_Personality18_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality18_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality18_0122": "My goodness! An <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality18_0124": "Happy to oblige."
 }

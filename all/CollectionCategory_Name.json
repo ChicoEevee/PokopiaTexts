@@ -86,5 +86,16 @@
   "zh-Hant": "智慧攝影機",
   "ko": "관찰 카메라",
   "zh-Hans": "守护摄像头"
+ },
+ "CollectionCategory_Name_0009": {
+  "ja": "ドローンカメラ",
+  "en": "Drone Camera",
+  "fr": "Drone",
+  "it": "Drone",
+  "de": "Kameradrohne",
+  "es": "Dron con cámara",
+  "zh-Hant": "空拍機",
+  "ko": "드론 카메라",
+  "zh-Hans": "无人机相机"
  }
 }

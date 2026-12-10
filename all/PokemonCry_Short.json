@@ -2210,6 +2210,17 @@
   "ko": "땅땅",
   "zh-Hans": "铛铛"
  },
+ "PokemonCry_Short_0205": {
+  "ja": "クワッ",
+  "en": "Brrr",
+  "fr": "Oizo",
+  "it": "Bruah",
+  "de": "Boto",
+  "es": "Delili",
+  "zh-Hant": "咕呀",
+  "ko": "꾸왁",
+  "zh-Hans": "咕哇"
+ },
  "PokemonCry_Short_0206": {
   "ja": "ムッ",
   "en": "Hitma",
@@ -3926,6 +3937,28 @@
   "ko": "푸우우",
   "zh-Hans": "噗嘟～"
  },
+ "PokemonCry_Short_0484": {
+  "ja": "ワフッ",
+  "en": "Swirl",
+  "fr": "Sucro",
+  "it": "Swiiirl",
+  "de": "Flausch",
+  "es": "Swir, swir",
+  "zh-Hant": "哇芙",
+  "ko": "와후",
+  "zh-Hans": "哇芙"
+ },
+ "PokemonCry_Short_0485": {
+  "ja": "モフン",
+  "en": "Pmff",
+  "fr": "Cupca",
+  "it": "Sluuurp",
+  "de": "Sabba",
+  "es": "Slur, slu",
+  "zh-Hant": "妮哼",
+  "ko": "모훙",
+  "zh-Hans": "毛呼"
+ },
  "PokemonCry_Short_0486": {
   "ja": "ピコッ",
   "en": "Wiiig",
@@ -4123,5 +4156,225 @@
   "zh-Hant": "啪嚓嚓",
   "ko": "지직",
   "zh-Hans": "嚓嚓"
+ },
+ "PokemonCry_Short_0505": {
+  "ja": "ムニュ",
+  "en": "Pih",
+  "fr": "Cheni",
+  "it": "Cateh",
+  "de": "Raup",
+  "es": "Cater, cat",
+  "zh-Hant": "毛唷",
+  "ko": "말랑",
+  "zh-Hans": "呣扭"
+ },
+ "PokemonCry_Short_0506": {
+  "ja": "ンンッ",
+  "en": "Mmm-mmm",
+  "fr": "Zacier",
+  "it": "Memeh",
+  "de": "Saf, saf",
+  "es": "Pod, pod",
+  "zh-Hant": "嗯哼",
+  "ko": "음음",
+  "zh-Hans": "嗯嗯"
+ },
+ "PokemonCry_Short_0507": {
+  "ja": "ヒラッ",
+  "en": "Frih",
+  "fr": "Papi papi",
+  "it": "Ter-ter",
+  "de": "Smettbo",
+  "es": "Free, free",
+  "zh-Hant": "飄啦",
+  "ko": "팔락",
+  "zh-Hans": "飘～"
+ },
+ "PokemonCry_Short_0508": {
+  "ja": "キュッ",
+  "en": "Doh-du",
+  "fr": "Duo",
+  "it": "Duoh",
+  "de": "Dooodu",
+  "es": "Do, do",
+  "zh-Hant": "嘟啾",
+  "ko": "큣",
+  "zh-Hans": "嘟"
+ },
+ "PokemonCry_Short_0509": {
+  "ja": "グゥゥ",
+  "en": "Drih",
+  "fr": "Dodri",
+  "it": "Drioh",
+  "de": "Dooodri",
+  "es": "Drio, dri",
+  "zh-Hant": "嘟唔唔",
+  "ko": "구우우",
+  "zh-Hans": "嘟唔唔"
+ },
+ "PokemonCry_Short_0510": {
+  "ja": "ガウー",
+  "en": "Snubbuh",
+  "fr": "Snub snub",
+  "it": "Snuuub",
+  "de": "Snubbull",
+  "es": "Snu, bu",
+  "zh-Hant": "嘎嚕～",
+  "ko": "크옹",
+  "zh-Hans": "嘎噜～"
+ },
+ "PokemonCry_Short_0511": {
+  "ja": "ガルル",
+  "en": "Bullll",
+  "fr": "Gran gran",
+  "it": "Graaan",
+  "de": "Granbull",
+  "es": "Bu, bull",
+  "zh-Hant": "嘎嚕嚕",
+  "ko": "가르르",
+  "zh-Hans": "嘎噜噜"
+ },
+ "PokemonCry_Short_0512": {
+  "ja": "にゃー",
+  "en": "Neow",
+  "fr": "Kitty",
+  "it": "Skit",
+  "de": "Neco",
+  "es": "Skit, skit",
+  "zh-Hant": "喵～",
+  "ko": "냐",
+  "zh-Hans": "喵～"
+ },
+ "PokemonCry_Short_0513": {
+  "ja": "ニャオン",
+  "en": "Mrrraw",
+  "fr": "Catty",
+  "it": "Deeel",
+  "de": "Koro",
+  "es": "Del, del",
+  "zh-Hant": "喵嗚",
+  "ko": "냐옹",
+  "zh-Hans": "喵嗷"
+ },
+ "PokemonCry_Short_0514": {
+  "ja": "クッ",
+  "en": "Turt",
+  "fr": "Torti",
+  "it": "Turt",
+  "de": "Chelast",
+  "es": "Turt, tur",
+  "zh-Hant": "龜唔",
+  "ko": "꿍",
+  "zh-Hans": "唔"
+ },
+ "PokemonCry_Short_0515": {
+  "ja": "グォ",
+  "en": "Grotoh",
+  "fr": "Boska",
+  "it": "Gruoh",
+  "de": "Chelcarain",
+  "es": "Gro, gro",
+  "zh-Hant": "龜喔",
+  "ko": "구오",
+  "zh-Hans": "咕"
+ },
+ "PokemonCry_Short_0516": {
+  "ja": "グワァァアア",
+  "en": "Terrahhh",
+  "fr": "Terra",
+  "it": "Terraaah",
+  "de": "Chelterrar",
+  "es": "Tort, tort",
+  "zh-Hant": "龜哇啊啊啊",
+  "ko": "구와아아아",
+  "zh-Hans": "咕哇啊啊啊"
+ },
+ "PokemonCry_Short_0517": {
+  "ja": "ルルル",
+  "en": "Lu lu lu",
+  "fr": "Cresse cresse",
+  "it": "Selele",
+  "de": "Cresselia",
+  "es": "Cres, cres",
+  "zh-Hant": "雷利哩",
+  "ko": "루루루",
+  "zh-Hans": "噜噜噜"
+ },
+ "PokemonCry_Short_0518": {
+  "ja": "リュッ",
+  "en": "Peti",
+  "fr": "Chloro ro",
+  "it": "Tilih",
+  "de": "Minip",
+  "es": "Li, lil",
+  "zh-Hant": "根啾",
+  "ko": "륫",
+  "zh-Hans": "呦"
+ },
+ "PokemonCry_Short_0519": {
+  "ja": "ふわっ",
+  "en": "Lili",
+  "fr": "Lady",
+  "it": "Lilih",
+  "de": "Dressella",
+  "es": "Lilli, lil",
+  "zh-Hant": "裙哇",
+  "ko": "후왓",
+  "zh-Hans": "呼哇"
+ },
+ "PokemonCry_Short_0520": {
+  "ja": "コン",
+  "en": "Yip yip",
+  "fr": "Feunnec",
+  "it": "Kin kin",
+  "de": "Fynx",
+  "es": "Kin, kin",
+  "zh-Hant": "狐嗯",
+  "ko": "캥",
+  "zh-Hans": "嚯"
+ },
+ "PokemonCry_Short_0521": {
+  "ja": "コンコン",
+  "en": "Brai",
+  "fr": "Roussi",
+  "it": "Brabrah",
+  "de": "Rutena",
+  "es": "Brai, bra",
+  "zh-Hant": "狐嗯狐嗯",
+  "ko": "캥캥",
+  "zh-Hans": "嚯嚯"
+ },
+ "PokemonCry_Short_0522": {
+  "ja": "フォウ",
+  "en": "Phox",
+  "fr": "Pelin",
+  "it": "Fofox",
+  "de": "Fennexis",
+  "es": "Phox, phox",
+  "zh-Hant": "狐嗚",
+  "ko": "포우",
+  "zh-Hans": "嚯呜"
+ },
+ "PokemonCry_Short_0523": {
+  "ja": "ぴちゃ",
+  "en": "Mil",
+  "fr": "My my",
+  "it": "Mimil",
+  "de": "Hoku",
+  "es": "Mil, mi",
+  "zh-Hant": "啪仙",
+  "ko": "찰바닥",
+  "zh-Hans": "啪啾"
+ },
+ "PokemonCry_Short_0524": {
+  "ja": "もふっ",
+  "en": "Cremie",
+  "fr": "Charmi",
+  "it": "Cremie",
+  "de": "Poku",
+  "es": "Mie, mie",
+  "zh-Hant": "霜呼",
+  "ko": "뿅실",
+  "zh-Hans": "绵呼"
  }
 }

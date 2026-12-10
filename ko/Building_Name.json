@@ -85,6 +85,8 @@
  "Building_Name_0078_AtLocation": "바다 신전",
  "Building_Name_0080_Name": "쥬레곤 시계탑",
  "Building_Name_0080_AtLocation": "쥬레곤 시계탑",
+ "Building_Name_0081_Name": "파티 케이크",
+ "Building_Name_0081_AtLocation": "파티 케이크",
  "Building_Name_0100_Name": "치유의 공원",
  "Building_Name_0100_AtLocation": "치유의 공원",
  "Building_Name_0101_Name": "분홍집",
@@ -118,5 +120,9 @@
  "Building_Name_0115_Name": "연구소",
  "Building_Name_0115_AtLocation": "연구소",
  "Building_Name_0116_Name": "슈퍼마켓",
- "Building_Name_0116_AtLocation": "슈퍼마켓"
+ "Building_Name_0116_AtLocation": "슈퍼마켓",
+ "Building_Name_0117_Name": "스위츠집",
+ "Building_Name_0117_AtLocation": "스위츠집",
+ "Building_Name_0118_Name": "어패럴숍",
+ "Building_Name_0118_AtLocation": "어패럴숍"
 }

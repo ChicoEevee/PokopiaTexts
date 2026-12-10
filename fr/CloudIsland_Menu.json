@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "Vous rendre sur une Île-Nuage déjà visitée",
  "CloudIsland_Menu_0007": "Chercher une nouvelle Île-Nuage",
  "CloudIsland_Menu_0008": "Paramètres <frdedef;0()><$stgname;0(13)>",
- "CloudIsland_Menu_0009": "Paramètres de l'Île-Nuage"
+ "CloudIsland_Menu_0009": "Paramètres de l'Île-Nuage",
+ "CloudIsland_Menu_0010": "Générer l'Île-Nuage à partir d'un modèle existant",
+ "CloudIsland_Menu_0011": "Paramètres de l'Île-Nuage nº <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0012": "Paramètres <frdedef;0()><$strsname;0(lstr1,lnum1)>",
+ "CloudIsland_Menu_0013": "Île-Nuage nº <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

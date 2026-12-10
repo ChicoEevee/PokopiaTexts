@@ -210,5 +210,13 @@
  "Tips_Text_0470": "Pokémon mit dem Talent <$cdef(27)><$spwname(8)></color><br>können für dich unter Wasser Pflanzen<br>mit Blubberblasen bedecken.",
  "Tips_Text_0471": "Pokémon mit dem Talent <$cdef(27)><$spwname(15)><br></color>können <$cdef(27)><fqty(2)><$iname(520)></color> für dich zu<br><$cdef(27)>Melonenstücken</color> verarbeiten.",
  "Tips_Text_0472": "Sobald du <$cdef(27)>Taucher</color> erlernt hast, kannst du<br>auch im Wasser <$cdef(27)>bauen</color>.",
- "Tips_Text_0473": "Tief unten im Meer ist es stockfinster.<br>Mit Licht kannst du dir den Weg<br>erleuchten."
+ "Tips_Text_0473": "Tief unten im Meer ist es stockfinster.<br>Mit Licht kannst du dir den Weg<br>erleuchten.",
+ "Tips_Text_0475": "Drücke vor dem Kamerasymbol <$keyicon(6)>,<br>um Pokémon als <$cdef(27)>Fotomodell auszuwählen</color>.",
+ "Tips_Text_0478": "Wenn du Accessoires darin ablegst,<br>suchen sich die Pokémon selbst etwas<br>aus und tragen es.",
+ "Tips_Text_0480": "Zeigst du einem Pokémon ein Accessoire<br>und wählst <$cdef(27)>Hier, ein Accessoire für dich!</color>,<br>wird es dies auf der Stelle anlegen.",
+ "Tips_Text_0481": "Wenn du ein Pokémon, das ein<br>Accessoire trägt, mit <$keyicon(153)> ansprichst,<br>legt es dieses auf der Stelle ab.",
+ "Tips_Text_0482": "Du kannst deine Kamera jetzt an einer<br><$cdef(27)><fqty(1)><$ifull(2110)> </color>anbringen und Fotos machen!<br>Um sie zu starten, halte <$keyicon(52)> gedrückt.",
+ "Tips_Text_0483": "Wähle im Fotoalbum ein Foto aus und<br>drücke <$keyicon(150)>, um es mit <$cdef(27)>Stickern </color>und<br>anderem zu dekorieren.",
+ "Tips_Text_0484": "Du kannst ein Item suchen, indem du im<br>Hauptmenü unter <$cdef(27)>Sammlung</color> und <$cdef(27)>Items<br></color>ein Item auswählst und <$keyicon(233)> drückst.",
+ "Tips_Text_0485": "Wenn du sie einsetzt, verströmt sie einen<br>leckeren Duft, der <$cdef(27)><$cname(206)> </color>von<br>überallher anlockt."
 }

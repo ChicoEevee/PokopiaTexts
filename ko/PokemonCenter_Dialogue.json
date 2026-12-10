@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "즐거운 <$cdef(27)>포켓 라이프</color>가 되시길 바랍니다!",
  "PokemonCenter_Dialogue_0023": "이 <$cdef(27)><fqty(1)><$ifull(2045)></color>에는<br>지닌 물건을 넣을 수 있습니다.",
  "PokemonCenter_Dialogue_0024": "원하는 장소에 놓은 뒤,<br>가방에 다 넣지 못한 물건을 보관해 둡시다!",
- "PokemonCenter_Dialogue_0030": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 이미 <$cdef(27)>CD</color>가 들어 있다.<br>가지고 있는 <$cdef(27)>CD</color>와 교체할까?",
- "PokemonCenter_Dialogue_0031": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 <$cdef(27)>CD</color>가 들어 있지 않다.<br><$cdef(27)>CD</color>를 넣자.",
- "PokemonCenter_Dialogue_0032": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 <$cdef(27)>CD</color>가 들어 있다.",
+ "PokemonCenter_Dialogue_0030": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있다.<slide><br>가지고 있는 <$cdef(27)>CD</color>와 교체할까?",
+ "PokemonCenter_Dialogue_0031": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있지 않다.<slide><br><$cdef(27)>CD</color>를 넣자.",
+ "PokemonCenter_Dialogue_0032": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있다.",
  "PokemonCenter_Dialogue_0038": "<$cdef(27)>PC</color>에 회수된 지닌 물건을 받았다!",
  "PokemonCenter_Dialogue_0039": "<$cdef(27)>PC</color>에 회수된 지닌 물건은<br><wowner;0><ko(3)> 받은 것 같다.",
  "PokemonCenter_Dialogue_0045": "이 <$cdef(27)><fqty(1)><$ifull(1471)></color>는<br>떨어진 장소에 있는 포켓몬을<slide><br>확인하기 위한 카메라입니다.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "다양한 아이템의 재료가 되므로<br><$cdef(27)>숍</color> 등에서 발견하면<slide><br>손에 넣어 봅시다!",
  "PokemonCenter_Dialogue_0087": "이것은... 누군가가 그린<br>보물 지도인 것 같군요!",
  "PokemonCenter_Dialogue_0088": "지도가 가리키는 장소로 가서<br><$cdef(27)><fqty(1)><$ifull(2793)></color>을 이용해<slide><br>보물을 찾아봅시다!",
- "PokemonCenter_Dialogue_0089": "획득한 지도는<br><$cdef(27)>컬렉션(해저)</color>의 <$cdef(27)>인간의 기록</color>에서<slide><br>언제든지 다시 확인할 수 있습니다."
+ "PokemonCenter_Dialogue_0089": "획득한 지도는<br><$cdef(27)>컬렉션(보글보글)</color>의 <$cdef(27)>인간의 기록</color>에서<slide><br>언제든지 다시 확인할 수 있습니다.",
+ "PokemonCenter_Dialogue_0090": "액세서리를 습득한 당신에게<br>원 포인트 어드바이스!",
+ "PokemonCenter_Dialogue_0091": "이 <$cdef(27)><$islandname;0(9)></color>에서는<br>액세서리를 잔뜩 획득할 수 있습니다만...",
+ "PokemonCenter_Dialogue_0092": "<$cdef(27)><$cname(74)></color>은 액세서리를 가지고 있지 않아도<br>그것을 착용한 모습으로 <$cdef(27)>변신</color>할 수 있습니다.<clear><br>복장을 바꿀 때와 마찬가지로<br>거울 앞에서 모습을 바꿔 봅시다!",
+ "PokemonCenter_Dialogue_0093": "꾸미기를 즐기는 당신에게<br>여기서 원 포인트 어드바이스!<clear><br>액세서리를 착용한 포켓몬에게 다가가 <$keyicon(153)>를 누르면<br>액세서리 착용을 해제시킬 수 있습니다.<clear><br>포켓몬들에게 액세서리를 착용시키거나 해제시키며<br>최고의 코디를 발견해 봅시다!"
 }

@@ -47,7 +47,7 @@
  "Story_Event004_0051": "Metticela tutta con le <$cdef(27)>sfide per la qualità della vita</color>!",
  "Story_Event004_0052": "<$voicel(1,5)><$emotion(1,14)>Oh, <$cdef(27)><pname;0></color>! Stai usando ancora il <$cdef(27)>PC</color>?<br><$voicel(1,8)><$facial(1,4)><$motion(1,664)>Encomiabile!",
  "Story_Event004_0053": "<$comeff(1,6)><$facial(1,1)><$motion(1,666)><$voicel(1,6)>Ce ne vuole ancora prima che questa zona possa dirsi<br>confortevole da abitare, non credi?<clear><br><$comeff(1,10)><$motion(1,806)><$voicel(1,9)>Tu sai far tutto quasi come un essere umano, quindi se<br>potessi aumentare la <$cdef(27)>qualità della vita </color>dei Pokémon<slide><br><$voicel(1,7)>te ne sarei davvero grat<gen;-3(o,a)>.",
- "Story_Event004_0054": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>A proposito di qualità della vita, <$cdef(27)>Bulbasaur</color> sembrava<br>un tantino in difficoltà.<clear><br><$comeff(1,6)><$motion(1,664)><$voicel(1,7)>Magari potresti cominciare col chiedere proprio a<br><$cdef(27)>Bulbasaur</color> che cosa l'affigge.",
+ "Story_Event004_0054": "<$comeff(1,3)><$motion(1,661)><$voicel(1,5)>A proposito di qualità della vita, <$cdef(27)>Bulbasaur</color> sembrava<br>un tantino in difficoltà.<clear><br><$comeff(1,6)><$motion(1,664)><$voicel(1,7)>Magari potresti cominciare col chiedere proprio a<br><$cdef(27)>Bulbasaur</color> che cosa l'affligge.",
  "Story_Event004_0055": "<$comeff(1,14)><$motion(1,827)><$voicel(1,8)>Vorrei che aumentassi la <$cdef(27)>qualità della vita</color> dei Pokémon.",
  "Story_Event004_0056": "<$motion(1,654)><$comeff(1,3)><$motion(1,801)><$voicel(1,7)>Magari potresti cominciare col <$cdef(27)>chiedere a Bulbasaur<br>di cos'è che ha bisogno</color>.",
  "Story_Event004_0057": "Piripì!",

@@ -359,7 +359,7 @@
   "de": "<$voicel(4,7)><$emotion(4,14)>Huhu, <$cdef(27)><pname;0></color>! Was machst du so?<clear><br><$voicel(4,5)>Ich kann nicht aufhören, an <$cdef(27)><fqty(2)><$ifull(2035)></color> zu denken,<br>weil ich so hungrig bin...<clear><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>Hach ja... Knackige, krumme Karotten...",
   "es": "<$voicel(4,7)><$emotion(4,14)>Anda, eres tú... ¿Qué te cuentas?<clear><br><$voicel(4,5)>Yo, pues... tengo mucha hambre, así que aquí estoy,<br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>soñando con lo mucho que me gustaría zamparme una<slide><br><$cdef(27)><fqty(1)><$ifull(2035)></color>...",
   "zh-Hant": "<$voicel(4,7)><$emotion(4,14)>啊，是<$cdef(27)><pname;0></color>。<br>你在做什麼呀～？<clear><br><$voicel(4,5)>我啊，因為肚子餓了，<br>所以正在一邊想著<$cdef(27)><fqty(1)><$ifull(2035)></color>，<slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>一邊發呆～",
-  "ko": "<$voicel(4,7)><$emotion(4,14)>아, <$cdef(27)><pname;0></color><ko(6)>다<br>뭐해?<clear><br><$voicel(4,5)>난 있지, 배가 고프면<br><$cdef(27)><fqty(1)><$ifull(2035)></color>을 생각하면서<slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>멍하니 있곤 해",
+  "ko": "<$voicel(4,7)><$emotion(4,14)>아, <$cdef(27)><pname;0></color><ko(6)>다<br>뭐 해?<clear><br><$voicel(4,5)>난 있지, 배가 고프면<br><$cdef(27)><fqty(1)><$ifull(2035)></color>을 생각하면서<slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>멍하니 있곤 해",
   "zh-Hans": "<$voicel(4,7)><$emotion(4,14)>啊，是<$cdef(27)><pname;0></color>呀。<br>你在做什么呢～？<clear><br><$voicel(4,5)>我呀，因为肚子饿了，<br>所以正一边想着<$cdef(27)><fqty(1)><$ifull(2035)></color><slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>一边发呆呢～"
  },
  "Story_Event005_0033": {

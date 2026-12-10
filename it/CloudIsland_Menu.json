@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "Vai su un'Isola Nebula già visitata",
  "CloudIsland_Menu_0007": "Cerca una nuova Isola Nebula",
  "CloudIsland_Menu_0008": "Opzioni di <$stgname;0(13)>",
- "CloudIsland_Menu_0009": "Opzioni dell'Isola Nebula"
+ "CloudIsland_Menu_0009": "Opzioni dell'Isola Nebula",
+ "CloudIsland_Menu_0010": "Genera da un modello predefinito",
+ "CloudIsland_Menu_0011": "Opzioni dell'Isola Nebula <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0012": "Opzioni <itdi;0()><$strsname;0(lstr1,lnum1)>",
+ "CloudIsland_Menu_0013": "Isola Nebula <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

@@ -210,5 +210,13 @@
  "Tips_Text_0470": "Sous l'eau, un Pokémon spécialisé dans<br>l'<$cdef(27)><$spwname(8)> </color>peut recouvrir les plantes<br>d'écume.",
  "Tips_Text_0471": "Un Pokémon spécialisé dans la <$cdef(27)>coupe<br>de bois </color>peut couper vos <$cdef(27)><fqty(2)><$iname(520)></color><br>et vous rendre des <$cdef(27)><fqty(2)><$iname(521)></color>.",
  "Tips_Text_0472": "Une fois que vous serez capable de faire<br>de la <$cdef(27)>plongée</color>, vous pourrez <$cdef(27)>construire</color><br>des bâtiments sous l'eau.",
- "Tips_Text_0473": "Les abysses sont plongés dans<br>l'obscurité. Vous aurez besoin d'une<br>source de lumière pour avancer."
+ "Tips_Text_0473": "Les abysses sont plongés dans<br>l'obscurité. Vous aurez besoin d'une<br>source de lumière pour avancer.",
+ "Tips_Text_0475": "Vous pouvez <$cdef(27)>demander aux Pokémon<br>de poser pour vous</color> en appuyant sur <$keyicon(6)><br>devant l'icône d'appareil photo.",
+ "Tips_Text_0478": "Placez des accessoires à l'intérieur de la<br>boîte pour que les Pokémon les portent<br>d'eux-mêmes.",
+ "Tips_Text_0480": "Montrez un accessoire à un Pokémon et<br>choisissez « <$cdef(27)>J'aimerais que tu portes ça !</color> »<br>pour qu'il le porte.",
+ "Tips_Text_0481": "Si vous voulez retirer un accessoire<br>à un Pokémon, adressez-vous à lui<br>en appuyant sur <$keyicon(153)>.",
+ "Tips_Text_0482": "Vous pouvez désormais placer votre<br>appareil photo sur un <$cdef(27)><fqty(1)><$ifull(2110)></color> !<br>Maintenez <$keyicon(52)> appuyé pour l'activer.",
+ "Tips_Text_0483": "Choisissez une photo dans l'album<br>et appuyez sur <$keyicon(150)> pour la décorer<br>avec des <$cdef(27)>autocollants</color>, par exemple.",
+ "Tips_Text_0484": "Pour lancer la recherche, sélectionnez<br>un objet dans la rubrique « <$cdef(27)>Objets</color> » du<br>menu « <$cdef(27)>Collections </color>» et appuyez sur <$keyicon(233)>.",
+ "Tips_Text_0485": "La bonne odeur de cet objet attire<br><$cdef(27)><$cname(206)></color> jusqu'à vous,<br>peu importe où ce dernier se trouve."
 }

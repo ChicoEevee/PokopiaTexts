@@ -977,5 +977,49 @@
   "zh-Hant": "沒有裹著<$cdef(27)>泡沫</color>的話可能沒辦法耶～",
   "ko": "<$cdef(27)>거품</color>이 뿌려져 있지 않으면 안 될 것 같아!",
   "zh-Hans": "没有<$cdef(27)>泡沫</color>可能不行～"
+ },
+ "PokemonReaction_Personality08_0120": {
+  "ja": "写真　どうだったー？",
+  "en": "How was the pic?",
+  "fr": "Alors, ça a donné quoi, ces photos ?!",
+  "it": "Bro, allora la foto? È andata bene?",
+  "de": "Kam das Foto gut an?!",
+  "es": "¡Ey! ¿Le ha gustado la foto o no?",
+  "zh-Hant": "照片結果怎麼樣啦～？",
+  "ko": "사진은 어떻게 됐어!?",
+  "zh-Hans": "照片怎么样啦～？"
+ },
+ "PokemonReaction_Personality08_0121": {
+  "ja": "いっちょあがりー！",
+  "en": "Ding ding! Order up!",
+  "fr": "Hop là, fini !",
+  "it": "Che roba che ti abbiamo tirato fuori!",
+  "de": "Es ist angerichtet, hihi!",
+  "es": "¡¡Ha quedado de diez!!",
+  "zh-Hant": "搞定啦～！",
+  "ko": "완성이요!",
+  "zh-Hans": "搞定～！"
+ },
+ "PokemonReaction_Personality08_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だー！",
+  "en": "Cool, an <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Génial !",
+  "it": "C'è un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Spacca proprio!",
+  "de": "Das ist ja eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "¡Qué guapo, un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>～！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>다!",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>～！"
+ },
+ "PokemonReaction_Personality08_0124": {
+  "ja": "りょーかい！",
+  "en": "You got it!",
+  "fr": "OK !",
+  "it": "Oook, no problem!",
+  "de": "In Ordnung!",
+  "es": "Como digas, crack.",
+  "zh-Hant": "了解！",
+  "ko": "알았어!",
+  "zh-Hans": "明白！"
  }
 }

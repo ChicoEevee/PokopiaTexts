@@ -87,6 +87,17 @@
   "ko": "함께 사진을 찍자!",
   "zh-Hans": "一起拍照吧！"
  },
+ "PokemonRequest_Personality00_0030": {
+  "ja": "<$cdef(27)><映:ば>え<写真:しゃしん></color>を<撮:と>ろう",
+  "en": "Take a <$cdef(27)>trendy pic</color>!",
+  "fr": "Des <$cdef(27)>photos stylées</color>",
+  "it": "Scatta <$cdef(27)>foto supertrendy</color>",
+  "de": "<$cdef(27)>Trendfotos</color> gesucht",
+  "es": "Unas <$cdef(27)>superfotos </color>bien chulas",
+  "zh-Hant": "拍張<$cdef(27)>吸睛照</color>吧！",
+  "ko": "<$cdef(27)>감성샷</color>을 찍자!",
+  "zh-Hans": "拍摄<$cdef(27)>靓照</color>吧"
+ },
  "PokemonRequest_Personality00_0050": {
   "ja": "ポケモンに　<話:はな>しかけよう！",
   "en": "Time to get chatty!",

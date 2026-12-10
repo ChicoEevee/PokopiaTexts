@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>Ah, tant MIEUX ! Alors, t'essayais de dire quoi,<br>tout à l'heure ?",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>J'avais trop de Baies dans mes joues...<br>Je voulais que tu m'aides.",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ah, d'accord !<br>C'est plus ou moins c'que j'avais compris, alors !",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>Hein... ?! Mais pas du tout !!!"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>Hein... ?! Mais pas du tout !!!",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>Yooo, <$cdef(27)>Cadoizo</color>... Tu peux m'apprendre ton truc<br>pour dénicher de la nourrituuure ?<clear><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>Vu que t'en trouves toujours pleeein...",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Hmmm ? Ben y a pas vraiment de truc !<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>Je cherche toujours pour deux, au cas où je tombe sur<br>un autre Pokémon affamé ! Comme ça, je peux partager !",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>Oh, je vois ! C'est ta volonté d'aider qui te donne<br>des ailes, p'têt'...<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>Mais c'est pas un peu relouuu de faire tout ça pour<br>quelqu'un d'aaautre ?",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Pas du tout ! Le truc, c'est que quand on me remercie,<br><$voicel(2,10)><$emotion(2,39)>j'trouve ça cool et ça m'fait plaisir !",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>Ah ouais, j'compreeends...<clear><br><$voicel(1,5)><$motion(1,805)>Ça m'arrive souvent de transporter des Pokémon<br>pour leur rendre service...<clear><br><$voicel(1,8)><$comeff(1,10)>Et quand on m'remercie, <$voicel(1,10)><$emotion(1,8)>j'me dis que j'ai bieeen fait<br>d'aider !",
+ "PokemonChat_Pair10_0385": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>C'est pareil pour moi !<br>Ah, au fait !<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><oneline><$voicel(2,5)><$emotion(2,14)>T'aides souvent les autres, toi aussi,<br><$cdef(27)><pname;0></color> ?<slide><br>Non ?",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>T'en penses quoi ? T'aimes bien rendre serviiice, toi aussi ?",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>C'est gratifiant d'apporter de la joie aux autres !<br>Hé hé, on se ressemble à ce niveau-là !",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ha ha, c'est vrai !<clear><br>Mais quand quelqu'un me remercie, <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>ma fatigue s'envole<br>diiirect, perso !",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)> ! ♪ On forme un trio de choc !<br>La Team Requête ! Plus serviable, tu peux pas faire !",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>Carrément ! On va continuer d'aider les autres<br>et de répandre la joie autour de nouuus !"
 }

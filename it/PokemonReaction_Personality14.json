@@ -87,5 +87,8 @@
  "PokemonReaction_Personality14_0115": "Sarà stata una mia impressione.",
  "PokemonReaction_Personality14_0116": "Sbaglio o ho sentito un rumore?!",
  "PokemonReaction_Personality14_0117": "Oh cielo! <fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality14_0119": "Prima bisogna metterci delle <$cdef(27)>bolle</color>, tesoro."
+ "PokemonReaction_Personality14_0119": "Prima bisogna metterci delle <$cdef(27)>bolle</color>, tesoro.",
+ "PokemonReaction_Personality14_0120": "Tesoro, hai mostrato la mia foto?",
+ "PokemonReaction_Personality14_0122": "Oh cielo, un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality14_0124": "Subito, tesoro!"
 }

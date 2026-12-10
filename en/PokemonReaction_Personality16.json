@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "It was not reality. I only imagined.",
  "PokemonReaction_Personality16_0116": "There is a noise. What is it?",
  "PokemonReaction_Personality16_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>. Yay.",
- "PokemonReaction_Personality16_0119": "<$cdef(27)>Bubbles</color>. It needs some."
+ "PokemonReaction_Personality16_0119": "<$cdef(27)>Bubbles</color>. It needs some.",
+ "PokemonReaction_Personality16_0120": "The picture. Did you show it off?",
+ "PokemonReaction_Personality16_0122": "Ah. It is an <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality16_0124": "Understood."
 }

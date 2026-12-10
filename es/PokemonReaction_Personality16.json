@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "Mi vista no ha procesado algo correctamente.",
  "PokemonReaction_Personality16_0116": "Un sonido... ¿Qué será?",
  "PokemonReaction_Personality16_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
- "PokemonReaction_Personality16_0119": "Sin recubrimiento de <$cdef(27)>burbujas </color>no procedo."
+ "PokemonReaction_Personality16_0119": "Sin recubrimiento de <$cdef(27)>burbujas </color>no procedo.",
+ "PokemonReaction_Personality16_0120": "¿Has presentado la fotografía?",
+ "PokemonReaction_Personality16_0122": "Percibo un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality16_0124": "Ejecutando instrucciones."
 }

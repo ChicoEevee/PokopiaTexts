@@ -20,5 +20,49 @@
   "zh-Hant": "要輸入幸運咒語嗎？",
   "ko": "주문을 입력하겠습니까?",
   "zh-Hans": "要输入幸运咒语吗？"
+ },
+ "LinkPlay_Prompt_0003": {
+  "ja": "どれで　作りますか",
+  "en": "Which slot would you like to use?",
+  "fr": "Quel emplacement voulez-vous utiliser ?",
+  "it": "In quale slot vuoi creare l'isola?",
+  "de": "Welches Feld möchtest du verwenden?",
+  "es": "¿Dónde la quieres crear?",
+  "zh-Hant": "要用哪個來打造？",
+  "ko": "어디에 만들겠습니까?",
+  "zh-Hans": "要用哪个创建？"
+ },
+ "LinkPlay_Prompt_0004": {
+  "ja": "どのように　作りますか",
+  "en": "How would you like to generate it?",
+  "fr": "Comment voulez-vous la générer ?",
+  "it": "Come vuoi creare l'isola?",
+  "de": "Wie möchtest du die Insel erstellen?",
+  "es": "¿Cómo quieres generarla?",
+  "zh-Hant": "要怎麼做？",
+  "ko": "어떻게 만들겠습니까?",
+  "zh-Hans": "如何创建？"
+ },
+ "LinkPlay_Prompt_0005": {
+  "ja": "大きさを　選んでください",
+  "en": "Please choose a size.",
+  "fr": "Choisissez une taille.",
+  "it": "Scegli le dimensioni",
+  "de": "Wähle eine Größe aus.",
+  "es": "Elige un tamaño.",
+  "zh-Hant": "請選擇大小。",
+  "ko": "크기를 선택해 주십시오.",
+  "zh-Hans": "请选择大小。"
+ },
+ "LinkPlay_Prompt_0006": {
+  "ja": "島を　選んでください",
+  "en": "Please choose an island.",
+  "fr": "Choisissez un environnement.",
+  "it": "Scegli la tipologia",
+  "de": "Wähle eine Insel aus.",
+  "es": "Elige el tipo de isla.",
+  "zh-Hant": "請選擇島嶼。",
+  "ko": "섬을 선택해 주십시오.",
+  "zh-Hans": "请选择岛。"
  }
 }

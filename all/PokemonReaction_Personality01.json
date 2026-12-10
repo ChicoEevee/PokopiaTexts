@@ -509,7 +509,7 @@
   "ja": "見てってくれ！",
   "en": "Check this out!",
   "fr": "Viens voir !",
-  "it": "Viene a vedere cos'ho qua, dai!",
+  "it": "Vieni a vedere cos'ho qua, dai!",
   "de": "Guck dir das mal an!",
   "es": "¡Ey, mira, mira!",
   "zh-Hant": "來看看啊！",
@@ -977,5 +977,49 @@
   "zh-Hant": "<$etpkkindsp;0(lnum1)>先把<$cdef(27)>泡沫</color>弄上去～",
   "ko": "일단 <$cdef(27)>거품</color>부터 뿌려 줘!",
   "zh-Hans": "先把<$cdef(27)>泡沫</color>裹上吧～"
+ },
+ "PokemonReaction_Personality01_0120": {
+  "ja": "写真　見せたかー？",
+  "en": "Did you show off that pic?",
+  "fr": "Alors, t'as fait évaluer tes photos ?",
+  "it": "Beh? L'hai mostrata la foto?",
+  "de": "Hey, hast du das Foto schon gezeigt?",
+  "es": "¿Le has enseñado la fotooo?",
+  "zh-Hant": "照片給他看了嗎～？",
+  "ko": "사진 보여 줬냐?",
+  "zh-Hans": "照片给他看了吗～？"
+ },
+ "PokemonReaction_Personality01_0121": {
+  "ja": "終わったぞー！",
+  "en": "It’s done!",
+  "fr": "C'est prêt !",
+  "it": "Guarda che abbiamo finito!",
+  "de": "Geschafft!!",
+  "es": "¡Yuju! ¡Todo listo!",
+  "zh-Hant": "結束囉～！",
+  "ko": "끝났다!",
+  "zh-Hans": "做好了哦～！"
+ },
+ "PokemonReaction_Personality01_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だ！",
+  "en": "Whoa, an <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "fr": "Oh ! Une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+  "it": "Un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Grande!",
+  "de": "Oh! Eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "¡¡Un <$cdef(27)><fqty(1)><$ifull(2647)></color>!!",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>다!",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>！"
+ },
+ "PokemonReaction_Personality01_0124": {
+  "ja": "行くぜー",
+  "en": "Look at me go!",
+  "fr": "Pas de problème !",
+  "it": "Vabbene, vado!",
+  "de": "Hier komme ich!",
+  "es": "¡Voooy!",
+  "zh-Hant": "出發啦～",
+  "ko": "간다!",
+  "zh-Hans": "那<$etpkkindfp;0(lnum1)>过去啦～"
  }
 }

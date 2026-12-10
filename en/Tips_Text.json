@@ -210,5 +210,13 @@
  "Tips_Text_0470": "Pokémon with the <$cdef(27)><fcap><$spwname(8)></color> specialty will<br>cover underwater crops with bubbles.",
  "Tips_Text_0471": "Pokémon with the <$cdef(27)><fcap><$spwname(15)></color> specialty will cut<br><$cdef(27)><fqty(2)><$iname(520)></color> into <$cdef(27)><fqty(2)><$iname(521)><br></color>for you.",
  "Tips_Text_0472": "Now that you know how to use <$cdef(27)>Dive</color>, you<br>can <$cdef(27)><$spwname(1)></color> things underwater!",
- "Tips_Text_0473": "Deeper parts of the sea are pitch black!<br>You’ll need to light the way to see where<br>you’re going."
+ "Tips_Text_0473": "Deeper parts of the sea are pitch black!<br>You’ll need to light the way to see where<br>you’re going.",
+ "Tips_Text_0475": "Press <$keyicon(6)> in front of the camera icon to<br><$cdef(27)>ask Pokémon to model for you</color>.",
+ "Tips_Text_0478": "If you put accessories inside, other<br>Pokémon will wear those accessories<br>themselves.",
+ "Tips_Text_0480": "You can show a Pokémon an accessory<br>and select “<$cdef(27)>I want you to wear this!</color>” to<br>have the Pokémon wear it right away.",
+ "Tips_Text_0481": "You can remove a Pokémon’s accessories<br>by pressing <$keyicon(153)> to talk to them.",
+ "Tips_Text_0482": "You can now attach your camera to a<br><$cdef(27)><fqty(1)><$ifull(2110)> </color>for taking photos. Press and<br>hold <$keyicon(52)> to start it up!",
+ "Tips_Text_0483": "You can select a photo from your album<br>and press <$keyicon(150)> to decorate it with <$cdef(27)>stickers</color><br>and more.",
+ "Tips_Text_0484": "While selecting an <$cdef(27)>item</color> in your collection,<br>you can press <$keyicon(233)> to search for it.",
+ "Tips_Text_0485": "When this item is used, its sweet smell<br>will lure <$cdef(27)><$cname(206)> </color>out to meet you, no<br>matter where you are!"
 }

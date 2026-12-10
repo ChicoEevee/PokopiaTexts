@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "Visueller Trugschluss? Verwirrung...",
  "PokemonReaction_Personality16_0116": "Tönendes Geräusch?! Ermittle Quelle...",
  "PokemonReaction_Personality16_0117": "<$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>?! Freude!",
- "PokemonReaction_Personality16_0119": "Voraussetzung: Bedeckung mit <$cdef(27)>Blubberblasen</color>."
+ "PokemonReaction_Personality16_0119": "Voraussetzung: Bedeckung mit <$cdef(27)>Blubberblasen</color>.",
+ "PokemonReaction_Personality16_0120": "Wurde Foto zur Schau gestellt?",
+ "PokemonReaction_Personality16_0122": "<$cdef(27)><fqty(1)><$ifull(2647)> </color>gesichtet!",
+ "PokemonReaction_Personality16_0124": "Anweisung verstanden!"
 }

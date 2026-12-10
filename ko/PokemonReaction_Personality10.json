@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "위에 있는 게 방해되는구만",
  "PokemonReaction_Personality10_0115": "뭐야, 기분 탓인가?",
  "PokemonReaction_Personality10_0116": "무슨 소리지!?",
- "PokemonReaction_Personality10_0117": "오오, <$cdef(27)><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality10_0117": "오오, <$cdef(27)><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality10_0120": "사진은 보여 줬냐?",
+ "PokemonReaction_Personality10_0121": "내가 했지만 참 잘 만들었군!",
+ "PokemonReaction_Personality10_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>구만!",
+ "PokemonReaction_Personality10_0124": "그래, 가마!"
 }

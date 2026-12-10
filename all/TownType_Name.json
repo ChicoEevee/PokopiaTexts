@@ -1,0 +1,35 @@
+{
+ "TownType_Name_0002": {
+  "ja": "すなはま",
+  "en": "Beach",
+  "fr": "Plage",
+  "it": "Litorale",
+  "de": "Küste",
+  "es": "Playa",
+  "zh-Hant": "沙灘",
+  "ko": "모래사장",
+  "zh-Hans": "沙滩"
+ },
+ "TownType_Name_0003": {
+  "ja": "かざん",
+  "en": "Volcano",
+  "fr": "Volcan",
+  "it": "Vulcano",
+  "de": "Vulkan",
+  "es": "Volcán",
+  "zh-Hant": "火山",
+  "ko": "화산",
+  "zh-Hans": "火山"
+ },
+ "TownType_Name_0004": {
+  "ja": "さんがく",
+  "en": "Mountain",
+  "fr": "Montagne",
+  "it": "Montagne",
+  "de": "Gebirge",
+  "es": "Montañas altas",
+  "zh-Hant": "山岳",
+  "ko": "산악",
+  "zh-Hans": "山岳"
+ }
+}

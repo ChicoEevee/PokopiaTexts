@@ -87,5 +87,9 @@
  "PokemonReaction_Personality01_0115": "Guess not...",
  "PokemonReaction_Personality01_0116": "What was that sound?",
  "PokemonReaction_Personality01_0117": "<fcap><iart;0()><$cdef(27)><class><fqty(1)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality01_0119": "Gotta add <$cdef(27)>bubbles </color>first!"
+ "PokemonReaction_Personality01_0119": "Gotta add <$cdef(27)>bubbles </color>first!",
+ "PokemonReaction_Personality01_0120": "Did you show off that pic?",
+ "PokemonReaction_Personality01_0121": "It’s done!",
+ "PokemonReaction_Personality01_0122": "Whoa, an <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality01_0124": "Look at me go!"
 }

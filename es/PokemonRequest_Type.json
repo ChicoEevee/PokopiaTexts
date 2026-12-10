@@ -7,5 +7,6 @@
  "PokemonRequest_Type_0017": "<oneline>Coloca <iart;0()><fqty(1)><class><$cdef(27)><$iname;0(lnum1)></color><br>cerca de su hogar.",
  "PokemonRequest_Type_0018": "<oneline>Lleva <esa;1()><$cdef(27)><$cname;1(lnum2)></color> junto<br><esa;0()><$cdef(27)><$cname;0(lnum1)></color>.",
  "PokemonRequest_Type_0019": "Sácate una foto con <dart;0()><$cdef(27)><$cname;0(lnum1)></color>.",
+ "PokemonRequest_Type_0030": "¡Saca <$cdef(27)>superfotos</color> de los Pokémon de moda en el <$cdef(27)>escenario para<br>fotos</color>!",
  "PokemonRequest_Type_0050": "¡Habla con <dart;0()><$cdef(27)><$cname;0(lnum1)></color>!"
 }

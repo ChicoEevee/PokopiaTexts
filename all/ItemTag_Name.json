@@ -472,6 +472,17 @@
   "ko": "접시에 올린 음식",
   "zh-Hans": "装盘的食物"
  },
+ "ItemTag_Name_0047": {
+  "ja": "テレビ",
+  "en": "Television",
+  "fr": "Télévision",
+  "it": "Televisore (qualsiasi)",
+  "de": "Fernseher",
+  "es": "Televisión",
+  "zh-Hant": "電視",
+  "ko": "TV",
+  "zh-Hans": "电视"
+ },
  "ItemTag_Name_0048": {
   "ja": "おんぷマット（なんでも）",
   "en": "Music mat (any)",
@@ -812,5 +823,27 @@
   "zh-Hant": "茶具組（全部）",
   "ko": "티 세트(아무거나)",
   "zh-Hans": "茶具套组（任意）"
+ },
+ "ItemTag_Name_0080": {
+  "ja": "<fqty(1)><$iname(2485)>",
+  "en": "<fcap><fqty(1)><$iname(2485)>",
+  "fr": "<fcap><fqty(1)><$iname(2485)>",
+  "it": "<fcap><fqty(1)><$iname(2485)>",
+  "de": "<fqty(1)><$iname(2485)>",
+  "es": "<fcap><fqty(1)><$iname(2485)>",
+  "zh-Hant": "<fqty(1)><$iname(2485)>",
+  "ko": "<fqty(1)><$iname(2485)>",
+  "zh-Hans": "<fqty(1)><$iname(2485)>"
+ },
+ "ItemTag_Name_0081": {
+  "ja": "<fqty(1)><$iname(2655)>",
+  "en": "<fcap><fqty(1)><$iname(2655)>",
+  "fr": "<fcap><fqty(1)><$iname(2655)>",
+  "it": "<fcap><fqty(1)><$iname(2655)>",
+  "de": "<fqty(1)><$iname(2655)>",
+  "es": "<fcap><fqty(1)><$iname(2655)>",
+  "zh-Hant": "<fqty(1)><$iname(2655)>",
+  "ko": "<fqty(1)><$iname(2655)>",
+  "zh-Hans": "<fqty(1)><$iname(2655)>"
  }
 }

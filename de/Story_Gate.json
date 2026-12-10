@@ -21,5 +21,7 @@
  "Story_Gate_0031": "<oneline><$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Potz und auch ein wenig Blitz! Wie wäre es, wenn du das<br>Gerät baust <$comeff(1,6)><$motion(1,666)><$voicel(1,8)>und es dann mal in<slide><br><$cdef(27)><$stgname;0(4)><slide><br></color>einsetzt?<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Dort sollte sich eine Vielzahl an seltenen Dingen<br>aufspüren lassen!",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Wenn du dabei einen besonderen Schatz findest,<br>dann zeig ihn mir bitte auch unbedingt!",
  "Story_Gate_0033": "*biep-biep-biep-biep*<br>Herzlichen Glückwunsch!<clear><br>Du hast alle Pokémon in deinem <$cdef(27)>Blubbmeeria-Pokédex<br></color>registriert!",
- "Story_Gate_0034": "Zur Feier dieser herausragenden Leistung erhältst du<br>eine besondere <$cdef(27)>Anleitung</color>."
+ "Story_Gate_0034": "Zur Feier dieser herausragenden Leistung erhältst du<br>eine besondere <$cdef(27)>Anleitung</color>.",
+ "Story_Gate_0035": "*biep-biep-biep-biep*<br>Herzlichen Glückwunsch!<clear><br>Du hast alle Pokémon in deinem <$cdef(27)>Dekozauber-Pokédex<br></color>registriert!",
+ "Story_Gate_0036": "Zur Feier dieser herausragenden Leistung erhältst du<br>eine besondere <$cdef(27)>Anleitung</color>."
 }

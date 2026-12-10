@@ -472,6 +472,17 @@
   "ko": "쥬레곤과 쥬쥬가 귀여운 시계탑.<br>특정 시간이 되면...",
   "zh-Hans": "有白海狮和小海狮装饰的可爱钟塔。<br>到了整点时……"
  },
+ "Building_Description_0081": {
+  "ja": "みんなで<作:つく>る　<大:おお>なべいっぱいのケーキ。<br>いっしょに<食:た>べて　みんなもっと<仲良:なかよ>しに。",
+  "en": "A big pot of cake that everyone helped make. If you<br>eat it together, you’ll become even better friends.",
+  "fr": "Un gâteau cuisiné à plusieurs dans un grand plat.<br>Dégustez-le en groupe pour renforcer vos liens !",
+  "it": "Torta preparata in una grande pentola con l'aiuto di<br>tutti. Se si mangia in compagnia, rafforza l'amicizia.",
+  "de": "Ein großer Topf voll Kuchen, den alle gebacken haben.<br>Das gemeinsame Essen vertieft die Freundschaft.",
+  "es": "Una enorme marmita a rebosar de tarta.<br>¡Invita a todo el mundo a comer y pasadlo en grande!",
+  "zh-Hant": "大家合力完成的滿滿一大鍋蛋糕。<br>一起享用，讓感情更濃更厚吧。",
+  "ko": "다 함께 만드는 케이크가 커다란 냄비에 한가득.<br>같이 먹고 더 친해지자.",
+  "zh-Hans": "大家合力做出满满一大锅蛋糕。<br>一起享用，让彼此更加亲密。"
+ },
  "Building_Description_0100": {
   "ja": "ラッキーの<木:き>がシンボルの　<公園:こうえん>。<br><緑豊:みどりゆた>かで　リフレッシュできそう。",
   "en": "A park with a Chansey tree as its landmark. It’s lush<br>with greenery and looks nice and relaxing.",
@@ -658,5 +669,27 @@
   "zh-Hant": "連招式學習器和精靈球都有陳列，<br>是商品齊全的超級市場。",
   "ko": "기술머신과 몬스터볼도 놓여 있는<br>없는 것이 없는 슈퍼마켓.",
   "zh-Hans": "连招式学习器和精灵球也有，<br>商品非常齐全的超市。"
+ },
+ "Building_Description_0117": {
+  "ja": "カベも<家具:かぐ>も　ぜんぶ<br>スイーツみたいで　おいしそうな<家:いえ>。",
+  "en": "A delicious-looking house where everything—even<br>the walls and furniture—looks like sweets.",
+  "fr": "Une maison dont les murs et les meubles ressemblent<br>à des gourmandises. Elle est très appétissante !",
+  "it": "Una casa dall'aspetto delizioso in cui tutto, dai muri<br>ai mobili, sembra un dolce da mangiare.",
+  "de": "Ein Haus, in dem alles an Süßigkeiten erinnert, selbst<br>die Wände und die Möbel. Einfach zum Anbeißen!",
+  "es": "Todo en esta casa parece estar hecho de dulces, de<br>las paredes a los muebles. ¡Dan ganas de comérsela!",
+  "zh-Hant": "牆壁與家具都像是甜點一樣，<br>看起來很美味的房子。",
+  "ko": "벽도 가구도 전부<br>스위츠 같아서 맛있어 보이는 집.",
+  "zh-Hans": "墙壁和家具全都像甜点一样，<br>看起来很美味的房子。"
+ },
+ "Building_Description_0118": {
+  "ja": "<色:いろ>とりどりの<服:ふく>が<並:なら>ぶ　イケてるお<店:みせ>。<br>オシャレな<空間:くうかん>で　センスをみがこう。",
+  "en": "A stylish boutique lined with colorful clothes.<br>Hone your style in this chic atmosphere.",
+  "fr": "Une boutique de vêtements aux couleurs variées.<br>C'est le lieu idéal pour raffiner votre style.",
+  "it": "Un negozio che offre vestiti di vari colori, ideale per<br>affinare il proprio gusto estetico e sentirsi alla moda.",
+  "de": "Ein angesagter Laden voll farbenfroher Kleidung.<br>Hier findet jeder seinen eigenen Stil!",
+  "es": "Un establecimiento a la última donde hallarás<br>prendas de todos los colores. ¡Define tu estilo!",
+  "zh-Hant": "擺滿五顏六色服裝的潮流商店。<br>在時尚的空間提升品味吧。",
+  "ko": "다채로운 색상의 옷이 진열된 멋진 가게.<br>화려한 공간에서 패션 감각을 갈고닦자.",
+  "zh-Hans": "各色服装琳琅满目的酷炫店铺。<br>在时尚的空间里磨练品味吧。"
  }
 }

@@ -87,5 +87,8 @@
  "PokemonReaction_Personality14_0115": "Serait-ce mon imagination... ?",
  "PokemonReaction_Personality14_0116": "Il me semble avoir entendu un bruit...",
  "PokemonReaction_Personality14_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
- "PokemonReaction_Personality14_0119": "Avant toute chose, il faut l'arroser d'<$cdef(27)>écume </color>!"
+ "PokemonReaction_Personality14_0119": "Avant toute chose, il faut l'arroser d'<$cdef(27)>écume </color>!",
+ "PokemonReaction_Personality14_0120": "Alors ? As-tu fait évaluer tes photos ?",
+ "PokemonReaction_Personality14_0122": "Ça alors ! C'est une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+ "PokemonReaction_Personality14_0124": "Bien sûr, trésor !"
 }

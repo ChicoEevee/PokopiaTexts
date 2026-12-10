@@ -231,21 +231,43 @@
   "zh-Hans": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>如果找到了特别的宝物，<br>一定也要拿来给我看看！"
  },
  "Story_Gate_0033": {
-  "ja": "ピピピ･･･<br>おめでとうございます！<clear><br><$cdef(27)>ポケモンずかん（うみぞこ）</color>に<br>すべてのポケモンが　<登録:とうろく>されました",
-  "en": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Basin)</color>.",
+  "ja": "ピピピ･･･<br>おめでとうございます！<clear><br><$cdef(27)>ポケモンずかん（ブクブク）</color>に<br>すべてのポケモンが　<登録:とうろく>されました",
+  "en": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Bubbly)</color>.",
   "fr": "Bip bip bip !<br>Félicitations !<clear><br>Vous avez enregistré tous les Pokémon dans<br>le <$cdef(27)>Pokédex de Fonds-Bulleux </color>!",
-  "it": "Bip bip bip... Congratulazioni!<br>Hai registrato tutti i Pokémon nel <$cdef(27)>Pokédex (fondale)</color>!",
+  "it": "Bip bip bip... Congratulazioni! Hai registrato tutti<br>i Pokémon nel <$cdef(27)>Pokédex (Fondale Bolleblub)</color>!",
   "de": "*biep-biep-biep-biep*<br>Herzlichen Glückwunsch!<clear><br>Du hast alle Pokémon in deinem <$cdef(27)>Blubbmeeria-Pokédex<br></color>registriert!",
   "es": "Piii, piii, piii...<clear><br>¡Enhorabuena! ¡Has completado la <$cdef(27)>Pokédex de la Cuenca<br>Coralina</color>!",
-  "zh-Hant": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（海底）</color>裡了。",
-  "ko": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(해저)</color>에<br>모든 포켓몬이 등록되었습니다.",
-  "zh-Hans": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已登录到<br><$cdef(27)>宝可梦图鉴（海底）</color>中了。"
+  "zh-Hant": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（冒泡泡）</color>裡了。",
+  "ko": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(보글보글)</color>에<br>모든 포켓몬이 등록되었습니다.",
+  "zh-Hans": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已登录到<br><$cdef(27)>宝可梦图鉴（冒泡泡）</color>中了。"
  },
  "Story_Gate_0034": {
   "ja": "あなたの<功績:こうせき>を　<称:たた>えて<br><特別:とくべつ>な<$cdef(27)>レシピ</color>を　プレゼントいたします",
   "en": "In honor of your achievement, please accept this<br>special <$cdef(27)>recipe</color>.",
   "fr": "Cet exploit mérite une récompense.<br>Voici donc une <$cdef(27)>méthode </color>spéciale !",
   "it": "In onore di questo grande risultato, riceverai in regalo<br>un <$cdef(27)>progetto</color> speciale.",
+  "de": "Zur Feier dieser herausragenden Leistung erhältst du<br>eine besondere <$cdef(27)>Anleitung</color>.",
+  "es": "Como recompensa por tu excelente labor, aquí tienes<br>unas <$cdef(27)>instrucciones</color> muy especiales.",
+  "zh-Hant": "為了表揚您的功績，<br>贈送這個特別的<$cdef(27)>材料單</color>當作禮物。",
+  "ko": "당신의 공적을 기리며<br>특별한 <$cdef(27)>레시피</color>를 선물로 드립니다.",
+  "zh-Hans": "为表彰您的功绩，<br>特此赠予特别的<$cdef(27)>材料单</color>。"
+ },
+ "Story_Gate_0035": {
+  "ja": "ピピピ･･･<br>おめでとうございます！<clear><br><$cdef(27)>ポケモンずかん（どきどき）</color>に<br>すべてのポケモンが　<登録:とうろく>されました",
+  "en": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Dazzling)</color>.",
+  "fr": "Bip bip bip !<br>Félicitations !<clear><br>Vous avez enregistré tous les Pokémon dans<br>le <$cdef(27)>Pokédex de « Déclic déco »</color> !",
+  "it": "Bip bip bip... Congratulazioni! Hai registrato tutti<br>i Pokémon nel <$cdef(27)>Pokédex (DecoriAmo)</color>!",
+  "de": "*biep-biep-biep-biep*<br>Herzlichen Glückwunsch!<clear><br>Du hast alle Pokémon in deinem <$cdef(27)>Dekozauber-Pokédex<br></color>registriert!",
+  "es": "Piii, piii, piii...<clear><br>¡Enhorabuena! ¡Has completado la <$cdef(27)>Pokédex de Accesorios<br>Asombrosos</color>!",
+  "zh-Hant": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（樂陶陶）</color>裡了。",
+  "ko": "삐삐삐...<br>축하합니다!<clear><br><$cdef(27)>포켓몬 도감(두근두근)</color>에<br>모든 포켓몬이 등록되었습니다.",
+  "zh-Hans": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已添加到<br><$cdef(27)>宝可梦图鉴（乐陶陶）</color>中了。"
+ },
+ "Story_Gate_0036": {
+  "ja": "あなたの<功績:こうせき>を　<称:たた>えて<br><特別:とくべつ>な<$cdef(27)>レシピ</color>を　プレゼントいたします",
+  "en": "In honor of your achievement, please accept this<br>special <$cdef(27)>recipe</color>.",
+  "fr": "Cet exploit mérite une récompense.<br>Voici donc une <$cdef(27)>méthode </color>spéciale !",
+  "it": "In onore di questo grande risultato, riceverai in regalo<br>un <$cdef(27)>progetto </color>speciale.",
   "de": "Zur Feier dieser herausragenden Leistung erhältst du<br>eine besondere <$cdef(27)>Anleitung</color>.",
   "es": "Como recompensa por tu excelente labor, aquí tienes<br>unas <$cdef(27)>instrucciones</color> muy especiales.",
   "zh-Hant": "為了表揚您的功績，<br>贈送這個特別的<$cdef(27)>材料單</color>當作禮物。",

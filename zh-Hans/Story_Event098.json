@@ -1,0 +1,16 @@
+{
+ "Story_Event098_0000": "<$emotion(1,90)><$voicel(1,10)>听我说，<$cdef(27)><pname;0></color>！<clear><br><$emotion(1,8)><$voicel(1,7)>之前<$pkkindsp;1(1)>不是帮我把<$cdef(27)><fqty(1)><$ifull(2340)></color>磨碎，<br>加工成了<$cdef(27)>颜料</color>吗？<clear><br><$emotion(1,55)><$voicel(1,4)>……回想起那段经历，<$pkkindfp;2(1)>突然意识到一件事。<clear><br><$facial(1,1)><$motion(1,659)><$comeff(1,20)><$voicel(1,7)><$cdef(27)>颜料</color>说不定<br>能成为美味的食材啊！",
+ "Story_Event098_0001": "<$emotion(1,67)><$voicel(1,6)>毕竟颜料就是用<$cdef(27)><fqty(1)><$ifull(2340)></color>做成的。<clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,5)><$voicel(1,7)>那里面一定满满地<br>浓缩着各种好滋味！",
+ "Story_Event098_0002": "<$emotion(1,67)><$voicel(1,6)>毕竟颜料就是用<$cdef(27)><fqty(1)><$ifull(2340)></color>做成的。<clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,5)><$voicel(1,7)>那里面一定满满地<br>浓缩着各种好滋味！",
+ "Story_Event098_0003": "<$emotion(1,71)><$voicel(1,5)>于是，我就立刻试着把它和<$cdef(27)><fqty(1)><$ifull(3994)></color><br>混在一起做成了果酱。<clear><br><$facial(1,7)><$motion(1,839)><$comeff(1,10)><$voicel(1,9)>我给它取名为<$cdef(27)><fqty(1)><$ifull(2002)></color>！",
+ "Story_Event098_0004": "<$emotion(1,6)><$voicel(1,8)>闻起来非常香吧！<clear><br><$facial(1,14)><$motion(1,802)><$comeff(1,14)><$voicel(1,4)>虽然<$pkkindfp;0(1)>还没有尝过味道……<wait(2.0)><br><$emotion(1,60)><$voicel(1,8)>就请你先来尝一尝吧。",
+ "Story_Event098_0005": "<$cdef(27)><pname;0></color>吃下了<br><$cdef(27)><fqty(1)><$ifull(2002)></color>！",
+ "Story_Event098_0006": "<$facial(1,2)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>怎么样？<br><$cdef(27)><fqty(1)><$ifull(2340)></color>和<$cdef(27)><fqty(1)><$ifull(3994)></color>强强联手，<slide><br><$facial(1,4)><$motionoff(1,804)><$comeff(1,10)><$voicel(1,8)>诞生出了怎样的杰作呢？",
+ "Story_Event098_0007": "<$facial(1,1)><$motion(1,899)><$comeff(1,11)><$voicel(1,9)><$textsize(2)>什、什么！？</textsize>",
+ "Story_Event098_0008": "<$facial(1,1)><$motion(1,899)><$comeff(1,11)><$voicel(1,9)><$textsize(2)>什、什么！？</textsize>",
+ "Story_Event098_0009": "<$emotion(1,85)><$voicel(1,6)>我看看，<$pkkindfp;0(1)>也来尝尝看吧。",
+ "Story_Event098_0010": "<$facial(1,10)><$motion(1,663)><$comeff(1,7)><$voicel(1,1)>没想到<br><$cdef(27)><pname;0></color>竟然不能理解……<clear><br><$facial(0,1)><$facial(1,9)><$motion(1,666)><$comeff(1,14)><$voicel(1,3)>但对于<$pkkindfp;1(1)>来说，<br>这果酱是我的最高杰作……<slide><br><$emotion(1,29)><$voicel(1,6)>方便的话，能不能请<$pkkindsp;2(1)>也试着做一下呢？<clear><br><$emotion(1,58)><$voicel(1,3)>因为<$pkkindfp;3(1)>把手上的材料<br>全都用完了……<clear><br><$facial(1,7)><$motion(1,839)><$comeff(1,10)><$voicel(1,7)>只要还能再尝到这果酱，<br>不管是哪里，我都会赶过去的！",
+ "Story_Event098_0011": "<$cdef(27)><pname;0></color>学会了<br><$cdef(27)><fqty(1)><$ifull(2002)></color>的材料单！",
+ "Story_Event098_0012": "使用<$cdef(27)><fqty(1)><$ifull(2002)></color>后，<br><$cdef(27)><$cname(206)></color>就会被果酱的香味吸引，<slide><br>不管在哪里都会跑来哦！",
+ "Story_Event098_0013": "<$facial(1,7)><$motion(1,664)><$comeff(1,5)><$voicel(1,9)><$textsize(2)>噜啊啊～噜！</textsize><clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>什么呀，这不是超级好吃嘛！<clear><br><$facial(1,14)><$motion(1,801)><$comeff(1,8)><$voicel(1,3)>浓郁的<$cdef(27)><fqty(1)><$ifull(3994)></color><br>衬托出了<$cdef(27)><fqty(1)><$ifull(2340)></color>的美味……<clear><br><$facial(1,4)><$motion(1,661)><$comeff(1,21)><$voicel(1,7)>作为秘密调味料的<$cdef(27)><fqty(1)><$ifull(124)></color><br>也发挥了很好的提味效果！"
+}

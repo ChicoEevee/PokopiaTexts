@@ -1,0 +1,134 @@
+{
+ "Glasses_Name_0001": {
+  "ja": "りかけいのおとこの眼鏡",
+  "en": "Super Nerd glasses",
+  "fr": "Lunettes d'Intello",
+  "it": "Occhiali Cervellone",
+  "de": "Tüftler-Brille",
+  "es": "gafas de Cerebrito",
+  "zh-Hant": "理科男眼鏡",
+  "ko": "이과계의 남자 안경",
+  "zh-Hans": "理科男眼镜"
+ },
+ "Glasses_Name_0002": {
+  "ja": "アスリートのサングラス",
+  "en": "Triathlete sunglasses",
+  "fr": "Lunettes de soleil de Triathlète",
+  "it": "Occhiali da sole Triatleta",
+  "de": "Triathleten-Sonnenbrille",
+  "es": "gafas de sol de Triatleta",
+  "zh-Hant": "運動員墨鏡",
+  "ko": "애슬리트 선글라스",
+  "zh-Hans": "运动员墨镜"
+ },
+ "Glasses_Name_0003": {
+  "ja": "めんせつかんの眼鏡",
+  "en": "Interviewer glasses",
+  "fr": "Lunettes de responsable d'examen",
+  "it": "Occhiali esaminatrice",
+  "de": "Prüfungs-Brille",
+  "es": "gafas de entrevistadora",
+  "zh-Hant": "面試官眼鏡",
+  "ko": "면접관 안경",
+  "zh-Hans": "面试官眼镜"
+ },
+ "Glasses_Name_0004": {
+  "ja": "<fqty(1)><$iname(49)>",
+  "en": "<fcap><fqty(1)><$iname(49)>",
+  "fr": "<fcap><fqty(1)><$iname(49)>",
+  "it": "<fcap><fqty(1)><$iname(49)>",
+  "de": "<fqty(1)><$iname(49)>",
+  "es": "<fqty(2)><$iname(49)>",
+  "zh-Hant": "<fqty(1)><$iname(49)>",
+  "ko": "<fqty(1)><$iname(49)>",
+  "zh-Hans": "<fqty(1)><$iname(49)>"
+ },
+ "Glasses_Name_0005": {
+  "ja": "<fqty(1)><$iname(57)>",
+  "en": "<fcap><fqty(1)><$iname(57)>",
+  "fr": "<fcap><fqty(1)><$iname(57)>",
+  "it": "<fcap><fqty(1)><$iname(57)>",
+  "de": "<fqty(1)><$iname(57)>",
+  "es": "<fqty(2)><$iname(57)>",
+  "zh-Hant": "<fqty(1)><$iname(57)>",
+  "ko": "<fqty(1)><$iname(57)>",
+  "zh-Hans": "<fqty(1)><$iname(57)>"
+ },
+ "Glasses_Name_0007": {
+  "ja": "<fqty(1)><$iname(865)>",
+  "en": "<fcap><fqty(1)><$iname(865)>",
+  "fr": "<fcap><fqty(1)><$iname(865)>",
+  "it": "<fcap><fqty(1)><$iname(865)>",
+  "de": "<fqty(1)><$iname(865)>",
+  "es": "<fqty(1)><$iname(865)>",
+  "zh-Hant": "<fqty(1)><$iname(865)>",
+  "ko": "<fqty(1)><$iname(865)>",
+  "zh-Hans": "<fqty(1)><$iname(865)>"
+ },
+ "Glasses_Name_0008": {
+  "ja": "<fqty(1)><$iname(867)>",
+  "en": "<fqty(1)><$iname(867)>",
+  "fr": "<fcap><fqty(1)><$iname(867)>",
+  "it": "<fcap><fqty(1)><$iname(867)>",
+  "de": "<fqty(1)><$iname(867)>",
+  "es": "<fqty(1)><$iname(867)>",
+  "zh-Hant": "<fqty(1)><$iname(867)>",
+  "ko": "<fqty(1)><$iname(867)>",
+  "zh-Hans": "<fqty(1)><$iname(867)>"
+ },
+ "Glasses_Name_0009": {
+  "ja": "<fqty(1)><$iname(999)>",
+  "en": "<fcap><fqty(1)><$iname(999)>",
+  "fr": "<fcap><fqty(1)><$iname(999)>",
+  "it": "<fcap><fqty(1)><$iname(999)>",
+  "de": "<fqty(1)><$iname(999)>",
+  "es": "<fqty(2)><$iname(999)>",
+  "zh-Hant": "<fqty(1)><$iname(999)>",
+  "ko": "<fqty(1)><$iname(999)>",
+  "zh-Hans": "<fqty(1)><$iname(999)>"
+ },
+ "Glasses_Name_0010": {
+  "ja": "<fqty(1)><$iname(1012)>",
+  "en": "<fcap><fqty(1)><$iname(1012)>",
+  "fr": "<fcap><fqty(1)><$iname(1012)>",
+  "it": "<fcap><fqty(1)><$iname(1012)>",
+  "de": "<fqty(1)><$iname(1012)>",
+  "es": "<fqty(2)><$iname(1012)>",
+  "zh-Hant": "<fqty(1)><$iname(1012)>",
+  "ko": "<fqty(1)><$iname(1012)>",
+  "zh-Hans": "<fqty(1)><$iname(1012)>"
+ },
+ "Glasses_Name_0011": {
+  "ja": "<fqty(1)><$iname(1028)>",
+  "en": "<fcap><fqty(1)><$iname(1028)>",
+  "fr": "<fcap><fqty(1)><$iname(1028)>",
+  "it": "<fcap><fqty(1)><$iname(1028)>",
+  "de": "<fqty(1)><$iname(1028)>",
+  "es": "<fqty(2)><$iname(1028)>",
+  "zh-Hant": "<fqty(1)><$iname(1028)>",
+  "ko": "<fqty(1)><$iname(1028)>",
+  "zh-Hans": "<fqty(1)><$iname(1028)>"
+ },
+ "Glasses_Name_0012": {
+  "ja": "<fqty(1)><$iname(1273)>",
+  "en": "<fqty(1)><$iname(1273)>",
+  "fr": "<fcap><fqty(1)><$iname(1273)>",
+  "it": "<fcap><fqty(1)><$iname(1273)>",
+  "de": "<fqty(1)><$iname(1273)>",
+  "es": "<fqty(1)><$iname(1273)>",
+  "zh-Hant": "<fqty(1)><$iname(1273)>",
+  "ko": "<fqty(1)><$iname(1273)>",
+  "zh-Hans": "<fqty(1)><$iname(1273)>"
+ },
+ "Glasses_Name_0013": {
+  "ja": "めんせつかんのピアス",
+  "en": "Interviewer piercings",
+  "fr": "Piercings de responsable d'examen",
+  "it": "Piercing esaminatrice",
+  "de": "Prüfungs-Piercings",
+  "es": "piercings de entrevistadora",
+  "zh-Hant": "面試官耳環",
+  "ko": "면접관 피어스",
+  "zh-Hans": "面试官耳环"
+ }
+}

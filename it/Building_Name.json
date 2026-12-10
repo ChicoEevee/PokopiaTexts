@@ -85,6 +85,8 @@
  "Building_Name_0078_AtLocation": "al Tempio dei mari",
  "Building_Name_0080_Name": "Torre dell'orologio Dewgong",
  "Building_Name_0080_AtLocation": "alla Torre dell'orologio Dewgong",
+ "Building_Name_0081_Name": "Torta da festa",
+ "Building_Name_0081_AtLocation": "intorno alla Torta da festa",
  "Building_Name_0100_Name": "Parchetto della guarigione",
  "Building_Name_0100_AtLocation": "al Parchetto della guarigione",
  "Building_Name_0101_Name": "Casa rosa",
@@ -118,5 +120,9 @@
  "Building_Name_0115_Name": "Laboratorio",
  "Building_Name_0115_AtLocation": "al Laboratorio",
  "Building_Name_0116_Name": "Supermercato",
- "Building_Name_0116_AtLocation": "al Supermercato"
+ "Building_Name_0116_AtLocation": "al Supermercato",
+ "Building_Name_0117_Name": "Casa di dolciumi",
+ "Building_Name_0117_AtLocation": "alla Casa di dolciumi",
+ "Building_Name_0118_Name": "Negozio di abbigliamento",
+ "Building_Name_0118_AtLocation": "al Negozio di abbigliamento"
 }

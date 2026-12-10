@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "哎呀……！",
  "PokemonReaction_Personality18_0112": "换其他地方比较好……",
  "PokemonReaction_Personality18_0113": "料理可以再添哦。",
- "PokemonReaction_Personality18_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>呀！"
+ "PokemonReaction_Personality18_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>呀！",
+ "PokemonReaction_Personality18_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呢。",
+ "PokemonReaction_Personality18_0124": "明白了。"
 }

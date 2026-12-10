@@ -788,7 +788,7 @@
   "de": "Du hältst es in tiefem Wasser nicht allzu<br>lange aus, bevor dir schwarz vor Augen<br>wird...",
   "es": "Ditto no puede pasar demasiado tiempo<br>en aguas profundas. Si no sale a la orilla,<br>perderá el conocimiento.",
   "zh-Hant": "百變怪無法長時間待在深水中。<br>待得太久時，<br>眼前會變得一片漆黑！",
-  "ko": "메타몽은 깊은 물 속에서<br>오랫동안 머무르지 못한다.<br>눈앞이 캄캄해진다!",
+  "ko": "메타몽은 깊은 물속에서<br>오랫동안 머무르지 못한다.<br>눈앞이 캄캄해진다!",
   "zh-Hans": "百变怪无法长时间待在深水中。<br>如果待得太久，<br>眼前会变得一片漆黑！"
  },
  "Tips_Text_0095": {
@@ -2330,5 +2330,93 @@
   "zh-Hant": "海的深處是一片漆黑。<br>一邊用光照亮，一邊前進吧。",
   "ko": "깊은 바닷속은 캄캄하다.<br>조명으로 비추면서 나아가자.",
   "zh-Hans": "海洋深处是一片漆黑。<br>一边用光照亮，一边前进吧。"
+ },
+ "Tips_Text_0475": {
+  "ja": "カメラマークの前で　<$keyicon(6)><br>ポケモンに　<$cdef(27)>モデルをお願いしよう</color>",
+  "en": "Press <$keyicon(6)> in front of the camera icon to<br><$cdef(27)>ask Pokémon to model for you</color>.",
+  "fr": "Vous pouvez <$cdef(27)>demander aux Pokémon<br>de poser pour vous</color> en appuyant sur <$keyicon(6)><br>devant l'icône d'appareil photo.",
+  "it": "Premi <$keyicon(6)> davanti al simbolo<br>della fotocamera per <$cdef(27)>chiedere<br>ai Pokémon di posare </color>per te.",
+  "de": "Drücke vor dem Kamerasymbol <$keyicon(6)>,<br>um Pokémon als <$cdef(27)>Fotomodell auszuwählen</color>.",
+  "es": "Pulsa <$keyicon(6)> delante del icono de cámara<br>para pedir a los Pokémon que sean<br>tus <$cdef(27)>modelos</color>.",
+  "zh-Hant": "在相機標誌前按<$keyicon(6)>，<br><$cdef(27)>邀請</color>寶可夢<$cdef(27)>當模特兒吧</color>。",
+  "ko": "카메라 마크 앞에서 <$keyicon(6)>.<br>포켓몬에게 <$cdef(27)>모델을 부탁하자</color>.",
+  "zh-Hans": "在相机标志前按<$keyicon(6)><br><$cdef(27)>邀请宝可梦当模特</color>吧。"
+ },
+ "Tips_Text_0478": {
+  "ja": "アクセサリーを　入れておくと<br>ポケモンが　中のアクセサリーを<br>勝手に　着けてくれる",
+  "en": "If you put accessories inside, other<br>Pokémon will wear those accessories<br>themselves.",
+  "fr": "Placez des accessoires à l'intérieur de la<br>boîte pour que les Pokémon les portent<br>d'eux-mêmes.",
+  "it": "Se ci metti dentro degli accessori,<br>i Pokémon sceglieranno autonomamente<br>quali indossare.",
+  "de": "Wenn du Accessoires darin ablegst,<br>suchen sich die Pokémon selbst etwas<br>aus und tragen es.",
+  "es": "Los Pokémon se pondrán por su cuenta<br>los accesorios que guardes dentro.",
+  "zh-Hant": "放進飾品後，寶可夢就會<br>自行戴上裡面的飾品。",
+  "ko": "액세서리를 넣어 두면<br>포켓몬이 안에 있는 액세서리를<br>자유롭게 착용해 준다.",
+  "zh-Hans": "放入饰品后，<br>宝可梦就会自行<br>戴上里面的饰品。"
+ },
+ "Tips_Text_0480": {
+  "ja": "ポケモンに　アクセサリーを<br>見せて　<$cdef(27)>着けてほしい！</color>を選ぶと<br>その場で　着けられる",
+  "en": "You can show a Pokémon an accessory<br>and select “<$cdef(27)>I want you to wear this!</color>” to<br>have the Pokémon wear it right away.",
+  "fr": "Montrez un accessoire à un Pokémon et<br>choisissez « <$cdef(27)>J'aimerais que tu portes ça !</color> »<br>pour qu'il le porte.",
+  "it": "Mostra un accessorio a un Pokémon e<br>seleziona \"<$cdef(27)>Un accessorio da farti<br>indossare!</color>\" per metterglielo.",
+  "de": "Zeigst du einem Pokémon ein Accessoire<br>und wählst <$cdef(27)>Hier, ein Accessoire für dich!</color>,<br>wird es dies auf der Stelle anlegen.",
+  "es": "Enséñale un accesorio a un Pokémon<br>y <$cdef(27)>pídele que se lo pruebe</color> para<br>engalanarlo.",
+  "zh-Hant": "給寶可夢看飾品，<br>並選擇「<$cdef(27)>想請你戴上它！</color>」，<br>就能當場讓牠戴上。",
+  "ko": "포켓몬에게 액세서리를<br>보여 주고 \"<$cdef(27)>착용해 줘!</color>\"를 선택하면<br>그 자리에서 착용해 준다.",
+  "zh-Hans": "给宝可梦展示饰品后，<br>选择“<$cdef(27)>想让你戴上！</color>”，<br>就能当场为宝可梦戴上。"
+ },
+ "Tips_Text_0481": {
+  "ja": "アクセサリーを着けたポケモンに<br><$keyicon(153)>で話しかけると　その場で<br>アクセサリーを　外せる",
+  "en": "You can remove a Pokémon’s accessories<br>by pressing <$keyicon(153)> to talk to them.",
+  "fr": "Si vous voulez retirer un accessoire<br>à un Pokémon, adressez-vous à lui<br>en appuyant sur <$keyicon(153)>.",
+  "it": "Se vuoi che un Pokémon si tolga uno<br>o più accessori, parlaci premendo <$keyicon(153)>.",
+  "de": "Wenn du ein Pokémon, das ein<br>Accessoire trägt, mit <$keyicon(153)> ansprichst,<br>legt es dieses auf der Stelle ab.",
+  "es": "Si quieres quitarle a algún Pokémon<br>lo que lleve puesto, pulsa <$keyicon(153)> para<br>hablar con él y pedírselo.",
+  "zh-Hant": "按<$keyicon(153)>向戴著飾品的寶可夢搭話，<br>就能當場取下飾品。",
+  "ko": "액세서리를 착용하고 있는 포켓몬에게<br><$keyicon(153)>로 말을 걸면 그 자리에서<br>액세서리를 착용 해제시킬 수 있다.",
+  "zh-Hans": "对戴着饰品的宝可梦<br>按<$keyicon(153)>搭话，<br>即可当场取下饰品。"
+ },
+ "Tips_Text_0482": {
+  "ja": "カメラを<$cdef(27)><fqty(1)><$ifull(2110)></color>につけて<br>写真をとれるように　なった<br><$keyicon(52)>長押しで　起動",
+  "en": "You can now attach your camera to a<br><$cdef(27)><fqty(1)><$ifull(2110)> </color>for taking photos. Press and<br>hold <$keyicon(52)> to start it up!",
+  "fr": "Vous pouvez désormais placer votre<br>appareil photo sur un <$cdef(27)><fqty(1)><$ifull(2110)></color> !<br>Maintenez <$keyicon(52)> appuyé pour l'activer.",
+  "it": "Ora puoi collegare la tua fotocamera<br>a un <$cdef(27)><fqty(1)><$ifull(2110)></color>. Tieni premuto <$keyicon(52)><br>per attivarlo e scattare foto.",
+  "de": "Du kannst deine Kamera jetzt an einer<br><$cdef(27)><fqty(1)><$ifull(2110)> </color>anbringen und Fotos machen!<br>Um sie zu starten, halte <$keyicon(52)> gedrückt.",
+  "es": "¡Ahora tienes un <$cdef(27)><fqty(1)><$ifull(2110)></color> al que puedes<br>ponerle la cámara! Mantén pulsado <$keyicon(52)><br>para usarlo.",
+  "zh-Hant": "可以將相機裝在<br><$cdef(27)><fqty(1)><$ifull(2110)></color>上拍照了。<br>長按<$keyicon(52)>即可啟動。",
+  "ko": "카메라를 <$cdef(27)><fqty(1)><$ifull(2110)></color>에 장착하고<br>사진을 찍을 수 있게 되었다.<br><$keyicon(52)>를 길게 눌러서 실행하자.",
+  "zh-Hans": "可以将相机安装到<br><$cdef(27)><fqty(1)><$ifull(2110)></color>上拍摄照片了。<br>长按<$keyicon(52)>即可启动。"
+ },
+ "Tips_Text_0483": {
+  "ja": "アルバムから　写真を選んで<br><$keyicon(150)>を押すと　<$cdef(27)>ステッカー</color>などで<br>デコレーションできる",
+  "en": "You can select a photo from your album<br>and press <$keyicon(150)> to decorate it with <$cdef(27)>stickers</color><br>and more.",
+  "fr": "Choisissez une photo dans l'album<br>et appuyez sur <$keyicon(150)> pour la décorer<br>avec des <$cdef(27)>autocollants</color>, par exemple.",
+  "it": "Scegli una foto dall'album e premi <$keyicon(150)><br>per decorarla con <$cdef(27)>adesivi </color>e altri<br>ornamenti.",
+  "de": "Wähle im Fotoalbum ein Foto aus und<br>drücke <$keyicon(150)>, um es mit <$cdef(27)>Stickern </color>und<br>anderem zu dekorieren.",
+  "es": "Elige fotos del álbum y pulsa <$keyicon(150)> para<br>decorarlas con <$cdef(27)>pegatinas</color>, por ejemplo.",
+  "zh-Hant": "從相簿中選擇照片後按<$keyicon(150)>，<br>就能用<$cdef(27)>貼紙</color>等裝飾照片。",
+  "ko": "앨범에서 사진을 선택하고<br><$keyicon(150)>를 누르면 <$cdef(27)>스티커</color> 등으로<br>데코레이션할 수 있다.",
+  "zh-Hans": "从相册中选择照片，<br>按<$keyicon(150)>即可用<$cdef(27)>贴纸</color>等<br>进行装饰。"
+ },
+ "Tips_Text_0484": {
+  "ja": "コレクションの<$cdef(27)>アイテム</color>で<br><$keyicon(233)>を押すと<br>アイテムを　探せる",
+  "en": "While selecting an <$cdef(27)>item</color> in your collection,<br>you can press <$keyicon(233)> to search for it.",
+  "fr": "Pour lancer la recherche, sélectionnez<br>un objet dans la rubrique « <$cdef(27)>Objets</color> » du<br>menu « <$cdef(27)>Collections </color>» et appuyez sur <$keyicon(233)>.",
+  "it": "Seleziona un <$cdef(27)>oggetto</color> dal menu<br>\"Collezioni\" e premi <$keyicon(233)> per cercarlo.",
+  "de": "Du kannst ein Item suchen, indem du im<br>Hauptmenü unter <$cdef(27)>Sammlung</color> und <$cdef(27)>Items<br></color>ein Item auswählst und <$keyicon(233)> drückst.",
+  "es": "Pulsa <$keyicon(233)> en un <$cdef(27)>objeto</color> de tu colección<br>para localizarlo.",
+  "zh-Hant": "在收藏的<$cdef(27)>道具</color>中按<$keyicon(233)><br>就能尋找該物品。",
+  "ko": "컬렉션의 <$cdef(27)>아이템</color>에서<br><$keyicon(233)>를 누르면<br>아이템을 찾을 수 있다.",
+  "zh-Hans": "在收藏的<$cdef(27)>物品</color>中按<$keyicon(233)><br>即可寻找物品。"
+ },
+ "Tips_Text_0485": {
+  "ja": "使うと イイにおいに　つられて<br><$cdef(27)><$cname(206)></color>が<br>どこにでも　やってくる",
+  "en": "When this item is used, its sweet smell<br>will lure <$cdef(27)><$cname(206)> </color>out to meet you, no<br>matter where you are!",
+  "fr": "La bonne odeur de cet objet attire<br><$cdef(27)><$cname(206)></color> jusqu'à vous,<br>peu importe où ce dernier se trouve.",
+  "it": "Usala per attirare con il suo profumo<br>il <$cdef(27)><$cname(206)></color> ovunque tu sia.",
+  "de": "Wenn du sie einsetzt, verströmt sie einen<br>leckeren Duft, der <$cdef(27)><$cname(206)> </color>von<br>überallher anlockt.",
+  "es": "Su aroma atrae al <$cdef(27)><$cname(206)><br></color>allá donde la uses.",
+  "zh-Hant": "無論身在何處，只要使用它，<br><$cdef(27)><$cname(206)></color>就會被香氣吸引而來。",
+  "ko": "사용하면 <$cdef(27)><$cname(206)></color>이<br>좋은 향기에 이끌려<br>어디로든 찾아온다.",
+  "zh-Hans": "使用后，无论在哪里，<br><$cdef(27)><$cname(206)></color>都会<br>被香味吸引过来。"
  }
 }

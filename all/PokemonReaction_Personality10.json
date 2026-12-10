@@ -966,5 +966,49 @@
   "zh-Hant": "哦，是<$cdef(27)><$ifull;0(lnum1)></color>！",
   "ko": "오오, <$cdef(27)><$ifull;0(lnum1)></color>!",
   "zh-Hans": "哦，是<$cdef(27)><$ifull;0(lnum1)></color>！"
+ },
+ "PokemonReaction_Personality10_0120": {
+  "ja": "写真　見せたかのう？",
+  "en": "Did ya show off that photo?",
+  "fr": "Alors, dis-moi, t'as fait évaluer tes photos ?",
+  "it": "Hai avuto modo di mostrare la mia foto?",
+  "de": "Hast du das Foto bereits präsentiert?",
+  "es": "¿Qué opina de la fotillo?",
+  "zh-Hant": "照片拿給他看了嗎？",
+  "ko": "사진은 보여 줬냐?",
+  "zh-Hans": "照片给他看了吗？"
+ },
+ "PokemonReaction_Personality10_0121": {
+  "ja": "ワレながら　いい出来じゃ！",
+  "en": "Now that’s a job well done, if I do say so myself!",
+  "fr": "Et voilà le résultat !",
+  "it": "So che chi si loda s'imbroda, ma... guarda qua!",
+  "de": "Gut gelungen, das muss ich schon sagen!",
+  "es": "¡Oye, pues ha quedado bien!",
+  "zh-Hant": "連<$etpkkindfp;0(lnum1)>自己都覺得幹得真漂亮！",
+  "ko": "내가 했지만 참 잘 만들었군!",
+  "zh-Hans": "<$etpkkindfp;0(lnum1)>干得还挺不错嘛！"
+ },
+ "PokemonReaction_Personality10_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>じゃのう！",
+  "en": "Well, I’ll be! An <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Ça alors !",
+  "it": "Se la memoria non m'inganna, è un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "de": "Oho! Eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "¡Atiza, un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>啊！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>구만!",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>啊！"
+ },
+ "PokemonReaction_Personality10_0124": {
+  "ja": "承知したぞ！",
+  "en": "Got it!",
+  "fr": "Je m'exécute !",
+  "it": "Certo, piano piano.",
+  "de": "Jawohl!",
+  "es": "¡A la orden!",
+  "zh-Hant": "知道啦！",
+  "ko": "그래, 가마!",
+  "zh-Hans": "明白了！"
  }
 }

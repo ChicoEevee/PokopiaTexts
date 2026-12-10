@@ -439,6 +439,17 @@
   "ko": "<$cdef(27)>기념 폭죽</color>을 준비하자!",
   "zh-Hans": "准备<$cdef(27)>彩花炮</color>吧！"
  },
+ "MainQuest_Description_0042": {
+  "ja": "<$cdef(27)><$cname(629)></color>のお<願:ねが>いごとを<br><叶:かな>えてあげよう！",
+  "en": "Fulfill <$cdef(27)><$cname(629)></color>’s requests!",
+  "fr": "Traitez les requêtes de <$cdef(27)><$cname(629)></color> !",
+  "it": "Realizza il desiderio di <$cdef(27)><$cname(629)></color>.",
+  "de": "Erfülle den Wunsch von <$cdef(27)><$cname(629)></color>.",
+  "es": "¡Completa las peticiones de <$cdef(27)><$cname(629)></color>!",
+  "zh-Hant": "幫忙<$cdef(27)><$cname(629)></color>實現願望吧！",
+  "ko": "<$cdef(27)><$cname(629)></color>의 부탁을<br>들어주자!",
+  "zh-Hans": "帮助<$cdef(27)><$cname(629)></color>实现愿望吧！"
+ },
  "MainQuest_Description_0045": {
   "ja": "<$cdef(27)><$cname(562)></color>が<置:お>いた　<$cdef(27)>けんちくキット</color>で<br>キレイな<建物:たてもの>を　<$cdef(27)><$spwname(1)></color>しよう！",
   "en": "Use the <$cdef(27)>building kit</color> <$cdef(27)><$cname(562)></color> placed to <$cdef(27)><$spwname(1)></color> the beautiful building!",

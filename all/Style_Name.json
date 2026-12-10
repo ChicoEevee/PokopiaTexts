@@ -1,0 +1,57 @@
+{
+ "Style_Name_0001": {
+  "ja": "かっこいい",
+  "en": "Cool",
+  "fr": "Charisme",
+  "it": "classe",
+  "de": "Coolness",
+  "es": "carisma",
+  "zh-Hant": "帥氣",
+  "ko": "근사함",
+  "zh-Hans": "帅气"
+ },
+ "Style_Name_0002": {
+  "ja": "うつくしい",
+  "en": "Beautiful",
+  "fr": "Beauté",
+  "it": "bellezza",
+  "de": "Schönheit",
+  "es": "belleza",
+  "zh-Hant": "美麗",
+  "ko": "아름다움",
+  "zh-Hans": "美丽"
+ },
+ "Style_Name_0003": {
+  "ja": "かわいい",
+  "en": "Cute",
+  "fr": "Mignon",
+  "it": "grazia",
+  "de": "Putzigkeit",
+  "es": "dulzura",
+  "zh-Hant": "可愛",
+  "ko": "귀여움",
+  "zh-Hans": "可爱"
+ },
+ "Style_Name_0004": {
+  "ja": "かしこい",
+  "en": "Clever",
+  "fr": "Intelligence",
+  "it": "acume",
+  "de": "Klugheit",
+  "es": "ingenio",
+  "zh-Hant": "聰明",
+  "ko": "슬기로움",
+  "zh-Hans": "聪明"
+ },
+ "Style_Name_0005": {
+  "ja": "たくましい",
+  "en": "Tough",
+  "fr": "Robustesse",
+  "it": "grinta",
+  "de": "Stärke",
+  "es": "dureza",
+  "zh-Hant": "強壯",
+  "ko": "강인함",
+  "zh-Hans": "强壮"
+ }
+}

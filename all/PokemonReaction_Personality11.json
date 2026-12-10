@@ -977,5 +977,49 @@
   "zh-Hant": "得先裹上<$cdef(27)>泡沫</color>才行。",
   "ko": "일단 <$cdef(27)>거품</color>을 뿌려야 될 것 같아",
   "zh-Hans": "首先得裹上<$cdef(27)>泡沫</color>才行。"
+ },
+ "PokemonReaction_Personality11_0120": {
+  "ja": "写真　見せたかい？",
+  "en": "Did you present the photo to them?",
+  "fr": "As-tu fait évaluer tes photos ?",
+  "it": "Hai presentato quella foto che mi ritrae?",
+  "de": "Wurde das Foto schon evaluiert?",
+  "es": "¿Le has mostrado la foto?",
+  "zh-Hant": "照片讓他看過了嗎？",
+  "ko": "사진은 보여 줬니?",
+  "zh-Hans": "让他看照片了吗？"
+ },
+ "PokemonReaction_Personality11_0121": {
+  "ja": "うまく出来たよ",
+  "en": "It’s turned out nicely.",
+  "fr": "C'est une réussite !",
+  "it": "Il risultato mi sembra soddisfacente.",
+  "de": "Das Kochen verlief plangemäß.",
+  "es": "No ha quedado nada mal.",
+  "zh-Hant": "順利完成囉。",
+  "ko": "잘 완성됐어",
+  "zh-Hans": "顺利完成了。"
+ },
+ "PokemonReaction_Personality11_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だね",
+  "en": "Ah, an <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "fr": "Que vois-je ? Une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+  "it": "Si tratta di un <$cdef(27)><fqty(1)><$ifull(2647)></color>, senza dubbio.",
+  "de": "Zweifelsohne eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "Oh, pero si se trata de un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呢。",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>로군",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呀。"
+ },
+ "PokemonReaction_Personality11_0124": {
+  "ja": "わかったよ",
+  "en": "Understood.",
+  "fr": "Entendu.",
+  "it": "Volentieri.",
+  "de": "Sehr wohl.",
+  "es": "Como desees.",
+  "zh-Hant": "明白了。",
+  "ko": "알겠어",
+  "zh-Hans": "知道了。"
  }
 }

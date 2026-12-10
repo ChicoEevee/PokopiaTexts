@@ -20,6 +20,8 @@
  "Story_Gate_0030": "<$emotion(1,14)><$voicel(1,9)>噢噢，<$cdef(27)><pname;0></color>！<br>看来你获得了<slide><br><$emotion(1,8)><$voicel(1,8)>很厉害的<$cdef(27)>材料单</color>啊。",
  "Story_Gate_0031": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>……对了！把它做出来之后，<br>要不要在<$cdef(27)><$stgname;0(4)></color><slide><br><$comeff(1,6)><$motion(1,666)><$voicel(1,8)>使用看看啊？<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>毕竟感觉那里有<br>很多稀有的东西。",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>如果找到了特别的宝物，<br>一定也要拿来给我看看！",
- "Story_Gate_0033": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已登录到<br><$cdef(27)>宝可梦图鉴（海底）</color>中了。",
- "Story_Gate_0034": "为表彰您的功绩，<br>特此赠予特别的<$cdef(27)>材料单</color>。"
+ "Story_Gate_0033": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已登录到<br><$cdef(27)>宝可梦图鉴（冒泡泡）</color>中了。",
+ "Story_Gate_0034": "为表彰您的功绩，<br>特此赠予特别的<$cdef(27)>材料单</color>。",
+ "Story_Gate_0035": "哔哔哔……<br>恭喜您！<clear><br>所有宝可梦都已添加到<br><$cdef(27)>宝可梦图鉴（乐陶陶）</color>中了。",
+ "Story_Gate_0036": "为表彰您的功绩，<br>特此赠予特别的<$cdef(27)>材料单</color>。"
 }

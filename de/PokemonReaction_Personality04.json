@@ -87,5 +87,9 @@
  "PokemonReaction_Personality04_0115": "Nanuuu? Hab ich gerade geträumt...?",
  "PokemonReaction_Personality04_0116": "Hmmm? Ein Geräusch...?",
  "PokemonReaction_Personality04_0117": "Oooh, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>! ♪",
- "PokemonReaction_Personality04_0119": "Duuu, ähm... Klappt das ohne <$cdef(27)>Blubberblasen</color>...?"
+ "PokemonReaction_Personality04_0119": "Duuu, ähm... Klappt das ohne <$cdef(27)>Blubberblasen</color>...?",
+ "PokemonReaction_Personality04_0120": "Heeey, hast du das Foto schon gezeigt...?",
+ "PokemonReaction_Personality04_0121": "Sooo, bin fertig.",
+ "PokemonReaction_Personality04_0122": "Huch, das ist ja eine <$cdef(27)><fqty(1)><$ifull(2647)></color>...",
+ "PokemonReaction_Personality04_0124": "Alles klaaar."
 }

@@ -494,6 +494,17 @@
   "ko": "봉 3개를 빛나게 하자!",
   "zh-Hans": "让3根杆全部发光吧！"
  },
+ "SideQuest_Title_0060": {
+  "ja": "<映:ば>え<写真:しゃしん>を<$cdef(27)>ハカセ</color>に<見:み>せよう！",
+  "en": "Show a trendy pic to the <$cdef(27)>professor</color>!",
+  "fr": "Une photo stylée pour le <$cdef(27)>Professeur</color>",
+  "it": "Una foto supertrendy per il <$cdef(27)>Professore</color>!",
+  "de": "Ein Trendfoto für den <$cdef(27)>Professor</color>",
+  "es": "¡Superfoto para el <$cdef(27)>profe</color>!",
+  "zh-Hant": "把吸睛照給<$cdef(27)>博士</color>看吧！",
+  "ko": "감성샷을 <$cdef(27)>박사</color>에게 보여 주자!",
+  "zh-Hans": "给<$cdef(27)>博士</color>展示靓照吧！"
+ },
  "SideQuest_Title_0061": {
   "ja": "<家:いえ>を<$cdef(27)><$spwname(1)></color>しよう！",
   "en": "<$cdef(27)><fcap><$spwname(1)> </color>a house!",
@@ -505,6 +516,17 @@
   "ko": "집을 <$cdef(27)><$spwname(1)></color>하자!",
   "zh-Hans": "<$cdef(27)><$spwname(1)></color>房屋吧！"
  },
+ "SideQuest_Title_0062": {
+  "ja": "<$cdef(27)>アクセサリー</color>を<着:つ>けてもらおう！",
+  "en": "<$cdef(27)>Accessory </color>time!",
+  "fr": "À qui irait cet <$cdef(27)>accessoire </color>?",
+  "it": "Un Pokémon <$cdef(27)>in tiro</color>!",
+  "de": "Wem steht das <$cdef(27)>Accessoire</color>?",
+  "es": "¡A lucir <$cdef(27)>accesorio</color>!",
+  "zh-Hant": "讓他戴上<$cdef(27)>飾品</color>吧！",
+  "ko": "<$cdef(27)>액세서리</color>를 착용시키자!",
+  "zh-Hans": "为宝可梦戴上<$cdef(27)>饰品</color>吧！"
+ },
  "SideQuest_Title_0063": {
   "ja": "<$cdef(27)><$cname(151)></color>についていこう！",
   "en": "Follow <$cdef(27)><$cname(151)></color>!",
@@ -515,6 +537,17 @@
   "zh-Hant": "跟著<$cdef(27)><$cname(151)></color>吧！",
   "ko": "<$cdef(27)><$cname(151)></color>을 따라가자!",
   "zh-Hans": "跟上<$cdef(27)><$cname(151)></color>吧！"
+ },
+ "SideQuest_Title_0064": {
+  "ja": "すみかを<作:つく>ってあげよう！",
+  "en": "Help make a home!",
+  "fr": "Un lieu de vie digne d'une star",
+  "it": "Una casa da creare",
+  "de": "Errichte eine Bleibe",
+  "es": "Un hogar para <$cdef(27)>LaKremie</color>",
+  "zh-Hant": "幫寶可夢打造住處吧！",
+  "ko": "보금자리를 만들어 주자!",
+  "zh-Hans": "为宝可梦打造住处吧！"
  },
  "SideQuest_Title_0065": {
   "ja": "<$cdef(27)><fqty(1)><$iname(118)></color><作:づく>りを<進:すす>めよう！",
@@ -758,6 +791,17 @@
   "ko": "<$cdef(27)><$hatname(31)></color>을 만들자!",
   "zh-Hans": "打造<$cdef(27)><$hatname(31)></color>吧！"
  },
+ "SideQuest_Title_0087": {
+  "ja": "<$cdef(27)>マホぽよ</color>の　ともだちを<探:さが>そう！",
+  "en": "Find <$cdef(27)>Galcremie</color>’s friends!",
+  "fr": "À la recherche des stars de <$cdef(27)>Starmilly</color> !",
+  "it": "Amici di <$cdef(27)>La Crem </color>cercasi!",
+  "de": "Die Suche nach <$cdef(27)>PokuStars</color> Freunden",
+  "es": "Buscando a la pandilla de <$cdef(27)>LaKremie</color>",
+  "zh-Hant": "尋找<$cdef(27)>奶仙啵啵</color>的朋友吧！",
+  "ko": "<$cdef(27)>마휘뿅</color>의 친구들을 찾아보자!",
+  "zh-Hans": "寻找<$cdef(27)>奶仙啵啵</color>的朋友吧！"
+ },
  "SideQuest_Title_0088": {
   "ja": "あまごいをする<場所:ばしょ>を<作:つく>ろう！",
   "en": "Where to Rain Dance?",
@@ -779,6 +823,17 @@
   "zh-Hant": "把土壤弄濕吧！",
   "ko": "흙을 적시자!",
   "zh-Hans": "让土壤变湿润吧！"
+ },
+ "SideQuest_Title_0090": {
+  "ja": "<映:ば>え<写真:しゃしん>を<準備:じゅんび>しよう！",
+  "en": "Get ready to snap trendy pics!",
+  "fr": "Tout ce qu'il faut pour prendre une photo stylée",
+  "it": "Preparativi per foto supertrendy!",
+  "de": "Trendfoto-Vorbereitungen",
+  "es": "Preparativos para las superfotos",
+  "zh-Hant": "準備吸睛照吧！",
+  "ko": "감성샷을 준비하자!",
+  "zh-Hans": "准备靓照吧！"
  },
  "SideQuest_Title_0091": {
   "ja": "<$cdef(27)><fqty(1)><$iname(14)></color>を<育:そだ>てよう！",
@@ -890,6 +945,17 @@
   "ko": "<$cdef(27)>가로등</color>에 불을 밝히자!",
   "zh-Hans": "点亮<$cdef(27)>路灯</color>吧！"
  },
+ "SideQuest_Title_0101": {
+  "ja": "<$cdef(27)>100<点:てん><以上:いじょう></color>の<映:ば>え<写真:しゃしん>をとろう！",
+  "en": "Snap a <$cdef(27)>100-point</color> trendy pic!",
+  "fr": "Une photo stylée à <$cdef(27)>100 points</color>",
+  "it": "Foto supertrendy da<$cdef(27)> 100 punti</color>!",
+  "de": "<$cdef(27)>100-Punkte</color>-Trendfoto",
+  "es": "Una superfoto de <$cdef(27)>100 puntos</color>",
+  "zh-Hant": "拍攝<$cdef(27)>100分以上</color>的吸睛照吧！",
+  "ko": "<$cdef(27)>100점 이상</color>인 감성샷을 찍자!",
+  "zh-Hans": "拍摄<$cdef(27)>100分以上</color>的靓照吧！"
+ },
  "SideQuest_Title_0102": {
   "ja": "<$cdef(27)><$bname(32)></color>を<使:つか>おう！",
   "en": "Charge up the <$cdef(27)><$bname(32)></color>!",
@@ -923,6 +989,28 @@
   "ko": "<$cdef(27)><fqty(1)><$iname(1396)></color>로 전기를 보내자!",
   "zh-Hans": "用<$cdef(27)><fqty(1)><$iname(1396)></color>传输电力吧！"
  },
+ "SideQuest_Title_0105": {
+  "ja": "<$cdef(27)><$cname(617)></color>を<連:つ>れて<来:こ>よう！",
+  "en": "Bring <$cdef(27)><$cname(617)></color> with you!",
+  "fr": "À la recherche de <$cdef(27)><$cname(617)></color>",
+  "it": "Chi cerca trova... <$cdef(27)><$cname(617)></color>!",
+  "de": "<$cdef(27)><$cname(617)> </color>gesucht!",
+  "es": "En busca de <$cdef(27)><$cname(617)></color>",
+  "zh-Hant": "帶<$cdef(27)><$cname(617)></color>來吧！",
+  "ko": "<$cdef(27)><$cname(617)></color>를 데려오자!",
+  "zh-Hans": "把<$cdef(27)><$cname(617)></color>带过来吧！"
+ },
+ "SideQuest_Title_0106": {
+  "ja": "<$cdef(27)><fqty(1)><$iname(2653)></color>を<見:み>せよう！",
+  "en": "Show off a <$cdef(27)><fqty(1)><$iname(2653)></color>!",
+  "fr": "Un <$cdef(27)><fqty(1)><$iname(2653)></color> qui suscite l'inspiration",
+  "it": "Tutti matti per il <$cdef(27)><fqty(1)><$iname(2653)></color>!",
+  "de": "Ein inspirierender <$cdef(27)><fqty(1)><$iname(2653)></color>",
+  "es": "<$cdef(27)><fqty(1)><$iname(2653)> </color>inspirador",
+  "zh-Hant": "拿<$cdef(27)><fqty(1)><$iname(2653)></color>來給寶可夢看吧！",
+  "ko": "<$cdef(27)><fqty(1)><$iname(2653)></color>을 보여 주자!",
+  "zh-Hans": "给宝可梦看看<$cdef(27)><fqty(1)><$iname(2653)></color>吧！"
+ },
  "SideQuest_Title_0107": {
   "ja": "<$cdef(27)><$hatname(153)></color>を<作:つく>ろう！",
   "en": "Make a <$cdef(27)><$hatname(153)></color> habitat!",
@@ -944,6 +1032,17 @@
   "zh-Hant": "帶寶可夢到牆的另一邊吧！",
   "ko": "벽 너머로 데려가자!",
   "zh-Hans": "带宝可梦去墙壁的另一边吧！"
+ },
+ "SideQuest_Title_0109": {
+  "ja": "<$cdef(27)><$cname(216)></color>を<連:つ>れて<来:こ>よう！",
+  "en": "Bring <$cdef(27)><$cname(216)></color> with you!",
+  "fr": "Une rencontre gourmande",
+  "it": "Dove c'è un profumino, c'è <$cdef(27)><$cname(216)></color>!",
+  "de": "Nimm <$cdef(27)><$cname(216)></color> mit",
+  "es": "En busca de la <$cdef(27)><$cname(216)></color>",
+  "zh-Hant": "帶<$cdef(27)><$cname(216)></color>來吧！",
+  "ko": "<$cdef(27)><$cname(216)></color>를 데려오자!",
+  "zh-Hans": "把<$cdef(27)><$cname(216)></color>带过来吧！"
  },
  "SideQuest_Title_0110": {
   "ja": "<灯台:とうだい>の<上:うえ>に<連:つ>れていこう！",
@@ -1033,6 +1132,39 @@
   "ko": "<$cdef(27)><fqty(1)><$iname(1325)></color>를 작동시키자!",
   "zh-Hans": "让<$cdef(27)><fqty(1)><$iname(1325)></color>运作起来吧！"
  },
+ "SideQuest_Title_0118": {
+  "ja": "<$cdef(27)>ベストショット</color>を<撮:と>ろう！",
+  "en": "Snap a <$cdef(27)>highlight reel photo</color>!",
+  "fr": "Le <$cdef(27)>meilleur moment</color> pour une photo !",
+  "it": "Uno <$cdef(27)>scatto memorabile</color> senza macchia!",
+  "de": "<$cdef(27)>Schnappschuss</color> gewünscht",
+  "es": "Una <$cdef(27)>foto destacada</color> para el álbum",
+  "zh-Hant": "拍下<$cdef(27)>最佳瞬間</color>吧！",
+  "ko": "<$cdef(27)>베스트 샷</color>을 찍자!",
+  "zh-Hans": "拍摄<$cdef(27)>最佳瞬间</color>吧！"
+ },
+ "SideQuest_Title_0119": {
+  "ja": "<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>を<作:つく>ろう！",
+  "en": "Make <$cdef(27)><fqty(1)><$iname(1993)></color>!",
+  "fr": "Un <$cdef(27)><fqty(1)><$iname(1993)></color> tout mignon",
+  "it": "Un <$cdef(27)><fqty(1)><class><$iname(1993)></color> supergrazioso",
+  "de": "Köstlicher <$cdef(27)><fqty(1)><$iname(1993)></color>",
+  "es": "Antojo de <$cdef(27)><fqty(1)><$iname(1993)></color>",
+  "zh-Hant": "製作<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>吧！",
+  "ko": "<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>를 만들자!",
+  "zh-Hans": "制作<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>吧！"
+ },
+ "SideQuest_Title_0120": {
+  "ja": "<$cdef(27)><$cname(629)></color>を<連:つ>れて<行:い>こう！",
+  "en": "Bring <$cdef(27)><$cname(629)></color> with you!",
+  "fr": "La star qui sommeille derrière ses lunettes",
+  "it": "A spasso con <$cdef(27)><$cname(629)></color>!",
+  "de": "Nimm <$cdef(27)><$cname(629)></color> mit",
+  "es": "De visita con <$cdef(27)><$cname(629)></color>",
+  "zh-Hant": "帶<$cdef(27)><$cname(629)></color>一起去吧！",
+  "ko": "<$cdef(27)><$cname(629)></color>을 데려가자!",
+  "zh-Hans": "带<$cdef(27)><$cname(629)></color>一起走吧！"
+ },
  "SideQuest_Title_0121": {
   "ja": "あたりをキレイにしよう！",
   "en": "Clean up the area!",
@@ -1043,6 +1175,17 @@
   "zh-Hant": "讓周圍變乾淨吧！",
   "ko": "주위를 깨끗하게 만들자!",
   "zh-Hans": "把周围清理干净吧！"
+ },
+ "SideQuest_Title_0122": {
+  "ja": "ポケモンを　コーデしよう！",
+  "en": "Coordinate a Pokémon’s look!",
+  "fr": "Une tenue qui déchire pour un Pokémon",
+  "it": "Agghinda un Pokémon!",
+  "de": "Neuer Look für ein Pokémon",
+  "es": "Moda de vecindario",
+  "zh-Hant": "幫寶可夢裝扮一下吧！",
+  "ko": "포켓몬을 코디하자!",
+  "zh-Hans": "为宝可梦装扮一下吧！"
  },
  "SideQuest_Title_0123": {
   "ja": "<$cdef(27)><fqty(1)><$iname(1541)></color>を<置:お>こう！",
@@ -1066,6 +1209,17 @@
   "ko": "<$cdef(27)>샐러드</color>를 먹자!",
   "zh-Hans": "享用<$cdef(27)>沙拉</color>吧！"
  },
+ "SideQuest_Title_0125": {
+  "ja": "ハカセを　コーデしよう！",
+  "en": "Coordinate the professor’s look!",
+  "fr": "Une tenue pour le <$cdef(27)>Professeur</color>",
+  "it": "Agghinda il Professore!",
+  "de": "Accessoires für den Professor",
+  "es": "El <$cdef(27)>profe </color>supermodelo",
+  "zh-Hant": "幫博士裝扮一下吧！",
+  "ko": "박사를 코디하자!",
+  "zh-Hans": "为博士装扮一下吧！"
+ },
  "SideQuest_Title_0126": {
   "ja": "プールを<直:なお>そう！",
   "en": "Pool repair needed!",
@@ -1076,6 +1230,17 @@
   "zh-Hant": "重建泳池吧！",
   "ko": "수영장을 고치자!",
   "zh-Hans": "修复泳池吧！"
+ },
+ "SideQuest_Title_0127": {
+  "ja": "<映:ば>え<写真:しゃしん>を<準備:じゅんび>しよう！",
+  "en": "Get ready to snap trendy pics!",
+  "fr": "C'est l'heure de prendre une photo stylée",
+  "it": "Preparativi per foto supertrendy!",
+  "de": "Trendfoto-Vorbereitungen",
+  "es": "¡A sacar superfotos!",
+  "zh-Hant": "準備吸睛照吧！",
+  "ko": "감성샷을 준비하자!",
+  "zh-Hans": "准备靓照吧！"
  },
  "SideQuest_Title_0128": {
   "ja": "<街:まち>をキレイにしよう！",

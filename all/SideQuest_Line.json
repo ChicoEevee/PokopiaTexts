@@ -494,6 +494,17 @@
   "ko": "음 <$cdef(27)>3</color>개의 <$cdef(27)>봉</color> 전부<br>반짝반짝 빛나면 예쁠 텐데 말이야",
   "zh-Hans": "嗯～如果<$cdef(27)>3</color>根<$cdef(27)>杆</color>全部都<br>闪闪发光的话，一定会很好看～"
  },
+ "SideQuest_Line_0060": {
+  "ja": "これで<$cdef(27)>ハカセ</color>も<br>オシャレに　<目覚:めざ>めちゃうっしょ！",
+  "en": "This should DEFINITELY help the <$cdef(27)>professor</color> have their<br>fashion awakening!",
+  "fr": "Avec ça, le <$cdef(27)>Prof </color>va se découvrir une passion<br>pour la mode, c'est sûr !",
+  "it": "Facciamo diventare il <$cdef(27)>Prof</color> un patito di moda!",
+  "de": "Damit erwecken wir beim <$cdef(27)>Professor</color> doch bestimmt<br>ein Gespür für Style!",
+  "es": "¡Fijo que así conseguimos que el <$cdef(27)>profe </color>flipe<br>con la moda!",
+  "zh-Hant": "這樣<$cdef(27)>博士</color>也會開始<br>對時尚有興趣吧！",
+  "ko": "이제 <$cdef(27)>박사</color>도<br>꾸미는 재미에 눈뜨게 될 거양!!",
+  "zh-Hans": "这样一来，<$cdef(27)>博士</color>也会<br>开始爱上时尚吧！"
+ },
  "SideQuest_Line_0061": {
   "ja": "お<家:うち>の<$cdef(27)><$spwname(1)></color>って<br><$cdef(27)>けんちくキット</color>を　<使:つか>うんだよねー！",
   "en": "You gotta use a <$cdef(27)>building kit</color> to <$cdef(27)><$spwname(1)></color> a house!",
@@ -505,6 +516,17 @@
   "ko": "집을 <$cdef(27)><$spwname(1)></color>하려면<br><$cdef(27)>건축 키트</color>가 필요하지!",
   "zh-Hans": "<$cdef(27)><$spwname(1)></color>房屋<br>要用<$cdef(27)>建造套组</color>哦～！"
  },
+ "SideQuest_Line_0062": {
+  "ja": "だれに　どんなアクセ　<着:つ>けちゃう？<br>キミの　センスで<選:えら>んでね！",
+  "en": "Use your fashion sense to pick out which Pokémon<br>you wanna accessorize, ’kay?!",
+  "fr": "J'ai TROP hâte de voir le résultat !<br>Suis ton instinct, ma star !",
+  "it": "Amo, mi affido al tuo gusto personale! Scegli tu<br>a chi far indossare quell'accessorio!",
+  "de": "Es ist ganz deinem Geschmack überlassen,<br>wer das Accessoire tragen soll!",
+  "es": "¿A quién le quedará mejor el accesorio?<br>¡Elige tú según tus gustos, cari!",
+  "zh-Hant": "要幫誰配戴什麼飾品？<br>就憑你的品味來選擇！",
+  "ko": "누구한테 어떤 액세서리를 착용시킬 거야?<br>네 센스로 골라 보라궁!",
+  "zh-Hans": "要给谁戴什么饰品呢？<br>就用你的品味来选择吧！"
+ },
  "SideQuest_Line_0063": {
   "ja": "もし　<落:お>ちちゃっても<br><$ctpkkindfp;0(lnum1)>が<助:たす>けるから　<安心:あんしん>してえ～",
   "en": "Don’t worryyy. I’ll rescue you if you fall, so it’s no<br>big deeeaaal...",
@@ -515,6 +537,17 @@
   "zh-Hant": "要是掉下來了，<$ctpkkindfp;0(lnum1)>也會救<$ctpkkindsp;1(lnum1)>的。<br>不用擔心～",
   "ko": "만약 떨어져도<br>내가 도와줄 테니까 안심해",
   "zh-Hans": "要是掉下去了，<br>我会救你的，放心吧～"
+ },
+ "SideQuest_Line_0064": {
+  "ja": "アクセ<作:づく>りには　インスピレーション<br>ちょー<大事:だいじ>！",
+  "en": "Inspiration is SO important for making accessories!",
+  "fr": "Je t'explique. Pour créer des accessoires,<br>le plus important, c'est l'in-spi-ra-tion !",
+  "it": "Amo, per creare accessori devastanti, il materiale<br>più importante è l'ispirazione!",
+  "de": "Inspiration ist das A und O, wenn man Accessoires<br>herstellen will!",
+  "es": "¡Pa diseñar accesorios que lo peten to fuerte,<br>una tiene que inspirarse!",
+  "zh-Hant": "製作飾品的時候，<br>靈感超～重要！",
+  "ko": "액세서리를 만들 땐 영감이<br>초대박 중요하징!",
+  "zh-Hans": "制作饰品，灵感超～重要！"
  },
  "SideQuest_Line_0065": {
   "ja": "<$cdef(27)><fqty(1)><$iname(1458)></color>には<br><水:みず>を<吸:す>うパイプがついているんじゃよ！",
@@ -758,6 +791,17 @@
   "ko": "엄청 촉촉해서 편안할 것 같아!",
   "zh-Hans": "湿润度十足，感觉很舒适啊！"
  },
+ "SideQuest_Line_0087": {
+  "ja": "みんな　ドコにいるのかなー？",
+  "en": "Where even ARE they?",
+  "fr": "Où sont passées mes autres stars, genre ?",
+  "it": "Cioè, ma dove sono finiti tutti?",
+  "de": "Wo sie wohl alle stecken?",
+  "es": "¿Dónde estarán esos tres?",
+  "zh-Hant": "大家都在哪裡呢～？",
+  "ko": "다들 어디 있징?",
+  "zh-Hans": "大家都在哪里呢～？"
+ },
  "SideQuest_Line_0088": {
   "ja": "あまごいには　<$cdef(27)><食:た>べ<物:もの>がのったお<皿:さら></color>と<br><$cdef(27)><雨:あめ>をイメージさせるモノ</color>が　いるんだ！",
   "en": "For the Rain Dance party, you’ll need <$cdef(27)>something that<br>makes you think of rain</color> and a <$cdef(27)>plate with food on it</color>!",
@@ -779,6 +823,17 @@
   "zh-Hant": "這裡的土，水分不太夠啊～",
   "ko": "여기 흙은 수분이 부족해",
   "zh-Hans": "这里的土壤水分不足啊～"
+ },
+ "SideQuest_Line_0090": {
+  "ja": "イイ<感:かん>じのロケーションでよろしく！",
+  "en": "Find a good spot for it, ’kay?!",
+  "fr": "Je compte sur toi pour trouver un endroit stylé !",
+  "it": "Amo, trovami un posticino superwow, perfa!",
+  "de": "Besorge uns eine tolle Location!",
+  "es": "No vale poner el escenario en cualquier rincón cutre,<br>¿me entiendes? ¡Hay que currárselo!",
+  "zh-Hant": "找個感覺不錯的地點吧！",
+  "ko": "대박적인 세팅을 부탁할겡!",
+  "zh-Hans": "找个适合拍摄的场景吧！"
  },
  "SideQuest_Line_0091": {
   "ja": "<$ctpkkindfp;0(lnum1)>があげたタネを　<育:そだ>ててみてほしいな<br><植:う>えたら　たまに　<水:みず>をあげるといいかも",
@@ -890,6 +945,17 @@
   "ko": "주위가 밝아지면<br><$cdef(27)><$cname;0(272)></color><ko(3)> 깨어나지 않을까?",
   "zh-Hans": "如果四周明亮起来，<br><$cdef(27)><$cname;0(272)></color>是不是就会醒了～？"
  },
+ "SideQuest_Line_0101": {
+  "ja": "イケてる<写真:しゃしん>　とるコツ<br><$ctpkkindfp;0(lnum1)>が　<教:おし>えるよー！",
+  "en": "If you need help taking the best pics EVER, I can<br>TOTALLY give you some tips!",
+  "fr": "Si t'as besoin de conseils pour prendre des photos<br>de ouf, tu m'dis, ma star !",
+  "it": "Ci penso io a svelarti tutti i trucchi per scattare delle<br>foto supertrendy!",
+  "de": "Ich verrate dir, wie man tolle Fotos knipst!",
+  "es": "Si necesitas consejillos sobre cómo sacar unas<br>superfotos rechulonas, ¡aquí me tienes!",
+  "zh-Hant": "拍出超讚照片的訣竅，<br>讓<$ctpkkindfp;0(lnum1)>來告訴你！",
+  "ko": "대박 사진을 찍는 꿀팁,<br>내가 가르쳐 줄겡!",
+  "zh-Hans": "<$ctpkkindfp;0(lnum1)>来告诉你<br>拍出超赞照片的诀窍吧～！"
+ },
  "SideQuest_Line_0102": {
   "ja": "<$cdef(27)><fqty(1)><$iname(1396)></color>を<置:お>いて　<$cdef(27)>はつでんマシン</color>の<br><電気:でんき>を<送:おく>るのは　いかがでしょう？",
   "en": "Shall we try using <$cdef(27)><fqty(2)><$iname(1396)> </color>to transfer the<br>electricity made by the <$cdef(27)>generators</color>?",
@@ -923,6 +989,28 @@
   "ko": "이 기계 근처에<br><$cdef(27)><fqty(1)><$iname(1396)></color>를 놓는 건 어떨까요?",
   "zh-Hans": "在这台机器附近<br>摆放<$cdef(27)><fqty(1)><$iname(1396)></color>怎么样？"
  },
+ "SideQuest_Line_0105": {
+  "ja": "<昔:むかし>　<$cdef(27)><fqty(1)><$iname(2482)></color>の<近:ちか>くで<br><見:み>かけたこと　あるんだよねー",
+  "en": "I feel like I saw them by a <$cdef(27)><fqty(1)><$iname(2482)><br></color>back then...",
+  "fr": "Il me semble avoir vu ce Pokémon près<br>d'un <$cdef(27)><fqty(1)><$iname(2482)></color>, il y a longtemps...",
+  "it": "Me lo ricordo strabene: avevo visto quel Pokémon<br>vicino a una <$cdef(27)><fqty(1)><$iname(2482)></color>!",
+  "de": "Ich glaube, ich habe es in der Nähe von einem<br><$cdef(27)><fqty(1)><$iname(2482)></color> gesehen.",
+  "es": "Un día, hace la torta, la vi rondando cerca<br>de un <$cdef(27)><fqty(1)><$iname(2482)></color>...",
+  "zh-Hant": "以前在<$cdef(27)><fqty(1)><$iname(2482)></color>附近<br>曾經見過呢～",
+  "ko": "옛날에 <$cdef(27)><fqty(1)><$iname(2482)></color> 근처에서<br>본 적이 있달까나",
+  "zh-Hans": "以前在<$cdef(27)><fqty(1)><$iname(2482)></color>附近遇到过啦～"
+ },
+ "SideQuest_Line_0106": {
+  "ja": "なんか　ビビっと<来:き>たんだよねー！",
+  "en": "It sounds kinda inspiring, y’know?!",
+  "fr": "Je sens que ça va m'inspirer !",
+  "it": "Che voglia di vederlo mi è venuta!",
+  "de": "Es hat irgendwie sofort Klick gemacht!",
+  "es": "¡Me puede la curiosidad!",
+  "zh-Hant": "感覺靈感來了～！",
+  "ko": "느낌이 딱 왔다궁!",
+  "zh-Hans": "感觉～灵光一闪～！"
+ },
  "SideQuest_Line_0107": {
   "ja": "<電気:でんき><以外:いがい>でも　<明:あか>るくできるよ！<br><火:ひ>をつける<時:とき>は　<$ctpkkindfp;0(lnum1)>を<呼:よ>んでねー",
   "en": "Electricity’s not the only way to make things<br>brighter! Lemme know if you wanna light a fire!",
@@ -944,6 +1032,17 @@
   "zh-Hant": "要是能破壞那道牆，<br>就能去到另一邊了說～",
   "ko": "저 벽을 부술 수 있다면<br>벽 너머로 갈 수 있을 텐데...",
   "zh-Hans": "要是能破坏那堵墙，<br>就能去另一边了啊～"
+ },
+ "SideQuest_Line_0109": {
+  "ja": "この<街:まち>の　<$cdef(27)>シェフ</color>に<br>あいさつ　しとかないと！",
+  "en": "I have GOT to say hi to this town’s <$cdef(27)>chef</color>!",
+  "fr": "Faut trop que j'rencontre la <$cdef(27)>cheffe cuisinière<br></color>de cette zone !",
+  "it": "Amo, presentami la <$cdef(27)>chef</color> di questa città, perfa!",
+  "de": "Ich muss unbedingt dem <$cdef(27)>Chefkoch</color> in dieser Stadt<br>Hallo sagen!",
+  "es": "¡A ver si puedo saludar a la <$cdef(27)>chef</color> del barrio!",
+  "zh-Hant": "得去跟這座城鎮的<$cdef(27)>主廚</color><br>打個招呼才行！",
+  "ko": "이 마을의 <$cdef(27)>셰프</color>에게<br>인사해 둬야 행!",
+  "zh-Hans": "要去跟这座城镇的<$cdef(27)>主厨<br></color>打个招呼才行！"
  },
  "SideQuest_Line_0110": {
   "ja": "<$ctpkkindfp;0(lnum1)>　ガケの<上:うえ>の<建物:たてもの>に<br><登:のぼ>ってみたいっスんよね！",
@@ -1033,6 +1132,39 @@
   "ko": "이거, 전기가 흐르면<br>작동하는 거구나!",
   "zh-Hans": "这个只要通电就会动了～！"
  },
+ "SideQuest_Line_0118": {
+  "ja": "<$cdef(27)><$iicon(870)>ごはんエプロン</color>をつけて<br><食:た>べてる<子:こ>の<写真:しゃしん>　お<願:おね>いー！",
+  "en": "I wanna see a pic of a Pokémon eating with a<br><$cdef(27)><$iicon(870)>bib</color> on!",
+  "fr": "Fais porter une <$cdef(27)>bavette<nbs2><$iicon(870)></color> à un Pokémon et<br>prends-le en photo pendant qu'il mange, OK ?",
+  "it": "Voglio una foto di un Pokémon che mangia mentre<br>indossa il <$cdef(27)><$iicon(870)>bavaglino</color>, perfaaa!",
+  "de": "Bitte mach ein Foto von einem Pokémon,<br>das beim Essen ein <$cdef(27)><$iicon(870)>Lätzchen </color>trägt!",
+  "es": "¡Quiero ver una foto de algún Pokémon comiendo<br>con un <$cdef(27)>babero<nbs2><$iicon(870)></color> puesto!",
+  "zh-Hant": "我想看寶可夢穿著<$cdef(27)><$iicon(870)>圍兜兜<br></color>吃飯的照片，拜託了～！",
+  "ko": "<$cdef(27)><$iicon(870)>턱받이</color>를 착용하구<br>음식을 먹는 애의 사진을 부탁할겡!",
+  "zh-Hans": "我要宝可梦穿着<$cdef(27)><$iicon(870)>用餐围兜</color>吃饭的照片，<br>拜托啦～！"
+ },
+ "SideQuest_Line_0119": {
+  "ja": "<$cdef(27)><fqty(1)><$iname(20)></color>と<$cdef(27)><fqty(1)><$iname(3994)></color>を<br>こねこねして　いいカンジに<焼:や>いちゃお！",
+  "en": "We should knead <$cdef(27)><fqty(1)><$iname(20)> </color>and <$cdef(27)><fqty(1)><$iname(3994)> </color>together and then<br>toast it real nice!",
+  "fr": "Il suffit de mélanger du <$cdef(27)><fqty(1)><$iname(20)></color> et du <$cdef(27)><fqty(1)><$iname(3994)></color>, et de faire<br>cuire le tout jusqu'à ce que ce soit bien doré !",
+  "it": "Se infiliamo nel forno un impasto di <$cdef(27)><fqty(1)><$iname(20)> </color>e <$cdef(27)><fqty(1)><$iname(3994)></color><br>ne verrà fuori un toast supergrazioso e supersquisito!",
+  "de": "Erst <$cdef(27)><fqty(1)><$iname(20)> </color>und <$cdef(27)><fqty(1)><$iname(3994)> </color>vermischen und dann ab in<br>den Ofen damit!",
+  "es": "¡Con <$cdef(27)><fqty(1)><$iname(20)> </color>y <$cdef(27)><fqty(1)><$iname(3994)></color>, nos vamos a marcar un pan to dulce<br>increíble!",
+  "zh-Hant": "<$cdef(27)><fqty(1)><$iname(20)></color>和<$cdef(27)><fqty(1)><$iname(3994)></color>揉一揉，<br>烤得恰到好處吧！",
+  "ko": "<$cdef(27)><fqty(1)><$iname(20)></color>이랑 <$cdef(27)><fqty(1)><$iname(3994)></color>을<br>조물조물 반죽해서 맛있게 구워 버리장!",
+  "zh-Hans": "把<$cdef(27)><fqty(1)><$iname(20)></color>和<$cdef(27)><fqty(1)><$iname(3994)></color><br>揉一揉，烤得恰到火候吧！"
+ },
+ "SideQuest_Line_0120": {
+  "ja": "いっしょに　<$cdef(27)>ハカセ</color>のとこへ　レッツゴー！",
+  "en": "Let’s go see the <$cdef(27)>professor</color> together!",
+  "fr": "Allez, on va voir le <$cdef(27)>Prof </color>!",
+  "it": "Amo, dai, andiamo dal <$cdef(27)>Prof</color>!",
+  "de": "Los, gehen wir zusammen zum <$cdef(27)>Professor</color>!",
+  "es": "¡Vamos adonde el <$cdef(27)>profeee</color>!",
+  "zh-Hant": "一起去找<$cdef(27)>博士</color>吧！",
+  "ko": "같이 <$cdef(27)>박사</color>에게 레츠 고!",
+  "zh-Hans": "一起向<$cdef(27)>博士</color>那里出发吧～！"
+ },
  "SideQuest_Line_0121": {
   "ja": "<掃除:そうじ>ってのは　けっこう<体力:たいりょく>を<使:つか>うんだ<br>いいトレーニングになるぜ！",
   "en": "Cleaning sure takes up a lotta energy. It makes a<br>great workout!",
@@ -1043,6 +1175,17 @@
   "zh-Hant": "打掃其實滿耗體力的。<br>正好是個不錯的訓練！",
   "ko": "청소는 꽤 체력을 소모하지.<br>좋은 훈련이 될 거다!",
   "zh-Hans": "打扫卫生还挺费体力的。<br>是种不错的锻炼呢！"
+ },
+ "SideQuest_Line_0122": {
+  "ja": "コーデ　ばっちりキマった　ポケモンを<br><$ctpkkindfp;0(lnum1)>のとこに　<連:つ>れてきて！",
+  "en": "Once you’ve put a Pokémon in the PERFECT look,<br>come show them to me!",
+  "fr": "Fais porter une tenue qui déchire à un Pokémon<br>et viens me montrer le résultat !",
+  "it": "Amo, portami un Pokémon tutto in tiro!",
+  "de": "Sei so süß und bring ein perfekt gestyltes<br>Pokémon zu mir!",
+  "es": "¡Ponle un conjunto rechulón a algún Pokémon<br>y tráemelo pa que lo vea!",
+  "zh-Hant": "把穿搭完美的寶可夢<br>帶到<$ctpkkindfp;0(lnum1)>這裡來吧！",
+  "ko": "완벽하게 코디한 포켓몬을<br>나한테 데려와 줄랭!?",
+  "zh-Hans": "把穿搭完美的宝可梦<br>带来<$ctpkkindfp;0(lnum1)>这里！"
  },
  "SideQuest_Line_0123": {
   "ja": "<久:ひさ>しぶりに<br><$cdef(27)><$iname;0(1541)></color>に<止:と>まりたいね",
@@ -1066,6 +1209,17 @@
   "ko": "나도 <$cdef(27)>샐러드</color> 만드는 걸 도와줄게!",
   "zh-Hans": "我也来帮忙做<$cdef(27)>沙拉</color>！"
  },
+ "SideQuest_Line_0125": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(494)></color>で　ハカセを<br>オシャレに　コーデしちゃってー！",
+  "en": "Design a sweet look for the professor using that<br><$cdef(27)><fqty(1)><$ifull(494)></color>, ’kay?!",
+  "fr": "Pour rendre le <$cdef(27)>Prof</color> tendance, propose-lui une tenue<br>qui inclut des <$cdef(27)><fqty(1)><$ifull(494)></color> !",
+  "it": "Amo, la mia missione è trasformare il <$cdef(27)>Prof</color> in un patito<br>di moda. Mettigli le mie <$cdef(27)><fqty(1)><$ifull(494)></color>!",
+  "de": "Verpassen wir dem Professor ein Makeover mit einem<br><$cdef(27)><fqty(1)><$ifull(494)></color>!",
+  "es": "Ponle al <$cdef(27)>profe </color>mi <$cdef(27)><fqty(1)><$ifull(494)></color><br>y algo más, ¡que lo quiero ver en plan diva a tope!",
+  "zh-Hant": "用<$cdef(27)><fqty(1)><$ifull(494)><br></color>把博士打扮得時尚無比吧～！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(494)></color>로 박사를<br>끝내주게 코디해 보라궁!",
+  "zh-Hans": "用<$cdef(27)><fqty(1)><$ifull(494)></color>，<br>给博士来个时尚的打扮吧！"
+ },
  "SideQuest_Line_0126": {
   "ja": "プールがボロボロだと<br><水:みず>がたまんないかもー",
   "en": "I don’t think the pool can fill up with water when it’s<br>all broken...",
@@ -1076,6 +1230,17 @@
   "zh-Hant": "泳池這樣破破爛爛的，<br>水大概會漏光光～",
   "ko": "수영장이 망가져 있으면<br>물이 채워지지 않을 거야",
   "zh-Hans": "泳池如果破破烂烂的，<br>可能就没办法蓄水了～"
+ },
+ "SideQuest_Line_0127": {
+  "ja": "<$cdef(27)><$cname(619)>　<$cname(615)>　<$cname(626)></color>の<三人:さんにん>を<br>ステージまで　<連:つ>れて<行:い>ってあげてー！",
+  "en": "Take <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color>, and <$cdef(27)><$cname(626)> </color>to the stage<br>for me!",
+  "fr": "Amène <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> et <$cdef(27)><$cname(626)></color> jusqu'à<br>la scène, ma star !",
+  "it": "Porta <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> e <$cdef(27)><$cname(626)></color> al palco, perfaaa!",
+  "de": "Bringe <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)> </color>und <$cdef(27)><$cname(626)> </color>zur Bühne!",
+  "es": "¡Haz que <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)> </color>y <$cdef(27)><$cname(626)></color> se suban al<br>escenario!",
+  "zh-Hant": "帶<$cdef(27)><$cname(619)></color>、<$cdef(27)><$cname(615)></color>、<$cdef(27)><$cname(626)><br></color>他們到舞台去吧～！",
+  "ko": "<$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color>, <$cdef(27)><$cname(626)></color>를<br>스테이지까지 데려가 줄랭?",
+  "zh-Hans": "带<$cdef(27)><$cname(619)></color>、<$cdef(27)><$cname(615)></color>和<$cdef(27)><$cname(626)><br></color>他们三个去舞台吧～！"
  },
  "SideQuest_Line_0128": {
   "ja": "ワザを<教:おし>えたいのだけど<br>この<砂浜:すなはま>　ドロだらけで･･･",

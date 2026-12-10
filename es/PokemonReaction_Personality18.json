@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "¡Oh!...",
  "PokemonReaction_Personality18_0112": "Me temo que quedaría mejor en otro lugar...",
  "PokemonReaction_Personality18_0113": "Si después queréis repetir, hay más que suficiente.",
- "PokemonReaction_Personality18_0117": "¡<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality18_0117": "¡<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality18_0122": "Ay, pero si es un <$cdef(27)><fqty(1)><$ifull(2647)></color>...",
+ "PokemonReaction_Personality18_0124": "Entendido."
 }

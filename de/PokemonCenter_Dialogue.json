@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "Und wie immer, lebe dein bestes <$cdef(27)>PokéLife</color>!",
  "PokemonCenter_Dialogue_0023": "In dieser <$cdef(27)><fqty(1)><$ifull(2045)> </color>kannst du deine Items<br>aufbewahren.",
  "PokemonCenter_Dialogue_0024": "Stelle sie an einem beliebigen Ort auf und verstaue in ihr,<br>was du nicht mit dir herumtragen kannst!",
- "PokemonCenter_Dialogue_0030": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist bereits eine <$cdef(27)>CD</color>.<br>Möchtest du sie gegen eine andere <$cdef(27)>CD </color>auswechseln?",
- "PokemonCenter_Dialogue_0031": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist gerade keine <$cdef(27)>CD</color>.<br>Lege eine <$cdef(27)>CD </color>ein, um Musik abzuspielen.",
- "PokemonCenter_Dialogue_0032": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist eine <$cdef(27)>CD</color>.",
+ "PokemonCenter_Dialogue_0030": "<oneline><fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält bereits<br>eine<slide><br><$cdef(27)>CD</color>.<slide><br>Möchtest du sie gegen eine andere <$cdef(27)>CD </color>auswechseln?",
+ "PokemonCenter_Dialogue_0031": "<oneline><fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält gerade<br>keine<slide><br><$cdef(27)>CD</color>.<slide><br>Lege eine <$cdef(27)>CD </color>ein, um Musik abzuspielen.",
+ "PokemonCenter_Dialogue_0032": "<fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält eine <$cdef(27)>CD</color>.",
  "PokemonCenter_Dialogue_0038": "Du hast zuvor eingesammelte Items wieder vom <$cdef(27)>PC<br></color>entgegengenommen!",
  "PokemonCenter_Dialogue_0039": "<oneline><wowner;0> hat die zuvor vom <$cdef(27)>PC</color><br>eingesammelten<slide><br>Items<slide><br>bereits<slide><br>entgegengenommen.",
  "PokemonCenter_Dialogue_0045": "Mit dieser <$cdef(27)><fqty(1)><$ifull(1471)> </color>kannst du auch aus<br>der Ferne sehen, wie es anderen Pokémon gerade geht.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "Es wird als Material für die Herstellung von allerlei Items<br>benötigt. Wenn du es im <$cdef(27)>Laden </color>oder anderswo findest,<slide><br>solltest du es also unbedingt mitnehmen!",
  "PokemonCenter_Dialogue_0087": "Das sieht aus wie eine Schatzkarte, die jemand gemalt hat.",
  "PokemonCenter_Dialogue_0088": "Begib dich zu dem Ort auf der Karte und suche mit dem<br><$cdef(27)><fqty(1)><$ifull(2793)></color> nach dem Schatz!",
- "PokemonCenter_Dialogue_0089": "Erhaltene Karten kannst du dir jederzeit im Abschnitt<br><$cdef(27)>Menschendokumente</color> unter dem Menüpunkt<slide><br><$cdef(27)>Sammlung (Blubbmeeria)</color> ansehen."
+ "PokemonCenter_Dialogue_0089": "Erhaltene Karten kannst du dir jederzeit im Abschnitt<br><$cdef(27)>Menschendokumente</color> unter dem Menüpunkt<slide><br><$cdef(27)>Sammlung (Blubbmeeria)</color> ansehen.",
+ "PokemonCenter_Dialogue_0090": "Hier ist ein Tipp für fleißige Accessoire-Sammler!",
+ "PokemonCenter_Dialogue_0091": "<oneline>Auf einer <$cdef(27)><$islandname;0(9)></color> kann man zwar viele<br>Accessoires<slide><br>erhalten...",
+ "PokemonCenter_Dialogue_0092": "Aber <$cdef(27)><$cname(74)></color> kann sich auch so <$cdef(27)>verwandeln</color>, dass es<br>Accessoires trägt, die es gar nicht besitzt.<clear><br>Das funktioniert genau wie ein Outfitwechsel.<br>Probier es doch mal vor einem Spiegel aus!",
+ "PokemonCenter_Dialogue_0093": "Ein kleiner Tipp für eine Stilikone wie dich!<clear><br>Wenn du an ein Pokémon herantrittst, das ein Accessoire<br>trägt, kannst du dieses entfernen, indem du <$keyicon(153)> drückst.<clear><br>Versuche, mit einer cleveren Kombination von Accessoires<br>das beste Outfit für jedes Pokémon zusammenzustellen!"
 }

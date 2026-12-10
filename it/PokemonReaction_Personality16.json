@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "Eppure. Mi era sembrato...",
  "PokemonReaction_Personality16_0116": "Un rumore. Cos'è...?",
  "PokemonReaction_Personality16_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>. Però.",
- "PokemonReaction_Personality16_0119": "Prima è necessario applicare delle <$cdef(27)>bolle</color>."
+ "PokemonReaction_Personality16_0119": "Prima è necessario applicare delle <$cdef(27)>bolle</color>.",
+ "PokemonReaction_Personality16_0120": "La foto. L'hai inoltrata? Per la valutazione.",
+ "PokemonReaction_Personality16_0122": "Rilevo un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality16_0124": "Comando ricevuto."
 }

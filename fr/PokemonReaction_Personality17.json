@@ -31,5 +31,7 @@
  "PokemonReaction_Personality17_0109": "...",
  "PokemonReaction_Personality17_0111": "Quel bel endroit !",
  "PokemonReaction_Personality17_0113": "Cela valait la peine de travailler si dur.",
- "PokemonReaction_Personality17_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !"
+ "PokemonReaction_Personality17_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
+ "PokemonReaction_Personality17_0122": "Ho ho ho ! C'est une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+ "PokemonReaction_Personality17_0124": "C'est entendu."
 }

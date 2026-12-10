@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "Faudrait virer l'truc qui gêne, là, au-dessus !",
  "PokemonReaction_Personality10_0115": "Houla... J'me fais des films, j'crois !",
  "PokemonReaction_Personality10_0116": "Qu'est-ce que... ?! Y a eu un bruit !",
- "PokemonReaction_Personality10_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !"
+ "PokemonReaction_Personality10_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
+ "PokemonReaction_Personality10_0120": "Alors, dis-moi, t'as fait évaluer tes photos ?",
+ "PokemonReaction_Personality10_0121": "Et voilà le résultat !",
+ "PokemonReaction_Personality10_0122": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Ça alors !",
+ "PokemonReaction_Personality10_0124": "Je m'exécute !"
 }

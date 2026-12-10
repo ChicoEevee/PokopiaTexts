@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "上にあるやつが　ジャマみてえだな",
  "PokemonReaction_Personality15_0115": "なんだよ　気のせいか～",
  "PokemonReaction_Personality15_0116": "なんだ　この音･･･？",
- "PokemonReaction_Personality15_0117": "<$cdef(27)><$ifull;0(lnum1)></color>だなあ！"
+ "PokemonReaction_Personality15_0117": "<$cdef(27)><$ifull;0(lnum1)></color>だなあ！",
+ "PokemonReaction_Personality15_0120": "映え写真　なんだけどよお",
+ "PokemonReaction_Personality15_0121": "いっちょあがりィ！",
+ "PokemonReaction_Personality15_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だなあ！",
+ "PokemonReaction_Personality15_0124": "がってん承知！"
 }

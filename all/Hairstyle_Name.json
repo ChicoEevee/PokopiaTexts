@@ -218,5 +218,49 @@
   "zh-Hant": "雙長瀏海",
   "ko": "트윈 앞머리",
   "zh-Hans": "双长刘海"
+ },
+ "Hairstyle_Name_0021": {
+  "ja": "ぱっつんボブ",
+  "en": "Blunt-bang bob",
+  "fr": "Carré avec frange",
+  "it": "Caschetto con frangia",
+  "de": "Bob mit Pony",
+  "es": "bob con flequillo",
+  "zh-Hant": "齊瀏海鮑伯頭",
+  "ko": "뱅스타일 보브",
+  "zh-Hans": "齐刘海波波头"
+ },
+ "Hairstyle_Name_0022": {
+  "ja": "かきあげポニーテール",
+  "en": "Sideswept ponytail",
+  "fr": "Queue de cheval et raie sur le côté",
+  "it": "Coda lunga bassa",
+  "de": "Pferdeschwanz mit Seitenscheitel",
+  "es": "coleta con raya a un lado",
+  "zh-Hant": "側梳馬尾",
+  "ko": "사이드스윕 포니테일",
+  "zh-Hans": "撩发马尾"
+ },
+ "Hairstyle_Name_0023": {
+  "ja": "でこだしハーフツイン",
+  "en": "Half-up pigtails",
+  "fr": "Demi-couettes sans frange",
+  "it": "Codini con fronte scoperta",
+  "de": "Hochstehende Seitenzöpfchen",
+  "es": "medias coletas sin flequillo",
+  "zh-Hant": "露額半雙馬尾",
+  "ko": "올백 하프 트윈",
+  "zh-Hans": "露额半双马尾"
+ },
+ "Hairstyle_Name_0024": {
+  "ja": "そりこみツイン",
+  "en": "Undercut pigtails",
+  "fr": "Couettes et motifs rasés",
+  "it": "Codini con rasatura",
+  "de": "Zackig rasiert mit Seitenzöpfen",
+  "es": "rapado con coletas",
+  "zh-Hant": "剔邊雙馬尾",
+  "ko": "스크래치 트윈",
+  "zh-Hans": "剃边双马尾"
  }
 }

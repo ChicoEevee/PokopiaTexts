@@ -42,6 +42,7 @@
  "ItemTag_Name_0044": "Sostegno di metallo (qualsiasi)",
  "ItemTag_Name_0045": "<fcap><fqty(1)><$iname(1463)>",
  "ItemTag_Name_0046": "Cibo impiattato",
+ "ItemTag_Name_0047": "Televisore (qualsiasi)",
  "ItemTag_Name_0048": "Tappeto nota (qualsiasi)",
  "ItemTag_Name_0049": "<fcap><fqty(1)><$iname(1375)>",
  "ItemTag_Name_0050": "<fcap><fqty(1)><$iname(1371)>",
@@ -72,5 +73,7 @@
  "ItemTag_Name_0076": "Acqua termale",
  "ItemTag_Name_0077": "Lava",
  "ItemTag_Name_0078": "<fcap><fqty(1)><$iname(441)>",
- "ItemTag_Name_0079": "Servizio da tè (qualsiasi)"
+ "ItemTag_Name_0079": "Servizio da tè (qualsiasi)",
+ "ItemTag_Name_0080": "<fcap><fqty(1)><$iname(2485)>",
+ "ItemTag_Name_0081": "<fcap><fqty(1)><$iname(2655)>"
 }

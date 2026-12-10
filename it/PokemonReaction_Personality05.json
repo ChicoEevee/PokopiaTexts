@@ -87,5 +87,9 @@
  "PokemonReaction_Personality05_0115": "Stai a vedere che era solo una mia impressione...",
  "PokemonReaction_Personality05_0116": "Un rumore! Sei stato tu, collega?",
  "PokemonReaction_Personality05_0117": "<fqty(1)><fcap><iart;0()><$cdef(27)><$ifull;0(lnum1)></color>! Grande!",
- "PokemonReaction_Personality05_0119": "Senti collega, qua senza <$cdef(27)>bolle </color>non se ne fa niente!"
+ "PokemonReaction_Personality05_0119": "Senti collega, qua senza <$cdef(27)>bolle </color>non se ne fa niente!",
+ "PokemonReaction_Personality05_0120": "Collega, che ti hanno detto della foto?",
+ "PokemonReaction_Personality05_0121": "Lavoro compiuto!",
+ "PokemonReaction_Personality05_0122": "Un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Abbiamo svoltato, collega!",
+ "PokemonReaction_Personality05_0124": "Ricevuto, collega! Mi avvio!"
 }

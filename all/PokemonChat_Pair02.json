@@ -1283,7 +1283,7 @@
   "de": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>Auweia! Aber dann hilft wohl alles nichts...<clear><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>Ich perfektioniere meine Bohrer, bis auch du von ihnen<br>überzeugt bist, <$cdef(27)><pname;1></color>!",
   "es": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>¡Cáspitas! Entonces no me queda otra. <clear><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>Tendré que entrenar mi técnica con el taladro hasta que<br>reconozcas su valía.",
   "zh-Hant": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>呃！既然如此，為了讓<$cdef(27)><pname;1></color>你<br>也能了解我的厲害，<slide><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>我要更～加鍛鍊我的鑽頭的！",
-  "ko": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>크윽! 이렇게 된 이상 내 대단함을<br><$cdef(27)><pname;1></color>도 알 수 있도록<slide><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>더욱 드릴을 갈고 닦겠다!",
+  "ko": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>크윽! 이렇게 된 이상 내 대단함을<br><$cdef(27)><pname;1></color>도 알 수 있도록<slide><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>더욱 드릴을 갈고닦겠다!",
   "zh-Hans": "<$voicel(2,3)><$motion(2,807)><$comeff(2,4)>哼！既然如此，<br>为了让<$cdef(27)><pname;1></color>你明白我的厉害，<slide><br><$voicel(2,8)><$motion(2,817)><$comeff(2,10)>我要更～加磨练我的钻头！"
  },
  "PokemonChat_Pair02_0212": {

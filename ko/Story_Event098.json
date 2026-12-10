@@ -1,0 +1,16 @@
+{
+ "Story_Event098_0000": "<$emotion(1,90)><$voicel(1,10)>들어 봐, <$cdef(27)><pname;0></color>!<clear><br><$emotion(1,8)><$voicel(1,7)>전에 네가 <$cdef(27)><fqty(1)><$ifull(2340)></color>를 으깨서<br><$cdef(27)>물감</color>으로 만들어 줬잖아?<clear><br><$emotion(1,55)><$voicel(1,4)>...그 기억을 떠올리고 난 깨달았어.<clear><br><$facial(1,1)><$motion(1,659)><$comeff(1,20)><$voicel(1,7)><$cdef(27)>물감</color>은 맛있는 식재료가<br>될 거라는걸!",
+ "Story_Event098_0001": "<$emotion(1,67)><$voicel(1,6)>원래는 <$cdef(27)><fqty(1)><$ifull(2340)></color>였으니<clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,5)><$voicel(1,7)>다양한 감칠맛이<br>농축되어 있을 게 틀림없다고!",
+ "Story_Event098_0002": "<$emotion(1,67)><$voicel(1,6)>원래는 <$cdef(27)><fqty(1)><$ifull(2340)></color>였으니<clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,5)><$voicel(1,7)>다양한 감칠맛이<br>농축되어 있을 게 틀림없다고!",
+ "Story_Event098_0003": "<$emotion(1,71)><$voicel(1,5)>그래서 바로 <$cdef(27)><fqty(1)><$ifull(3994)></color>을 섞어서<br>잼을 만들어 봤지.<clear><br><$facial(1,7)><$motion(1,839)><$comeff(1,10)><$voicel(1,9)>이름하여 <$cdef(27)><fqty(1)><$ifull(2002)></color>!",
+ "Story_Event098_0004": "<$emotion(1,6)><$voicel(1,8)>향기가 정말 좋지?<clear><br><$facial(1,14)><$motion(1,802)><$comeff(1,14)><$voicel(1,4)>아직 나도 맛보지 않았지만...<wait(2.0)><br><$emotion(1,60)><$voicel(1,8)>먼저 먹어 볼 수 있도록 양보해 줄게.",
+ "Story_Event098_0005": "<$cdef(27)><pname;0></color><ko(1)><br><$cdef(27)><fqty(1)><$ifull(2002)></color>을 먹었다!",
+ "Story_Event098_0006": "<$facial(1,2)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>어때?<br><$cdef(27)><fqty(1)><$ifull(2340)></color>와 <$cdef(27)><fqty(1)><$ifull(3994)></color>의<slide><br><$facial(1,4)><$motionoff(1,804)><$comeff(1,10)><$voicel(1,8)>최고의 콜라보레이션은?",
+ "Story_Event098_0007": "<$facial(1,1)><$motion(1,899)><$comeff(1,11)><$voicel(1,9)><$textsize(2)>뭐, 뭐라고!?</textsize>",
+ "Story_Event098_0008": "<$facial(1,1)><$motion(1,899)><$comeff(1,11)><$voicel(1,9)><$textsize(2)>뭐, 뭐라고!?</textsize>",
+ "Story_Event098_0009": "<$emotion(1,85)><$voicel(1,6)>어디, 나도 먹어 보자...",
+ "Story_Event098_0010": "<$facial(1,10)><$motion(1,663)><$comeff(1,7)><$voicel(1,1)><$cdef(27)><pname;0></color><ko(3)> 이 맛을 몰라줄 줄이야...<clear><br><$facial(0,1)><$facial(1,9)><$motion(1,666)><$comeff(1,14)><$voicel(1,3)>하지만 이 잼은<br>나에겐 최고의 걸작이야...<slide><br><$emotion(1,29)><$voicel(1,6)>괜찮다면 너도 만들어 보지 않겠어?<clear><br><$emotion(1,58)><$voicel(1,3)>난 갖고 있던 재료를<br>전부 써 버려서 말이지.<clear><br><$facial(1,7)><$motion(1,839)><$comeff(1,10)><$voicel(1,7)>또 이 잼을 맛볼 수 있다면<br>어디든 달려가겠어!",
+ "Story_Event098_0011": "<$cdef(27)><pname;0></color><ko(1)><br><$cdef(27)><fqty(1)><$ifull(2002)></color>의 레시피를 배웠다!",
+ "Story_Event098_0012": "<$cdef(27)><fqty(1)><$ifull(2002)></color>을 사용하면<br><$cdef(27)><$cname(206)></color>이 잼의 향기에 이끌려<slide><br>어디든지 찾아옵니다!",
+ "Story_Event098_0013": "<$facial(1,7)><$motion(1,664)><$comeff(1,5)><$voicel(1,9)><$textsize(2)>라루우웃!</textsize><clear><br><$facial(1,4)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>뭐야, 최고로 맛있는걸!?<clear><br><$facial(1,14)><$motion(1,801)><$comeff(1,8)><$voicel(1,3)>농후한 <$cdef(27)><fqty(1)><$ifull(3994)></color>이<br><$cdef(27)><fqty(1)><$ifull(2340)></color>의 감칠맛을 돋보이게 하고...<clear><br><$facial(1,4)><$motion(1,661)><$comeff(1,21)><$voicel(1,7)>살짝 더해진 <$cdef(27)><fqty(1)><$ifull(124)></color>의 맛도<br>좋은 자극이 되고 있어!"
+}

@@ -87,5 +87,9 @@
  "PokemonReaction_Personality07_0115": "너무 과민 반응했나?",
  "PokemonReaction_Personality07_0116": "방금... 소리가 났는데",
  "PokemonReaction_Personality07_0117": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>네",
- "PokemonReaction_Personality07_0119": "<$cdef(27)>거품</color>부터 먼저 뿌려야겠는걸"
+ "PokemonReaction_Personality07_0119": "<$cdef(27)>거품</color>부터 먼저 뿌려야겠는걸",
+ "PokemonReaction_Personality07_0120": "사진은 보여 줬어?",
+ "PokemonReaction_Personality07_0121": "잘 완성됐어",
+ "PokemonReaction_Personality07_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>네",
+ "PokemonReaction_Personality07_0124": "알았어"
 }

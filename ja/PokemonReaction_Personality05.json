@@ -87,5 +87,9 @@
  "PokemonReaction_Personality05_0115": "たぶん　気のせいっスね",
  "PokemonReaction_Personality05_0116": "なんの音っスかね？",
  "PokemonReaction_Personality05_0117": "<$cdef(27)><$ifull;0(lnum1)></color>っス！",
- "PokemonReaction_Personality05_0119": "先に　<$cdef(27)>あわ</color>をつけてくださいっス！"
+ "PokemonReaction_Personality05_0119": "先に　<$cdef(27)>あわ</color>をつけてくださいっス！",
+ "PokemonReaction_Personality05_0120": "写真　どうだったスか？",
+ "PokemonReaction_Personality05_0121": "完成っス！",
+ "PokemonReaction_Personality05_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>っス！",
+ "PokemonReaction_Personality05_0124": "行きまっス！"
 }

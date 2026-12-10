@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "Keep on living your best <$cdef(27)>Poké Life</color>!",
  "PokemonCenter_Dialogue_0023": "You can put items from your inventory into this<br><$cdef(27)><fqty(1)><$ifull(2045)></color>.",
  "PokemonCenter_Dialogue_0024": "Place it wherever you like and use it to store things when<br>you have too much to carry!",
- "PokemonCenter_Dialogue_0030": "There’s already a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>. Would you like<br>to swap it out for another <$cdef(27)>CD </color>you have?",
- "PokemonCenter_Dialogue_0031": "There’s no <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>. Go ahead and put<br>one in.",
- "PokemonCenter_Dialogue_0032": "There’s a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
+ "PokemonCenter_Dialogue_0030": "<oneline>There’s already a <$cdef(27)>CD</color> in the<br><fqty(1)><$cdef(27)><$ifull;0(lnum1)></color>.<slide><br>Would<slide><br>you<slide><br>like<slide><br>to<slide><br>swap<slide><br>it<slide><br>out<slide><br>for<slide><br>another<slide><br><$cdef(27)>CD</color><slide><br>you have?",
+ "PokemonCenter_Dialogue_0031": "<oneline>There’s no <$cdef(27)>CD </color>in the<br><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>Go ahead<slide><br>and<slide><br>put<slide><br>one in.",
+ "PokemonCenter_Dialogue_0032": "There’s a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.",
  "PokemonCenter_Dialogue_0038": "You retrieved items from the <$cdef(27)>PC</color>!",
  "PokemonCenter_Dialogue_0039": "<oneline><wowner;0> retrieved items from the <$cdef(27)>PC</color>.",
  "PokemonCenter_Dialogue_0045": "This <$cdef(27)><fqty(1)><$ifull(1471)></color> allows you to check up on<br>Pokémon who are far away.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "It can be used as a material to make a variety of items.<br>If you come across it in the <$cdef(27)>shop</color> or anywhere else, you<slide><br>should get it while you have the chance!",
  "PokemonCenter_Dialogue_0087": "It looks like...a treasure map somebody drew!",
  "PokemonCenter_Dialogue_0088": "Try heading to the place marked on the map, then search<br>for treasure with the <$cdef(27)><fqty(1)><$ifull(2793)></color>!",
- "PokemonCenter_Dialogue_0089": "You can look at your treasure map at any time in the<br><$cdef(27)>Human Records</color> section of the <$cdef(27)>Collection (Basin)</color> menu."
+ "PokemonCenter_Dialogue_0089": "You can look at your treasure map at any time in the<br><$cdef(27)>Human Records</color> section of the <$cdef(27)>Collection (Bubbly)</color> menu.",
+ "PokemonCenter_Dialogue_0090": "Now that you’ve picked up an accessory, here’s a tip!",
+ "PokemonCenter_Dialogue_0091": "On a <$cdef(27)><$islandname;0(9)></color>, you can find all sorts of<br>accessories...",
+ "PokemonCenter_Dialogue_0092": "But! As a <$cdef(27)><$cname(74)></color>, you don’t actually need to carry around<br>accessories—you can just <$cdef(27)>transform </color>to wear them!<clear><br>You can change your accessories by looking in a mirror,<br>just like when you change your outfit!",
+ "PokemonCenter_Dialogue_0093": "Now that you’re having fun with fashion, here’s a tip!<clear><br>If you get close to a Pokémon that’s wearing accessories<br>and press <$keyicon(153)>, you can take off their accessories!<clear><br>Experiment with a Pokémon’s best look by putting on and<br>taking off different accessories!"
 }

@@ -89,5 +89,9 @@
  "PokemonReaction_Personality02_0115": "기분 탓...인가?",
  "PokemonReaction_Personality02_0116": "이 소리는...?",
  "PokemonReaction_Personality02_0117": "앗, <$cdef(27)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality02_0119": "<$cdef(27)>거품</color>이 뿌려져 있지 않아서 안 될 거 같아..."
+ "PokemonReaction_Personality02_0119": "<$cdef(27)>거품</color>이 뿌려져 있지 않아서 안 될 거 같아...",
+ "PokemonReaction_Personality02_0120": "사진 보여 줬어?",
+ "PokemonReaction_Personality02_0121": "완성!",
+ "PokemonReaction_Personality02_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>구나!",
+ "PokemonReaction_Personality02_0124": "알았어!"
 }

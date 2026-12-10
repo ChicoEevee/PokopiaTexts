@@ -494,6 +494,17 @@
   "ko": "<$cdef(27)>발전 머신</color>에서 전기를 보내서<br><$cdef(27)>무선 송전봉</color> <$cdef(27)>3</color>개를 빛나게 하자!",
   "zh-Hans": "从<$cdef(27)>发电机</color>输送电力，<br>让<$cdef(27)>3</color>根<$cdef(27)>无线输电杆</color>全部发光吧！"
  },
+ "SideQuest_Description_0060": {
+  "ja": "<$cdef(27)><$cname(629)></color>と<一緒:いっしょ>に　<$cdef(27)>モジャンボはかせ</color>に<br><映:ば>え<写真:しゃしん>を　<見:み>せに<行:い>こう！",
+  "en": "Go with <$cdef(27)><$cname(629)> </color>to show your trendy pic to <$cdef(27)>Professor Tangrowth</color>!",
+  "fr": "Montrez une photo stylée au <$cdef(27)>Professeur Bouldeneu </color>avec <$cdef(27)><$cname(629)></color> !",
+  "it": "Vai con <$cdef(27)><$cname(629)></color> dal <$cdef(27)>Professor Tangrowth</color> e mostragli<br>una foto supertrendy!",
+  "de": "Zeige <$cdef(27)>Professor Tangoloss </color>zusammen mit <$cdef(27)><$cname(629)></color><br>ein Trendfoto.",
+  "es": "Ve con <$cdef(27)><$cname(629)> </color>a enseñarle la superfoto al <$cdef(27)>Profesor Tangrowth</color>.",
+  "zh-Hant": "和<$cdef(27)><$cname(629)></color>一起把吸睛照<br>拿給<$cdef(27)>巨蔓藤博士</color>看看吧！",
+  "ko": "<$cdef(27)><$cname(629)></color>과 같이 <$cdef(27)>덩쿠림보 박사</color>에게<br>감성샷을 보여 주러 가자!",
+  "zh-Hans": "和<$cdef(27)><$cname(629)></color>一起<br>去给<$cdef(27)>巨蔓藤博士</color>展示靓照吧！"
+ },
  "SideQuest_Description_0061": {
   "ja": "<家:いえ>を<$cdef(27)><$spwname(1)></color>して　その<中:なか>に<br><$cdef(27)>３</color><種類:しゅるい>の<家具:かぐ>を<置:お>こう！",
   "en": "<$cdef(27)><fcap><$spwname(1)> </color>a house and put <$cdef(27)>three </color>different pieces of furniture inside!",
@@ -505,6 +516,17 @@
   "ko": "집을 <$cdef(27)><$spwname(1)></color>하고 그 안에<br><$cdef(27)>3</color>종류의 가구를 놓자!",
   "zh-Hans": "<$cdef(27)><$spwname(1)></color>房屋，<br>在里面摆放<$cdef(27)>3</color>种家具吧！"
  },
+ "SideQuest_Description_0062": {
+  "ja": "ポケモンに　<$cdef(27)>アクセサリー</color>を<着:つ>けて<br><$cdef(27)><$cname(629)></color>のところに　<連:つ>れて<行:い>こう！",
+  "en": "Have a Pokémon wear an <$cdef(27)>accessory</color>, then bring them to <$cdef(27)><$cname(629)></color>!",
+  "fr": "Faites porter l'<$cdef(27)>accessoire</color> à un Pokémon et emmenez-le voir<br><$cdef(27)><$cname(629)></color> !",
+  "it": "Fai indossare l'<$cdef(27)>accessorio</color> a un Pokémon e portalo da <$cdef(27)><$cname(629)></color>!",
+  "de": "Lass ein Pokémon ein <$cdef(27)>Accessoire </color>tragen und bring es dann<br>zu <$cdef(27)><$cname(629)></color>.",
+  "es": "Ponle el <$cdef(27)>accesorio</color> a un Pokémon y llévalo a que <$cdef(27)><$cname(629)><br></color>le eche un ojo.",
+  "zh-Hant": "幫寶可夢戴上<$cdef(27)>飾品</color>，<br>帶去<$cdef(27)><$cname(629)></color>身邊吧！",
+  "ko": "포켓몬에게 <$cdef(27)>액세서리</color>를 착용시키고<br><$cdef(27)><$cname(629)></color>에게 데려가자!",
+  "zh-Hans": "给宝可梦戴上<$cdef(27)>饰品</color>，<br>然后带他去<$cdef(27)><$cname(629)></color>那里吧！"
+ },
  "SideQuest_Description_0063": {
   "ja": "<$cdef(27)><$sklname(11)></color>で　<$cdef(27)><$cname(151)></color>についていき<br><隣:となり>の<島:しま>まで　<飛:と>ぼう！",
   "en": "Use <$cdef(27)><$sklname(11)></color> to follow <$cdef(27)><$cname(151)> </color>to the neighboring island!",
@@ -515,6 +537,17 @@
   "zh-Hant": "用<$cdef(27)><$sklname(11)></color>跟著<$cdef(27)><$cname(151)></color><br>飛到隔壁的島嶼吧！",
   "ko": "<$cdef(27)><$sklname(11)></color>으로 <$cdef(27)><$cname(151)></color>을 따라<br>옆 섬까지 날아가자!",
   "zh-Hans": "使用<$cdef(27)><$sklname(11)></color>跟上<$cdef(27)><$cname(151)></color>，<br>飞到隔壁小岛上吧！"
+ },
+ "SideQuest_Description_0064": {
+  "ja": "<$cdef(27)><$hatname(322)></color>を<作:つく>って<br><$cdef(27)><$cname(629)></color>に　<住:す>んでもらおう！",
+  "en": "Make an <$cdef(27)><$hatname(322)></color> habitat, then invite <$cdef(27)><$cname(629)> </color>to live there!",
+  "fr": "Créez l'habitat « <$cdef(27)><$hatname(322)></color> » pour <$cdef(27)><$cname(629)></color>.",
+  "it": "Crea un <$cdef(27)><flow><$hatname(322)> </color>per farci vivere <$cdef(27)><$cname(629)></color>!",
+  "de": "Baue das Habitat <$cdef(27)><$hatname(322)></color> und lass <$cdef(27)><$cname(629)></color><br>dort wohnen.",
+  "es": "Crea el hábitat <$cdef(27)><$hatname(322)> </color>para que <$cdef(27)><$cname(629)></color> viva en él.",
+  "zh-Hant": "打造<$cdef(27)><$hatname(322)></color>，<br>讓<$cdef(27)><$cname(629)></color>來居住吧！",
+  "ko": "<$cdef(27)><$hatname(322)></color>을 만들고<br><$cdef(27)><$cname(629)></color>을 살게 하자!",
+  "zh-Hans": "打造<$cdef(27)><$hatname(322)></color>，<br>让<$cdef(27)><$cname(629)></color>住下吧！"
  },
  "SideQuest_Description_0065": {
   "ja": "<$cdef(27)><fqty(1)><$iname(118)></color>を<作:つく>るため　<水:みず>のそばに<br><$cdef(27)><fqty(1)><$iname(1458)></color>を<置:お>こう！",
@@ -758,6 +791,17 @@
   "ko": "물가에 풀을 자라나게 해서<br><$cdef(27)><$hatname(31)></color>을 만들자!",
   "zh-Hans": "让水边长出青草，<br>打造<$cdef(27)><$hatname(31)></color>吧！"
  },
+ "SideQuest_Description_0087": {
+  "ja": "<$cdef(27)><$cname(619)>　<$cname(615)>　<$cname(626)></color>を<br>マホぽよの　ところまで　<連:つ>れて<来:こ>よう！",
+  "en": "Bring <$cdef(27)><$cname(619)></color>,<$cdef(27)> <$cname(615)></color>, and <$cdef(27)><$cname(626)></color> to Galcremie!",
+  "fr": "Emmenez <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> et <$cdef(27)><$cname(626)></color> voir <$cdef(27)>Starmilly </color>!",
+  "it": "Porta <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> e <$cdef(27)><$cname(626)></color> da La Crem!",
+  "de": "Bringe <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> und <$cdef(27)><$cname(626)> </color>zu <$cdef(27)>PokuStar</color>.",
+  "es": "Lleva a <$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color> y <$cdef(27)><$cname(626)> </color>a ver a <$cdef(27)>LaKremie</color>.",
+  "zh-Hant": "帶<$cdef(27)><$cname(619)></color>、<$cdef(27)><$cname(615)></color>、<$cdef(27)><$cname(626)></color>到<br>奶仙啵啵這裡來吧！",
+  "ko": "<$cdef(27)><$cname(619)></color>, <$cdef(27)><$cname(615)></color>, <$cdef(27)><$cname(626)></color>를<br>마휘뿅에게 데려오자!",
+  "zh-Hans": "把<$cdef(27)><$cname(619)></color>、<$cdef(27)><$cname(615)></color>和<$cdef(27)><$cname(626)></color>带去<br>奶仙啵啵那里吧！"
+ },
  "SideQuest_Description_0088": {
   "ja": "<食:た>べ<物:もの>や<$cdef(27)><fqty(1)><$iname(1263)></color>を<用意:ようい>して<br><$cdef(27)><indirect><$hatname(152)></color>を<作:つく>ろう！",
   "en": "Prepare some food and <$cdef(27)><fqty(2)><$iname(1263)> </color>to make a<br><$cdef(27)><$hatname(152)></color> habitat!",
@@ -779,6 +823,17 @@
   "zh-Hant": "幫<$cdef(27)><$cname;0(193)></color>附近的<br>乾涸的土澆澆水吧！",
   "ko": "<$cdef(27)><$cname;0(193)></color> 근처의 마른 흙에<br>물을 뿌리자!",
   "zh-Hans": "给<$cdef(27)><$cname;0(193)></color>附近的<br>干旱土壤浇些水吧！"
+ },
+ "SideQuest_Description_0090": {
+  "ja": "<$cdef(27)>さつえいステージ</color>をクラフトして<br><街:まち>のどこかに<設置:せっち>しよう！",
+  "en": "Craft a <$cdef(27)>snapshot stage </color>and set it up somewhere in town!",
+  "fr": "Fabriquez une <$cdef(27)>scène de photographie</color> et installez-la dans la zone.",
+  "it": "Costruisci un <$cdef(27)>palco fotografico</color> e posizionalo da qualche parte<br>in città!",
+  "de": "Stelle eine <$cdef(27)>Fotobühne</color> her und platziere sie irgendwo in der Stadt.",
+  "es": "Fabrica un <$cdef(27)>escenario para fotos</color> y colócalo en alguna parte<br>del vecindario.",
+  "zh-Hant": "製作<$cdef(27)>拍攝舞台</color>，<br>設置在城鎮的某個地方吧！",
+  "ko": "<$cdef(27)>촬영 스테이지</color>를 크래프트하고<br>마을 어딘가에 설치하자!",
+  "zh-Hans": "制作<$cdef(27)>拍摄舞台</color>，<br>放在城镇里的某个地方吧！"
  },
  "SideQuest_Description_0091": {
   "ja": "<$cdef(27)><$iname;0(lnum1)></color>を　<$cdef(27)><dgt2;1(lnum2)></color>コ　<育:そだ>てて<br><$cdef(27)><$cname;2(166)></color>に　あげよう！",
@@ -890,6 +945,17 @@
   "ko": "<$cdef(27)><$spwname(9)></color>으로 <$cdef(27)><fqty(1)><$ifull(1703)></color>에<br>전기를 흘려 보내서 불을 밝히자!",
   "zh-Hans": "用<$cdef(27)><$spwname(9)></color>给<$cdef(27)><fqty(1)><$ifull(1703)></color>通电，<br>点亮灯光吧！"
  },
+ "SideQuest_Description_0101": {
+  "ja": "<$cdef(27)><$cname(629)></color>に　<$cdef(27)><映:ば>え<写真:しゃしん></color>を<見:み>せて<br><$cdef(27)>100<点以上:てんいじょう></color>　もらおう！",
+  "en": "Show a <$cdef(27)>trendy pic</color> to <$cdef(27)><$cname(629)></color> and get <$cdef(27)>at least 100 points</color>!",
+  "fr": "Montrez une <$cdef(27)>photo stylée</color> à <$cdef(27)><$cname(629)> </color>et obtenez <$cdef(27)>100 points ou plus</color> !",
+  "it": "Mostra una <$cdef(27)>foto supertrendy</color> a <$cdef(27)><$cname(629)></color> e ottieni <$cdef(27)>almeno 100 punti</color>!",
+  "de": "Zeige <$cdef(27)><$cname(629)></color> ein <$cdef(27)>Trendfoto</color> und erhalte <$cdef(27)>mindestens 100 Punkte</color>.",
+  "es": "Consigue <$cdef(27)>100 puntos o más</color> al pedirle a <$cdef(27)><$cname(629)></color> que te puntúe<br>una <$cdef(27)>superfoto</color>.",
+  "zh-Hant": "給<$cdef(27)><$cname(629)></color>看<$cdef(27)>吸睛照</color>，<br>獲得<$cdef(27)>100分以上</color>吧！",
+  "ko": "<$cdef(27)><$cname(629)></color>에게 <$cdef(27)>감성샷</color>을 보여 주고<br><$cdef(27)>100점 이상</color>을 받자!",
+  "zh-Hans": "给<$cdef(27)><$cname(629)></color>展示<$cdef(27)>靓照</color>，<br>获得<$cdef(27)>100分以上</color>吧！"
+ },
  "SideQuest_Description_0102": {
   "ja": "<$cdef(27)><$bname(32)></color>に　<電気:でんき>を<送:おく>って<br><動:うご>かそう！",
   "en": "Power up the <$cdef(27)><$bname(32)></color> and get it running!",
@@ -923,6 +989,28 @@
   "ko": "<$cdef(27)><fqty(1)><$iname(1396)></color>를 놓아서<br><$cdef(27)><$bname(33)></color>의 전기를 멀리까지 보내자!",
   "zh-Hans": "摆放<$cdef(27)><fqty(1)><$iname(1396)></color>，<br>将<$cdef(27)><$bname(33)></color>的电力送去远方吧！"
  },
+ "SideQuest_Description_0105": {
+  "ja": "<$cdef(27)><$cname(617)></color>を　<見:み>つけて<br><$cdef(27)><$cname(629)></color>のところに　<連:つ>れて<行:い>こう！",
+  "en": "Find <$cdef(27)><$cname(617)></color> and bring them to <$cdef(27)><$cname(629)></color>!",
+  "fr": "Trouvez <$cdef(27)><$cname(617)></color> puis retournez voir <$cdef(27)><$cname(629)> </color>ensemble !",
+  "it": "Trova <$cdef(27)><$cname(617)></color> e portalo da <$cdef(27)><$cname(629)></color>!",
+  "de": "Finde <$cdef(27)><$cname(617)> </color>und bringe es zu <$cdef(27)><$cname(629)></color>.",
+  "es": "Encuentra a <$cdef(27)><$cname(617)> </color>y llévala junto con <$cdef(27)><$cname(629)></color>.",
+  "zh-Hant": "找到<$cdef(27)><$cname(617)></color>，<br>帶他到<$cdef(27)><$cname(629)></color>身邊吧！",
+  "ko": "<$cdef(27)><$cname(617)></color>를 찾아서<br><$cdef(27)><$cname(629)></color>에게 데려가자!",
+  "zh-Hans": "找到<$cdef(27)><$cname(617)></color>，<br>把他带去<$cdef(27)><$cname(629)></color>那里吧！"
+ },
+ "SideQuest_Description_0106": {
+  "ja": "<$cdef(27)><fqty(1)><$iname(2653)></color>を　<作:つく>って<br><$cdef(27)><$cname(629)></color>に　<見:み>せてあげよう！",
+  "en": "Make a <$cdef(27)><fqty(1)><$iname(2653)></color> and show it to <$cdef(27)><$cname(629)></color>!",
+  "fr": "Fabriquez un <$cdef(27)><fqty(1)><$iname(2653)></color> et montrez-le à <$cdef(27)><$cname(629)></color>.",
+  "it": "Crea un <$cdef(27)><fqty(1)><$iname(2653)> </color>e mostralo a <$cdef(27)><$cname(629)></color>!",
+  "de": "Stelle einen <$cdef(27)><fqty(1)><$iname(2653)></color> her und zeige ihn <$cdef(27)><$cname(629)></color>.",
+  "es": "Fabrica un <$cdef(27)><fqty(1)><$iname(2653)> </color>y llévaselo a <$cdef(27)><$cname(629)></color>.",
+  "zh-Hant": "製作<$cdef(27)><fqty(1)><$iname(2653)></color>，<br>給<$cdef(27)><$cname(629)></color>看看吧！",
+  "ko": "<$cdef(27)><fqty(1)><$iname(2653)></color>을 만들어서<br><$cdef(27)><$cname(629)></color>에게 보여 주자!",
+  "zh-Hans": "制作<$cdef(27)><fqty(1)><$iname(2653)></color>，<br>给<$cdef(27)><$cname(629)></color>看看吧！"
+ },
  "SideQuest_Description_0107": {
   "ja": "<火:ひ>の<灯:とも>った　<$cdef(27)><$hatname(153)></color>を<作:つく>って<br><$cdef(27)><$cname;0(229)></color>を　<連:つ>れていこう！",
   "en": "Make a warm and cozy <$cdef(27)><$hatname(153)></color> habitat, then bring <$cdef(27)><$cname;0(229)></color>!",
@@ -944,6 +1032,17 @@
   "zh-Hant": "找出破壞牆壁的方法，<br>和<$cdef(27)><$cname;0(13)></color>一起到牆的另一邊吧！",
   "ko": "벽을 부술 방법을 찾고<br><$cdef(27)><$cname;0(13)></color><ko(4)> 벽 너머로 가자!",
   "zh-Hans": "找出破坏墙壁的方法，<br>和<$cdef(27)><$cname;0(13)></color>一起去墙壁的另一边吧！"
+ },
+ "SideQuest_Description_0109": {
+  "ja": "<$cdef(27)><$cname(216)></color>を　<$cdef(27)><$cname(629)></color>のところに<br><連:つ>れて<来:こ>よう！",
+  "en": "Bring <$cdef(27)><$cname(216)></color> to <$cdef(27)><$cname(629)></color>!",
+  "fr": "Emmenez <$cdef(27)><$cname(216)></color> voir <$cdef(27)><$cname(629)></color>.",
+  "it": "Porta <$cdef(27)><$cname(216)></color> da <$cdef(27)><$cname(629)></color>!",
+  "de": "Bringe <$cdef(27)><$cname(216)> </color>zu <$cdef(27)><$cname(629)></color>.",
+  "es": "Lleva a la <$cdef(27)><$cname(216)></color> a ver a <$cdef(27)><$cname(629)></color>.",
+  "zh-Hant": "帶<$cdef(27)><$cname(216)></color>到<br><$cdef(27)><$cname(629)></color>這裡來吧！",
+  "ko": "<$cdef(27)><$cname(216)></color>를 <$cdef(27)><$cname(629)></color>에게<br>데려오자!",
+  "zh-Hans": "把<$cdef(27)><$cname(216)></color>带来<br><$cdef(27)><$cname(629)></color>这里吧！"
  },
  "SideQuest_Description_0110": {
   "ja": "<$cdef(27)><$cname;0(130)></color>といっしょに<br><灯台:とうだい>の<上:うえ>に<行:い>こう！",
@@ -1033,6 +1132,39 @@
   "ko": "<$cdef(27)>발전 머신</color>이나 특기 <$cdef(27)><$spwname(9)></color>으로<br>전기를 흘려 보내서 <$cdef(27)><fqty(1)><$iname(1325)></color>를 작동시키자!",
   "zh-Hans": "利用<$cdef(27)>发电机</color>或<$cdef(27)><$spwname(9)></color>，<br>给<$cdef(27)><fqty(1)><$iname(1325)></color>通电，使它运作起来吧！"
  },
+ "SideQuest_Description_0118": {
+  "ja": "<$cdef(27)>ベストショット<br>「こぼしちゃっても　あんしん」</color>を<撮:と>ろう！",
+  "en": "Take the <$cdef(27)>“Chillin’ Even When Spillin’!” highlight reel photo</color>!",
+  "fr": "Immortalisez le <$cdef(27)>meilleur moment</color> « <$cdef(27)>Manger en toute propreté !</color> »",
+  "it": "Realizza lo <$cdef(27)>scatto memorabile</color> \"<$cdef(27)>Una pappa a prova di macchia</color>\"!",
+  "de": "Mache den <$cdef(27)>Schnappschuss „Kleckern erlaubt“</color>.",
+  "es": "Saca la <$cdef(27)>foto destacada </color>titulada <$cdef(27)>A prueba de manchas</color>.",
+  "zh-Hant": "拍張<$cdef(27)>最佳瞬間<br>「不小心打翻也很安心」</color>吧！",
+  "ko": "<$cdef(27)>베스트 샷<br>'흘려도 걱정 없지'</color>를 찍자!",
+  "zh-Hans": "拍摄<$cdef(27)>最佳瞬间<br>“弄洒也没关系”</color>吧！"
+ },
+ "SideQuest_Description_0119": {
+  "ja": "<$cdef(27)><$cname(629)></color>と<br><$cdef(27)><fqty(1)><$iname(1302)></color>で　<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>を<作:つく>ろう！",
+  "en": "Use a <$cdef(27)><fqty(1)><$iname(1302)></color> to make <$cdef(27)><fqty(1)><$iname(1993)></color> with <$cdef(27)><$cname(629)> </color>!",
+  "fr": "Préparez un <$cdef(27)><fqty(1)><$iname(1993)></color> dans un <$cdef(27)><fqty(1)><$iname(1302)></color> avec <$cdef(27)><$cname(629)></color> !",
+  "it": "Utilizza il <$cdef(27)><fqty(1)><$iname(1302)></color> con <$cdef(27)><$cname(629)></color> per preparare<br>un <$cdef(27)><fqty(1)><$iname(1993)></color>!",
+  "de": "Bereite zusammen mit <$cdef(27)><$cname(629)> </color>mithilfe eines <$cdef(27)><fqty(1)><$iname(1302)>s </color>einen<br><$cdef(27)><fqty(1)><acc><$iname(1993)></color> zu.",
+  "es": "Prepara un <$cdef(27)><fqty(1)><$iname(1993)> </color>en el <$cdef(27)><fqty(1)><$iname(1302)> </color>con la ayuda<br>de <$cdef(27)><$cname(629)></color>.",
+  "zh-Hant": "與<$cdef(27)><$cname(629)></color><br>用<$cdef(27)><fqty(1)><$iname(1302)></color>製作<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>吧！",
+  "ko": "<$cdef(27)><$cname(629)></color>과<br><$cdef(27)><fqty(1)><$iname(1302)></color>에서 <$cdef(27)><fqty(1)><accclass><$iname(1993)></color>를 만들자!",
+  "zh-Hans": "和<$cdef(27)><$cname(629)></color>一起<br>用<$cdef(27)><fqty(1)><$iname(1302)></color>制作<$cdef(27)><fqty(1)><accclass><$iname(1993)></color>吧！"
+ },
+ "SideQuest_Description_0120": {
+  "ja": "<$cdef(27)><$cname(341)></color>のところまで<br><$cdef(27)><$cname(629)></color>を　<連:つ>れて<行:い>こう！",
+  "en": "Bring <$cdef(27)><$cname(629)></color> to <$cdef(27)><$cname(341)></color>!",
+  "fr": "Emmenez <$cdef(27)><$cname(629)></color> voir le <$cdef(27)><$cname(341)></color>.",
+  "it": "Vai dal <$cdef(27)><$cname(341)></color> assieme a <$cdef(27)><$cname(629)></color>!",
+  "de": "Bringe <$cdef(27)><$cname(629)> </color>zu <$cdef(27)><$cname(341)></color>.",
+  "es": "Lleva a <$cdef(27)><$cname(629)></color> a ver al <$cdef(27)><$cname(341)></color>.",
+  "zh-Hant": "帶<$cdef(27)><$cname(629)></color>到<br><$cdef(27)><$cname(341)></color>身邊吧！",
+  "ko": "<$cdef(27)><$cname(341)></color>에게<br><$cdef(27)><$cname(629)></color>을 데려가자!",
+  "zh-Hans": "把<$cdef(27)><$cname(629)></color>带去<br><$cdef(27)><$cname(341)></color>那里吧！"
+ },
  "SideQuest_Description_0121": {
   "ja": "<$cdef(27)><fqty(1)><$ifull(1322)></color>を　<$cdef(27)><dgt2;0(5)></color>コ　<拾:ひろ>って<br>あたりを　キレイにしよう！",
   "en": "Tidy the area by picking up <$cdef(27)><dgt2;0(5)></color> <$cdef(27)><fqty(2)><$ifull(1322)></color>!",
@@ -1043,6 +1175,17 @@
   "zh-Hant": "撿起<$cdef(27)><dgt2;0(5)></color>個<$cdef(27)><fqty(1)><$ifull(1322)></color>，<br>把周圍變乾淨吧！",
   "ko": "<$cdef(27)><fqty(1)><$ifull(1322)></color> <$cdef(27)><dgt2;0(5)></color>개를 주워서<br>주위를 깨끗하게 만들자!",
   "zh-Hans": "拾取<$cdef(27)><dgt2;0(5)></color>个<$cdef(27)><fqty(1)><$ifull(1322)></color>，<br>让这附近变干净吧！"
+ },
+ "SideQuest_Description_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(421)></color>を<含:ふく>む　<$cdef(27)>３コ<以上:いじょう></color>の<br>アクセサリーを　ポケモンに<着:つ>けてもらおう！",
+  "en": "Have a Pokémon wear <$cdef(27)>at least three</color> accessories, including a<br><$cdef(27)><fqty(1)><$ifull(421)></color>!",
+  "fr": "Faites porter <$cdef(27)>au moins trois accessoires</color>, dont<br>le <$cdef(27)><fqty(1)><$ifull(421)></color>, à un Pokémon !",
+  "it": "Fai indossare il <$cdef(27)><fqty(1)><$ifull(421)></color> e <$cdef(27)>altri due </color>accessori<br>a un Pokémon!",
+  "de": "Gib einem Pokémon <$cdef(27)>mindestens drei</color> Accessoires zum Tragen,<br>darunter den <$cdef(27)><fqty(1)><$ifull(421)></color>.",
+  "es": "Ponle <$cdef(27)>3 o más accesorios </color>a un mismo Pokémon, incluido<br>un <$cdef(27)><fqty(1)><$ifull(421)></color>.",
+  "zh-Hant": "讓寶可夢戴上包含<$cdef(27)><fqty(1)><$ifull(421)><br></color>在內的<$cdef(27)>3個以上</color>的飾品吧！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(421)></color>을 포함한 <$cdef(27)>3개 이상</color>의<br>액세서리를 포켓몬에게 착용시키자!",
+  "zh-Hans": "让宝可梦戴上包含<$cdef(27)><fqty(1)><$ifull(421)></color>在内的<br><$cdef(27)>3个以上</color>的饰品吧！"
  },
  "SideQuest_Description_0123": {
   "ja": "<$cdef(27)><$cname;0(107)></color>のすみかの<近:ちか>くに<br><$cdef(27)><$iname;1(1541)></color>を<置:お>こう！",
@@ -1066,6 +1209,17 @@
   "ko": "<$cdef(27)><$cname;0(170)></color><ko(4)> 함께<br><$cdef(27)>샐러드</color>를 만들어 먹자!",
   "zh-Hans": "和<$cdef(27)><$cname;0(170)></color>一起制作<$cdef(27)>沙拉</color>，<br>然后享用吧！"
  },
+ "SideQuest_Description_0125": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(494)></color>を<含:ふく>む　<$cdef(27)>２つ<以上:いじょう></color>の<br>アクセサリーを　<着:つ>けてもらおう！",
+  "en": "Have Professor Tangrowth wear <$cdef(27)>at least two</color> accessories, including a<br><$cdef(27)><fqty(1)><$ifull(494)></color>!",
+  "fr": "Faites porter <$cdef(27)>au moins deux accessoires</color>, dont<br>les <$cdef(27)><fqty(1)><$ifull(494)></color>, au <$cdef(27)>Professeur Bouldeneu</color> !",
+  "it": "Fai indossare le <$cdef(27)><fqty(1)><$ifull(494)></color> e <$cdef(27)>un altro </color>accessorio<br>al Professore!",
+  "de": "Gib Professor Tangoloss <$cdef(27)>mindestens zwei</color> Accessoires zum Tragen,<br>darunter das <$cdef(27)><fqty(1)><$ifull(494)></color>.",
+  "es": "Ponle <$cdef(27)>2 o más accesorios</color> al <$cdef(27)>Profesor Tangrowth</color>, incluido<br>un <$cdef(27)><fqty(1)><$ifull(494)></color>.",
+  "zh-Hant": "讓巨蔓藤博士戴上包含<$cdef(27)><fqty(1)><$ifull(494)><br></color>在內的<$cdef(27)>2個以上</color>的飾品吧！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(494)></color>를 포함하여 <$cdef(27)>2개 이상</color>의<br>액세서리를 착용시키자!",
+  "zh-Hans": "让宝可梦戴上包含<$cdef(27)><fqty(1)><$ifull(494)></color>在内的<br><$cdef(27)>2个以上</color>的饰品！"
+ },
  "SideQuest_Description_0126": {
   "ja": "<壊:こわ>れたプールを<直:なお>して<br><水:みず>をためよう！",
   "en": "Fix the broken pool and fill it with water!",
@@ -1076,6 +1230,17 @@
   "zh-Hant": "修復毀壞的泳池，<br>在裡面蓄水吧！",
   "ko": "파손된 수영장을 고쳐서<br>물을 채우자!",
   "zh-Hans": "修好损坏的泳池并蓄水！"
+ },
+ "SideQuest_Description_0127": {
+  "ja": "<$cdef(27)>さつえいステージ</color>の　カメラマークで<br><三人:さんにん>に　モデルをお<願:ねが>いしよう！",
+  "en": "Interact with the camera icon on a <$cdef(27)>snapshot stage</color> to ask the three<br>Pokémon to model for you!",
+  "fr": "Demandez aux trois Pokémon de poser pour vous à l'aide<br>de l'icône d'appareil photo de la <$cdef(27)>scène de photographie</color> !",
+  "it": "Esamina il simbolo della fotocamera del <$cdef(27)>palco fotografico</color><br>e chiedi ai tre Pokémon di farti da modelli!",
+  "de": "Untersuche das Kamerasymbol auf der <$cdef(27)>Fotobühne</color>,<br>um die drei Pokémon als Modell auszuwählen.",
+  "es": "Interactúa con el icono de cámara del <$cdef(27)>escenario para fotos </color>para<br>asignar a los tres Pokémon como modelos.",
+  "zh-Hant": "透過<$cdef(27)>拍攝舞台</color>的相機標誌，<br>拜託三隻寶可夢當模特兒吧！",
+  "ko": "<$cdef(27)>촬영 스테이지</color>의 카메라 마크를 통해<br>셋에게 모델을 부탁하자!",
+  "zh-Hans": "在<$cdef(27)>拍摄舞台</color>的相机标志处<br>邀请三只宝可梦当模特吧！"
  },
  "SideQuest_Description_0128": {
   "ja": "80コのドロ<汚:よご>れを　<落:お>として<br><街:まち>をキレイにしよう！",

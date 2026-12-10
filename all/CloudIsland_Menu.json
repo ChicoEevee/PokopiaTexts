@@ -86,5 +86,60 @@
   "zh-Hant": "雲島的設定",
   "ko": "클라우드섬 설정",
   "zh-Hans": "云岛设置"
+ },
+ "CloudIsland_Menu_0010": {
+  "ja": "きまった島から作る",
+  "en": "Generate a preset island",
+  "fr": "Générer l'Île-Nuage à partir d'un modèle existant",
+  "it": "Genera da un modello predefinito",
+  "de": "Mit einer Vorlage erstellen",
+  "es": "Generar usando una plantilla",
+  "zh-Hant": "用固定的島打造",
+  "ko": "템플릿 섬으로 만들기",
+  "zh-Hans": "用固定的岛创建"
+ },
+ "CloudIsland_Menu_0011": {
+  "ja": "クラウド島<dgt1;0(lnum1)>の設定",
+  "en": "Cloud Island #<dgt1;0(lnum1)> Settings",
+  "fr": "Paramètres de l'Île-Nuage nº <dgt1;0(lnum1)>",
+  "it": "Opzioni dell'Isola Nebula <dgt1;0(lnum1)>",
+  "de": "Einstellungen für Online-Insel <dgt1;0(lnum1)>",
+  "es": "Ajustes de la Isla Nube <dgt1;0(lnum1)>",
+  "zh-Hant": "雲島<dgt1;0(lnum1)>的設定",
+  "ko": "클라우드섬 <dgt1;0(lnum1)> 설정",
+  "zh-Hans": "云岛<dgt1;0(lnum1)>设置"
+ },
+ "CloudIsland_Menu_0012": {
+  "ja": "<$strsname;0(lstr1,lnum1)>の設定",
+  "en": "<$strsname;0(lstr1,lnum1)> Settings",
+  "fr": "Paramètres <frdedef;0()><$strsname;0(lstr1,lnum1)>",
+  "it": "Opzioni <itdi;0()><$strsname;0(lstr1,lnum1)>",
+  "de": "<$strsname;0(lstr1,lnum1)>-Einstellungen",
+  "es": "Ajustes de <$strsname;0(lstr1,lnum1)>",
+  "zh-Hant": "<$strsname;0(lstr1,lnum1)>的設定",
+  "ko": "<$strsname;0(lstr1,lnum1)> 설정",
+  "zh-Hans": "<$strsname;0(lstr1,lnum1)>设置"
+ },
+ "CloudIsland_Menu_0013": {
+  "ja": "クラウド島<dgt1;0(lnum1)>",
+  "en": "Cloud Island #<dgt1;0(lnum1)>",
+  "fr": "Île-Nuage nº <dgt1;0(lnum1)>",
+  "it": "Isola Nebula <dgt1;0(lnum1)>",
+  "de": "Online-Insel <dgt1;0(lnum1)>",
+  "es": "Isla Nube <dgt1;0(lnum1)>",
+  "zh-Hant": "雲島<dgt1;0(lnum1)>",
+  "ko": "클라우드섬 <dgt1;0(lnum1)>",
+  "zh-Hans": "云岛<dgt1;0(lnum1)>"
+ },
+ "CloudIsland_Menu_0014": {
+  "ja": "<$strsname;0(lstr1,lnum1)>",
+  "en": "<$strsname;0(lstr1,lnum1)>",
+  "fr": "<$strsname;0(lstr1,lnum1)>",
+  "it": "<$strsname;0(lstr1,lnum1)>",
+  "de": "<$strsname;0(lstr1,lnum1)>",
+  "es": "<$strsname;0(lstr1,lnum1)>",
+  "zh-Hant": "<$strsname;0(lstr1,lnum1)>",
+  "ko": "<$strsname;0(lstr1,lnum1)>",
+  "zh-Hans": "<$strsname;0(lstr1,lnum1)>"
  }
 }

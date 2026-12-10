@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "それでは　<良:よ>き<$cdef(27)>ポケライフ</color>を！",
  "PokemonCenter_Dialogue_0023": "この<$cdef(27)><fqty(1)><$ifull(2045)></color>には<br><持:も>ちものを　<入:い>れることができます",
  "PokemonCenter_Dialogue_0024": "<好:す>きな<場所:ばしょ>に<置:お>いて　<持:も>ちきれないものを<br>しまっておきましょう！",
- "PokemonCenter_Dialogue_0030": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　すでに<$cdef(27)>CD</color>が<入:はい>っている<br><持:も>っている<$cdef(27)>CD</color>と　<入:い>れかえようかな？",
- "PokemonCenter_Dialogue_0031": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　<$cdef(27)>CD</color>が<入:はい>っていない<br><$cdef(27)>CD</color>を<入:い>れよう",
- "PokemonCenter_Dialogue_0032": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　<$cdef(27)>CD</color>が<入:はい>っている",
+ "PokemonCenter_Dialogue_0030": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っている<br><持:も>っている<$cdef(27)>CD</color>と　<入:い>れかえようかな？",
+ "PokemonCenter_Dialogue_0031": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っていない<br><$cdef(27)>CD</color>を<入:い>れよう",
+ "PokemonCenter_Dialogue_0032": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っている",
  "PokemonCenter_Dialogue_0038": "<$cdef(27)>パソコン</color>に<回収:かいしゅう>された　<持:も>ちものを<br><受:う>け<取:と>った！",
  "PokemonCenter_Dialogue_0039": "<$cdef(27)>パソコン</color>に<回収:かいしゅう>された　<持:も>ちものは<br><wowner;0>に　<引:ひ>き<取:と>られたようだ",
  "PokemonCenter_Dialogue_0045": "この<$cdef(27)><fqty(1)><$ifull(1471)></color>は<br><離:はな>れた<場所:ばしょ>にいるポケモンを　<確認:かくにん>するための<slide><br>カメラです",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "いろいろなアイテムの　<材料:ざいりょう>になるので<br><$cdef(27)>ショップ</color>などで　<見:み>かけたら<slide><br>ぜひ　<手:て>に<入:い>れましょう！",
  "PokemonCenter_Dialogue_0087": "これは･･･　だれかが<描:か>いた<br>オタカラの<地図:ちず>のようですね！",
  "PokemonCenter_Dialogue_0088": "<地図:ちず>が<示:しめ>す<場所:ばしょ>に　<向:む>かい<br><$cdef(27)><fqty(1)><$ifull(2793)></color>で<slide><br>オタカラを　<探:さが>してみましょう！",
- "PokemonCenter_Dialogue_0089": "<手:て>に<入:い>れた　<地図:ちず>は<br><$cdef(27)>コレクション（うみぞこ）</color>の<$cdef(27)>ニンゲンのきろく</color>で<slide><br>いつでも　<見返:みかえ>せますよ"
+ "PokemonCenter_Dialogue_0089": "<手:て>に<入:い>れた　<地図:ちず>は<br><$cdef(27)>コレクション（ブクブク）</color>の<$cdef(27)>ニンゲンのきろく</color>で<slide><br>いつでも　<見返:みかえ>せますよ",
+ "PokemonCenter_Dialogue_0090": "アクセサリーを　<拾:ひろ>ったあなたに<br>ここで　ワンポイントアドバイスー！",
+ "PokemonCenter_Dialogue_0091": "この<$cdef(27)><$islandname;0(9)></color>では<br>アクセサリーが　たくさん<手:て>に<入:はい>りますが･･･",
+ "PokemonCenter_Dialogue_0092": "<$cdef(27)><$cname(74)></color>は　アクセサリーを<持:も>っていなくても<br>それを<身:み>につけた<姿:すがた>に　<$cdef(27)>へんしん</color>できます<clear><br><衣装:いしょう>を<変:か>えるときと　<同:おな>じように<br><鏡:かがみ>の<前:まえ>で　<姿:すがた>を<変:か>えてみましょう！",
+ "PokemonCenter_Dialogue_0093": "オシャレを<楽:たの>しんでいる　あなたに<br>ここで　ワンポイントアドバイスー！<clear><br>アクセサリーを<着:つ>けたポケモンに　<近:ちか>づいて<br><$keyicon(153)>を<押:お>すと　アクセサリーを<外:はず>すことができます<clear><br>ポケモンたちの　アクセサリーを<着:つ>け<外:はず>しして<br><最高:さいこう>のコーデを　<見:み>つけちゃいましょう！"
 }

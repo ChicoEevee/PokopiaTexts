@@ -39,6 +39,7 @@
  "MainQuest_Description_0038": "<$cdef(27)>せいかつ<必需:ひつじゅ><品:ひん></color>　を<集:あつ>めよう！",
  "MainQuest_Description_0039": "<$cdef(27)><写真:しゃしん></color>をさつえいしよう！",
  "MainQuest_Description_0040": "<$cdef(27)>クラッカー</color>を　<用意:ようい>しよう！",
+ "MainQuest_Description_0042": "<$cdef(27)><$cname(629)></color>のお<願:ねが>いごとを<br><叶:かな>えてあげよう！",
  "MainQuest_Description_0045": "<$cdef(27)><$cname(562)></color>が<置:お>いた　<$cdef(27)>けんちくキット</color>で<br>キレイな<建物:たてもの>を　<$cdef(27)><$spwname(1)></color>しよう！",
  "MainQuest_Description_0046": "ポケモンたちのすみかの　<環境:かんきょう>をととのえて<br><$cdef(27)><環境:かんきょう>レベル</color>を　<$cdef(27)>レベル５</color>にしよう！",
  "MainQuest_Description_0047": "<$cdef(27)><fqty(1)><$iname(326)></color>を　<$cdef(27)>ショップ</color>で<買:か>って<br><$cdef(27)>ポケモンセンター</color>を　<建:た>て<直:なお>そう！"

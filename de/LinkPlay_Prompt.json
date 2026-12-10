@@ -1,4 +1,8 @@
 {
  "LinkPlay_Prompt_0001": "Was möchtest du tun?",
- "LinkPlay_Prompt_0002": "Möchtest du einen Zaubercode eingeben?"
+ "LinkPlay_Prompt_0002": "Möchtest du einen Zaubercode eingeben?",
+ "LinkPlay_Prompt_0003": "Welches Feld möchtest du verwenden?",
+ "LinkPlay_Prompt_0004": "Wie möchtest du die Insel erstellen?",
+ "LinkPlay_Prompt_0005": "Wähle eine Größe aus.",
+ "LinkPlay_Prompt_0006": "Wähle eine Insel aus."
 }

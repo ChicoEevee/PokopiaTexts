@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>あ　よかったねー！<br>ねえねえ　さっきなんて<言:い>ってたの？",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>ほっぺに　きのみ　<詰:つ>めこみすぎたから<br><助:たす>けてって<言:い>ってたの～！",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>そっか～･･･<br>ま･･･だいたい　<合:あ>ってたね！",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)><合:あ>ってない～！！"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)><合:あ>ってない～！！",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>ねえ　<$cdef(27)>デリバード</color><br><食:た>べ<物:もの>を<見:み>つけるコツ　<教:おし>えてくれない～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>いつも　たくさん<見:み>つけてるでしょ？",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>え～？　コツなんて　<別:べつ>にないよ～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>お<腹:なか>すいてるコがいたら　<分:わ>けてあげたいから<br>いつも<気:き>にして　<探:さが>してるだけだよー！",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>なるほど～<br>その<気持:きも>ちが　<大事:だいじ>なのかも～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>でもさ　<誰:だれ>かのために<br>そんなに　がんばるの　<大変:たいへん>じゃない？",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>ぜんぜん！<br>みんなにお<礼:れい>を　<言:い>ってもらえたら<slide><br><$voicel(2,10)><$emotion(2,39)><楽:たの>しいし　うれしいもん！",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>あ　それは　わかるかも～<clear><br><$voicel(1,5)><$motion(1,805)><$pkkindfp;0(1)>も　よく<頼:たの>まれて<br>みんなを　<運:はこ>んであげたりするんだけど<slide><br><$voicel(1,8)><$comeff(1,10)>「ありがとう」って　<言:い>ってもらえたら<slide><br><$voicel(1,10)><$emotion(1,8)>がんばってよかったー　ってなるよ～",
+ "PokemonChat_Pair10_0385": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>おんなじだねー！<br>あ　そうだ！<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>も<br>よく　<他:ほか>の<子:こ>のお<手伝:てつだ>いしてるよね？",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>どう～？<br><$cdef(27)><pname;0></color>も　やっぱり　<楽:たの>しい～？",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)><喜:よろこ>んでもらえると　<達成感:たっせいかん>　あるよねー！<br>ふふ　おそろい！",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>あはは～　そりゃそうだよね～<br>でも　お<礼:れい>を<言:い>われると<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>ツカレも　<吹:ふ>っ<飛:と>んじゃうなあ",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br><$pkkindfp;1(2)>たち　お<手伝:てつだ>い　<大好:だいす>きトリオだね～",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>ね～　これからも　お<手伝:てつだ>いして<br><周:まわ>りを　ありがとうで　いっぱいにしようね～"
 }

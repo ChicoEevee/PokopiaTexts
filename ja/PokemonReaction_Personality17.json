@@ -31,5 +31,7 @@
  "PokemonReaction_Personality17_0109": "･･･",
  "PokemonReaction_Personality17_0111": "いいところじゃのう！",
  "PokemonReaction_Personality17_0113": "がんばったかいが　あったのう",
- "PokemonReaction_Personality17_0117": "<$cdef(27)><$ifull;0(lnum1)></color>じゃな！"
+ "PokemonReaction_Personality17_0117": "<$cdef(27)><$ifull;0(lnum1)></color>じゃな！",
+ "PokemonReaction_Personality17_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>じゃのう",
+ "PokemonReaction_Personality17_0124": "わかったぞ"
 }

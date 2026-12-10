@@ -8,5 +8,9 @@
  "Professor_Research_0006": "<$voicel(1,5)><$motion(1,666)>흠... 흠흠...<br>조금 더 카메라에서 떨어뜨려 주게나... 그렇지.",
  "Professor_Research_0007": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>아하, 알겠네!<br>전부 인간이 쓰던 도구일세!",
  "Professor_Research_0008": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만<br>그런 걸 좋아하는 포켓몬도 있을 것이네.",
- "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>크기가 작으니 <$cdef(27)><fqty(1)><$ifull(1832)></color>에 넣어<br>장식해 보는 것도 즐거울 것 같구먼!"
+ "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>크기가 작으니 <$cdef(27)><fqty(1)><$ifull(1832)></color>에 넣어<br>장식해 보는 것도 즐거울 것 같구먼!",
+ "Professor_Research_0010": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+ "Professor_Research_0011": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+ "Professor_Research_0012": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+ "Professor_Research_0013": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네."
 }

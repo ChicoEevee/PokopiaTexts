@@ -7,5 +7,6 @@
  "PokemonRequest_Type_0017": "把<$cdef(27)><$iname;0(lnum1)><br></color>摆放在住处附近吧！",
  "PokemonRequest_Type_0018": "将<$cdef(27)><$cname;1(lnum2)></color>带去<br><$cdef(27)><$cname;0(lnum1)></color>身边吧！",
  "PokemonRequest_Type_0019": "拍摄与<$cdef(27)><$cname;0(lnum1)></color>的合照吧！",
+ "PokemonRequest_Type_0030": "让符合潮流的宝可梦们来当模特，<br>在<$cdef(27)>拍摄舞台</color>上拍出<$cdef(27)>靓照</color>吧！",
  "PokemonRequest_Type_0050": "试着和<$cdef(27)><$cname;0(lnum1)></color>搭话吧！"
 }

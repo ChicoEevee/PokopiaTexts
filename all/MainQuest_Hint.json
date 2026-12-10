@@ -23,7 +23,7 @@
  },
  "MainQuest_Hint_0003": {
   "ja": "<$cdef(27)><$cname;0(37)></color>に100<点:てん>の　あくびをさせるんじゃ<br>まずはここらが　うるおわんことにはなあ",
-  "en": "We need <$cdef(27)><$cname;0(37)></color> give us a 100-point yawn!<br>Let’s start by raising the humidity around here.",
+  "en": "We need <$cdef(27)><$cname;0(37)></color> to give us a 100-point yawn!<br>Let’s start by raising the humidity around here.",
   "fr": "Pour que <$cdef(27)><$cname;0(37)></color> pousse un bâillement<br>à 100 points, il faut d'abord bien humidifier la zone.",
   "it": "Ci vuole uno sbadiglio di <$cdef(27)><$cname;0(37)></color> da 100 punti!<br>Prima però bisogna aumentare l'umidità in zona.",
   "de": "<oneline>Erhöhe die Feuchtigkeit in der Umgebung, damit<br><$cdef(27)><$cname;0(37)></color><slide><br>ein erstklassiges Gähnen ausführen kann.",
@@ -438,6 +438,17 @@
   "zh-Hant": "那棟滿是沙子的建築，<br>實在令我在意哪……",
   "ko": "저 모래투성이 건물이<br>아무래도 신경 쓰인다네...",
   "zh-Hans": "那栋满是沙子的建筑，<br>实在是让我很在意啊……"
+ },
+ "MainQuest_Hint_0042": {
+  "ja": "<$cdef(27)><$cname(341)></color>にも<br>オシャレして<欲:ほ>しいし！",
+  "en": "I want <$cdef(27)><$cname(341)></color> to have fun with fashion,<br>too, y’know?!",
+  "fr": "J'aimerais que le <$cdef(27)><$cname(341)> </color>réalise à quel<br>point c'est fun d'être à la mode !",
+  "it": "Cioè, dai, anche il <$cdef(27)><$cname(341)> </color>deve mettersi<br>tutto in tiro!",
+  "de": "Ich möchte, dass <$cdef(27)><$cname(341)><br></color>auch stylish wird!",
+  "es": "¡Quiero ver al <$cdef(27)><$cname(341)> </color>en plan fashion!",
+  "zh-Hant": "我希望<$cdef(27)><$cname(341)></color>也<br>打扮得很時尚！",
+  "ko": "<$cdef(27)><$cname(341)></color>도<br>꾸며 봤으면 좋겠당!",
+  "zh-Hans": "我想让<$cdef(27)><$cname(341)></color>也<br>打扮得时尚一些！"
  },
  "MainQuest_Hint_0045": {
   "ja": "<材料:ざいりょう>があつまったら　みんなを<br>ここに　<連:つ>れてきて！",

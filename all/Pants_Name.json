@@ -449,5 +449,60 @@
   "zh-Hant": "運動員下裝",
   "ko": "애슬리트 하의",
   "zh-Hans": "运动员下装"
+ },
+ "Pants_Name_0042": {
+  "ja": "おちついたボトムス",
+  "en": "Calm pants",
+  "fr": "Pantalon calme",
+  "it": "Pantaloni calmi",
+  "de": "Ruhige Hose",
+  "es": "pantalón calmado",
+  "zh-Hant": "沉穩下裝",
+  "ko": "차분한 하의",
+  "zh-Hans": "沉稳下装"
+ },
+ "Pants_Name_0043": {
+  "ja": "ハイセンスなボトムス",
+  "en": "Serene pants",
+  "fr": "Pantalon serein",
+  "it": "Pantaloni sereni",
+  "de": "Stylishe Hose",
+  "es": "pantalón sereno",
+  "zh-Hant": "高品味下裝",
+  "ko": "세련된 하의",
+  "zh-Hans": "高品位下装"
+ },
+ "Pants_Name_0044": {
+  "ja": "おしとやかなボトムス",
+  "en": "Graceful pants",
+  "fr": "Pantalon gracieux",
+  "it": "Pantaloni compostezza",
+  "de": "Anmutige Hose",
+  "es": "pantalón primoroso",
+  "zh-Hant": "淑女下裝",
+  "ko": "단아한 하의",
+  "zh-Hans": "淑雅下装"
+ },
+ "Pants_Name_0045": {
+  "ja": "ブッこわしボトムス",
+  "en": "Beatdown pants",
+  "fr": "Pantalon rebelle",
+  "it": "Pantaloni spietati",
+  "de": "Gnadenlose Hose",
+  "es": "pantalón de amo del cotarro",
+  "zh-Hant": "破壞下裝",
+  "ko": "박살 하의",
+  "zh-Hans": "破坏下装"
+ },
+ "Pants_Name_0046": {
+  "ja": "めんせつかんのボトムス",
+  "en": "Interviewer pants",
+  "fr": "Pantalon de responsable d'examen",
+  "it": "Pantaloni esaminatrice",
+  "de": "Prüfungs-Hose",
+  "es": "pantalón de entrevistadora",
+  "zh-Hant": "面試官下裝",
+  "ko": "면접관 하의",
+  "zh-Hans": "面试官下装"
  }
 }

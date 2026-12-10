@@ -42,6 +42,7 @@
  "ItemTag_Name_0044": "鋼骨",
  "ItemTag_Name_0045": "<fqty(1)><$iname(1463)>",
  "ItemTag_Name_0046": "盤中的食物",
+ "ItemTag_Name_0047": "電視",
  "ItemTag_Name_0048": "音符墊（全部）",
  "ItemTag_Name_0049": "<fqty(1)><$iname(1375)>",
  "ItemTag_Name_0050": "<fqty(1)><$iname(1371)>",
@@ -72,5 +73,7 @@
  "ItemTag_Name_0076": "溫泉",
  "ItemTag_Name_0077": "熔岩",
  "ItemTag_Name_0078": "<fqty(1)><$iname(441)>",
- "ItemTag_Name_0079": "茶具組（全部）"
+ "ItemTag_Name_0079": "茶具組（全部）",
+ "ItemTag_Name_0080": "<fqty(1)><$iname(2485)>",
+ "ItemTag_Name_0081": "<fqty(1)><$iname(2655)>"
 }

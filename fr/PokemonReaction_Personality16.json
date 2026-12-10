@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "Mon imagination me joue des tours.",
  "PokemonReaction_Personality16_0116": "Quel étrange bruit...",
  "PokemonReaction_Personality16_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
- "PokemonReaction_Personality16_0119": "Je préconise l'utilisation d'<$cdef(27)>écume</color> au préalable."
+ "PokemonReaction_Personality16_0119": "Je préconise l'utilisation d'<$cdef(27)>écume</color> au préalable.",
+ "PokemonReaction_Personality16_0120": "Tes photos... Les as-tu fait évaluer ?",
+ "PokemonReaction_Personality16_0122": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color>. Cela me plaît.",
+ "PokemonReaction_Personality16_0124": "Compris."
 }

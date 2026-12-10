@@ -361,5 +361,60 @@
   "zh-Hant": "運動員鞋子",
   "ko": "애슬리트 신발",
   "zh-Hans": "运动员鞋子"
+ },
+ "Shoes_Name_0034": {
+  "ja": "おちついたブーツ",
+  "en": "Calm boots",
+  "fr": "Bottes calmes",
+  "it": "Stivali calmi",
+  "de": "Ruhige Schuhe",
+  "es": "botas calmadas",
+  "zh-Hant": "沉穩靴子",
+  "ko": "차분한 부츠",
+  "zh-Hans": "沉稳靴子"
+ },
+ "Shoes_Name_0035": {
+  "ja": "ハイセンスなスニーカー",
+  "en": "Serene sneakers",
+  "fr": "Baskets sereines",
+  "it": "Scarpe da tennis serene",
+  "de": "Stylishe Schuhe",
+  "es": "zapatillas serenas",
+  "zh-Hant": "高品味運動鞋",
+  "ko": "세련된 스니커즈",
+  "zh-Hans": "高品位运动鞋"
+ },
+ "Shoes_Name_0036": {
+  "ja": "おしとやかなぞうり",
+  "en": "Graceful sandals",
+  "fr": "Sandales gracieuses",
+  "it": "Sandali compostezza",
+  "de": "Anmutige Sandalen",
+  "es": "sandalias primorosas",
+  "zh-Hant": "淑女草履",
+  "ko": "단아한 샌들",
+  "zh-Hans": "淑雅草鞋"
+ },
+ "Shoes_Name_0037": {
+  "ja": "ブッこわしスニーカー",
+  "en": "Beatdown sneakers",
+  "fr": "Baskets rebelles",
+  "it": "Scarpe da tennis spietate",
+  "de": "Gnadenlose Schuhe",
+  "es": "zapatillas de amo del cotarro",
+  "zh-Hant": "破壞運動鞋",
+  "ko": "박살 스니커즈",
+  "zh-Hans": "破坏运动鞋"
+ },
+ "Shoes_Name_0038": {
+  "ja": "めんせつかんのブーツ",
+  "en": "Interviewer boots",
+  "fr": "Bottes de responsable d'examen",
+  "it": "Stivaletti esaminatrice",
+  "de": "Prüfungs-Schuhe",
+  "es": "botas de entrevistadora",
+  "zh-Hant": "面試官靴子",
+  "ko": "면접관 부츠",
+  "zh-Hans": "面试官靴子"
  }
 }

@@ -1771,15 +1771,15 @@
   "zh-Hans": "<$facial(2,9)><$comeff(1,10)><$motionoff(1,804)><$facial(1,1)><$voicel(1,7)>就算是最后一名，你也不气馁地练习，<br>真了不起！你要更有自信一点～"
  },
  "PokemonChat_Pair14_0304": {
-  "ja": "<$emotion(2,178)><$voicel(2,1)>そう･･･なのかな<br>でも　<勝:か>てる<気:き>しないよ･･･",
-  "en": "<$emotion(2,178)><$voicel(2,1)>You... You really think so? But I don’t think I can win.",
-  "fr": "<$emotion(2,178)><$voicel(2,1)>Peut-être...<br>Mais j'ai l'impression que j'arriverai jamais à gagner...",
-  "it": "<$emotion(2,178)><$voicel(2,1)>Tu dici...? Però... mi sa che non vincerò comunque...",
-  "de": "<$emotion(2,178)><$voicel(2,1)>Meinst du...? Aber ich glaub nicht, dass ich irgendwann<br>gegen die anderen gewinnen kann...",
-  "es": "<$emotion(2,178)><$voicel(2,1)>¿Tú crees? N-no sé yo si lograré ganar algún día...",
-  "zh-Hant": "<$emotion(2,178)><$voicel(2,1)>是這樣……嗎？<br>可是，我覺得贏不了……",
-  "ko": "<$emotion(2,178)><$voicel(2,1)>그런...가...<br>하지만 못 이길 것 같아...",
-  "zh-Hans": "<$emotion(2,178)><$voicel(2,1)>是这样吗……？<br>但我觉得赢不了……"
+  "ja": "<$emotion(2,1745)><$voicel(2,1)>そう･･･なのかな<br>でも　<勝:か>てる<気:き>しないよ･･･",
+  "en": "<$emotion(2,1745)><$voicel(2,1)>You... You really think so? But I don’t think I can win.",
+  "fr": "<$emotion(2,1745)><$voicel(2,1)>Peut-être...<br>Mais j'ai l'impression que j'arriverai jamais à gagner...",
+  "it": "<$emotion(2,1745)><$voicel(2,1)>Tu dici...? Però... mi sa che non vincerò comunque...",
+  "de": "<$emotion(2,1745)><$voicel(2,1)>Meinst du...? Aber ich glaub nicht, dass ich irgendwann<br>gegen die anderen gewinnen kann...",
+  "es": "<$emotion(2,1745)><$voicel(2,1)>¿Tú crees? N-no sé yo si lograré ganar algún día...",
+  "zh-Hant": "<$emotion(2,1745)><$voicel(2,1)>是這樣……嗎？<br>可是，我覺得贏不了……",
+  "ko": "<$emotion(2,1745)><$voicel(2,1)>그런...가...<br>하지만 못 이길 것 같아...",
+  "zh-Hans": "<$emotion(2,1745)><$voicel(2,1)>是这样吗……？<br>但我觉得赢不了……"
  },
  "PokemonChat_Pair14_0305": {
   "ja": "<$comeff(1,17)><$motion(1,807)><$facial(1,14)><$voicel(1,5)><仕方:しかた>ないわねえ<br><$pkkindfp;0(1)>が<自信:じしん>をつけさせてあげるわ！<slide><br><$motion(1,816)><$comeff(1,21)><$facial(1,1)><$voicel(1,8)>ほら　<$pkkindfp;1(1)>のカラダの<模様:もよう>を　<見:み>てごらん<clear><br><$emotion(1,55)><$voicel(1,3)>はい　あなたは　だんだん<br><足:あし>がはやくな～る　はやくな～る･･･",

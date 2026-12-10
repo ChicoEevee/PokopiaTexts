@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "哎呀……！",
  "PokemonReaction_Personality18_0112": "<$etpkkindfp;0(lnum1)>希望是在別的地方……",
  "PokemonReaction_Personality18_0113": "請別客氣，歡迎再添喔。",
- "PokemonReaction_Personality18_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>呢！"
+ "PokemonReaction_Personality18_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>呢！",
+ "PokemonReaction_Personality18_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呢。",
+ "PokemonReaction_Personality18_0124": "<$etpkkindfp;0(lnum1)>明白了。"
 }

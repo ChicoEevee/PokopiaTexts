@@ -108,5 +108,49 @@
   "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因為是小東西，放進<$cdef(27)><fqty(1)><$ifull(1832)></color>裡展示<br>說不定也很有趣哪！",
   "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>크기가 작으니 <$cdef(27)><fqty(1)><$ifull(1832)></color>에 넣어<br>장식해 보는 것도 즐거울 것 같구먼!",
   "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因为是小件的东西，所以放进<$cdef(27)><fqty(1)><$ifull(1832)></color>里<br>装饰起来应该也挺有趣的！"
+ },
+ "Professor_Research_0010": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I haven’t the foggiest idea how to use these...but perhaps<br>they have something to do with fashion?<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>They might look rather striking in photos!",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne saurais dire à quoi tout cela sert, mais une chose est<br>sûre, cela ne manque pas d'élégance.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Tu devrais pouvoir t'en servir pour prendre de belles<br>photos !",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del loro utilizzo, ma suppongo<br>che siano dei reperti alquanto stilosi.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Meinereiner weiß auch nicht, was man damit anfängt...<br>Aber vermutlich handelt es sich um etwas Modisches.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Ich glaube, es würde sich gut auf diesen Fotos machen,<br>die so im Trend sind.",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirven...<br>Por su aspecto, igual guardan relación con el concepto<slide><br>denominado como \"moda\".<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Yo diría que podrían quedar muy bien en las fotografías.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我也不清楚它的用途……<br>但这或许是件时髦的东西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>看上去感觉能拍出很棒的照片。"
+ },
+ "Professor_Research_0011": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I haven’t the foggiest idea how to use these...but perhaps<br>they have something to do with fashion?<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>They might look rather striking in photos!",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne saurais dire à quoi tout cela sert, mais une chose est<br>sûre, cela ne manque pas d'élégance.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Tu devrais pouvoir t'en servir pour prendre de belles<br>photos !",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del loro utilizzo, ma suppongo<br>che siano dei reperti alquanto stilosi.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Meinereiner weiß auch nicht, was man damit anfängt...<br>Aber vermutlich handelt es sich um etwas Modisches.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Ich glaube, es würde sich gut auf diesen Fotos machen,<br>die so im Trend sind.",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirven...<br>Por su aspecto, igual guardan relación con el concepto<slide><br>denominado como \"moda\".<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Yo diría que podrían quedar muy bien en las fotografías.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我也不清楚它的用途……<br>但这或许是件时髦的东西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>看上去感觉能拍出很棒的照片。"
+ },
+ "Professor_Research_0012": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I haven’t the foggiest idea how to use this...but perhaps<br>it has something to do with fashion?<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>It might look rather striking in photos!",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne saurais dire à quoi cela sert, mais une chose est<br>sûre, cela ne manque pas d'élégance.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Tu devrais pouvoir t'en servir pour prendre de belles<br>photos !",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del suo utilizzo, ma suppongo<br>che sia un reperto alquanto stiloso.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Meinereiner weiß auch nicht, was man damit anfängt...<br>Aber vermutlich handelt es sich um etwas Modisches.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Ich glaube, es würde sich gut auf diesen Fotos machen,<br>die so im Trend sind.",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirve...<br>Por su aspecto, igual guarda relación con el concepto<slide><br>denominado como \"moda\".<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Yo diría que podría quedar muy bien en las fotografías.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我也不清楚它的用途……<br>但这或许是件时髦的东西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>看上去感觉能拍出很棒的照片。"
+ },
+ "Professor_Research_0013": {
+  "ja": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+  "en": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>I haven’t the foggiest idea how to use this...but perhaps<br>it has something to do with fashion?<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>It might look rather striking in photos!",
+  "fr": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Je ne saurais dire à quoi cela sert, mais une chose est<br>sûre, cela ne manque pas d'élégance.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Tu devrais pouvoir t'en servir pour prendre de belles<br>photos !",
+  "it": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Nemmeno io sono cert<gen;-3(o,a)> del suo utilizzo, ma suppongo<br>che sia un reperto alquanto stiloso.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Di quelli che vengono bene in foto.",
+  "de": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Meinereiner weiß auch nicht, was man damit anfängt...<br>Aber vermutlich handelt es sich um etwas Modisches.<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Ich glaube, es würde sich gut auf diesen Fotos machen,<br>die so im Trend sind.",
+  "es": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>No tengo ni la más remota idea de para qué sirve...<br>Por su aspecto, igual guarda relación con el concepto<slide><br>denominado como \"moda\".<clear><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>Yo diría que podría quedar muy bien en las fotografías.",
+  "zh-Hant": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+  "ko": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>어떻게 쓰는 것인지는 잘 모르겠네만...<br>꾸미는 데 쓰기 좋은 물건 같구먼.<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>사진 찍기에 적격일 것 같네.",
+  "zh-Hans": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>虽然我也不清楚它的用途……<br>但这或许是件时髦的东西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>看上去感觉能拍出很棒的照片。"
  }
 }

@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "Wie eindrucksvoll...!",
  "PokemonReaction_Personality18_0112": "Eine andere Stelle wäre besser...",
  "PokemonReaction_Personality18_0113": "Nimm dir gerne auch Nachschlag, es ist genug da.",
- "PokemonReaction_Personality18_0117": "Oh, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality18_0117": "Oh, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality18_0122": "Wie schön, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality18_0124": "Okay, alles klar."
 }

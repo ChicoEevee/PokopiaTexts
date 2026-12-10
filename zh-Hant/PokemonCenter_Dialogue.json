@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "<$cdef(27)>寶可優活</color>，祝您邁向優質生活！",
  "PokemonCenter_Dialogue_0023": "可以在這個<$cdef(27)><fqty(1)><$ifull(2045)></color>裡<br>放進您的持有物。",
  "PokemonCenter_Dialogue_0024": "把它擺在喜歡的地方，<br>將身上放不下的東西收進去吧！",
- "PokemonCenter_Dialogue_0030": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡已有<$cdef(27)>CD</color>。<br>要更換成您持有的<$cdef(27)>CD</color>嗎？",
- "PokemonCenter_Dialogue_0031": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡沒有<$cdef(27)>CD</color>。<br>放入<$cdef(27)>CD</color>吧。",
- "PokemonCenter_Dialogue_0032": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡有<$cdef(27)>CD</color>。",
+ "PokemonCenter_Dialogue_0030": "<$cdef(27)><$ifull;0(lnum1)></color>裡放著<$cdef(27)>CD</color>。<br>要更換成您持有的<$cdef(27)>CD</color>嗎？",
+ "PokemonCenter_Dialogue_0031": "<$cdef(27)><$ifull;0(lnum1)></color>裡沒有<$cdef(27)>CD</color>。<br>放入<$cdef(27)>CD</color>吧。",
+ "PokemonCenter_Dialogue_0032": "<$cdef(27)><$ifull;0(lnum1)></color>裡放著<$cdef(27)>CD</color>。",
  "PokemonCenter_Dialogue_0038": "已領取回收至<$cdef(27)>電腦</color>裡的持有物！",
  "PokemonCenter_Dialogue_0039": "回收至<$cdef(27)>電腦</color>裡的持有物<br>似乎已由<wowner;0>領取。",
  "PokemonCenter_Dialogue_0045": "這個<$cdef(27)><fqty(1)><$ifull(1471)></color><br>是用來確認遠處寶可夢的<slide><br>攝影機。",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "這可以當作各種物品的材料，<br>如果在<$cdef(27)>商店</color>等地方看到這個，<slide><br>請務必購買！",
  "PokemonCenter_Dialogue_0087": "這……似乎是某人繪製的藏寶圖！",
  "PokemonCenter_Dialogue_0088": "前往地圖標示的地點，<br>使用<$cdef(27)><fqty(1)><$ifull(2793)></color>尋找寶物吧。",
- "PokemonCenter_Dialogue_0089": "獲得的地圖可以隨時從<br><$cdef(27)>收藏（海底）</color>的<$cdef(27)>人類的紀錄</color>再次確認。"
+ "PokemonCenter_Dialogue_0089": "獲得的地圖可以隨時從<br><$cdef(27)>收藏（冒泡泡）</color>的<$cdef(27)>人類的紀錄</color>再次確認。",
+ "PokemonCenter_Dialogue_0090": "這裡有個貼心小建議，<br>要給撿到了飾品的您～！",
+ "PokemonCenter_Dialogue_0091": "在這個<$cdef(27)><$islandname;0(9)></color><br>能獲得很多飾品，不過……",
+ "PokemonCenter_Dialogue_0092": "<$cdef(27)><$cname(74)></color>即使未持有飾品，<br>也能<$cdef(27)>變身</color>成戴上了飾品的樣子。<clear><br>就像換裝時一樣，<br>在鏡子前改變外觀看看吧！",
+ "PokemonCenter_Dialogue_0093": "這裡有個貼心小建議<br>要給正在享受打扮樂趣的您～！<clear><br>只要靠近已經戴上飾品的寶可夢並按下<$keyicon(153)>，<br>就能取下飾品。<clear><br>試著為寶可夢們戴上或取下飾品，<br>找出最完美的搭配吧！"
 }

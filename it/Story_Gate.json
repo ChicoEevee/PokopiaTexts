@@ -20,6 +20,8 @@
  "Story_Gate_0030": "<$emotion(1,14)><$voicel(1,9)>Ehilà, <$cdef(27)><pname;0></color>!<clear><br>Si direbbe proprio <$emotion(1,8)><$voicel(1,8)>che ti sia procurat<gen;-2(o,a)> un <$cdef(27)>progetto<br></color>sensazionale!",
  "Story_Gate_0031": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>Ho trovato! Se crei quell'oggetto, perché non provi<br><$comeff(1,6)><$motion(1,666)><$voicel(1,8)>a usarlo <ita;0()><$cdef(27)><$stgname;0(4)></color>?<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>Laggiù dovresti poter trovare moltissimi oggetti fuori<br>dal comune.",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>Se ti dovessi imbattere in un tesoro straordinario, ti prego<br>di mostrarlo anche a me!",
- "Story_Gate_0033": "Bip bip bip... Congratulazioni!<br>Hai registrato tutti i Pokémon nel <$cdef(27)>Pokédex (fondale)</color>!",
- "Story_Gate_0034": "In onore di questo grande risultato, riceverai in regalo<br>un <$cdef(27)>progetto</color> speciale."
+ "Story_Gate_0033": "Bip bip bip... Congratulazioni! Hai registrato tutti<br>i Pokémon nel <$cdef(27)>Pokédex (Fondale Bolleblub)</color>!",
+ "Story_Gate_0034": "In onore di questo grande risultato, riceverai in regalo<br>un <$cdef(27)>progetto</color> speciale.",
+ "Story_Gate_0035": "Bip bip bip... Congratulazioni! Hai registrato tutti<br>i Pokémon nel <$cdef(27)>Pokédex (DecoriAmo)</color>!",
+ "Story_Gate_0036": "In onore di questo grande risultato, riceverai in regalo<br>un <$cdef(27)>progetto </color>speciale."
 }

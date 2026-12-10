@@ -1341,6 +1341,17 @@
   "ko": "외뿔포켓몬",
   "zh-Hans": "独角宝可梦"
  },
+ "Pokemon_Category_0129": {
+  "ja": "はこびやポケモン",
+  "en": "Delivery Pokémon",
+  "fr": "Pokémon Livraison",
+  "it": "Pokémon Consegna",
+  "de": "Lieferanten-Pokémon",
+  "es": "Pokémon Reparto",
+  "zh-Hant": "搬運寶可夢",
+  "ko": "배달포켓몬",
+  "zh-Hans": "搬运宝可梦"
+ },
  "Pokemon_Category_0132": {
   "ja": "でんきポケモン",
   "en": "Electric Pokémon",
@@ -4112,5 +4123,247 @@
   "zh-Hant": "卸除寶可夢",
   "ko": "분리포켓몬",
   "zh-Hans": "卸除宝可梦"
+ },
+ "Pokemon_Category_0413": {
+  "ja": "わたあめポケモン",
+  "en": "Cotton Candy Pokémon",
+  "fr": "Pokémon Confiserie",
+  "it": "Pokémon Zuccherino",
+  "de": "Zuckerwatte-Pokémon",
+  "es": "Pokémon Chuchería",
+  "zh-Hant": "棉花糖寶可夢",
+  "ko": "솜사탕포켓몬",
+  "zh-Hans": "棉花糖宝可梦"
+ },
+ "Pokemon_Category_0414": {
+  "ja": "ホイップポケモン",
+  "en": "Meringue Pokémon",
+  "fr": "Pokémon Mousseline",
+  "it": "Pokémon Panna",
+  "de": "Schlagsahne-Pokémon",
+  "es": "Pokémon Nata Montada",
+  "zh-Hant": "泡沫奶油寶可夢",
+  "ko": "휩포켓몬",
+  "zh-Hans": "泡沫奶油宝可梦"
+ },
+ "Pokemon_Category_0420": {
+  "ja": "いもむしポケモン",
+  "en": "Worm Pokémon",
+  "fr": "Pokémon Ver",
+  "it": "Pokémon Baco",
+  "de": "Wurm-Pokémon",
+  "es": "Pokémon Gusano",
+  "zh-Hant": "蟲寶寶寶可夢",
+  "ko": "애벌레포켓몬",
+  "zh-Hans": "虫宝宝宝可梦"
+ },
+ "Pokemon_Category_0421": {
+  "ja": "さなぎポケモン",
+  "en": "Cocoon Pokémon",
+  "fr": "Pokémon Cocon",
+  "it": "Pokémon Bozzolo",
+  "de": "Kokon-Pokémon",
+  "es": "Pokémon Capullo",
+  "zh-Hant": "蛹寶可夢",
+  "ko": "번데기포켓몬",
+  "zh-Hans": "蛹宝可梦"
+ },
+ "Pokemon_Category_0422": {
+  "ja": "ちょうちょポケモン",
+  "en": "Butterfly Pokémon",
+  "fr": "Pokémon Papillon",
+  "it": "Pokémon Farfalla",
+  "de": "Falter-Pokémon",
+  "es": "Pokémon Mariposa",
+  "zh-Hant": "蝴蝶寶可夢",
+  "ko": "나비포켓몬",
+  "zh-Hans": "蝴蝶宝可梦"
+ },
+ "Pokemon_Category_0423": {
+  "ja": "ふたごどりポケモン",
+  "en": "Twin Bird Pokémon",
+  "fr": "Pokémon Duoiseau",
+  "it": "Pokémon Biuccello",
+  "de": "Duovogel-Pokémon",
+  "es": "Pokémon Ave Gemela",
+  "zh-Hant": "兩頭鳥寶可夢",
+  "ko": "쌍둥이새포켓몬",
+  "zh-Hans": "两头鸟宝可梦"
+ },
+ "Pokemon_Category_0424": {
+  "ja": "みつごどりポケモン",
+  "en": "Triple Bird Pokémon",
+  "fr": "Pokémon Trioiseau",
+  "it": "Pokémon Triuccello",
+  "de": "Trivogel-Pokémon",
+  "es": "Pokémon Ave Triple",
+  "zh-Hant": "三頭鳥寶可夢",
+  "ko": "세쌍둥이새포켓몬",
+  "zh-Hans": "三头鸟宝可梦"
+ },
+ "Pokemon_Category_0425": {
+  "ja": "ようせいポケモン",
+  "en": "Fairy Pokémon",
+  "fr": "Pokémon Fée",
+  "it": "Pokémon Fata",
+  "de": "Feen-Pokémon",
+  "es": "Pokémon Hada",
+  "zh-Hant": "妖精寶可夢",
+  "ko": "요정포켓몬",
+  "zh-Hans": "妖精宝可梦"
+ },
+ "Pokemon_Category_0426": {
+  "ja": "ようせいポケモン",
+  "en": "Fairy Pokémon",
+  "fr": "Pokémon Fée",
+  "it": "Pokémon Fata",
+  "de": "Feen-Pokémon",
+  "es": "Pokémon Hada",
+  "zh-Hant": "妖精寶可夢",
+  "ko": "요정포켓몬",
+  "zh-Hans": "妖精宝可梦"
+ },
+ "Pokemon_Category_0427": {
+  "ja": "こねこポケモン",
+  "en": "Kitten Pokémon",
+  "fr": "Pokémon Chaton",
+  "it": "Pokémon Micio",
+  "de": "Kätzchen-Pokémon",
+  "es": "Pokémon Gatito",
+  "zh-Hant": "小貓寶可夢",
+  "ko": "작은고양이포켓몬",
+  "zh-Hans": "小猫宝可梦"
+ },
+ "Pokemon_Category_0428": {
+  "ja": "おすましポケモン",
+  "en": "Prim Pokémon",
+  "fr": "Pokémon Guindé",
+  "it": "Pokémon Finezza",
+  "de": "Eingebildet-Pokémon",
+  "es": "Pokémon Cursi",
+  "zh-Hant": "清高寶可夢",
+  "ko": "새침떼기포켓몬",
+  "zh-Hans": "清高宝可梦"
+ },
+ "Pokemon_Category_0429": {
+  "ja": "わかばポケモン",
+  "en": "Tiny Leaf Pokémon",
+  "fr": "Pokémon Minifeuille",
+  "it": "Pokémon Fogliolina",
+  "de": "Winziglaub-Pokémon",
+  "es": "Pokémon Hojita",
+  "zh-Hant": "嫩葉寶可夢",
+  "ko": "어린잎포켓몬",
+  "zh-Hans": "嫩叶宝可梦"
+ },
+ "Pokemon_Category_0430": {
+  "ja": "こだちポケモン",
+  "en": "Grove Pokémon",
+  "fr": "Pokémon Bosquet",
+  "it": "Pokémon Boschetto",
+  "de": "Hain-Pokémon",
+  "es": "Pokémon Arboleda",
+  "zh-Hant": "樹叢寶可夢",
+  "ko": "나무숲포켓몬",
+  "zh-Hans": "树丛宝可梦"
+ },
+ "Pokemon_Category_0431": {
+  "ja": "たいりくポケモン",
+  "en": "Continent Pokémon",
+  "fr": "Pokémon Continent",
+  "it": "Pokémon Continente",
+  "de": "Kontinent-Pokémon",
+  "es": "Pokémon Continente",
+  "zh-Hant": "大陸寶可夢",
+  "ko": "대륙포켓몬",
+  "zh-Hans": "大陆宝可梦"
+ },
+ "Pokemon_Category_0432": {
+  "ja": "みかづきポケモン",
+  "en": "Lunar Pokémon",
+  "fr": "Pokémon Lunaire",
+  "it": "Pokémon Falcato",
+  "de": "Lunar-Pokémon",
+  "es": "Pokémon Lunar",
+  "zh-Hant": "新月寶可夢",
+  "ko": "초승달포켓몬",
+  "zh-Hans": "新月宝可梦"
+ },
+ "Pokemon_Category_0433": {
+  "ja": "ねっこポケモン",
+  "en": "Bulb Pokémon",
+  "fr": "Pokémon Racine",
+  "it": "Pokémon Radice",
+  "de": "Wurzel-Pokémon",
+  "es": "Pokémon Bulbo",
+  "zh-Hant": "根莖寶可夢",
+  "ko": "뿌리포켓몬",
+  "zh-Hans": "根茎宝可梦"
+ },
+ "Pokemon_Category_0434": {
+  "ja": "はなかざりポケモン",
+  "en": "Flowering Pokémon",
+  "fr": "Pokémon Chef-Fleur",
+  "it": "Pokémon Fiorfronzolo",
+  "de": "Blumenzier-Pokémon",
+  "es": "Pokémon Adornofloral",
+  "zh-Hant": "花飾寶可夢",
+  "ko": "꽃장식포켓몬",
+  "zh-Hans": "花饰宝可梦"
+ },
+ "Pokemon_Category_0435": {
+  "ja": "キツネポケモン",
+  "en": "Fox Pokémon",
+  "fr": "Pokémon Renard",
+  "it": "Pokémon Volpe",
+  "de": "Fuchs-Pokémon",
+  "es": "Pokémon Zorro",
+  "zh-Hant": "狐狸寶可夢",
+  "ko": "여우포켓몬",
+  "zh-Hans": "狐狸宝可梦"
+ },
+ "Pokemon_Category_0436": {
+  "ja": "キツネポケモン",
+  "en": "Fox Pokémon",
+  "fr": "Pokémon Renard",
+  "it": "Pokémon Volpe",
+  "de": "Fuchs-Pokémon",
+  "es": "Pokémon Zorro",
+  "zh-Hant": "狐狸寶可夢",
+  "ko": "여우포켓몬",
+  "zh-Hans": "狐狸宝可梦"
+ },
+ "Pokemon_Category_0437": {
+  "ja": "キツネポケモン",
+  "en": "Fox Pokémon",
+  "fr": "Pokémon Renard",
+  "it": "Pokémon Volpe",
+  "de": "Fuchs-Pokémon",
+  "es": "Pokémon Zorro",
+  "zh-Hant": "狐狸寶可夢",
+  "ko": "여우포켓몬",
+  "zh-Hans": "狐狸宝可梦"
+ },
+ "Pokemon_Category_0438": {
+  "ja": "クリームポケモン",
+  "en": "Cream Pokémon",
+  "fr": "Pokémon Crème",
+  "it": "Pokémon Pannafresca",
+  "de": "Sahne-Pokémon",
+  "es": "Pokémon Nata",
+  "zh-Hant": "鮮奶油寶可夢",
+  "ko": "크림포켓몬",
+  "zh-Hans": "鲜奶油宝可梦"
+ },
+ "Pokemon_Category_0439": {
+  "ja": "クリームポケモン",
+  "en": "Cream Pokémon",
+  "fr": "Pokémon Crème",
+  "it": "Pokémon Pannafresca",
+  "de": "Sahne-Pokémon",
+  "es": "Pokémon Nata",
+  "zh-Hant": "鮮奶油寶可夢",
+  "ko": "크림포켓몬",
+  "zh-Hans": "鲜奶油宝可梦"
  }
 }

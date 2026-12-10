@@ -31,5 +31,7 @@
  "PokemonReaction_Personality17_0109": "……",
  "PokemonReaction_Personality17_0111": "真是個好地方哪！",
  "PokemonReaction_Personality17_0113": "之前的努力都值得了哪。",
- "PokemonReaction_Personality17_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>哪！"
+ "PokemonReaction_Personality17_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>哪！",
+ "PokemonReaction_Personality17_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>哪。",
+ "PokemonReaction_Personality17_0124": "<$etpkkindfp;0(lnum1)>知道了。"
 }

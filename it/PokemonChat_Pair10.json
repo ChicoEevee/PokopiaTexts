@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>Ah, meno male! Ma cos'è che stavi dicendo prima?",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>Ho detto che avevo troppe bacche in bocca e avevo<br>bisogno di aiuto!",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ah, ecco cosa volevi dire... Beh, c'avevo quasi preso!",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>Ma neanche un po'!"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>Ma neanche un po'!",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>Senti, <$cdef(27)>Delibird</color>, non è che mi insegneresti qualche<br>trucco per scovare il cibo, eh? <$voicel(1,8)><$motion(1,805)><$comeff(1,6)>Tu ne trovi sempre<slide><br>in abbondanza, no?",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Eh? Ma non uso nessun trucco, davvero!<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>È solo che mi piace avere del cibo extra da dare a chi<br>ha fame, quindi tengo sempre gli occhi aperti!",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>Aaaaah, chiaaaro... Quindi è importante avere anche<br>l'atteggiamento giusto, eh?<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>Ma non è faticoso darsi da fare così per qualcun altro?",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Per niente, perché poi tutti mi dicono grazie!<clear><br><$voicel(2,10)><$emotion(2,39)>Per me è un divertimento e mi rende felice!",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>Aaaah, quello lo capisco, eh...<clear><br><$voicel(1,5)><$motion(1,805)>Anche a me capita spesso di trasportare i Pokémon<br>su richiesta <$voicel(1,8)><$comeff(1,10)>e quando mi ringraziano <$voicel(1,10)><$emotion(1,8)>mi sento<slide><br>proooprio felice di averlo fatto.",
+ "PokemonChat_Pair10_0385": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>Mood! Allora sei proprio come me! Ah, giusto!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>, anche tu aiuti sempre gli altri,<br>vero?",
+ "PokemonChat_Pair10_0386": "<oneline><oneline><$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Che dici? Anche tu ti diverti a farlo, eh,<br><$cdef(27)><pname;0></color>?",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>Eh eh eh, stessa vibe! Rendersi utili ha un che di<br>gratificante!",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ah ah ah, anche quello è vero. Però basta un semplice<br>\"grazie\" <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>e la stanchezza sparisce in un baleno, eh!",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>! Siamo il trio degli altruisti!",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>Davvero, eh! Continuiamo a darci da fare per gli altri<br>e a fare incetta di ringraziamenti, dai!"
 }

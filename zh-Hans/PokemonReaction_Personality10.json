@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "好像是上面的东西挡住了。",
  "PokemonReaction_Personality10_0115": "什么呀～原来是错觉啊。",
  "PokemonReaction_Personality10_0116": "什么声音啊！？",
- "PokemonReaction_Personality10_0117": "哦，是<$cdef(27)><$ifull;0(lnum1)></color>！"
+ "PokemonReaction_Personality10_0117": "哦，是<$cdef(27)><$ifull;0(lnum1)></color>！",
+ "PokemonReaction_Personality10_0120": "照片给他看了吗？",
+ "PokemonReaction_Personality10_0121": "<$etpkkindfp;0(lnum1)>干得还挺不错嘛！",
+ "PokemonReaction_Personality10_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>啊！",
+ "PokemonReaction_Personality10_0124": "明白了！"
 }

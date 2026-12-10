@@ -548,5 +548,82 @@
   "zh-Hant": "幾乎撞臉的2隻海中好旅伴",
   "ko": "바닷속을 여행하는 똑 닮은 2마리",
   "zh-Hans": "两只相像宝可梦的海之旅"
+ },
+ "Memory_Title_0074": {
+  "ja": "２匹で　ぎっこんばったん",
+  "en": "Teeter-Tottering Two",
+  "fr": "Tu te balances, je bascule !",
+  "it": "Su e giù sull'altalena",
+  "de": "Zu zweit auf und ab",
+  "es": "Dos arriba y abajo",
+  "zh-Hant": "2隻一起蹺叮咚",
+  "ko": "둘이서 오르락내리락",
+  "zh-Hans": "两只一起玩跷跷板"
+ },
+ "Memory_Title_0075": {
+  "ja": "魔法使いの　爆発マジック",
+  "en": "Magician’s Explosive Tricks",
+  "fr": "Un tour de magie explosif",
+  "it": "Magie pirotecniche",
+  "de": "Explosiver Zaubertrick",
+  "es": "Magia explosiva",
+  "zh-Hant": "魔法師的爆炸魔法",
+  "ko": "마법사의 폭발 매직",
+  "zh-Hans": "魔法师的爆炸魔术"
+ },
+ "Memory_Title_0076": {
+  "ja": "メガネをかけて　研究中？",
+  "en": "These Are My Research Glasses!",
+  "fr": "Un nouveau regard sur la recherche",
+  "it": "Ricerca a quattr'occhi",
+  "de": "Brille auf und ran an die Forschung!",
+  "es": "Investigación a la vista",
+  "zh-Hant": "正戴著眼鏡做研究？",
+  "ko": "안경 쓰고 연구 중?",
+  "zh-Hans": "正在戴着眼镜研究？"
+ },
+ "Memory_Title_0077": {
+  "ja": "こぼしちゃっても　あんしん",
+  "en": "Chillin’ Even When Spillin’!",
+  "fr": "Manger en toute propreté !",
+  "it": "Una pappa a prova di macchia",
+  "de": "Kleckern erlaubt",
+  "es": "A prueba de manchas",
+  "zh-Hant": "不小心打翻也很安心",
+  "ko": "흘려도 걱정 없지",
+  "zh-Hans": "弄洒也没关系"
+ },
+ "Memory_Title_0078": {
+  "ja": "バッグ　デコっちゃうし！",
+  "en": "Better Bedazzle My Bag!",
+  "fr": "Un sac qui passe crème",
+  "it": "Che borsa, amo!",
+  "de": "Tasche eines Trendsetters",
+  "es": "Una bolsa megafashion",
+  "zh-Hant": "裝飾包包！",
+  "ko": "가방 데코해 버릴 거양!",
+  "zh-Hans": "把包包装饰起来！"
+ },
+ "Memory_Title_0079": {
+  "ja": "園児になって　あそぼ！",
+  "en": "Preschool Playtime!",
+  "fr": "Un jeu d'enfant",
+  "it": "Giochi da bimbi",
+  "de": "Unbeschwerter Vorschulspaß",
+  "es": "A divertirse como niños",
+  "zh-Hant": "變成幼稚園小朋友一起玩耍！",
+  "ko": "보육원아가 돼서 놀자!",
+  "zh-Hans": "变成幼儿园小朋友来玩吧！"
+ },
+ "Memory_Title_0080": {
+  "ja": "ポケモンセンターの　かんごし",
+  "en": "Pokémon Center Staff",
+  "fr": "Bienvenue au Centre Pokémon !",
+  "it": "Il personale del Centro Pokémon",
+  "de": "Willkommen im Pokémon-Center!",
+  "es": "¡Bienvenido al Centro Pokémon!",
+  "zh-Hant": "寶可夢中心的護理師",
+  "ko": "포켓몬센터 간호사",
+  "zh-Hans": "宝可梦中心的护士"
  }
 }

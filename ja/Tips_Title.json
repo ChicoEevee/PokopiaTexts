@@ -233,5 +233,15 @@
  "Tips_Title_0470": "<水中:すいちゅう>で　<$spwfull(8)>",
  "Tips_Title_0471": "スイカを<切:き>る",
  "Tips_Title_0472": "<水中:すいちゅう>で　<$spwname(1)>",
- "Tips_Title_0473": "<深海:しんかい>"
+ "Tips_Title_0473": "<深海:しんかい>",
+ "Tips_Title_0475": "<$iicon(2648)>さつえいステージ",
+ "Tips_Title_0476": "<映:ば>え<写真:しゃしん>",
+ "Tips_Title_0478": "<fqty(1)><$ifull(2647)>",
+ "Tips_Title_0479": "<$spwfull(38)>",
+ "Tips_Title_0480": "アクセサリーを<着:つ>けよう",
+ "Tips_Title_0481": "アクセサリーの<外:はず>しかた",
+ "Tips_Title_0482": "ドローンカメラ",
+ "Tips_Title_0483": "<写真:しゃしん>を　デコレーションしよう",
+ "Tips_Title_0484": "ずかんで　アイテムをさがそう",
+ "Tips_Title_0485": "<fqty(1)><$iname(2002)>"
 }

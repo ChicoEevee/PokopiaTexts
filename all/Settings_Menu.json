@@ -77,26 +77,26 @@
   "zh-Hans": "鞋子"
  },
  "Settings_Menu_0008": {
-  "ja": "ぼうし・アクセサリー",
-  "en": "Headwear",
-  "fr": "Chapeaux et accessoires",
-  "it": "Cappelli e accessori",
-  "de": "Hüte/Accessoires",
-  "es": "Gorras y accesorios",
-  "zh-Hant": "帽子＆飾品",
-  "ko": "모자/액세서리",
-  "zh-Hans": "帽子／饰品"
+  "ja": "アクセサリー（アタマ）",
+  "en": "Accessories (Head)",
+  "fr": "Accessoires pour la tête",
+  "it": "Accessori per la testa",
+  "de": "Accessoires (Kopf)",
+  "es": "Accesorios para la cabeza",
+  "zh-Hant": "飾品（頭部）",
+  "ko": "액세서리(머리)",
+  "zh-Hans": "饰品（头部）"
  },
  "Settings_Menu_0009": {
-  "ja": "バッグ",
-  "en": "Bags",
-  "fr": "Sacs",
-  "it": "Borse",
-  "de": "Beutel/Accessoires",
-  "es": "Bolsa",
-  "zh-Hant": "包包",
-  "ko": "가방",
-  "zh-Hans": "包包"
+  "ja": "アクセサリー（せなか）",
+  "en": "Accessories (Back)",
+  "fr": "Accessoires pour le dos",
+  "it": "Accessori per le spalle",
+  "de": "Accessoires (Rücken)",
+  "es": "Accesorios para la espalda",
+  "zh-Hant": "飾品（背部）",
+  "ko": "액세서리(등)",
+  "zh-Hans": "饰品（背部）"
  },
  "Settings_Menu_0010": {
   "ja": "エモート",
@@ -305,7 +305,7 @@
   "es": "Marcos",
   "zh-Hant": "裝飾框",
   "ko": "프레임",
-  "zh-Hans": "边框"
+  "zh-Hans": "相框"
  },
  "Settings_Menu_0031": {
   "ja": "フィルター",
@@ -462,15 +462,26 @@
   "zh-Hans": "收藏（活动）"
  },
  "Settings_Menu_0046": {
-  "ja": "コレクション（うみぞこ）",
-  "en": "Collection (Basin)",
+  "ja": "コレクション（ブクブク）",
+  "en": "Collection (Bubbly)",
   "fr": "Collections (Fonds-Bulleux)",
-  "it": "Collezioni (fondale)",
+  "it": "Collezioni (Fondale Bolleblub)",
   "de": "Sammlung (Blubbmeeria)",
   "es": "Colección (Cuenca Coralina)",
-  "zh-Hant": "收藏（海底）",
-  "ko": "컬렉션(해저)",
-  "zh-Hans": "收藏（海底）"
+  "zh-Hant": "收藏（冒泡泡）",
+  "ko": "컬렉션(보글보글)",
+  "zh-Hans": "收藏（冒泡泡）"
+ },
+ "Settings_Menu_0047": {
+  "ja": "コレクション（どきどき）",
+  "en": "Collection (Dazzling)",
+  "fr": "Collections (Déclic déco)",
+  "it": "Collezioni (DecoriAmo)",
+  "de": "Sammlung (Dekozauber)",
+  "es": "Colección (Accesorios Asombrosos)",
+  "zh-Hant": "收藏（樂陶陶）",
+  "ko": "컬렉션(두근두근)",
+  "zh-Hans": "收藏（乐陶陶）"
  },
  "Settings_Menu_0049": {
   "ja": "コレクション",
@@ -495,15 +506,26 @@
   "zh-Hans": "宝可梦图鉴（活动）"
  },
  "Settings_Menu_0051": {
-  "ja": "ポケモンずかん（うみぞこ）",
-  "en": "Pokédex (Basin)",
+  "ja": "ポケモンずかん（ブクブク）",
+  "en": "Pokédex (Bubbly)",
   "fr": "Pokédex (Fonds-Bulleux)",
-  "it": "Pokédex (fondale)",
+  "it": "Pokédex (Fondale Bolleblub)",
   "de": "Pokédex (Blubbmeeria)",
   "es": "Pokédex (Cuenca Coralina)",
-  "zh-Hant": "寶可夢圖鑑（海底）",
-  "ko": "포켓몬 도감(해저)",
-  "zh-Hans": "宝可梦图鉴（海底）"
+  "zh-Hant": "寶可夢圖鑑（冒泡泡）",
+  "ko": "포켓몬 도감(보글보글)",
+  "zh-Hans": "宝可梦图鉴（冒泡泡）"
+ },
+ "Settings_Menu_0052": {
+  "ja": "ポケモンずかん（どきどき）",
+  "en": "Pokédex (Dazzling)",
+  "fr": "Pokédex (Déclic déco)",
+  "it": "Pokédex (DecoriAmo)",
+  "de": "Pokédex (Dekozauber)",
+  "es": "Pokédex (Accesorios Asombrosos)",
+  "zh-Hant": "寶可夢圖鑑（樂陶陶）",
+  "ko": "포켓몬 도감(두근두근)",
+  "zh-Hans": "宝可梦图鉴（乐陶陶）"
  },
  "Settings_Menu_0054": {
   "ja": "ポケモンずかん",
@@ -528,15 +550,26 @@
   "zh-Hans": "栖息地图鉴（活动）"
  },
  "Settings_Menu_0056": {
-  "ja": "生息地ずかん（うみぞこ）",
-  "en": "Habitat Dex (Basin)",
+  "ja": "生息地ずかん（ブクブク）",
+  "en": "Habitat Dex (Bubbly)",
   "fr": "Habitadex (Fonds-Bulleux)",
-  "it": "Habitatdex (fondale)",
+  "it": "Habitatdex (Fondale Bolleblub)",
   "de": "Habitatdex (Blubbmeeria)",
   "es": "Hábitatdex (Cuenca Coralina)",
-  "zh-Hant": "棲息地圖鑑（海底）",
-  "ko": "서식지 도감(해저)",
-  "zh-Hans": "栖息地图鉴（海底）"
+  "zh-Hant": "棲息地圖鑑（冒泡泡）",
+  "ko": "서식지 도감(보글보글)",
+  "zh-Hans": "栖息地图鉴（冒泡泡）"
+ },
+ "Settings_Menu_0057": {
+  "ja": "生息地ずかん（どきどき）",
+  "en": "Habitat Dex (Dazzling)",
+  "fr": "Habitadex (Déclic déco)",
+  "it": "Habitatdex (DecoriAmo)",
+  "de": "Habitatdex (Dekozauber)",
+  "es": "Hábitatdex (Accesorios Asombrosos)",
+  "zh-Hant": "棲息地圖鑑（樂陶陶）",
+  "ko": "서식지 도감(두근두근)",
+  "zh-Hans": "栖息地图鉴（乐陶陶）"
  },
  "Settings_Menu_0059": {
   "ja": "生息地ずかん",
@@ -594,15 +627,26 @@
   "zh-Hans": "云岛图鉴（活动）"
  },
  "Settings_Menu_0064": {
-  "ja": "クラウドじまずかん（うみぞこ）",
-  "en": "Cloud Island Pokédex (Basin)",
+  "ja": "クラウドじまずかん（ブクブク）",
+  "en": "Cloud Island Pokédex (Bubbly)",
   "fr": "Pokédex de l'Île-Nuage (Fonds-Bulleux)",
-  "it": "Pokédex dell'Isola Nebula (fondale)",
+  "it": "Pokédex dell'Isola Nebula (Fondale)",
   "de": "Online-Insel-Pokédex (Blubbmeeria)",
   "es": "Pokédex Nube (Cuenca Coralina)",
-  "zh-Hant": "雲島圖鑑（海底）",
-  "ko": "클라우드섬 도감(해저)",
-  "zh-Hans": "云岛图鉴（海底）"
+  "zh-Hant": "雲島圖鑑（冒泡泡）",
+  "ko": "클라우드섬 도감(보글보글)",
+  "zh-Hans": "云岛图鉴（冒泡泡）"
+ },
+ "Settings_Menu_0065": {
+  "ja": "クラウドじまずかん（どきどき）",
+  "en": "Cloud Island Pokédex (Dazzling)",
+  "fr": "Pokédex de l'Île-Nuage (Déclic déco)",
+  "it": "Pokédex dell'Isola Nebula (DecoriAmo)",
+  "de": "Online-Insel-Pokédex (Dekozauber)",
+  "es": "Pokédex Nube (Accesorios Asombrosos)",
+  "zh-Hant": "雲島圖鑑（樂陶陶）",
+  "ko": "클라우드섬 도감(두근두근)",
+  "zh-Hans": "云岛图鉴（乐陶陶）"
  },
  "Settings_Menu_0068": {
   "ja": "オタカラのちず",
@@ -630,11 +674,88 @@
   "ja": "すべて",
   "en": "All",
   "fr": "Tout",
-  "it": "Tutti i Pokédex",
+  "it": "Tutti",
   "de": "Alle",
   "es": "Todo",
   "zh-Hant": "全部",
   "ko": "전부",
   "zh-Hans": "全部"
+ },
+ "Settings_Menu_0071": {
+  "ja": "アクセサリー（オデコ）",
+  "en": "Accessories (Forehead)",
+  "fr": "Accessoires pour le front",
+  "it": "Accessori per la fronte o le tempie",
+  "de": "Accessoires (Stirn)",
+  "es": "Accesorios para la frente",
+  "zh-Hant": "飾品（額頭）",
+  "ko": "액세서리(이마)",
+  "zh-Hans": "饰品（额头）"
+ },
+ "Settings_Menu_0072": {
+  "ja": "アクセサリー（カオ）",
+  "en": "Accessories (Face)",
+  "fr": "Accessoires pour le visage",
+  "it": "Accessori per il viso",
+  "de": "Accessoires (Gesicht)",
+  "es": "Accesorios para la cara",
+  "zh-Hant": "飾品（臉部）",
+  "ko": "액세서리(얼굴)",
+  "zh-Hans": "饰品（脸部）"
+ },
+ "Settings_Menu_0073": {
+  "ja": "アクセサリー（くび）",
+  "en": "Accessories (Neck)",
+  "fr": "Accessoires pour le cou",
+  "it": "Accessori per il collo o il petto",
+  "de": "Accessoires (Hals)",
+  "es": "Accesorios para el cuello",
+  "zh-Hant": "飾品（脖子）",
+  "ko": "액세서리(목)",
+  "zh-Hans": "饰品（脖子）"
+ },
+ "Settings_Menu_0074": {
+  "ja": "アクセサリー（おしり）",
+  "en": "Accessories (Rear)",
+  "fr": "Accessoires pour l'arrière-train",
+  "it": "Accessori per la schiena",
+  "de": "Accessoires (Unterer Rücken)",
+  "es": "Accesorios para el trasero",
+  "zh-Hant": "飾品（臀部）",
+  "ko": "액세서리(엉덩이)",
+  "zh-Hans": "饰品（臀部）"
+ },
+ "Settings_Menu_0075": {
+  "ja": "ステッカー",
+  "en": "Stickers",
+  "fr": "Autocollants",
+  "it": "Adesivi",
+  "de": "Sticker",
+  "es": "Pegatinas",
+  "zh-Hant": "貼紙",
+  "ko": "스티커",
+  "zh-Hans": "贴纸"
+ },
+ "Settings_Menu_0076": {
+  "ja": "ステッカーちょうせい",
+  "en": "Adjust Stickers",
+  "fr": "Ajuster l'autocollant",
+  "it": "Modifica adesivi",
+  "de": "Sticker bearbeiten",
+  "es": "Ajustes de las pegatinas",
+  "zh-Hant": "調整貼紙",
+  "ko": "스티커 조정",
+  "zh-Hans": "调整贴纸"
+ },
+ "Settings_Menu_0077": {
+  "ja": "がめん",
+  "en": "Screen",
+  "fr": "Écran",
+  "it": "Schermo",
+  "de": "Bildschirm",
+  "es": "Pantalla",
+  "zh-Hant": "畫面",
+  "ko": "화면",
+  "zh-Hans": "画面"
  }
 }

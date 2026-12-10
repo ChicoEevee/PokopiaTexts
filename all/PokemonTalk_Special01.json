@@ -32,6 +32,39 @@
   "ko": "<$voicel(1,7)><$emotion(1,27)><$cdef(27)><pname;0></color>! 걱정했다네.<br>인간처럼 어딘가로 사라져 버린 건가 하고...<slide><br><$voicel(1,6)><$emotion(1,39)>다시 만나서 정말 기쁘구먼.",
   "zh-Hans": "<$voicel(1,7)><$emotion(1,27)><$cdef(27)><pname;0></color>！别吓唬<$pkkindfp;1(1)>啊。<br>还以为<$pkkindsp;2(1)>也像人类一样跑到哪里去了……<slide><br><$voicel(1,6)><$emotion(1,39)>能再次见到<$pkkindsp;3(1)>，<$pkkindfp;4(1)>太高兴了。"
  },
+ "PokemonTalk_Special01_0041": {
+  "ja": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>このアクセサリー･･･<br><似合:にあ>っとるかのう？<$kfacial(1)>",
+  "en": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hmmm... Do these accessories really suit me?<$kfacial(1)>",
+  "fr": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Alors, comment sont ces accessoires ? Me vont-ils bien ?<$kfacial(1)>",
+  "it": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Che ne pensi di questi accessori? Mi si addicono?<$kfacial(1)>",
+  "de": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hm... Stehen mir diese Accessoires?<$kfacial(1)>",
+  "es": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>¿Me favorecen estos accesorios? ¿Qué opinión te<br>merecen?<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>這飾品……<br>戴在我身上好看嗎？<$kfacial(1)>",
+  "ko": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>이 액세서리들 말이네만...<br>잘 어울리는 것 같은가?<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>这个饰品……<br>适合<$pkkindfp;0(1)>吗？<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0044": {
+  "ja": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>このアクセサリー･･･<br><似合:にあ>っとるかのう？<$kfacial(1)>",
+  "en": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hmmm... Does this accessory really suit me?<$kfacial(1)>",
+  "fr": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Alors, comment est cet accessoire ? Me va-t-il bien ?<$kfacial(1)>",
+  "it": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Che ne pensi di questo accessorio? Mi si addice?<$kfacial(1)>",
+  "de": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hm... Steht mir dieses Accessoire?<$kfacial(1)>",
+  "es": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>¿Me favorece este accesorio? ¿Qué opinión te merece?<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>這飾品……<br>戴在我身上好看嗎？<$kfacial(1)>",
+  "ko": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>이 액세서리 말이네만...<br>잘 어울리는 것 같은가?<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>这个饰品……<br>适合<$pkkindfp;0(1)>吗？<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0045": {
+  "ja": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>ふぉっ　ふおっ　ふぉっ<br>ワシら　おそろいじゃのう<$kfacial(1)>",
+  "en": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohoho! Would you look at that? We match!<$kfacial(1)>",
+  "fr": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Ho ho ho ! Nous portons le même accessoire !<br>Je dois avouer que c'est assez réjouissant !<$kfacial(1)>",
+  "it": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Oh oh oh! Perliana, non avrei mai detto che avessimo<br>gli stessi gusti in materia di accessori!<$kfacial(1)>",
+  "de": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohooo! Bei meinen Ranken! Wir tragen tatsächlich<br>Partnerlook.<$kfacial(1)>",
+  "es": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>¡Jo, jo, jo! ¡Llevamos lo mismo puesto! ¡Espléndido!<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵，<br>我們的打扮是一樣的哪。<$kfacial(1)>",
+  "ko": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>허허허...<br>자네와 같은 차림이 됐구먼.<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵！<br>我们这是同款啊。<$kfacial(1)>"
+ },
  "PokemonTalk_Special01_0053": {
   "ja": "<$comeff(1,9)><$motion(1,801)><$voicel(1,9)><$cdef(27)><usingp;0></color><br>イイ<感:かん>じに　できたのう！",
   "en": "<oneline><$comeff(1,9)><$motion(1,801)><$voicel(1,9)>This <$cdef(27)><usingp;0></color> turned out<br>quite nicely!",
@@ -53,6 +86,17 @@
   "zh-Hant": "<$comeff(1,9)><$facial(1,4)><$motion(1,803)><$voicel(1,7)><$cdef(27)><usingp;0></color>真厲害哪！<br>光是看著就覺得很有趣。",
   "ko": "<$comeff(1,9)><$facial(1,4)><$motion(1,803)><$voicel(1,7)><$cdef(27)><usingp;0></color><ko(1)> 정말 멋지구먼!<br>보고만 있어도 즐겁다네!",
   "zh-Hans": "<$comeff(1,9)><$facial(1,4)><$motion(1,803)><$voicel(1,7)><$cdef(27)><usingp;0></color>真是太厉害了！<br>光是看着就很有趣啊。"
+ },
+ "PokemonTalk_Special01_0062": {
+  "ja": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>ふぉっ　ふおっ　ふぉっ<br>ワシら　おそろいじゃのう<$kfacial(1)>",
+  "en": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohoho! Would you look at that? We match!<$kfacial(1)>",
+  "fr": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Ho ho ho ! Nous portons les mêmes accessoires !<br>Je dois avouer que c'est assez réjouissant !<$kfacial(1)>",
+  "it": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Oh oh oh! Perliana, non avrei mai detto che avessimo<br>gli stessi gusti in materia di accessori!<$kfacial(1)>",
+  "de": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohooo! Bei meinen Ranken! Wir tragen tatsächlich<br>Partnerlook.<$kfacial(1)>",
+  "es": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>¡Jo, jo, jo! ¡Llevamos lo mismo puesto! ¡Espléndido!<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵，<br>我們的打扮是一樣的哪。<$kfacial(1)>",
+  "ko": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>허허허...<br>자네와 같은 차림이 됐구먼.<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵！<br>我们这是同款啊。<$kfacial(1)>"
  },
  "PokemonTalk_Special01_0101": {
   "ja": "<$comeff(1,3)><$facial(1,4)><$motion(1,805)><$voicel(1,8)>おお　<$cdef(27)><pname;0></color><br><朝:あさ><早:はや>くから　がんばっておるな！",
@@ -273,6 +317,17 @@
   "zh-Hant": "<$comeff(1,3)><$facial(1,4)><$motion(1,661)><$voicel(1,7)>謝謝啊，<$cdef(27)><pname;1></color>。<br><$pkkindfp;2(1)>好開心哪。",
   "ko": "<$comeff(1,3)><$facial(1,4)><$motion(1,661)><$voicel(1,7)>고맙네, <$cdef(27)><pname;0></color>.<br>무척 기쁘구먼.",
   "zh-Hans": "<$comeff(1,3)><$facial(1,4)><$motion(1,661)><$voicel(1,7)>谢谢，<$cdef(27)><pname;0></color>。<br><$pkkindfp;1(1)>很高兴。"
+ },
+ "PokemonTalk_Special01_0245": {
+  "ja": "<$voicel(1,6)><$emotion(1,38)>これは　ワシからの<礼:れい>じゃ",
+  "en": "<$voicel(1,6)><$emotion(1,38)>Please take this as a sign of my gratitude!",
+  "fr": "<$voicel(1,6)><$emotion(1,38)>Je te prie d'accepter ceci.",
+  "it": "<$voicel(1,6)><$emotion(1,38)>Questo è un piccolo segno di gratitudine da parte mia.",
+  "de": "<$voicel(1,6)><$emotion(1,38)>Meinereiner möchte sich gerne hiermit bei dir<br>erkenntlich zeigen.",
+  "es": "<$voicel(1,6)><$emotion(1,38)>Toma esto como agradecimiento.",
+  "zh-Hant": "<$voicel(1,6)><$emotion(1,38)>這是我送給閣下的謝禮。",
+  "ko": "<$voicel(1,6)><$emotion(1,38)>이건 내 답례일세.",
+  "zh-Hans": "<$voicel(1,6)><$emotion(1,38)>这是<$pkkindfp;0(1)>的谢礼。"
  },
  "PokemonTalk_Special01_0301": {
   "ja": "<$voicel(1,7)><$comeff(1,21)><$motion(1,806)><$facial(1,4)><$cdef(27)><pname;0></color>は　いつも　がんばっとるからのう<br>これは　プレゼントじゃ！",
@@ -912,6 +967,127 @@
   "ko": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>오오, <$cdef(27)><pksrchtar;0> </color>말인가.<br>어디 있을는지... 잘 모르겠구먼.",
   "zh-Hans": "<$comeff(1,14)><$motion(1,666)><$voicel(1,5)>哦哦，<$cdef(27)><pksrchtar;0></color>吗？<br>他会在哪里呢……？没什么头绪啊。"
  },
+ "PokemonTalk_Special01_0710": {
+  "ja": "<$voicel(1,7)><$emotion(1,1)>おお　<$cdef(27)><pname;0></color><br><何:なに>を　<持:も>っておるんじゃ？",
+  "en": "<oneline><$voicel(1,7)><$emotion(1,1)>Oho, <$cdef(27)><pname;0></color>, what’s that you’ve<br>got there?",
+  "fr": "<$voicel(1,7)><$emotion(1,1)>Oh ? Que tiens-tu donc là, <$cdef(27)><pname;0></color> ?",
+  "it": "<$voicel(1,7)><$emotion(1,1)>Oh, <$cdef(27)><pname;0></color>! Che cos'hai in mano?",
+  "de": "<oneline><$voicel(1,7)><$emotion(1,1)>Ah, was hast du denn da Schönes,<br><$cdef(27)><pname;0></color>?",
+  "es": "<$voicel(1,7)><$emotion(1,1)>Vaya, ¿qué me traes esta vez, <$cdef(27)><pname;0></color>?",
+  "zh-Hant": "<$voicel(1,7)><$emotion(1,1)>哦哦，<$cdef(27)><pname;0></color>，<br>閣下拿著什麼哪？",
+  "ko": "<$voicel(1,7)><$emotion(1,1)>오오, <$cdef(27)><pname;0></color>.<br>무엇을 들고 있는 건가?",
+  "zh-Hans": "<$voicel(1,7)><$emotion(1,1)>噢噢，<$cdef(27)><pname;0></color>。<br><$pkkindsp;1(1)>拿着的是什么啊？"
+ },
+ "PokemonTalk_Special01_0711": {
+  "ja": "<$emotion(1,105)><$voicel(1,3)>これは　<$pkkindfp;0(1)>には　<着:つ>けられんなあ<br>すまんのう<$kfacial(1)>",
+  "en": "<$emotion(1,105)><$voicel(1,3)>I’m terribly sorry, but I’m afraid I can’t wear this.<$kfacial(1)>",
+  "fr": "<$emotion(1,105)><$voicel(1,3)>Pardonne-moi, mais j'ai bien peur de ne pas pouvoir<br>porter cela.<$kfacial(1)>",
+  "it": "<$emotion(1,105)><$voicel(1,3)>Mi duole dirlo, ma dubito che io possa indossarlo.<$kfacial(1)>",
+  "de": "<$emotion(1,105)><$voicel(1,3)>Verzeih, aber das kann meinereiner nicht tragen.<$kfacial(1)>",
+  "es": "<$emotion(1,105)><$voicel(1,3)>Me temo que esto no encaja con mi frondosa figura,<br>discúlpame.<$kfacial(1)>",
+  "zh-Hant": "<$emotion(1,105)><$voicel(1,3)>我沒辦法戴上這個哪。<br>真是抱歉了。<$kfacial(1)>",
+  "ko": "<$emotion(1,105)><$voicel(1,3)>이건 내가 착용할 수 있는 게 아닌 것 같구먼.<br>미안하네.<$kfacial(1)>",
+  "zh-Hans": "<$emotion(1,105)><$voicel(1,3)>这个<$pkkindfp;0(1)>没法戴啊。<br>抱歉啊。<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0712": {
+  "ja": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>そうか<br><気:き>が<変:か>わったら　また<呼:よ>んどくれ",
+  "en": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Oh? Well, just say the word if you change your mind!",
+  "fr": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Je vois. N'hésite pas à me le dire si tu changes d'avis !",
+  "it": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Capisco. Se cambi idea, fammelo sapere.",
+  "de": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Nun gut. Sag Bescheid, wenn du es dir anders überlegst.",
+  "es": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>¡Vaya! Sin problema. Avísame si cambias de parecer.",
+  "zh-Hant": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>這樣哪。<br>要是閣下改變心意了，就再叫我吧。",
+  "ko": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>그렇군.<br>생각이 바뀌면 다시 불러 주게나.",
+  "zh-Hans": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>这样啊。<br>等<$pkkindsp;0(1)>改变心意了，再叫<$pkkindfp;1(1)>吧。"
+ },
+ "PokemonTalk_Special01_0713": {
+  "ja": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>じゃあ　<着:つ>けてくれるかのう？",
+  "en": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>Right, then. Would you mind helping me accessorize?",
+  "fr": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>Entendu. Je te laisse m'aider.",
+  "it": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>Posso chiedere a te di mettermi questo accessorio?",
+  "de": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>Dann sei doch bitte so gut.",
+  "es": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>¿Te importaría ayudarme?",
+  "zh-Hant": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>那麼，就幫我戴上吧。",
+  "ko": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>그러면 착용을 도와주겠나?",
+  "zh-Hans": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>那<$pkkindsp;0(1)>帮<$pkkindfp;1(1)>戴上，好吗？"
+ },
+ "PokemonTalk_Special01_0714": {
+  "ja": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>ふぉっ　ふおっ　ふぉっ<br>ワシら　おそろいじゃのう<$kfacial(1)>",
+  "en": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohoho! Would you look at that? We match!<$kfacial(1)>",
+  "fr": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Ho ho ho ! Nous portons la même chose !<$kfacial(1)>",
+  "it": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Oh oh oh! Perliana, non avrei mai detto che avessimo<br>gli stessi gusti in materia di accessori!<$kfacial(1)>",
+  "de": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>Hohooo! Bei meinen Ranken! Wir tragen tatsächlich<br>Partnerlook.<$kfacial(1)>",
+  "es": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>¡Lianas! ¡Si llevamos lo mismo puesto! ¡Jo, jo, jo!<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵，<br>我們的打扮是一樣的哪。<$kfacial(1)>",
+  "ko": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>허허허...<br>자네와 같은 차림이 됐구먼.<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,1)><$motion(1,668)><$comeff(1,13)><$voicel(1,7)>呵、呵、呵！<br>我们这是同款啊。<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0715": {
+  "ja": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>このアクセサリー･･･<br><$pkkindfp;0(1)>に　<似合:にあ>っているかのう",
+  "en": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hmmm... Does this accessory really suit me?<$kfacial(1)>",
+  "fr": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Que dis-tu de cet accessoire ? Me va-t-il bien ?",
+  "it": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Che ne pensi di questo accessorio? Mi si addice?<$kfacial(1)>",
+  "de": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>Hm... Steht mir dieses Accessoire?",
+  "es": "<$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>¿Qué opinas? ¿Me favorece este accesorio?<$kfacial(1)>",
+  "zh-Hant": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>這飾品……<br>戴在我身上好看嗎？",
+  "ko": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>이 액세서리...<br>내게 잘 어울릴지 모르겠구먼.",
+  "zh-Hans": "<$kfacial(1)><$facial(1,4)><$motion(1,666)><$comeff(1,6)><$voicel(1,5)>这个饰品……<br>适合<$pkkindfp;0(1)>吗？"
+ },
+ "PokemonTalk_Special01_0716": {
+  "ja": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>ふぉっ　ふぉっ　ふぉっ<br><$cdef(27)>わざマシン</color>が　<増:ふ>えたのう<clear><br><$emotion(1,1711)><$voicel(1,9)>このアクセサリー<br><$cdef(27)><pname;0></color>も　<気:き>に<入:い>ってくれたようじゃな<$kfacial(1)>",
+  "en": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Hohoho! I’ve got another <$cdef(27)>TM</color>!<clear><br><$emotion(1,1711)><$voicel(1,9)>I’m happy to see you’ve taken a liking to this accessory as<br>well, <$cdef(27)><pname;0></color>!<$kfacial(1)>",
+  "fr": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Ho ho ho ! Eh bien, me voilà avec deux <$cdef(27)>CT</color>, maintenant !<clear><br><$emotion(1,1711)><$voicel(1,9)>Et on dirait que cet accessoire te plaît également,<br><$cdef(27)><pname;0></color>.<$kfacial(1)>",
+  "it": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Oh oh oh! Ora non ho una, ma ben due <$cdef(27)>MT</color>!<clear><br><$emotion(1,1711)><$voicel(1,9)>Ma comunque anche a te sta benissimo questo accessorio,<br><$cdef(27)><pname;0></color>.<$kfacial(1)>",
+  "de": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Hohooo! Jetzt habe ich eine <$cdef(27)>TM </color>mehr!<clear><br><$emotion(1,1711)><$voicel(1,9)>Wie ich sehe, hat es dir dieses Accessoire auch angetan.<$kfacial(1)>",
+  "es": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>¡Jo, jo, jo! ¡Veo que se multiplican las <$cdef(27)>MT</color>!<clear><br><$emotion(1,1711)><$voicel(1,9)>Me congratula que semejante accesorio sea de tu agrado,<br><$cdef(27)><pname;0></color>.<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>呵、呵、呵，<br><$cdef(27)>招式學習器</color>變多了哪。<clear><br><$emotion(1,1711)><$voicel(1,9)><$cdef(27)><pname;0></color>，<br>看來閣下也喜歡這個飾品哪。<$kfacial(1)>",
+  "ko": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>허허허!<br><$cdef(27)>기술머신</color>이 늘었군.<clear><br><$emotion(1,1711)><$voicel(1,9)><$cdef(27)><pname;0></color>도 이 액세서리가<br>마음에 들었나 보구먼.<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>呵、呵、呵，<br><$cdef(27)>招式学习器</color>变多了啊。<clear><br><$emotion(1,1711)><$voicel(1,9)>看来<$cdef(27)><pname;0></color><$pkkindsp;0(1)><br>也很中意这个饰品。<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0717": {
+  "ja": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>ふぉっ　ふぉっ　ふぉっ<br><$cdef(27)>わざマシン</color>が　<増:ふ>えたのう<clear><br>･･･<wait(1.0)><$emotion(1,63)><$voicel(1,3)><今:いま>の<$pkkindfp;0(1)><br><妙:みょう>に　<輝:かがや>いとるなあ<$kfacial(1)>",
+  "en": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Hohoho! I’ve got another <$cdef(27)>TM</color>!<clear><br>... ... ...<clear><br><$emotion(1,63)><$voicel(1,3)>Am I imagining things, or do I look a bit...excessively<br>sparkly right now?",
+  "fr": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Ho ho ho ! Eh bien, me voilà avec deux <$cdef(27)>CT</color>, maintenant !<clear><br>...<wait(1.0)><$emotion(1,63)><$voicel(1,3)> Je me demande si l'éclat que cela donne n'est pas<br>un peu exagéré...<$kfacial(1)>",
+  "it": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Oh oh oh! Ora non ho una, ma ben due <$cdef(27)>MT</color>!<clear><br>...<wait(1.0)><$emotion(1,63)><$voicel(1,3)> Sono, come dire, più scintillante del solito!<$kfacial(1)>",
+  "de": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>Hohooo! Jetzt habe ich eine <$cdef(27)>TM </color>mehr!<clear><br>... <wait(1.0)><$emotion(1,63)><$voicel(1,3)>Nun funkel ich irgendwie seltsam, oder?<$kfacial(1)>",
+  "es": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>¡Jo, jo, jo! ¡Veo que se multiplican las <$cdef(27)>MT</color>!<clear><br>Hm... <wait(1.0)><$emotion(1,63)><$voicel(1,3)>Ahora tengo un lustre maravilloso, ¿no crees?<br>Fascinante, sin duda.<$kfacial(1)>",
+  "zh-Hant": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>呵、呵、呵，<br><$cdef(27)>招式學習器</color>變多了哪。<clear><br>……<wait(1.0)><$emotion(1,63)><$voicel(1,3)>現在的我可是特別閃亮哪。<$kfacial(1)>",
+  "ko": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>허허허!<br><$cdef(27)>기술머신</color>이 늘었군.<clear><br>...<wait(1.0)><$emotion(1,63)><$voicel(1,3)>지금 나,<br>묘하게 반짝거리는구먼.<$kfacial(1)>",
+  "zh-Hans": "<$facial(1,4)><$motion(1,659)><$comeff(1,10)><$voicel(1,9)>呵、呵、呵！<br><$cdef(27)>招式学习器</color>变多了啊。<clear><br>……<wait(1.0)><$emotion(1,63)><$voicel(1,3)><$pkkindfp;0(1)>现在<br>亮得有点诡异了。<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0720": {
+  "ja": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>じゃあ　<外:はず>してくれるかのう？",
+  "en": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>In that case, would you please help me with the removal?",
+  "fr": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>Entendu. Je te laisse faire.",
+  "it": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>Allora posso chiederti una mano?",
+  "de": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>Weg damit also. Hilfst du mir dabei?",
+  "es": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>¿Te importa hacer los honores?",
+  "zh-Hant": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>那麼，就幫我取下來吧。",
+  "ko": "<$kfacial(1)><$facial(1,1)><$motion(1,807)><$comeff(1,3)><$voicel(1,6)>그럼 해제해 주겠나?",
+  "zh-Hans": "<$kfacial(1)><$facial(1,4)><$motion(1,668)><$comeff(1,9)><$voicel(1,8)>那<$pkkindsp;0(1)>帮<$pkkindfp;1(1)>取下来，好吗？"
+ },
+ "PokemonTalk_Special01_0724": {
+  "ja": "<$emotion(1,105)><$voicel(1,3)>これは　<$pkkindfp;0(1)>には　<着:つ>けられんなあ<br>すまんのう<$kfacial(1)>",
+  "en": "<$emotion(1,105)><$voicel(1,3)>I’m terribly sorry, but I’m afraid I can’t wear this.<$kfacial(1)>",
+  "fr": "<$emotion(1,105)><$voicel(1,3)>Pardonne-moi, mais j'ai bien peur de ne pas pouvoir<br>porter cela.<$kfacial(1)>",
+  "it": "<$emotion(1,105)><$voicel(1,3)>Mi duole dirlo, ma dubito che io possa indossarlo.<$kfacial(1)>",
+  "de": "<$emotion(1,105)><$voicel(1,3)>Verzeih, aber das kann meinereiner nicht tragen.<$kfacial(1)>",
+  "es": "<$emotion(1,105)><$voicel(1,3)>Me temo que esto no encaja con mi frondosa figura,<br>discúlpame.<$kfacial(1)>",
+  "zh-Hant": "<$emotion(1,105)><$voicel(1,3)>我沒辦法戴上這個哪。<br>真是抱歉了。<$kfacial(1)>",
+  "ko": "<$emotion(1,105)><$voicel(1,3)>이건 내가 착용할 수 있는 게 아닌 것 같구먼.<br>미안하네.<$kfacial(1)>",
+  "zh-Hans": "<$emotion(1,105)><$voicel(1,3)>这个<$pkkindfp;0(1)>没法戴啊。<br>抱歉啊。<$kfacial(1)>"
+ },
+ "PokemonTalk_Special01_0726": {
+  "ja": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>そうか<br><気:き>が<変:か>わったら　また<呼:よ>んどくれ",
+  "en": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Oh? Well, just say the word if you change your mind!",
+  "fr": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Je vois. N'hésite pas à me le dire si tu changes d'avis !",
+  "it": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Capisco. Se cambi idea, fammelo sapere.",
+  "de": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>Nun gut. Sag Bescheid, wenn du es dir anders überlegst.",
+  "es": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>¡Vaya! Sin problema. Avísame si cambias de parecer.",
+  "zh-Hant": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>這樣哪。<br>要是閣下改變心意了，就再叫我吧。",
+  "ko": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>그렇군.<br>생각이 바뀌면 다시 불러 주게나.",
+  "zh-Hans": "<$kfacial(1)><$facial(1,2)><$motion(1,664)><$comeff(1,3)><$voicel(1,5)>这样啊。<br>等<$pkkindsp;0(1)>改变心意了，再叫<$pkkindfp;1(1)>吧。"
+ },
  "PokemonTalk_Special01_0862": {
   "ja": "<$comeff(1,10)><$facial(1,4)><$motion(1,659)><$voicel(1,9)>ふぉっ　ふぉっ　ふぉっ<br><$cdef(27)><pname;0></color>じゃったか！<clear><br><$comeff(1,9)><$motion(1,801)><$voicel(1,7)>ほれ　<$cdef(27)><fqty(1)><$ifull(532)></color>じゃ<br><持:も>ってっとくれ",
   "en": "<$comeff(1,10)><$facial(1,4)><$motion(1,659)><$voicel(1,9)>Hohoho! So that was you, <$cdef(27)><pname;0></color>!<clear><br><$comeff(1,9)><$motion(1,801)><$voicel(1,7)>Here, go on and take your <$cdef(27)><fqty(1)><$ifull(532)></color>!",
@@ -933,5 +1109,49 @@
   "zh-Hant": "<$comeff(1,10)><$facial(1,4)><$motion(1,659)><$voicel(1,9)>呵、呵、呵，<br>原來是<$cdef(27)><pname;0></color>哪！<clear><br><$comeff(1,9)><$motion(1,801)><$voicel(1,7)>來，這是<$cdef(27)><fqty(1)><$ifull(532)></color>，<br><$pkkindsp;1(1)>拿去吧。",
   "ko": "<$comeff(1,10)><$facial(1,4)><$motion(1,659)><$voicel(1,9)>허허허...<br><$cdef(27)><pname;0></color><ko(3)> 변신한 것이었는가!<clear><br><$comeff(1,9)><$motion(1,801)><$voicel(1,7)>자, <$cdef(27)><fqty(1)><$ifull(532)></color>일세.<br>받게나.",
   "zh-Hans": "<$comeff(1,10)><$facial(1,4)><$motion(1,659)><$voicel(1,9)>呵、呵、呵！<br>原来是<$cdef(27)><pname;0></color>啊！<clear><br><$comeff(1,9)><$motion(1,801)><$voicel(1,7)>喏，这是<$cdef(27)><fqty(1)><$ifull(532)></color>，<br>拿去吧。"
+ },
+ "PokemonTalk_Special01_0864": {
+  "ja": "<$voicel(1,3)><$emotion(1,29)>おお　ワシがもらっても<br>いいのか？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>ほほっ　なんともキレイな<花:はな>じゃのう<br><$cdef(27)><pname;0></color>　ありがとな",
+  "en": "<oneline><$voicel(1,3)><$emotion(1,29)>Oho, are you giving these to me?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>What positively splendid flowers! Thank you,<br><$cdef(27)><pname;1></color>!",
+  "fr": "<$voicel(1,3)><$emotion(1,29)>Tiens ? Est-ce pour moi ?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Ho ho ho, quelles jolies fleurs !<br>Merci, <$cdef(27)><pname;0></color>.",
+  "it": "<$voicel(1,3)><$emotion(1,29)>Perliana! Sicur<gen;-2(o,a)> di volerli dare a me?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Oh oh! Si tratta di fiori alquanto graziosi.<br>Ti ringrazio, <$cdef(27)><pname;0></color>.",
+  "de": "<$voicel(1,3)><$emotion(1,29)>Oho, sind die etwa für mich?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Bei meinen Ranken, das sind ja wirklich wunderschöne<br>Blumen! Ich danke dir, <$cdef(27)><pname;0></color>.",
+  "es": "<$voicel(1,3)><$emotion(1,29)>¡Lianas! ¿Un obsequio? ¿Para mí?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>¡Jo, jo! Lo cierto es que son unas flores muy bonitas.<br>Gracias por el detalle, <$cdef(27)><pname;0></color>.",
+  "zh-Hant": "<$voicel(1,3)><$emotion(1,29)>哦哦，我可以收下它嗎？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>呵呵，這花兒可真是漂亮哪。<br><$cdef(27)><pname;0></color>，謝謝啊。",
+  "ko": "<$voicel(1,3)><$emotion(1,29)>오오, 정말 내가 받아도 괜찮겠나?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>허허, 꽃이 참으로 예쁘구먼.<br><$cdef(27)><pname;0></color>, 고맙네.",
+  "zh-Hans": "<$voicel(1,3)><$emotion(1,29)>噢噢，<$pkkindfp;0(1)>可以收下吗？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>呵呵，这花真漂亮啊。<br><$cdef(27)><pname;1></color>，谢谢<$pkkindsp;2(1)>。"
+ },
+ "PokemonTalk_Special01_0865": {
+  "ja": "<$voicel(1,5)><$emotion(1,48)>ならば　<$pkkindfp;0(1)>からは<br>これを　<贈:おく>ろうかのう<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)><$cdef(27)><pname;1></color>　おぬしの　おかげで<br>たくさんのポケモンが　<戻:もど>ってきて<slide><br><$voicel(1,4)><$emotion(1,14)><街:まち>も　ずいぶん　にぎやかになったわい<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>これからも　よろしく<頼:たの>むのう！",
+  "en": "<oneline><$voicel(1,5)><$emotion(1,48)>Well then, let me give you this gift as well!<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)><$cdef(27)><pname;1></color>, it’s all thanks to you that so<br>many<slide><br>Pokémon<slide><br>have<slide><br>returned<slide><br><$voicel(1,4)><$emotion(1,14)>to<slide><br>make<slide><br>this<slide><br>town thrive.<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>I hope you’ll continue to support us!",
+  "fr": "<$voicel(1,5)><$emotion(1,48)>Dans ce cas, laisse-moi t'offrir ceci en retour !<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)>Grâce à tes efforts, tant de Pokémon sont revenus vivre<br>ici, <$voicel(1,4)><$emotion(1,14)>et cet endroit est plus vivant que jamais.<clear><br><oneline><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>Je compte sur toi pour continuer ainsi,<br><$cdef(27)><pname;1> </color>!",
+  "it": "<oneline><$voicel(1,5)><$emotion(1,48)>In tal caso, io ti faccio questo dono.<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)>È solo merito tuo se tanti Pokémon sono tornati,<br><$cdef(27)><pname;1></color>.<clear><br><oneline><$voicel(1,4)><$emotion(1,14)>Era da molto che non vedevo la città così piena di vita.<br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>Spero che vorrai continuare a prestare a tutti il tuo aiuto!",
+  "de": "<$voicel(1,5)><$emotion(1,48)>Meinereiner möchte sich auch gerne bei dir<br>erkenntlich zeigen.<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)>Dank dir sind schließlich viele Pokémon zurückgekehrt<br>und <$voicel(1,4)><$emotion(1,14)>haben der Stadt wieder Leben eingehaucht.<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>Ganz tolle Leistung, <$cdef(27)><pname;1></color>! Weiter so!",
+  "es": "<$voicel(1,5)><$emotion(1,48)>Por mi parte, permíteme que te haga un pequeño<br>obsequio.<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)>Te estoy muy agradecid<gen;-3(o,a)> por haber conseguido que<br>regresen tantos Pokémon.<clear><br><$voicel(1,4)><$emotion(1,14)>¡Y por animar tanto el vecindario! Sigue así, por favor.<br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>¡Cuento contigo!",
+  "zh-Hant": "<$voicel(1,5)><$emotion(1,48)>那麼，我就把這個<br>送給閣下吧。<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)><$cdef(27)><pname;1></color>，託閣下的福，<br>許多寶可夢都回來了，<slide><br><$voicel(1,4)><$emotion(1,14)>城鎮也變熱鬧了哪。<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>以後也要請閣下多多幫忙哪！",
+  "ko": "<$voicel(1,5)><$emotion(1,48)>그러면 나는<br>이것을 주겠네.<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)><$cdef(27)><pname;1></color>, 자네 덕분에<br>많은 포켓몬이 돌아와 주었고<slide><br><$voicel(1,4)><$emotion(1,14)>마을도 꽤나 북적북적해졌다네.<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>앞으로도 잘 부탁하네!",
+  "zh-Hans": "<$voicel(1,5)><$emotion(1,48)>那<$pkkindfp;0(1)>就送<$pkkindsp;1(1)>这个吧。<clear><br><$voicel(1,7)><$emotion(1,55)><$facial(1,14)><$cdef(27)><pname;2></color>，托<$pkkindsp;3(1)>的福，<br>好多宝可梦都回来了，<slide><br><$voicel(1,4)><$emotion(1,14)>城镇也热闹了不少啊。<clear><br><$voicel(1,10)><$kfacial(1)><$facial(1,4)><$motion(1,659)><$comeff(1,9)>今后也拜托<$pkkindsp;4(1)>了！"
+ },
+ "PokemonTalk_Special01_0866": {
+  "ja": "<$voicel(1,6)><$emotion(1,38)>これは　ワシからの<礼:れい>じゃ",
+  "en": "<$voicel(1,6)><$emotion(1,38)>Please take this as a sign of my gratitude!",
+  "fr": "<$voicel(1,6)><$emotion(1,38)>Je te prie d'accepter ceci.",
+  "it": "<$voicel(1,6)><$emotion(1,38)>Questo è un piccolo segno di gratitudine da parte mia.",
+  "de": "<$voicel(1,6)><$emotion(1,38)>Meinereiner möchte sich gerne hiermit bei dir<br>erkenntlich zeigen.",
+  "es": "<$voicel(1,6)><$emotion(1,38)>Toma esto como agradecimiento.",
+  "zh-Hant": "<$voicel(1,6)><$emotion(1,38)>這是我送給閣下的謝禮。",
+  "ko": "<$voicel(1,6)><$emotion(1,38)>이건 내 답례일세.",
+  "zh-Hans": "<$voicel(1,6)><$emotion(1,38)>这是<$pkkindfp;0(1)>的谢礼。"
+ },
+ "PokemonTalk_Special01_0867": {
+  "ja": "<$voicel(1,3)><$emotion(1,29)>おお　ワシがもらっても<br>いいのか？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>ほほっ　なんともキレイな<花:はな>じゃのう<br><$cdef(27)><pname;0></color>　ありがとな",
+  "en": "<oneline><$voicel(1,3)><$emotion(1,29)>Oho, are you giving these to me?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>What positively splendid flowers! Thank you,<br><$cdef(27)><pname;1></color>!",
+  "fr": "<$voicel(1,3)><$emotion(1,29)>Tiens ? Est-ce pour moi ?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Ho ho ho, quelles jolies fleurs !<br>Merci, <$cdef(27)><pname;0></color>.",
+  "it": "<$voicel(1,3)><$emotion(1,29)>Perliana! Sicur<gen;-2(o,a)> di volerli dare a me?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Oh oh! Si tratta di fiori alquanto graziosi.<br>Ti ringrazio, <$cdef(27)><pname;0></color>.",
+  "de": "<$voicel(1,3)><$emotion(1,29)>Oho, sind die etwa für mich?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>Bei meinen Ranken, das sind ja wirklich wunderschöne<br>Blumen! Ich danke dir, <$cdef(27)><pname;0></color>.",
+  "es": "<$voicel(1,3)><$emotion(1,29)>¡Lianas! ¿Un obsequio? ¿Para mí?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>¡Jo, jo! Lo cierto es que son unas flores muy bonitas.<br>Gracias por el detalle, <$cdef(27)><pname;0></color>.",
+  "zh-Hant": "<$voicel(1,3)><$emotion(1,29)>哦哦，我可以收下它嗎？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>呵呵，這花兒可真是漂亮哪。<br><$cdef(27)><pname;0></color>，謝謝啊。",
+  "ko": "<$voicel(1,3)><$emotion(1,29)>오오, 정말 내가 받아도 괜찮겠나?<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>허허, 꽃이 참으로 예쁘구먼.<br><$cdef(27)><pname;0></color>, 고맙네.",
+  "zh-Hans": "<$voicel(1,3)><$emotion(1,29)>噢噢，<$pkkindfp;0(1)>可以收下吗？<clear><br><$voicel(1,7)><$facial(1,5)><$comeff(1,9)><$motion(1,668)>呵呵，这花真漂亮啊。<br><$cdef(27)><pname;1></color>，谢谢<$pkkindsp;2(1)>。"
  }
 }

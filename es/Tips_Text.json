@@ -210,5 +210,13 @@
  "Tips_Text_0470": "Los Pokémon especialistas en <$cdef(27)><$spwname(8)></color><br>pueden oxigenar con burbujas las plantas<br>que se encuentren bajo el agua.",
  "Tips_Text_0471": "Los Pokémon con la especialidad<br><$cdef(27)><$spwname(15)></color> pueden trocear <$cdef(27)><fqty(2)><class><$iname(520)><br></color>para entregarte <$cdef(27)><fqty(2)><class><$iname(521)></color>.",
  "Tips_Text_0472": "<$cdef(27)>Buceo </color>te permite <$cdef(27)><$spwname(1)> </color>bajo el agua.",
- "Tips_Text_0473": "En las fosas marinas reina la oscuridad.<br>Necesitarás iluminar el camino de alguna<br>manera."
+ "Tips_Text_0473": "En las fosas marinas reina la oscuridad.<br>Necesitarás iluminar el camino de alguna<br>manera.",
+ "Tips_Text_0475": "Pulsa <$keyicon(6)> delante del icono de cámara<br>para pedir a los Pokémon que sean<br>tus <$cdef(27)>modelos</color>.",
+ "Tips_Text_0478": "Los Pokémon se pondrán por su cuenta<br>los accesorios que guardes dentro.",
+ "Tips_Text_0480": "Enséñale un accesorio a un Pokémon<br>y <$cdef(27)>pídele que se lo pruebe</color> para<br>engalanarlo.",
+ "Tips_Text_0481": "Si quieres quitarle a algún Pokémon<br>lo que lleve puesto, pulsa <$keyicon(153)> para<br>hablar con él y pedírselo.",
+ "Tips_Text_0482": "¡Ahora tienes un <$cdef(27)><fqty(1)><$ifull(2110)></color> al que puedes<br>ponerle la cámara! Mantén pulsado <$keyicon(52)><br>para usarlo.",
+ "Tips_Text_0483": "Elige fotos del álbum y pulsa <$keyicon(150)> para<br>decorarlas con <$cdef(27)>pegatinas</color>, por ejemplo.",
+ "Tips_Text_0484": "Pulsa <$keyicon(233)> en un <$cdef(27)>objeto</color> de tu colección<br>para localizarlo.",
+ "Tips_Text_0485": "Su aroma atrae al <$cdef(27)><$cname(206)><br></color>allá donde la uses."
 }

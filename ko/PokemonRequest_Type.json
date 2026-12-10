@@ -7,5 +7,6 @@
  "PokemonRequest_Type_0017": "<$cdef(27)><$iname;0(lnum1)></color><ko(2)><br>보금자리 근처에 두자!",
  "PokemonRequest_Type_0018": "<$cdef(27)><$cname;0(lnum1)></color>의 근처로<br><$cdef(27)><$cname;1(lnum2)></color><ko(2)> 데려가자!",
  "PokemonRequest_Type_0019": "<$cdef(27)><$cname;0(lnum1)></color><ko(4)><br>함께 나오도록 사진을 찍자!",
+ "PokemonRequest_Type_0030": "트렌드에 맞는 포켓몬들을 모델로 삼아<br><$cdef(27)>촬영 스테이지</color>에서 <$cdef(27)>감성샷</color>을 찍자!",
  "PokemonRequest_Type_0050": "<$cdef(27)><$cname;0(lnum1)></color>에게<br>말을 걸어 보자!"
 }

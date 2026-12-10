@@ -296,6 +296,17 @@
   "ko": "트릭 오어 트릿",
   "zh-Hans": "不给糖就捣蛋"
  },
+ "Effect_Name_0028": {
+  "ja": "スイートデコレーション",
+  "en": "Delicious decorations",
+  "fr": "Gourmandises",
+  "it": "Dolci decorazioni",
+  "de": "Süße Leckereien",
+  "es": "Dulces a tutiplén",
+  "zh-Hant": "甜蜜裝飾",
+  "ko": "스위트 데코레이션",
+  "zh-Hans": "甜蜜装饰"
+ },
  "Effect_Name_0029": {
   "ja": "サンライト",
   "en": "Sunlight",
@@ -328,5 +339,82 @@
   "zh-Hant": "漫畫",
   "ko": "코믹",
   "zh-Hans": "漫画"
+ },
+ "Effect_Name_0032": {
+  "ja": "はなふぶき",
+  "en": "Petal Blizzard",
+  "fr": "Tempête Florale",
+  "it": "Tempesta di petali",
+  "de": "Blütenwirbel",
+  "es": "Tormenta Floral",
+  "zh-Hant": "落英繽紛",
+  "ko": "꽃보라",
+  "zh-Hans": "落英缤纷"
+ },
+ "Effect_Name_0033": {
+  "ja": "きおく",
+  "en": "Nostalgia",
+  "fr": "Souvenirs",
+  "it": "Ricordi passati",
+  "de": "Nostalgie",
+  "es": "Viejos tiempos",
+  "zh-Hant": "記憶",
+  "ko": "기억",
+  "zh-Hans": "记忆"
+ },
+ "Effect_Name_0034": {
+  "ja": "どうが",
+  "en": "Video",
+  "fr": "Vidéo",
+  "it": "Video",
+  "de": "Video",
+  "es": "Vídeo",
+  "zh-Hant": "影片",
+  "ko": "동영상",
+  "zh-Hans": "视频"
+ },
+ "Effect_Name_0035": {
+  "ja": "かがくじっけん",
+  "en": "Science experiment",
+  "fr": "Expérience scientifique",
+  "it": "Esperimenti",
+  "de": "Experiment",
+  "es": "Experimento científico",
+  "zh-Hant": "科學實驗",
+  "ko": "과학 실험",
+  "zh-Hans": "科学实验"
+ },
+ "Effect_Name_0036": {
+  "ja": "げきじょう",
+  "en": "Theater",
+  "fr": "Théâtre",
+  "it": "Sipario",
+  "de": "Bühne",
+  "es": "Escenario",
+  "zh-Hant": "劇場",
+  "ko": "극장",
+  "zh-Hans": "剧场"
+ },
+ "Effect_Name_0037": {
+  "ja": "テラスタル",
+  "en": "Terastallization",
+  "fr": "Téracristal",
+  "it": "Teracristal",
+  "de": "Terakristallisierung",
+  "es": "Teracristal",
+  "zh-Hant": "太晶",
+  "ko": "테라스탈",
+  "zh-Hans": "太晶"
+ },
+ "Effect_Name_0038": {
+  "ja": "メガシンカ",
+  "en": "Mega Evolution",
+  "fr": "Méga-Évolution",
+  "it": "Megaevoluzione",
+  "de": "Mega-Entwicklung",
+  "es": "Megaevolución",
+  "zh-Hant": "超級進化",
+  "ko": "메가진화",
+  "zh-Hans": "超级进化"
  }
 }

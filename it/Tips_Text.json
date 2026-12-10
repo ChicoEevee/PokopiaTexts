@@ -210,5 +210,13 @@
  "Tips_Text_0470": "I Pokémon esperti di <$cdef(27)><$spwname(8)> </color>possono<br>cospargere di bolle le piante sott'acqua.",
  "Tips_Text_0471": "I Pokémon <$cdef(27)><$spwname(15)> </color>affetteranno<br>i <$cdef(27)><fqty(2)><$iname(520)></color> per farne delle <$cdef(27)><fqty(2)><$iname(521)></color>.",
  "Tips_Text_0472": "Imparando <$cdef(27)>Sub</color>, potrai <$cdef(27)>costruire<$spwicon(1)></color><br>edifici anche sott'acqua.",
- "Tips_Text_0473": "Nelle profondità marine regna l'oscurità.<br>Avanza facendoti strada con una fonte<br>di luce."
+ "Tips_Text_0473": "Nelle profondità marine regna l'oscurità.<br>Avanza facendoti strada con una fonte<br>di luce.",
+ "Tips_Text_0475": "Premi <$keyicon(6)> davanti al simbolo<br>della fotocamera per <$cdef(27)>chiedere<br>ai Pokémon di posare </color>per te.",
+ "Tips_Text_0478": "Se ci metti dentro degli accessori,<br>i Pokémon sceglieranno autonomamente<br>quali indossare.",
+ "Tips_Text_0480": "Mostra un accessorio a un Pokémon e<br>seleziona \"<$cdef(27)>Un accessorio da farti<br>indossare!</color>\" per metterglielo.",
+ "Tips_Text_0481": "Se vuoi che un Pokémon si tolga uno<br>o più accessori, parlaci premendo <$keyicon(153)>.",
+ "Tips_Text_0482": "Ora puoi collegare la tua fotocamera<br>a un <$cdef(27)><fqty(1)><$ifull(2110)></color>. Tieni premuto <$keyicon(52)><br>per attivarlo e scattare foto.",
+ "Tips_Text_0483": "Scegli una foto dall'album e premi <$keyicon(150)><br>per decorarla con <$cdef(27)>adesivi </color>e altri<br>ornamenti.",
+ "Tips_Text_0484": "Seleziona un <$cdef(27)>oggetto</color> dal menu<br>\"Collezioni\" e premi <$keyicon(233)> per cercarlo.",
+ "Tips_Text_0485": "Usala per attirare con il suo profumo<br>il <$cdef(27)><$cname(206)></color> ovunque tu sia."
 }

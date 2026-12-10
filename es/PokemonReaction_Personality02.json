@@ -89,5 +89,9 @@
  "PokemonReaction_Personality02_0115": "Serán cosas mías...",
  "PokemonReaction_Personality02_0116": "¿Y ese ruido?",
  "PokemonReaction_Personality02_0117": "¡<fcap><iart;0()><fqty(1)><class><$cdef(27)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality02_0119": "No puedo hacerlo si no hay <$cdef(27)>burbujas</color>..."
+ "PokemonReaction_Personality02_0119": "No puedo hacerlo si no hay <$cdef(27)>burbujas</color>...",
+ "PokemonReaction_Personality02_0120": "¿Qué le ha parecido la foto?",
+ "PokemonReaction_Personality02_0121": "¡Ya está!",
+ "PokemonReaction_Personality02_0122": "Ahí va, un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality02_0124": "¡Entendido!"
 }

@@ -20,6 +20,8 @@
  "Story_Gate_0030": "<$emotion(1,14)><$voicel(1,9)>哦，<$cdef(27)><pname;0></color>！<br>閣下好像拿到了<slide><br><$emotion(1,8)><$voicel(1,8)>厲害的<$cdef(27)>材料單</color>哪。",
  "Story_Gate_0031": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>……對了！如果閣下做了那個，<br>就在<$cdef(27)><$stgname;0(4)></color><slide><br><$comeff(1,6)><$motion(1,666)><$voicel(1,8)>使用看看怎麼樣？<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>那裡感覺會有很多<br>稀有的東西哪。",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>如果閣下找到了珍貴的寶藏，<br>也要讓我看看哪！",
- "Story_Gate_0033": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（海底）</color>裡了。",
- "Story_Gate_0034": "為了表揚您的功績，<br>贈送這個特別的<$cdef(27)>材料單</color>當作禮物。"
+ "Story_Gate_0033": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（冒泡泡）</color>裡了。",
+ "Story_Gate_0034": "為了表揚您的功績，<br>贈送這個特別的<$cdef(27)>材料單</color>當作禮物。",
+ "Story_Gate_0035": "嗶嗶嗶……<br>恭喜您！<clear><br>所有寶可夢都登錄到<br><$cdef(27)>寶可夢圖鑑（樂陶陶）</color>裡了。",
+ "Story_Gate_0036": "為了表揚您的功績，<br>贈送這個特別的<$cdef(27)>材料單</color>當作禮物。"
 }

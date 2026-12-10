@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "在去过的岛上游玩",
  "CloudIsland_Menu_0007": "寻找新的云岛",
  "CloudIsland_Menu_0008": "<$stgname;0(13)>的设置",
- "CloudIsland_Menu_0009": "云岛设置"
+ "CloudIsland_Menu_0009": "云岛设置",
+ "CloudIsland_Menu_0010": "用固定的岛创建",
+ "CloudIsland_Menu_0011": "云岛<dgt1;0(lnum1)>设置",
+ "CloudIsland_Menu_0012": "<$strsname;0(lstr1,lnum1)>设置",
+ "CloudIsland_Menu_0013": "云岛<dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

@@ -42,6 +42,7 @@
  "ItemTag_Name_0044": "Iron beam or column",
  "ItemTag_Name_0045": "<fcap><fqty(1)><$iname(1463)>",
  "ItemTag_Name_0046": "Plated food",
+ "ItemTag_Name_0047": "Television",
  "ItemTag_Name_0048": "Music mat (any)",
  "ItemTag_Name_0049": "<fcap><fqty(1)><$iname(1375)>",
  "ItemTag_Name_0050": "<fcap><fqty(1)><$iname(1371)>",
@@ -72,5 +73,7 @@
  "ItemTag_Name_0076": "Hot-spring water",
  "ItemTag_Name_0077": "Lava",
  "ItemTag_Name_0078": "<fcap><fqty(1)><$iname(441)>",
- "ItemTag_Name_0079": "Tea set (any)"
+ "ItemTag_Name_0079": "Tea set (any)",
+ "ItemTag_Name_0080": "<fcap><fqty(1)><$iname(2485)>",
+ "ItemTag_Name_0081": "<fcap><fqty(1)><$iname(2655)>"
 }

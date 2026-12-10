@@ -87,5 +87,8 @@
  "PokemonReaction_Personality13_0115": "Must be the wind...",
  "PokemonReaction_Personality13_0116": "I heard something.",
  "PokemonReaction_Personality13_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>! ♪",
- "PokemonReaction_Personality13_0119": "Could you supply some <$cdef(27)>bubbles</color> first?"
+ "PokemonReaction_Personality13_0119": "Could you supply some <$cdef(27)>bubbles</color> first?",
+ "PokemonReaction_Personality13_0120": "How did that photo turn out?",
+ "PokemonReaction_Personality13_0122": "If it isn’t an <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality13_0124": "Very well."
 }

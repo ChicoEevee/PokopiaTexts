@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "Auf das Dingens da oben könnte man verzichten!",
  "PokemonReaction_Personality10_0115": "Huch, habe ich etwa einen Knick in der Optik?",
  "PokemonReaction_Personality10_0116": "Aha, da habe ich doch etwas gehört!",
- "PokemonReaction_Personality10_0117": "Oho, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality10_0117": "Oho, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality10_0120": "Hast du das Foto bereits präsentiert?",
+ "PokemonReaction_Personality10_0121": "Gut gelungen, das muss ich schon sagen!",
+ "PokemonReaction_Personality10_0122": "Oho! Eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality10_0124": "Jawohl!"
 }

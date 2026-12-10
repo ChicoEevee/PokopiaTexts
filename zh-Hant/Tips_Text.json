@@ -210,5 +210,13 @@
  "Tips_Text_0470": "專長是<$cdef(27)><$spwname(8)></color>的寶可夢<br>會幫水中的植物蓋上泡泡。",
  "Tips_Text_0471": "專長是<$cdef(27)><$spwname(15)></color>的寶可夢<br>會幫忙切開<$cdef(27)><fqty(1)><$iname(520)></color>，<br>製成<$cdef(27)><fqty(1)><$iname(521)></color>。",
  "Tips_Text_0472": "學會<$cdef(27)>潛水</color>後，<br>在水中也能<$cdef(27)><$spwname(1)></color>。",
- "Tips_Text_0473": "海的深處是一片漆黑。<br>一邊用光照亮，一邊前進吧。"
+ "Tips_Text_0473": "海的深處是一片漆黑。<br>一邊用光照亮，一邊前進吧。",
+ "Tips_Text_0475": "在相機標誌前按<$keyicon(6)>，<br><$cdef(27)>邀請</color>寶可夢<$cdef(27)>當模特兒吧</color>。",
+ "Tips_Text_0478": "放進飾品後，寶可夢就會<br>自行戴上裡面的飾品。",
+ "Tips_Text_0480": "給寶可夢看飾品，<br>並選擇「<$cdef(27)>想請你戴上它！</color>」，<br>就能當場讓牠戴上。",
+ "Tips_Text_0481": "按<$keyicon(153)>向戴著飾品的寶可夢搭話，<br>就能當場取下飾品。",
+ "Tips_Text_0482": "可以將相機裝在<br><$cdef(27)><fqty(1)><$ifull(2110)></color>上拍照了。<br>長按<$keyicon(52)>即可啟動。",
+ "Tips_Text_0483": "從相簿中選擇照片後按<$keyicon(150)>，<br>就能用<$cdef(27)>貼紙</color>等裝飾照片。",
+ "Tips_Text_0484": "在收藏的<$cdef(27)>道具</color>中按<$keyicon(233)><br>就能尋找該物品。",
+ "Tips_Text_0485": "無論身在何處，只要使用它，<br><$cdef(27)><$cname(206)></color>就會被香氣吸引而來。"
 }

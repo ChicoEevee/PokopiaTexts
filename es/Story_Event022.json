@@ -7,7 +7,7 @@
  "Story_Event022_0005": "<$emotion(4,38)><$voicel(4,9)>No te preocupes, que me crece enseguida.",
  "Story_Event022_0012": "<$emotion(4,14)><$voicel(4,7)>Ey, tí<gen;-2(o,a)>, a ti te quería yo ver. Quiero hablarte de una cosa.",
  "Story_Event022_0016": "¡<$cdef(27)>Mareep </color>te ha entregado una <$cdef(27)><fqty(1)><class><$ifull(111)></color>!",
- "Story_Event022_0017": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Por cierto... Muchas veces se me caen bolitas como esa<br>por mi casita.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Si te hace falta <$cdef(27)><fqty(1)><$ifull(111)> </color>para algo, puedes llevarte<br>todas la que quieras.",
+ "Story_Event022_0017": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Por cierto... Muchas veces se me caen bolitas como esa<br>por mi casita.<clear><br><$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>Si te hace falta <$cdef(27)><fqty(1)><$ifull(111)> </color>para algo, puedes llevarte<br>toda la que quieras.",
  "Story_Event022_0019": "<$emotion(4,38)><$voicel(4,9)><$kfacial(4)>Jo... Qué bonita y qué suave es esta <$cdef(27)><fqty(1)><class><$ifull(111)></color>...<br>Da un gustito tocarla...",
  "Story_Event022_0020": "<$comeff(4,9)><$facial(4,4)><$motion(4,806)><$voicel(4,7)>¡Muchas gracias! Por fin podré volver a dormir a gusto.<br><$emotion(4,51)><$voicel(4,5)>Jolín, ojalá yo también fuese así de suave y esponjos<gen;-3(o,a)>...",
  "Story_Event022_0022": "<$comeff(4,14)><$motion(4,666)><$voicel(4,5)>Mira, tengo este <$cdef(27)>kit de construcción</color> que... es rarísimo.",

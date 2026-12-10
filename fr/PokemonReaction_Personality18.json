@@ -43,5 +43,7 @@
  "PokemonReaction_Personality18_0111": "Quel bonheur !",
  "PokemonReaction_Personality18_0112": "Je préfèrerais que cet objet soit déplacé ailleurs.",
  "PokemonReaction_Personality18_0113": "Nous pourrons même nous resservir !",
- "PokemonReaction_Personality18_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !"
+ "PokemonReaction_Personality18_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
+ "PokemonReaction_Personality18_0122": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Quelle joie !",
+ "PokemonReaction_Personality18_0124": "Bien sûr."
 }

@@ -192,5 +192,16 @@
  "PokemonChat_Pair10_0371": "<$voicel(1,7)><$emotion(1,14)>啊，太好了～！<br>那個那個，所以你剛剛在說什麼？",
  "PokemonChat_Pair10_0372": "<$voicel(2,7)><$emotion(2,27)>我說我的臉頰塞太多樹果了，<br>快幫幫我～！",
  "PokemonChat_Pair10_0373": "<$voicel(1,7)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>這樣啊～……<br>嗯……看來人家大致都聽對了呢！",
- "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不對～！！"
+ "PokemonChat_Pair10_0374": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不對～！！",
+ "PokemonChat_Pair10_0380": "<$voicel(1,5)><$emotion(1,14)>我說<$cdef(27)>信使鳥</color>，<br>你可以教我找食物的訣竅嗎～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>你總是能找到很多吧？",
+ "PokemonChat_Pair10_0381": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>是嗎～？沒什麼訣竅啊～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>我只是想要分食物給餓肚子的寶可夢，<br>所以總是很用心在找而已～！",
+ "PokemonChat_Pair10_0382": "<$voicel(1,7)><$emotion(1,14)>原來如此～<br>所以重要的是那份心意囉～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>可是呀，為了其他寶可夢那麼努力，<br>不會很辛苦嗎？",
+ "PokemonChat_Pair10_0383": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>一點也不會！<br>要是大家對我說聲謝謝，<slide><br><$voicel(2,10)><$emotion(2,39)>我就會很開心、很快樂喔！",
+ "PokemonChat_Pair10_0384": "<$voicel(1,8)><$emotion(1,14)>啊，這我好像可以理解～<clear><br><$voicel(1,5)><$motion(1,805)>大家也常常會拜託我<br>載他們一程，<slide><br><$voicel(1,8)><$comeff(1,10)>幫忙後要是能聽到一句「謝謝」，<slide><br><$voicel(1,10)><$emotion(1,8)>我就會覺得付出的努力都值得了～",
+ "PokemonChat_Pair10_0385": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>我們一樣呢～！<br>啊，對了！<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>，<br>你也常會幫其他的寶可夢對不對？",
+ "PokemonChat_Pair10_0386": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>如何呢～？<br><$cdef(27)><pname;0></color>你也是覺得很開心嗎～？",
+ "PokemonChat_Pair10_0387": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>看到對方高興，就會很有成就感對吧～！<br>嘻嘻，我們都一樣！",
+ "PokemonChat_Pair10_0388": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>啊哈哈～這倒是真的～<br>可是只要對方說聲謝謝，<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>那份疲累就會瞬間消失了～",
+ "PokemonChat_Pair10_0389": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>我們是熱愛幫忙的三隻寶可夢～",
+ "PokemonChat_Pair10_0390": "<$voicel(1,9)><$emotion(1,6)>就是說呀～我們以後也繼續幫大家的忙，<br>讓身邊滿滿都是感謝吧～"
 }

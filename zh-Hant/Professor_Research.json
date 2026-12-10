@@ -8,5 +8,9 @@
  "Professor_Research_0006": "<$voicel(1,5)><$motion(1,666)>嗯……嗯嗯……<br>離鏡頭再稍微遠一點……對對對。",
  "Professor_Research_0007": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>原來如此，我知道了！<br>這都是過去人類用的道具哪！",
  "Professor_Research_0008": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然不曉得能用在哪裡，<br>但應該也有喜歡這種東西的寶可夢吧。",
- "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因為是小東西，放進<$cdef(27)><fqty(1)><$ifull(1832)></color>裡展示<br>說不定也很有趣哪！"
+ "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)>因為是小東西，放進<$cdef(27)><fqty(1)><$ifull(1832)></color>裡展示<br>說不定也很有趣哪！",
+ "Professor_Research_0010": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+ "Professor_Research_0011": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+ "Professor_Research_0012": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。",
+ "Professor_Research_0013": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>雖然我也不太清楚用途……<br>但這或許是個時髦的東西。<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>感覺很適合拍照哪。"
 }

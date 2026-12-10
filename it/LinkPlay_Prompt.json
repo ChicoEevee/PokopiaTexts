@@ -1,4 +1,8 @@
 {
  "LinkPlay_Prompt_0001": "Cosa vuoi fare?",
- "LinkPlay_Prompt_0002": "Vuoi inserire la sequenza magica?"
+ "LinkPlay_Prompt_0002": "Vuoi inserire la sequenza magica?",
+ "LinkPlay_Prompt_0003": "In quale slot vuoi creare l'isola?",
+ "LinkPlay_Prompt_0004": "Come vuoi creare l'isola?",
+ "LinkPlay_Prompt_0005": "Scegli le dimensioni",
+ "LinkPlay_Prompt_0006": "Scegli la tipologia"
 }

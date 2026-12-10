@@ -1,0 +1,222 @@
+{
+ "PhotoStamp_Name_0001": {
+  "ja": "スター",
+  "en": "Star",
+  "fr": "Étoile",
+  "it": "Stella",
+  "de": "Stern",
+  "es": "Estrella",
+  "zh-Hant": "星星",
+  "ko": "스타",
+  "zh-Hans": "星星"
+ },
+ "PhotoStamp_Name_0002": {
+  "ja": "カラフルスター",
+  "en": "Colorful stars",
+  "fr": "Étoiles colorées",
+  "it": "Stelle colorate",
+  "de": "Bunte Sterne",
+  "es": "Estrellas de colores",
+  "zh-Hant": "繽紛星星",
+  "ko": "컬러풀 스타",
+  "zh-Hans": "多彩星星"
+ },
+ "PhotoStamp_Name_0003": {
+  "ja": "ハート",
+  "en": "Heart",
+  "fr": "Cœur",
+  "it": "Cuore",
+  "de": "Herz",
+  "es": "Corazón",
+  "zh-Hant": "愛心",
+  "ko": "하트",
+  "zh-Hans": "爱心"
+ },
+ "PhotoStamp_Name_0004": {
+  "ja": "カラフルハート",
+  "en": "Colorful hearts",
+  "fr": "Cœurs colorés",
+  "it": "Cuori colorati",
+  "de": "Bunte Herzen",
+  "es": "Corazones de colores",
+  "zh-Hant": "繽紛愛心",
+  "ko": "컬러풀 하트",
+  "zh-Hans": "多彩爱心"
+ },
+ "PhotoStamp_Name_0005": {
+  "ja": "キラキラ",
+  "en": "Sparkle",
+  "fr": "Étincelle",
+  "it": "Luccichio",
+  "de": "Funkeln",
+  "es": "Brillito",
+  "zh-Hant": "亮晶晶",
+  "ko": "반짝반짝",
+  "zh-Hans": "亮晶晶"
+ },
+ "PhotoStamp_Name_0006": {
+  "ja": "しずく",
+  "en": "Water drop",
+  "fr": "Goutte",
+  "it": "Goccia",
+  "de": "Tropfen",
+  "es": "Gota",
+  "zh-Hant": "水滴",
+  "ko": "물방울",
+  "zh-Hans": "水滴"
+ },
+ "PhotoStamp_Name_0007": {
+  "ja": "おんぷ",
+  "en": "Music note",
+  "fr": "Note de musique",
+  "it": "Nota musicale",
+  "de": "Musiknote",
+  "es": "Nota musical",
+  "zh-Hant": "音符",
+  "ko": "음표",
+  "zh-Hans": "音符"
+ },
+ "PhotoStamp_Name_0008": {
+  "ja": "ガヤガヤ",
+  "en": "Enthusiasm",
+  "fr": "Brouhaha",
+  "it": "Risate",
+  "de": "Freude",
+  "es": "Alegría",
+  "zh-Hant": "熱鬧",
+  "ko": "왁자지껄",
+  "zh-Hans": "热闹"
+ },
+ "PhotoStamp_Name_0009": {
+  "ja": "イライラ",
+  "en": "Irritation",
+  "fr": "Agacement",
+  "it": "Rabbia",
+  "de": "Wut",
+  "es": "Enfado",
+  "zh-Hant": "煩躁",
+  "ko": "빠직빠직",
+  "zh-Hans": "烦躁"
+ },
+ "PhotoStamp_Name_0010": {
+  "ja": "ガーン",
+  "en": "Shock",
+  "fr": "Dépit",
+  "it": "Shock",
+  "de": "Bestürzung",
+  "es": "Chasco",
+  "zh-Hant": "失望",
+  "ko": "두둥",
+  "zh-Hans": "失落"
+ },
+ "PhotoStamp_Name_0011": {
+  "ja": "びっくり",
+  "en": "Surprise",
+  "fr": "Surprise",
+  "it": "Sorpresa",
+  "de": "Überraschung",
+  "es": "Sorpresa",
+  "zh-Hant": "驚嘆號",
+  "ko": "느낌표",
+  "zh-Hans": "惊讶"
+ },
+ "PhotoStamp_Name_0012": {
+  "ja": "はてな",
+  "en": "Questioning",
+  "fr": "Interrogation",
+  "it": "Domanda",
+  "de": "Frage",
+  "es": "Interrogante",
+  "zh-Hant": "問號",
+  "ko": "물음표",
+  "zh-Hans": "疑问"
+ },
+ "PhotoStamp_Name_0013": {
+  "ja": "まるフキダシ",
+  "en": "Round speech bubble",
+  "fr": "Bulle de dialogue",
+  "it": "Nuvoletta di dialogo",
+  "de": "Sprechblase",
+  "es": "Bocadillo de diálogo",
+  "zh-Hant": "圓形泡泡框",
+  "ko": "동글동글 말풍선",
+  "zh-Hans": "圆形气泡"
+ },
+ "PhotoStamp_Name_0014": {
+  "ja": "もくもくフキダシ",
+  "en": "Thought bubble",
+  "fr": "Bulle de pensée",
+  "it": "Nuvoletta di pensiero",
+  "de": "Denkblase",
+  "es": "Bocadillo de pensamiento",
+  "zh-Hant": "雲朵泡泡框",
+  "ko": "뭉게뭉게 말풍선",
+  "zh-Hans": "云朵气泡"
+ },
+ "PhotoStamp_Name_0015": {
+  "ja": "とげとげフキダシ",
+  "en": "Spiky speech bubble",
+  "fr": "Bulle d'exclamation",
+  "it": "Nuvoletta di urlo",
+  "de": "Schreiblase",
+  "es": "Bocadillo de grito",
+  "zh-Hant": "刺刺泡泡框",
+  "ko": "뾰족뾰족 말풍선",
+  "zh-Hans": "刺刺气泡"
+ },
+ "PhotoStamp_Name_0016": {
+  "ja": "うるうるおめめ",
+  "en": "Teary eye",
+  "fr": "Regard larmoyant",
+  "it": "Occhioni lucidi",
+  "de": "Kulleraugen",
+  "es": "Ojitos",
+  "zh-Hant": "水汪汪大眼睛",
+  "ko": "글썽글썽 눈망울",
+  "zh-Hans": "水汪汪眼睛"
+ },
+ "PhotoStamp_Name_0017": {
+  "ja": "びっくりおめめ",
+  "en": "Shocked eye",
+  "fr": "Regard choqué",
+  "it": "Occhi sconvolti",
+  "de": "Schockierter Blick",
+  "es": "Ojos como platos",
+  "zh-Hant": "驚訝大眼睛",
+  "ko": "화들짝 눈망울",
+  "zh-Hans": "惊讶眼睛"
+ },
+ "PhotoStamp_Name_0018": {
+  "ja": "ひのこ",
+  "en": "Ember",
+  "fr": "Flammèche",
+  "it": "Braciere",
+  "de": "Glut",
+  "es": "Ascuas",
+  "zh-Hant": "火花",
+  "ko": "불꽃세례",
+  "zh-Hans": "火花"
+ },
+ "PhotoStamp_Name_0019": {
+  "ja": "このは",
+  "en": "Leafage",
+  "fr": "Feuillage",
+  "it": "Fogliame",
+  "de": "Blattwerk",
+  "es": "Follaje",
+  "zh-Hant": "樹葉",
+  "ko": "나뭇잎",
+  "zh-Hans": "树叶"
+ },
+ "PhotoStamp_Name_0020": {
+  "ja": "かみなり",
+  "en": "Thunder",
+  "fr": "Fatal-Foudre",
+  "it": "Fulmine",
+  "de": "Blitz",
+  "es": "Trueno",
+  "zh-Hant": "打雷",
+  "ko": "번개",
+  "zh-Hans": "雷"
+ }
+}

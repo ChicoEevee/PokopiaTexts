@@ -7,5 +7,6 @@
  "PokemonRequest_Type_0017": "<oneline>Placez <iart;0()><$cdef(27)><class><fqty(1)><$iname;0(lnum1)><br></color>près de l'habitat du Pokémon !",
  "PokemonRequest_Type_0018": "<oneline>Emmenez <dart;1()><$cdef(27)><$cname;1(lnum2)></color><br>voir <dart;0()><$cdef(27)><$cname;0(lnum1)></color> !",
  "PokemonRequest_Type_0019": "<oneline>Prenez une photo avec <dart;0()><$cdef(27)><$cname;0(lnum1)></color> !",
+ "PokemonRequest_Type_0030": "Prenez des <$cdef(27)>photos stylées</color> de Pokémon qui suivent la tendance<br>sur la <$cdef(27)>scène de photographie</color> !",
  "PokemonRequest_Type_0050": "Allez parler <fra;0()><$cdef(27)><$cname;0(lnum1)></color> !"
 }

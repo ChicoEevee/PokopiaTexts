@@ -1,7 +1,7 @@
 {
  "MainQuest_Hint_0001": "Go talk to more Pokémon and ask them to<br>help out!",
  "MainQuest_Hint_0002": "Go talk to more Pokémon and ask them to<br>help out!",
- "MainQuest_Hint_0003": "We need <$cdef(27)><$cname;0(37)></color> give us a 100-point yawn!<br>Let’s start by raising the humidity around here.",
+ "MainQuest_Hint_0003": "We need <$cdef(27)><$cname;0(37)></color> to give us a 100-point yawn!<br>Let’s start by raising the humidity around here.",
  "MainQuest_Hint_0004": "Head toward where the voice came from!",
  "MainQuest_Hint_0005": "Try to make it so even more Pokémon can live<br>here comfortably.",
  "MainQuest_Hint_0006": "Try to make it so even more Pokémon can live<br>here comfortably.",
@@ -39,6 +39,7 @@
  "MainQuest_Hint_0038": "I can’t stop thinking about that building covered<br>in sand...",
  "MainQuest_Hint_0039": "I can’t stop thinking about that building covered<br>in sand...",
  "MainQuest_Hint_0040": "I can’t stop thinking about that building covered<br>in sand...",
+ "MainQuest_Hint_0042": "I want <$cdef(27)><$cname(341)></color> to have fun with fashion,<br>too, y’know?!",
  "MainQuest_Hint_0045": "Once you’ve got all the stuff we need, please bring<br>everybody here!",
  "MainQuest_Hint_0046": "Try to make it so even more Pokémon can live<br>here comfortably.",
  "MainQuest_Hint_0047": "Go talk to more Pokémon and ask them to help out!"

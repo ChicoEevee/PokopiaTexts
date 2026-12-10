@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "Occhio! C'è qualcosa d'intralcio qua sopra.",
  "PokemonReaction_Personality10_0115": "Vuoi vedere che me lo sono immaginato? Ah, l'età...",
  "PokemonReaction_Personality10_0116": "Cos'è? Chi è? Ho sentito un rumore!",
- "PokemonReaction_Personality10_0117": "Ohibò! <fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>"
+ "PokemonReaction_Personality10_0117": "Ohibò! <fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>",
+ "PokemonReaction_Personality10_0120": "Hai avuto modo di mostrare la mia foto?",
+ "PokemonReaction_Personality10_0121": "So che chi si loda s'imbroda, ma... guarda qua!",
+ "PokemonReaction_Personality10_0122": "Se la memoria non m'inganna, è un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality10_0124": "Certo, piano piano."
 }

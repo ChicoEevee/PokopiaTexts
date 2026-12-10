@@ -8,5 +8,9 @@
  "Professor_Research_0006": "<$voicel(1,5)><$motion(1,666)>ふむ･･･　ふむふむ･･･<br>もうちょっと　カメラから<離:はな>して･･･そうそう",
  "Professor_Research_0007": "<$comeff(1,20)><$motion(1,664)><$facial(1,4)><$voicel(1,9)>なるほど　わかったぞ！<br>どれも　ニンゲンが<使:つか>っていた　<道具:どうぐ>じゃな！",
  "Professor_Research_0008": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)><使:つか>い<道:みち>は　よく<分:わ>からんが<br>そういうモノを　<好:この>むポケモンも　おるじゃろう",
- "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)><小:ちい>さなものじゃから　<$cdef(27)><fqty(1)><$ifull(1832)></color>に<入:い>れて<br><飾:かざ>ってみるのも　<面白:おもしろ>そうじゃのう！"
+ "Professor_Research_0009": "<$comeff(1,9)><$facial(1,4)><$motion(1,806)><$voicel(1,7)><$kfacial(1)><小:ちい>さなものじゃから　<$cdef(27)><fqty(1)><$ifull(1832)></color>に<入:い>れて<br><飾:かざ>ってみるのも　<面白:おもしろ>そうじゃのう！",
+ "Professor_Research_0010": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+ "Professor_Research_0011": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+ "Professor_Research_0012": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな",
+ "Professor_Research_0013": "<$comeff(1,14)><$motion(1,661)><$voicel(1,5)>ワシにも　<使:つか>い<道:みち>は　よくワカランが･･･<br>これは　オシャレなもの　かもしれんのう<slide><br><$comeff(1,10)><$facial(1,4)><$motion(1,668)><$voicel(1,6)>とても　<写真:しゃしん><映:ば>え　しそうじゃな"
 }

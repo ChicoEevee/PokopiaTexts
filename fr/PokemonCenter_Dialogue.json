@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "Vivez votre meilleure <$cdef(27)>Poké Vie</color> !",
  "PokemonCenter_Dialogue_0023": "Vous pouvez placer les objets en votre possession<br>dans ce <$cdef(27)><fqty(1)><$ifull(2045)></color>.",
  "PokemonCenter_Dialogue_0024": "Installez-le là où bon vous semble et déposez-y tout<br>ce que vous ne pouvez pas emporter avec vous !",
- "PokemonCenter_Dialogue_0030": "Un <$cdef(27)>CD</color> est déjà inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Souhaitez-vous le remplacer par celui que vous tenez ?",
- "PokemonCenter_Dialogue_0031": "Aucun <$cdef(27)>CD</color> n'est inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Insérez-en un.",
- "PokemonCenter_Dialogue_0032": "Un <$cdef(27)>CD</color> est inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
+ "PokemonCenter_Dialogue_0030": "<oneline>Un <$cdef(27)>CD</color> est déjà inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.<slide><br>Souhaitez-vous le remplacer par celui que vous tenez ?",
+ "PokemonCenter_Dialogue_0031": "<oneline>Aucun <$cdef(27)>CD</color> n'est inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.<slide><br>Insérez un <$cdef(27)>CD</color> !",
+ "PokemonCenter_Dialogue_0032": "<oneline>Un <$cdef(27)>CD</color> est inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
  "PokemonCenter_Dialogue_0038": "Vous avez récupéré les objets qui étaient stockés<br>dans le <$cdef(27)>PC</color>.",
  "PokemonCenter_Dialogue_0039": "<oneline><wowner;0> a déjà récupéré les objets<br>qui étaient stockés dans le <$cdef(27)>PC</color>.",
  "PokemonCenter_Dialogue_0045": "Cette <$cdef(27)><fqty(1)><$ifull(1471)></color> vous permet d'observer<br>les Pokémon qui se trouvent à distance.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "N'hésitez pas à vous en procurer si vous en trouvez<br>à la <$cdef(27)>boutique</color>, ou autre. En effet, cette ressource permet<slide><br>de confectionner différents objets !",
  "PokemonCenter_Dialogue_0087": "On dirait que quelqu'un a dessiné une carte au trésor !",
  "PokemonCenter_Dialogue_0088": "Trouvez l'endroit indiqué sur la carte et munissez-vous<br>d'un <$cdef(27)><fqty(1)><$ifull(2793)> </color>pour tenter de dénicher le trésor !",
- "PokemonCenter_Dialogue_0089": "Vous pouvez consulter les cartes que vous avez trouvées<br>en accédant aux <$cdef(27)>écrits d'êtres humains</color> du menu<slide><br>« <$cdef(27)>Collections (Fonds-Bulleux)</color> »."
+ "PokemonCenter_Dialogue_0089": "Vous pouvez consulter les cartes que vous avez trouvées<br>en accédant aux <$cdef(27)>écrits d'êtres humains</color> du menu<slide><br>« <$cdef(27)>Collections (Fonds-Bulleux)</color> ».",
+ "PokemonCenter_Dialogue_0090": "Voici une astuce, maintenant que vous avez ramassé<br>un accessoire !",
+ "PokemonCenter_Dialogue_0091": "Vous trouverez de nombreux accessoires comme celui-ci<br>sur l'<$cdef(27)><$islandname;0(9)></color>...",
+ "PokemonCenter_Dialogue_0092": "Mais en tant que <$cdef(27)><$cname(74)></color>, vous n'avez pas besoin<br>d'avoir l'accessoire avec vous pour pouvoir le porter.<slide><br>Il suffit de vous <$cdef(27)>transformer</color> !<clear><br>Comme pour changer de tenue, placez-vous devant un<br>miroir pour ajouter des accessoires à votre apparence !",
+ "PokemonCenter_Dialogue_0093": "Maintenant que vous vous y connaissez un peu plus<br>en mode, voici une petite astuce !<clear><br>Pour retirer un accessoire à un Pokémon, approchez-vous<br>de lui et appuyez sur <$keyicon(153)>.<clear><br>N'hésitez pas à changer les accessoires des Pokémon<br>jusqu'à ce que vous leur trouviez le look parfait !"
 }

@@ -1,4 +1,8 @@
 {
  "LinkPlay_Prompt_0001": "¿Qué quieres hacer?",
- "LinkPlay_Prompt_0002": "¿Quieres introducir un número mágico?"
+ "LinkPlay_Prompt_0002": "¿Quieres introducir un número mágico?",
+ "LinkPlay_Prompt_0003": "¿Dónde la quieres crear?",
+ "LinkPlay_Prompt_0004": "¿Cómo quieres generarla?",
+ "LinkPlay_Prompt_0005": "Elige un tamaño.",
+ "LinkPlay_Prompt_0006": "Elige el tipo de isla."
 }

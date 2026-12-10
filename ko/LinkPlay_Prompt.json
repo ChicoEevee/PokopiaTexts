@@ -1,4 +1,8 @@
 {
  "LinkPlay_Prompt_0001": "무엇을 하겠습니까?",
- "LinkPlay_Prompt_0002": "주문을 입력하겠습니까?"
+ "LinkPlay_Prompt_0002": "주문을 입력하겠습니까?",
+ "LinkPlay_Prompt_0003": "어디에 만들겠습니까?",
+ "LinkPlay_Prompt_0004": "어떻게 만들겠습니까?",
+ "LinkPlay_Prompt_0005": "크기를 선택해 주십시오.",
+ "LinkPlay_Prompt_0006": "섬을 선택해 주십시오."
 }

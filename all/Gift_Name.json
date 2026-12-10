@@ -89,7 +89,7 @@
  },
  "Gift_Name_0010": {
   "ja": "生活おうえんセット　プレゼント",
-  "en": "Daily Support Gift",
+  "en": "Everyday Essentials Gift Set",
   "fr": "Lot d'objets du quotidien en cadeau",
   "it": "Dono: set utile per la vita di tutti i giorni",
   "de": "Geschenk: Alltagsbedarf-Set",
@@ -163,5 +163,38 @@
   "zh-Hant": "<$iname;0(lnum1)>　禮物",
   "ko": "<$iname;0(lnum1)> 선물",
   "zh-Hans": "<$iname;0(lnum1)>　礼物"
+ },
+ "Gift_Name_0017": {
+  "ja": "はじめての街作りおうえんアイテムセット①",
+  "en": "Beginner’s Town-Building Item Set #1",
+  "fr": "Lot d'objets pour créer sa première ville 1",
+  "it": "Dono: set utile per creare la tua prima città ①",
+  "de": "Item-Set für Stadtbau-Neulinge 1",
+  "es": "Conjunto de objetos para revitalizar vecindarios 1",
+  "zh-Hant": "初次打造城鎮貼心道具組合①",
+  "ko": "초보자 응원 아이템 세트①",
+  "zh-Hans": "初次城镇建设加油物品组合①"
+ },
+ "Gift_Name_0018": {
+  "ja": "はじめての街作りおうえんアイテムセット②",
+  "en": "Beginner’s Town-Building Item Set #2",
+  "fr": "Lot d'objets pour créer sa première ville 2",
+  "it": "Dono: set utile per creare la tua prima città ②",
+  "de": "Item-Set für Stadtbau-Neulinge 2",
+  "es": "Conjunto de objetos para revitalizar vecindarios 2",
+  "zh-Hant": "初次打造城鎮貼心道具組合②",
+  "ko": "초보자 응원 아이템 세트②",
+  "zh-Hans": "初次城镇建设加油物品组合②"
+ },
+ "Gift_Name_0019": {
+  "ja": "はじめての街作りおうえんアイテムセット③",
+  "en": "Beginner’s Town-Building Item Set #3",
+  "fr": "Lot d'objets pour créer sa première ville 3",
+  "it": "Dono: set utile per creare la tua prima città ③",
+  "de": "Item-Set für Stadtbau-Neulinge 3",
+  "es": "Conjunto de objetos para revitalizar vecindarios 3",
+  "zh-Hant": "初次打造城鎮貼心道具組合③",
+  "ko": "초보자 응원 아이템 세트③",
+  "zh-Hans": "初次城镇建设加油物品组合③"
  }
 }

@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "Quella cosa lì sopra blocca tutto...",
  "PokemonReaction_Personality15_0115": "Mmh... No, mi sa che mi sbagliavo...",
  "PokemonReaction_Personality15_0116": "Cos'era quel rumore?",
- "PokemonReaction_Personality15_0117": "Ma <qty;0(è,sono)> <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality15_0117": "Ma <qty;0(è,sono)> <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality15_0120": "Com'è finita con quella foto supertrendy?",
+ "PokemonReaction_Personality15_0121": "E anche questa è fatta!",
+ "PokemonReaction_Personality15_0122": "È indubbiamente un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality15_0124": "Certamente, ci mancherebbe!"
 }

@@ -160,7 +160,7 @@
  "PokemonChat_Pair14_0301": "<$comcan(2)><$comeff(1,6)><$motion(1,666)><$facial(1,2)><$voicel(1,5)>What’s wrong, sweetie? Why are you sighing?",
  "PokemonChat_Pair14_0302": "<$comeff(2,3)><$facial(2,1)><$voicel(2,6)>Um, well... A little while ago, we were all racing each<br>other. <wait(1.2)><$emotion(2,291)><$voicel(2,4)>But I kept coming in last!<clear><br><$comeff(2,4)><$motion(2,807)><$facial(2,10)><$voicel(2,2)>No matter how much I practice, I just can’t get faster.",
  "PokemonChat_Pair14_0303": "<$facial(2,9)><$comeff(1,10)><$motionoff(1,804)><$facial(1,1)><$voicel(1,7)>Not giving up and continuing to practice even when you’re<br>losing is really quite admirable, dear! Have a little more<slide><br>confidence in yourself!",
- "PokemonChat_Pair14_0304": "<$emotion(2,178)><$voicel(2,1)>You... You really think so? But I don’t think I can win.",
+ "PokemonChat_Pair14_0304": "<$emotion(2,1745)><$voicel(2,1)>You... You really think so? But I don’t think I can win.",
  "PokemonChat_Pair14_0305": "<$comeff(1,17)><$motion(1,807)><$facial(1,14)><$voicel(1,5)>Well if that’s how you’re going to be about it, I guess I’ll<br>have to give you that self-confidence myself!<clear><br><$motion(1,816)><$comeff(1,21)><$facial(1,1)><$voicel(1,8)>Look here, hon—concentrate on the patterns on my body.<clear><br><$emotion(1,55)><$voicel(1,3)>That’s right. Now...you’re becoming a faaaster runner.<br>Faaaster and faaaster...",
  "PokemonChat_Pair14_0306": "<$comcan(1)><$comeff(2,14)><$motion(2,803)><$facial(2,1)><$voicel(2,8)>Faster...",
  "PokemonChat_Pair14_0307": "<$comcan(2)><$emotion(1,38)><$voicel(1,7)>And you’ll neeever lose a race again...",

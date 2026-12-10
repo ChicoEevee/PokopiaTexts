@@ -16,9 +16,9 @@
  "PokemonCenter_Dialogue_0017": "¡Y disfruta al máximo de tu <$cdef(27)>PokéVida</color>!",
  "PokemonCenter_Dialogue_0023": "Un <$cdef(27)><fqty(1)><$ifull(2045)> </color>sirve para almacenar toda clase de objetos.",
  "PokemonCenter_Dialogue_0024": "Colócalo donde prefieras y guarda en él todo lo que<br>no puedas llevar contigo.",
- "PokemonCenter_Dialogue_0030": "Ya hay un <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>¿Quieres introducir otro <$cdef(27)>CD</color> en su lugar?",
- "PokemonCenter_Dialogue_0031": "Aún no hay ningún <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Prueba a introducir uno.",
- "PokemonCenter_Dialogue_0032": "Hay un <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
+ "PokemonCenter_Dialogue_0030": "<oneline>Ya hay un <$cdef(27)>CD</color> en<br><dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>¿Quieres introducir otro <$cdef(27)>CD</color> en su lugar?",
+ "PokemonCenter_Dialogue_0031": "<$cdef(27)><oneline></color>Aún no hay ningún <$cdef(27)>CD</color> en<br><dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>Prueba a introducir uno.",
+ "PokemonCenter_Dialogue_0032": "Hay un <$cdef(27)>CD</color> en <dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.",
  "PokemonCenter_Dialogue_0038": "¡Has recogido lo que había guardado en este <$cdef(27)>PC</color>!",
  "PokemonCenter_Dialogue_0039": "<oneline><wowner;0> recogió lo que había guardado<br>en este <$cdef(27)>PC</color>.",
  "PokemonCenter_Dialogue_0045": "Las <$cdef(27)><fqty(2)><$ifull(1471)> </color>sirven para ver qué hacen<br>los Pokémon cuando no estás en el mismo sitio que ellos.",
@@ -40,5 +40,9 @@
  "PokemonCenter_Dialogue_0086": "Cuando los veas a la venta en alguna <$cdef(27)>tienda</color>, asegúrate<br>de comprarlos. ¡Te serán muy útiles!",
  "PokemonCenter_Dialogue_0087": "¿Y esto? ¡Parece dibujado a mano por alguien!",
  "PokemonCenter_Dialogue_0088": "¡Dirígete al lugar indicado en el mapa y usa el <$cdef(27)><fqty(1)><$ifull(2793)><br></color>para buscar el tesoro!",
- "PokemonCenter_Dialogue_0089": "Puedes ver los mapas que has conseguido en la sección<br>de <$cdef(27)>notas humanas</color> de la <$cdef(27)>colección de la Cuenca Coralina</color>."
+ "PokemonCenter_Dialogue_0089": "Puedes ver los mapas que has conseguido en la sección<br>de <$cdef(27)>notas humanas</color> de la <$cdef(27)>colección de la Cuenca Coralina</color>.",
+ "PokemonCenter_Dialogue_0090": "Ahora que has encontrado un accesorio, te vendrá bien<br>saber una cosa.",
+ "PokemonCenter_Dialogue_0091": "En esta <$cdef(27)><$islandname;0(9)></color> puedes conseguir<br>un montón de accesorios, pero...",
+ "PokemonCenter_Dialogue_0092": "Al ser un <$cdef(27)><$cname(74)></color>, no necesitas tener contigo un accesorio<br>para poder ponértelo. ¡Solo tienes que <$cdef(27)>transformarte</color>!<clear><br>Puedes copiarlos cambiando de aspecto delante de<br>un espejo, tal y como haces con la ropa.",
+ "PokemonCenter_Dialogue_0093": "¡Un truco para que nada te pare cuando estás disfrutando<br>de la moda!<clear><br>Puedes acercarte a cualquier Pokémon que lleve uno o<br>más accesorios y pulsar <$keyicon(153)> para quitárselos.<clear><br>¡Así podrás gestionar su look más fácilmente hasta dar<br>con el conjunto ideal para cada uno!"
 }

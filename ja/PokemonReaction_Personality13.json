@@ -87,5 +87,8 @@
  "PokemonReaction_Personality13_0115": "･･･気のせいね",
  "PokemonReaction_Personality13_0116": "この音･･･",
  "PokemonReaction_Personality13_0117": "<$cdef(27)><$ifull;0(lnum1)></color>だわ♪",
- "PokemonReaction_Personality13_0119": "先に　<$cdef(27)>あわ</color>をつけてくれるかしら？"
+ "PokemonReaction_Personality13_0119": "先に　<$cdef(27)>あわ</color>をつけてくれるかしら？",
+ "PokemonReaction_Personality13_0120": "写真　どうだったかしら？",
+ "PokemonReaction_Personality13_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だわ",
+ "PokemonReaction_Personality13_0124": "わかったわ"
 }

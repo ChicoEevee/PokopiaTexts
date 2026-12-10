@@ -449,5 +449,60 @@
   "zh-Hant": "運動員上裝",
   "ko": "애슬리트 상의",
   "zh-Hans": "运动员上装"
+ },
+ "Top_Name_0042": {
+  "ja": "おちついたトップス",
+  "en": "Calm top",
+  "fr": "Haut calme",
+  "it": "Casacca calma",
+  "de": "Ruhiges Oberteil",
+  "es": "chaqueta calmada",
+  "zh-Hant": "沉穩上裝",
+  "ko": "차분한 상의",
+  "zh-Hans": "沉稳上装"
+ },
+ "Top_Name_0043": {
+  "ja": "ハイセンスなトップス",
+  "en": "Serene top",
+  "fr": "Haut serein",
+  "it": "Casacca serena",
+  "de": "Stylishes Oberteil",
+  "es": "blusa serena",
+  "zh-Hant": "高品味上裝",
+  "ko": "세련된 상의",
+  "zh-Hans": "高品位上装"
+ },
+ "Top_Name_0044": {
+  "ja": "おしとやかなトップス",
+  "en": "Graceful top",
+  "fr": "Haut gracieux",
+  "it": "Casacca compostezza",
+  "de": "Anmutiges Oberteil",
+  "es": "kimono primoroso",
+  "zh-Hant": "淑女上裝",
+  "ko": "단아한 상의",
+  "zh-Hans": "淑雅上装"
+ },
+ "Top_Name_0045": {
+  "ja": "ブッこわしトップス",
+  "en": "Beatdown top",
+  "fr": "Haut rebelle",
+  "it": "Casacca spietata",
+  "de": "Gnadenloses Oberteil",
+  "es": "chaqueta de amo del cotarro",
+  "zh-Hant": "破壞上裝",
+  "ko": "박살 상의",
+  "zh-Hans": "破坏上装"
+ },
+ "Top_Name_0046": {
+  "ja": "めんせつかんのトップス",
+  "en": "Interviewer top",
+  "fr": "Haut de responsable d'examen",
+  "it": "Casacca esaminatrice",
+  "de": "Prüfungs-Oberteil",
+  "es": "camisa de entrevistadora",
+  "zh-Hant": "面試官上裝",
+  "ko": "면접관 상의",
+  "zh-Hans": "面试官上装"
  }
 }

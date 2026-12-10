@@ -2132,5 +2132,126 @@
   "zh-Hant": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不對～！！",
   "ko": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>뭐가 통했다는 거야!!",
   "zh-Hans": "<$voicel(2,2)><$motion(2,807)><$facial(2,9)><$comeff(2,4)>根本不对～！！"
+ },
+ "PokemonChat_Pair10_0380": {
+  "ja": "<$voicel(1,5)><$emotion(1,14)>ねえ　<$cdef(27)>デリバード</color><br><食:た>べ<物:もの>を<見:み>つけるコツ　<教:おし>えてくれない～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>いつも　たくさん<見:み>つけてるでしょ？",
+  "en": "<$voicel(1,5)><$emotion(1,14)>Heyyy, <$cdef(27)>Delibird</color>... Can you teach me your secret for finding<br>food? <$voicel(1,8)><$motion(1,805)><$comeff(1,6)>You always find so muuuch.",
+  "fr": "<$voicel(1,5)><$emotion(1,14)>Yooo, <$cdef(27)>Cadoizo</color>... Tu peux m'apprendre ton truc<br>pour dénicher de la nourrituuure ?<clear><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>Vu que t'en trouves toujours pleeein...",
+  "it": "<$voicel(1,5)><$emotion(1,14)>Senti, <$cdef(27)>Delibird</color>, non è che mi insegneresti qualche<br>trucco per scovare il cibo, eh? <$voicel(1,8)><$motion(1,805)><$comeff(1,6)>Tu ne trovi sempre<slide><br>in abbondanza, no?",
+  "de": "<$voicel(1,5)><$emotion(1,14)>Heee, <$cdef(27)>Botogel</color>. Kannst du mir ’nen Trick verraten, wie man<br>Essen findet?<clear><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>Du findest doch immer gaaanz viel, oder?",
+  "es": "<$voicel(1,5)><$emotion(1,14)>Oye, <$cdef(27)>Delibird</color>, te quería preguntar... ¿No tendrás algún<br>truquillo para encontrar comida?<clear><br><$voicel(1,8)><$motion(1,805)>Siempre tienes mucha, <$comeff(1,6)>¿no?...",
+  "zh-Hant": "<$voicel(1,5)><$emotion(1,14)>我說<$cdef(27)>信使鳥</color>，<br>你可以教我找食物的訣竅嗎～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>你總是能找到很多吧？",
+  "ko": "<$voicel(1,5)><$emotion(1,14)>있지, <$cdef(27)>딜리버드</color>.<br>음식을 찾는 노하우 좀 알려 주지 않을래?<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>넌 항상 잔뜩 발견하잖아?",
+  "zh-Hans": "<$voicel(1,5)><$emotion(1,14)>我说，<$cdef(27)>信使鸟</color>，<br>可以教教我找食物的诀窍吗～？<slide><br><$voicel(1,8)><$motion(1,805)><$comeff(1,6)>你每次都能找到很多吧？"
+ },
+ "PokemonChat_Pair10_0381": {
+  "ja": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>え～？　コツなんて　<別:べつ>にないよ～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>お<腹:なか>すいてるコがいたら　<分:わ>けてあげたいから<br>いつも<気:き>にして　<探:さが>してるだけだよー！",
+  "en": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Huh? I don’t really HAVE a secret, you know.<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>I’m just always on the lookout for food so I can share it<br>with any hungry Pokémon I come across!",
+  "fr": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Hmmm ? Ben y a pas vraiment de truc !<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>Je cherche toujours pour deux, au cas où je tombe sur<br>un autre Pokémon affamé ! Comme ça, je peux partager !",
+  "it": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Eh? Ma non uso nessun trucco, davvero!<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>È solo che mi piace avere del cibo extra da dare a chi<br>ha fame, quindi tengo sempre gli occhi aperti!",
+  "de": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Hm? Da gibt es keinen Trick.<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>Ich hab beim Suchen einfach immer, immer im Hinterkopf,<br>dass ich das Essen mit Pokémon teilen will, die Hunger<slide><br>haben, weißt du?",
+  "es": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>Pues a ver, truquillo, truquillo... tampoco.<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>¡Pero me motiva mucho pensar en ayudar a los demás!<clear><br>No me gustaría encontrarme a alguien con hambre y no<br>poder darle algo de comer.",
+  "zh-Hant": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>是嗎～？沒什麼訣竅啊～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>我只是想要分食物給餓肚子的寶可夢，<br>所以總是很用心在找而已～！",
+  "ko": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>응? 노하우는 딱히 없는데?<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>배고파하는 애를 발견하면 나눠 주고 싶어서<br>항상 열심히 찾고 있는 것뿐이야!",
+  "zh-Hans": "<$voicel(2,6)><$motion(2,805)><$comeff(2,14)>咦～？没什么诀窍呀～？<clear><br><$voicel(2,7)><$motion(2,803)><$comeff(2,10)>如果有其他宝可梦饿肚子，我就想分给他们，<br>所以每次都找得很用心，仅此而已哦～！"
+ },
+ "PokemonChat_Pair10_0382": {
+  "ja": "<$voicel(1,7)><$emotion(1,14)>なるほど～<br>その<気持:きも>ちが　<大事:だいじ>なのかも～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>でもさ　<誰:だれ>かのために<br>そんなに　がんばるの　<大変:たいへん>じゃない？",
+  "en": "<$voicel(1,7)><$emotion(1,14)>Ohhh... I guess the feeling behind the search is what’s<br>impooortant, right?<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>But... Isn’t it kind of hard on you doing sooo much work for<br>other Pokémon?",
+  "fr": "<$voicel(1,7)><$emotion(1,14)>Oh, je vois ! C'est ta volonté d'aider qui te donne<br>des ailes, p'têt'...<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>Mais c'est pas un peu relouuu de faire tout ça pour<br>quelqu'un d'aaautre ?",
+  "it": "<$voicel(1,7)><$emotion(1,14)>Aaaaah, chiaaaro... Quindi è importante avere anche<br>l'atteggiamento giusto, eh?<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>Ma non è faticoso darsi da fare così per qualcun altro?",
+  "de": "<$voicel(1,7)><$emotion(1,14)>Versteeehe. Vielleicht ist das ja der Trick...?<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>Aber ist es nicht anstrengend, sich soooo sehr für andere<br>ins Zeug zu legen?",
+  "es": "<$voicel(1,7)><$emotion(1,14)>¡Claro que sí! ¡Haciendo el bien sin mirar a quién!<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>¿Pero no te cansa estar siempre pensando en los demás?<br>La verdad, debe de quemar mucho...",
+  "zh-Hant": "<$voicel(1,7)><$emotion(1,14)>原來如此～<br>所以重要的是那份心意囉～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>可是呀，為了其他寶可夢那麼努力，<br>不會很辛苦嗎？",
+  "ko": "<$voicel(1,7)><$emotion(1,14)>그렇구나<br>그 마음이 중요한 걸지도 모르겠네<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>그런데 누군가를 위해서<br>그렇게 열심히 하는 거, 힘들지 않아?",
+  "zh-Hans": "<$voicel(1,7)><$emotion(1,14)>原来如此～<br>或许重要的正是你这份心意吧～？<clear><br><$voicel(1,5)><$motion(1,805)><$comeff(1,6)>但是，这么努力却<br>不是为了自己，不会很辛苦吗？"
+ },
+ "PokemonChat_Pair10_0383": {
+  "ja": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>ぜんぜん！<br>みんなにお<礼:れい>を　<言:い>ってもらえたら<slide><br><$voicel(2,10)><$emotion(2,39)><楽:たの>しいし　うれしいもん！",
+  "en": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Not at all! <$voicel(2,10)><$emotion(2,39)>Just being thanked makes it all worth it. And it’s<br>fun, too!",
+  "fr": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Pas du tout ! Le truc, c'est que quand on me remercie,<br><$voicel(2,10)><$emotion(2,39)>j'trouve ça cool et ça m'fait plaisir !",
+  "it": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Per niente, perché poi tutti mi dicono grazie!<clear><br><$voicel(2,10)><$emotion(2,39)>Per me è un divertimento e mi rende felice!",
+  "de": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>Nein, gar nicht!<clear><br><$voicel(2,10)><$emotion(2,39)>Mir macht es Riesenspaß und es freut mich total,<br>wenn sich die anderen dann bedanken!",
+  "es": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>¡A mí no me pesa nada de nada!<clear><br><$voicel(2,10)><$emotion(2,39)>Es más, ver sus caras de felicidad y que me den las gracias<br>me pone la mar de contenta.",
+  "zh-Hant": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>一點也不會！<br>要是大家對我說聲謝謝，<slide><br><$voicel(2,10)><$emotion(2,39)>我就會很開心、很快樂喔！",
+  "ko": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>하나도 안 힘들어!<br>모두에게 고맙다는 말을 들으면<slide><br><$voicel(2,10)><$emotion(2,39)>즐겁고 기쁘니까!",
+  "zh-Hans": "<$voicel(2,7)><$facial(2,4)><$comeff(2,10)>一点也不辛苦！<br>大家向我表达感谢的时候，<slide><br><$voicel(2,10)><$emotion(2,39)>我感觉很高兴、很快乐哦！"
+ },
+ "PokemonChat_Pair10_0384": {
+  "ja": "<$voicel(1,8)><$emotion(1,14)>あ　それは　わかるかも～<clear><br><$voicel(1,5)><$motion(1,805)><$pkkindfp;0(1)>も　よく<頼:たの>まれて<br>みんなを　<運:はこ>んであげたりするんだけど<slide><br><$voicel(1,8)><$comeff(1,10)>「ありがとう」って　<言:い>ってもらえたら<slide><br><$voicel(1,10)><$emotion(1,8)>がんばってよかったー　ってなるよ～",
+  "en": "<$voicel(1,8)><$emotion(1,14)>Hmmm... I think I get that...<clear><br><$voicel(1,5)><$motion(1,805)>Other Pokémon often ask me to caaarry them, <$voicel(1,8)><$comeff(1,10)>and it<br>always makes me so haaappy <$voicel(1,10)><$emotion(1,8)>when they thank me.",
+  "fr": "<$voicel(1,8)><$emotion(1,14)>Ah ouais, j'compreeends...<clear><br><$voicel(1,5)><$motion(1,805)>Ça m'arrive souvent de transporter des Pokémon<br>pour leur rendre service...<clear><br><$voicel(1,8)><$comeff(1,10)>Et quand on m'remercie, <$voicel(1,10)><$emotion(1,8)>j'me dis que j'ai bieeen fait<br>d'aider !",
+  "it": "<$voicel(1,8)><$emotion(1,14)>Aaaah, quello lo capisco, eh...<clear><br><$voicel(1,5)><$motion(1,805)>Anche a me capita spesso di trasportare i Pokémon<br>su richiesta <$voicel(1,8)><$comeff(1,10)>e quando mi ringraziano <$voicel(1,10)><$emotion(1,8)>mi sento<slide><br>proooprio felice di averlo fatto.",
+  "de": "<$voicel(1,8)><$emotion(1,14)>Aaaah, ich verstehe, was du meinst.<clear><br><$voicel(1,5)><$motion(1,805)>Die anderen bitten mich oft darum, sie irgendwohin zu<br>tragen.<clear><br><$voicel(1,8)><$comeff(1,10)>Wenn sie dann Danke sagen, <$voicel(1,10)><$emotion(1,8)>bin ich froh, dass ich mich<br>angestrengt habe.",
+  "es": "<$voicel(1,8)><$emotion(1,14)>Anda, pues en ese sentido te entiendo...<clear><br><$voicel(1,5)><$motion(1,805)>A mí me suelen pedir que los lleve de un sitio a otro,<br>y lo cierto es que, cuando alguien me da las gracias,<slide><br><$voicel(1,8)><$comeff(1,10)>me hace sentir muuuy bien por dentro.<clear><br><$voicel(1,10)><$emotion(1,8)>Eso siempre hace que merezca la pena el esfuerzo.",
+  "zh-Hant": "<$voicel(1,8)><$emotion(1,14)>啊，這我好像可以理解～<clear><br><$voicel(1,5)><$motion(1,805)>大家也常常會拜託我<br>載他們一程，<slide><br><$voicel(1,8)><$comeff(1,10)>幫忙後要是能聽到一句「謝謝」，<slide><br><$voicel(1,10)><$emotion(1,8)>我就會覺得付出的努力都值得了～",
+  "ko": "<$voicel(1,8)><$emotion(1,14)>아, 나도 그 마음은 알 것 같아<clear><br><$voicel(1,5)><$motion(1,805)>나도 자주<br>자기를 태워 달라는 부탁을 받는데<slide><br><$voicel(1,8)><$comeff(1,10)>고맙다는 말을 들으면<slide><br><$voicel(1,10)><$emotion(1,8)>해 주길 잘했다는 생각이 들거든",
+  "zh-Hans": "<$voicel(1,8)><$emotion(1,14)>啊，这个我好像懂～<clear><br><$voicel(1,5)><$motion(1,805)>我也经常被大家拜托<br>帮忙载他们一程。<slide><br><$voicel(1,8)><$comeff(1,10)>只要听到一句谢谢，<slide><br><$voicel(1,10)><$emotion(1,8)>就会感觉拼命努力真是值得啊～"
+ },
+ "PokemonChat_Pair10_0385": {
+  "ja": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>おんなじだねー！<br>あ　そうだ！<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>も<br>よく　<他:ほか>の<子:こ>のお<手伝:てつだ>いしてるよね？",
+  "en": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>See? You get it! Oh, wait—that’s right!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)>You help other Pokémon lots too, don’t you,<br><$cdef(27)><pname;0></color>?",
+  "fr": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>C'est pareil pour moi !<br>Ah, au fait !<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><oneline><$voicel(2,5)><$emotion(2,14)>T'aides souvent les autres, toi aussi,<br><$cdef(27)><pname;0></color> ?<slide><br>Non ?",
+  "it": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>Mood! Allora sei proprio come me! Ah, giusto!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>, anche tu aiuti sempre gli altri,<br>vero?",
+  "de": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>Das geht mir ganz genauso!<br>Oh, ach ja!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)>Du hilfst doch auch oft anderen Pokémon, gell,<br><$cdef(27)><pname;0></color>?",
+  "es": "<oneline><$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>¡Pues claro que sí! Y ahora que lo pienso...<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color> es como nosotras. ¡Siempre<br>ayudando<slide><br>al prójimo!",
+  "zh-Hant": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>我們一樣呢～！<br>啊，對了！<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>，<br>你也常會幫其他的寶可夢對不對？",
+  "ko": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>우리는 똑같네!<br>아, 그렇지!<$lookat(2,0,0)><$lookat(2,1,0)><$lookat(1,0,0)><$lookat(1,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><clear><br><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>도<br>다른 아이들을 자주 도와주지?",
+  "zh-Hans": "<$voicel(2,7)><$motion(2,803)><$facial(2,4)><$comeff(2,8)>我们的想法一样啊～！<br>啊，对了！<clear><br><$lookat(2,1,0)><$lookat(1,1,0)><waitactor(2)><waitactor(1)><$voicel(2,5)><$emotion(2,14)><$cdef(27)><pname;0></color>，你也经常<br>帮助其他宝可梦对吧？"
+ },
+ "PokemonChat_Pair10_0386": {
+  "ja": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>どう～？<br><$cdef(27)><pname;0></color>も　やっぱり　<楽:たの>しい～？",
+  "en": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Is it fun for yooouuu too, <$cdef(27)><pname;0></color>?",
+  "fr": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>T'en penses quoi ? T'aimes bien rendre serviiice, toi aussi ?",
+  "it": "<oneline><oneline><$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Che dici? Anche tu ti diverti a farlo, eh,<br><$cdef(27)><pname;0></color>?",
+  "de": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Wie findest du das denn? Macht es dir auch Spaß?",
+  "es": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>Es verdaaad. ¿Tú también te sientes satisfech<gen;-2(o,a)> después<br>de ayudar a alguien?",
+  "zh-Hant": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>如何呢～？<br><$cdef(27)><pname;0></color>你也是覺得很開心嗎～？",
+  "ko": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>어때?<br><$cdef(27)><pname;0></color>도 역시 즐거워?",
+  "zh-Hans": "<$voicel(1,7)><$motion(1,805)><$comeff(1,6)>怎么样～？<br><$cdef(27)><pname;0></color>你果然也感到很快乐对吗～？"
+ },
+ "PokemonChat_Pair10_0387": {
+  "ja": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)><喜:よろこ>んでもらえると　<達成感:たっせいかん>　あるよねー！<br>ふふ　おそろい！",
+  "en": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>Ahaha! Twinsies! Whenever you make others happy, don’t<br>you just get the BIGGEST feeling of accomplishment?!",
+  "fr": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>C'est gratifiant d'apporter de la joie aux autres !<br>Hé hé, on se ressemble à ce niveau-là !",
+  "it": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>Eh eh eh, stessa vibe! Rendersi utili ha un che di<br>gratificante!",
+  "de": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>Es fühlt sich einfach SO gut an, anderen einen Gefallen<br>zu tun! Hehe, in der Hinsicht sind wir gleich!",
+  "es": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>¡Ayuda a sentirse muy realizad<gen;-3(o,a)> ver el bien que puedes<br>ocasionar en otro! ¡Jaaa, en ese sentido somos iguales!",
+  "zh-Hant": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>看到對方高興，就會很有成就感對吧～！<br>嘻嘻，我們都一樣！",
+  "ko": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>기뻐하는 모습을 보면 성취감이 느껴지지!<br>후후, 우리랑 똑같다!",
+  "zh-Hans": "<$voicel(2,7)><$motion(2,806)><$facial(2,4)><$comeff(2,21)>看到他们开心，真的很有成就感～！<br>嘿嘿，我们一样！"
+ },
+ "PokemonChat_Pair10_0388": {
+  "ja": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>あはは～　そりゃそうだよね～<br>でも　お<礼:れい>を<言:い>われると<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>ツカレも　<吹:ふ>っ<飛:と>んじゃうなあ",
+  "en": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Hehehe... I understand. But that tired feeling just fliiieees<br>away <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>when I hear “thank you.”",
+  "fr": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ha ha, c'est vrai !<clear><br>Mais quand quelqu'un me remercie, <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>ma fatigue s'envole<br>diiirect, perso !",
+  "it": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ah ah ah, anche quello è vero. Però basta un semplice<br>\"grazie\" <$voicel(1,8)><$motion(1,807)><$comeff(1,21)>e la stanchezza sparisce in un baleno, eh!",
+  "de": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ahahaaaa. Da ist was dran.<clear><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>Aber wenn ich dann ein Danke höre, ist die Erschöpfung<br>wie weggeblasen.",
+  "es": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>Ja, ja, ja. Cuánta razón tienes, maja.<clear><br>Y, aunque en el momento esté cansadic<gen;-3(o,a)>, es que pa mí<br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>es ver sus caras de alegría y se me pasa todo.",
+  "zh-Hant": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>啊哈哈～這倒是真的～<br>可是只要對方說聲謝謝，<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>那份疲累就會瞬間消失了～",
+  "ko": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>아하하 그건 그렇지<br>하지만 고맙다는 말을 들으면<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>힘이 나",
+  "zh-Hans": "<$voicel(1,5)><$motion(1,803)><$facial(1,4)><$comeff(1,10)>啊哈哈～说的也是～<br>不过，听到谢谢的时候，<slide><br><$voicel(1,8)><$motion(1,807)><$comeff(1,21)>疲惫也会一扫而光啦。"
+ },
+ "PokemonChat_Pair10_0389": {
+  "ja": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br><$pkkindfp;1(2)>たち　お<手伝:てつだ>い　<大好:だいす>きトリオだね～",
+  "en": "<oneline><$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>! ♪ I guess that makes us a trio of<br>helper-outers!",
+  "fr": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)> ! ♪ On forme un trio de choc !<br>La Team Requête ! Plus serviable, tu peux pas faire !",
+  "it": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>! Siamo il trio degli altruisti!",
+  "de": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>! ♪ Wir sind... die selbstlosen Drei! Hihi!",
+  "es": "<oneline><$voicel(2,9)><$motion(2,801)><$comeff(2,9)>♪¡<$pkcry;0(2,2)>!♪ Qué bien tener otr<gen;-2(o,a)>s dos amig<gen;-2(o,a)>s<br>con l<gen;-2(o,a)>s que<slide><br>compartir el placer de ayudar a los demás.",
+  "zh-Hant": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>我們是熱愛幫忙的三隻寶可夢～",
+  "ko": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>우리는 남을 돕기 좋아하는 트리오네",
+  "zh-Hans": "<$voicel(2,9)><$motion(2,801)><$comeff(2,9)><$pkcry;0(2,2)>♪<br>我们真是喜欢帮忙的三只宝可梦～"
+ },
+ "PokemonChat_Pair10_0390": {
+  "ja": "<$voicel(1,9)><$emotion(1,6)>ね～　これからも　お<手伝:てつだ>いして<br><周:まわ>りを　ありがとうで　いっぱいにしようね～",
+  "en": "<$voicel(1,9)><$emotion(1,6)>Yayyy. Let’s keep doooing what we can to help others and<br>fill the town with gratitude.",
+  "fr": "<$voicel(1,9)><$emotion(1,6)>Carrément ! On va continuer d'aider les autres<br>et de répandre la joie autour de nouuus !",
+  "it": "<$voicel(1,9)><$emotion(1,6)>Davvero, eh! Continuiamo a darci da fare per gli altri<br>e a fare incetta di ringraziamenti, dai!",
+  "de": "<$voicel(1,9)><$emotion(1,6)>Yeeeah, lasst uns auch weiterhin ganz viel helfen und uns<br>ganz oft ein Danke abholen.",
+  "es": "<$voicel(1,9)><$emotion(1,6)>La verdad es que sí. Ahora me siento más motivad<gen;-3(o,a)> para<br>seguir alegrándole el día a más y más geeente.",
+  "zh-Hant": "<$voicel(1,9)><$emotion(1,6)>就是說呀～我們以後也繼續幫大家的忙，<br>讓身邊滿滿都是感謝吧～",
+  "ko": "<$voicel(1,9)><$emotion(1,6)>그러게 앞으로도 남을 도우며<br>주위를 고마운 마음으로 가득하게 만들자",
+  "zh-Hans": "<$voicel(1,9)><$emotion(1,6)>是啊～今后也要多多帮忙，<br>让感谢充满四周吧～"
  }
 }

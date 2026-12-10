@@ -87,5 +87,8 @@
  "PokemonReaction_Personality16_0115": "気ノセイかー",
  "PokemonReaction_Personality16_0116": "コノ音ハ･･･？",
  "PokemonReaction_Personality16_0117": "<$cdef(27)><$ifull;0(lnum1)></color>ダ！",
- "PokemonReaction_Personality16_0119": "先に　<$cdef(27)>あわ</color>をツケテくれー"
+ "PokemonReaction_Personality16_0119": "先に　<$cdef(27)>あわ</color>をツケテくれー",
+ "PokemonReaction_Personality16_0120": "写真　見セタのか？",
+ "PokemonReaction_Personality16_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>ダナ！",
+ "PokemonReaction_Personality16_0124": "リョーカイ！"
 }

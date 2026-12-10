@@ -85,6 +85,8 @@
  "Building_Name_0078_AtLocation": "beim Tempel des Meeres",
  "Building_Name_0080_Name": "Jugong-Turmuhr",
  "Building_Name_0080_AtLocation": "bei der Jugong-Turmuhr",
+ "Building_Name_0081_Name": "Partykuchen",
+ "Building_Name_0081_AtLocation": "beim Partykuchen",
  "Building_Name_0100_Name": "Entspannungspark",
  "Building_Name_0100_AtLocation": "beim Entspannungspark",
  "Building_Name_0101_Name": "Rosahäuschen",
@@ -118,5 +120,9 @@
  "Building_Name_0115_Name": "Labor",
  "Building_Name_0115_AtLocation": "beim Labor",
  "Building_Name_0116_Name": "Supermarkt",
- "Building_Name_0116_AtLocation": "beim Supermarkt"
+ "Building_Name_0116_AtLocation": "beim Supermarkt",
+ "Building_Name_0117_Name": "Süßigkeitenhäuschen",
+ "Building_Name_0117_AtLocation": "beim Süßigkeitenhäuschen",
+ "Building_Name_0118_Name": "Modeladen",
+ "Building_Name_0118_AtLocation": "beim Modeladen"
 }

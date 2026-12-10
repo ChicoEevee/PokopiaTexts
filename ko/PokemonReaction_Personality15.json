@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "위에 있는 게 방해되는 것 같군",
  "PokemonReaction_Personality15_0115": "뭐야, 내 착각이었나",
  "PokemonReaction_Personality15_0116": "이 소리는 뭐지...?",
- "PokemonReaction_Personality15_0117": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>잖아!"
+ "PokemonReaction_Personality15_0117": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>잖아!",
+ "PokemonReaction_Personality15_0120": "여어, 감성샷 말인데...",
+ "PokemonReaction_Personality15_0121": "완성이요!",
+ "PokemonReaction_Personality15_0122": "<$cdef(27)><fqty(1)><$ifull(2647)></color>잖아!",
+ "PokemonReaction_Personality15_0124": "그래, 알았다!"
 }

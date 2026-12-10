@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "Go to a previously visited Cloud Island",
  "CloudIsland_Menu_0007": "Search for a new Cloud Island",
  "CloudIsland_Menu_0008": "<$stgname;0(13)> Settings",
- "CloudIsland_Menu_0009": "Cloud Island Settings"
+ "CloudIsland_Menu_0009": "Cloud Island Settings",
+ "CloudIsland_Menu_0010": "Generate a preset island",
+ "CloudIsland_Menu_0011": "Cloud Island #<dgt1;0(lnum1)> Settings",
+ "CloudIsland_Menu_0012": "<$strsname;0(lstr1,lnum1)> Settings",
+ "CloudIsland_Menu_0013": "Cloud Island #<dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

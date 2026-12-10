@@ -87,5 +87,9 @@
  "PokemonReaction_Personality07_0115": "Je crois que j'imagine des choses...",
  "PokemonReaction_Personality07_0116": "Oh ! Il y a eu un bruit, là, non ?",
  "PokemonReaction_Personality07_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
- "PokemonReaction_Personality07_0119": "Il faut d'abord l'asperger d'<$cdef(27)>écume</color>."
+ "PokemonReaction_Personality07_0119": "Il faut d'abord l'asperger d'<$cdef(27)>écume</color>.",
+ "PokemonReaction_Personality07_0120": "Alors, t'as fait évaluer tes photos ?",
+ "PokemonReaction_Personality07_0121": "Tout s'est bien passé.",
+ "PokemonReaction_Personality07_0122": "Sympa, cette <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+ "PokemonReaction_Personality07_0124": "Ça roule."
 }

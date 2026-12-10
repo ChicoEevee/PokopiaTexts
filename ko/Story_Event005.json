@@ -31,7 +31,7 @@
  "Story_Event005_0029": "<$emotion(4,14)><$voicel(4,7)>그거, 도구나 가구를 만들 때의<br>재료가 되지 않을까?",
  "Story_Event005_0030": "<$voicel(4,5)>뭐, 또 <$cdef(27)><fqty(1)><$ifull(407)></color>가 필요하면<br>나에게<slide><br><$emotion(4,8)><$voicel(4,10)><$cdef(27)><fqty(1)><$ifull(1482)></color>를 맡겨!",
  "Story_Event005_0031": "<$voicel(4,7)>나 말고도 재료를 가공할 수 있는<br>포켓몬은 또 있을 거야.<clear><br><$voicel(4,9)><$emotion(4,9)>다양한 녀석과<br>친하게 지내 놓는 게 좋을 거다.",
- "Story_Event005_0032": "<$voicel(4,7)><$emotion(4,14)>아, <$cdef(27)><pname;0></color><ko(6)>다<br>뭐해?<clear><br><$voicel(4,5)>난 있지, 배가 고프면<br><$cdef(27)><fqty(1)><$ifull(2035)></color>을 생각하면서<slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>멍하니 있곤 해",
+ "Story_Event005_0032": "<$voicel(4,7)><$emotion(4,14)>아, <$cdef(27)><pname;0></color><ko(6)>다<br>뭐 해?<clear><br><$voicel(4,5)>난 있지, 배가 고프면<br><$cdef(27)><fqty(1)><$ifull(2035)></color>을 생각하면서<slide><br><$voicel(4,6)><$facial(4,4)><$comeff(4,9)>멍하니 있곤 해",
  "Story_Event005_0033": "<$voicel(4,7)>헤헤헤 <$cdef(27)><fqty(1)><$ifull(2035)></color>...<br>맛있겠다",
  "Story_Event005_0034": "<$voicel(4,9)><$emotion(4,1)>와아아 <$cdef(27)><fqty(1)><$ifull(2035)></color>이다<br>나 주는 거야? 고마워!",
  "Story_Event005_0035": "<$voicel(4,5)><$comeff(4,14)><$motion(4,807)><$facial(4,9)>뭔가 보답을 해야겠는걸<br>뭐가 좋을까 으음...",

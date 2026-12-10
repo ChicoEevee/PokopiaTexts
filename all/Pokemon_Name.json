@@ -2221,6 +2221,17 @@
   "ko": "두드리짱",
   "zh-Hans": "巨锻匠"
  },
+ "Pokemon_Name_0205": {
+  "ja": "デリバード",
+  "en": "Delibird",
+  "fr": "Cadoizo",
+  "it": "Delibird",
+  "de": "Botogel",
+  "es": "Delibird",
+  "zh-Hant": "信使鳥",
+  "ko": "딜리버드",
+  "zh-Hans": "信使鸟"
+ },
  "Pokemon_Name_0206": {
   "ja": "サワムラー",
   "en": "Hitmonlee",
@@ -3431,6 +3442,61 @@
   "ko": "찌리비크",
   "zh-Hans": "大电海燕"
  },
+ "Pokemon_Name_0384": {
+  "ja": "ドードーA",
+  "en": "Doduo A",
+  "fr": "Doduo A",
+  "it": "Doduo A",
+  "de": "Dodu A",
+  "es": "Doduo (A)",
+  "zh-Hant": "嘟嘟A",
+  "ko": "두두A",
+  "zh-Hans": "嘟嘟A"
+ },
+ "Pokemon_Name_0385": {
+  "ja": "ドードーB",
+  "en": "Doduo B",
+  "fr": "Doduo B",
+  "it": "Doduo B",
+  "de": "Dodu B",
+  "es": "Doduo (B)",
+  "zh-Hant": "嘟嘟B",
+  "ko": "두두B",
+  "zh-Hans": "嘟嘟B"
+ },
+ "Pokemon_Name_0386": {
+  "ja": "ドードリオA",
+  "en": "Dodrio A",
+  "fr": "Dodrio A",
+  "it": "Dodrio A",
+  "de": "Dodri A",
+  "es": "Dodrio (A)",
+  "zh-Hant": "嘟嘟利A",
+  "ko": "두트리오A",
+  "zh-Hans": "嘟嘟利A"
+ },
+ "Pokemon_Name_0387": {
+  "ja": "ドードリオB",
+  "en": "Dodrio B",
+  "fr": "Dodrio B",
+  "it": "Dodrio B",
+  "de": "Dodri B",
+  "es": "Dodrio (B)",
+  "zh-Hant": "嘟嘟利B",
+  "ko": "두트리오B",
+  "zh-Hans": "嘟嘟利B"
+ },
+ "Pokemon_Name_0388": {
+  "ja": "ドードリオC",
+  "en": "Dodrio C",
+  "fr": "Dodrio C",
+  "it": "Dodrio C",
+  "de": "Dodri C",
+  "es": "Dodrio (C)",
+  "zh-Hant": "嘟嘟利C",
+  "ko": "두트리오C",
+  "zh-Hans": "嘟嘟利C"
+ },
  "Pokemon_Name_0400": {
   "ja": "ヒンバス",
   "en": "Feebas",
@@ -3915,6 +3981,28 @@
   "ko": "탱탱겔",
   "zh-Hans": "胖嘟嘟"
  },
+ "Pokemon_Name_0484": {
+  "ja": "ペロッパフ",
+  "en": "Swirlix",
+  "fr": "Sucroquin",
+  "it": "Swirlix",
+  "de": "Flauschling",
+  "es": "Swirlix",
+  "zh-Hant": "綿綿泡芙",
+  "ko": "나룸퍼프",
+  "zh-Hans": "绵绵泡芙"
+ },
+ "Pokemon_Name_0485": {
+  "ja": "ペロリーム",
+  "en": "Slurpuff",
+  "fr": "Cupcanaille",
+  "it": "Slurpuff",
+  "de": "Sabbaione",
+  "es": "Slurpuff",
+  "zh-Hant": "胖甜妮",
+  "ko": "나루림",
+  "zh-Hans": "胖甜妮"
+ },
  "Pokemon_Name_0486": {
   "ja": "ウミディグダ",
   "en": "Wiglett",
@@ -4112,5 +4200,225 @@
   "zh-Hant": "啪嚓海膽",
   "ko": "찌르성게",
   "zh-Hans": "啪嚓海胆"
+ },
+ "Pokemon_Name_0505": {
+  "ja": "キャタピー",
+  "en": "Caterpie",
+  "fr": "Chenipan",
+  "it": "Caterpie",
+  "de": "Raupy",
+  "es": "Caterpie",
+  "zh-Hant": "綠毛蟲",
+  "ko": "캐터피",
+  "zh-Hans": "绿毛虫"
+ },
+ "Pokemon_Name_0506": {
+  "ja": "トランセル",
+  "en": "Metapod",
+  "fr": "Chrysacier",
+  "it": "Metapod",
+  "de": "Safcon",
+  "es": "Metapod",
+  "zh-Hant": "鐵甲蛹",
+  "ko": "단데기",
+  "zh-Hans": "铁甲蛹"
+ },
+ "Pokemon_Name_0507": {
+  "ja": "バタフリー",
+  "en": "Butterfree",
+  "fr": "Papilusion",
+  "it": "Butterfree",
+  "de": "Smettbo",
+  "es": "Butterfree",
+  "zh-Hant": "巴大蝶",
+  "ko": "버터플",
+  "zh-Hans": "巴大蝶"
+ },
+ "Pokemon_Name_0508": {
+  "ja": "ドードー",
+  "en": "Doduo",
+  "fr": "Doduo",
+  "it": "Doduo",
+  "de": "Dodu",
+  "es": "Doduo",
+  "zh-Hant": "嘟嘟",
+  "ko": "두두",
+  "zh-Hans": "嘟嘟"
+ },
+ "Pokemon_Name_0509": {
+  "ja": "ドードリオ",
+  "en": "Dodrio",
+  "fr": "Dodrio",
+  "it": "Dodrio",
+  "de": "Dodri",
+  "es": "Dodrio",
+  "zh-Hant": "嘟嘟利",
+  "ko": "두트리오",
+  "zh-Hans": "嘟嘟利"
+ },
+ "Pokemon_Name_0510": {
+  "ja": "ブルー",
+  "en": "Snubbull",
+  "fr": "Snubbull",
+  "it": "Snubbull",
+  "de": "Snubbull",
+  "es": "Snubbull",
+  "zh-Hant": "布魯",
+  "ko": "블루",
+  "zh-Hans": "布鲁"
+ },
+ "Pokemon_Name_0511": {
+  "ja": "グランブル",
+  "en": "Granbull",
+  "fr": "Granbull",
+  "it": "Granbull",
+  "de": "Granbull",
+  "es": "Granbull",
+  "zh-Hant": "布魯皇",
+  "ko": "그랑블루",
+  "zh-Hans": "布鲁皇"
+ },
+ "Pokemon_Name_0512": {
+  "ja": "エネコ",
+  "en": "Skitty",
+  "fr": "Skitty",
+  "it": "Skitty",
+  "de": "Eneco",
+  "es": "Skitty",
+  "zh-Hant": "向尾喵",
+  "ko": "에나비",
+  "zh-Hans": "向尾喵"
+ },
+ "Pokemon_Name_0513": {
+  "ja": "エネコロロ",
+  "en": "Delcatty",
+  "fr": "Delcatty",
+  "it": "Delcatty",
+  "de": "Enekoro",
+  "es": "Delcatty",
+  "zh-Hant": "優雅貓",
+  "ko": "델케티",
+  "zh-Hans": "优雅猫"
+ },
+ "Pokemon_Name_0514": {
+  "ja": "ナエトル",
+  "en": "Turtwig",
+  "fr": "Tortipouss",
+  "it": "Turtwig",
+  "de": "Chelast",
+  "es": "Turtwig",
+  "zh-Hant": "草苗龜",
+  "ko": "모부기",
+  "zh-Hans": "草苗龟"
+ },
+ "Pokemon_Name_0515": {
+  "ja": "ハヤシガメ",
+  "en": "Grotle",
+  "fr": "Boskara",
+  "it": "Grotle",
+  "de": "Chelcarain",
+  "es": "Grotle",
+  "zh-Hant": "樹林龜",
+  "ko": "수풀부기",
+  "zh-Hans": "树林龟"
+ },
+ "Pokemon_Name_0516": {
+  "ja": "ドダイトス",
+  "en": "Torterra",
+  "fr": "Torterra",
+  "it": "Torterra",
+  "de": "Chelterrar",
+  "es": "Torterra",
+  "zh-Hant": "土台龜",
+  "ko": "토대부기",
+  "zh-Hans": "土台龟"
+ },
+ "Pokemon_Name_0517": {
+  "ja": "クレセリア",
+  "en": "Cresselia",
+  "fr": "Cresselia",
+  "it": "Cresselia",
+  "de": "Cresselia",
+  "es": "Cresselia",
+  "zh-Hant": "克雷色利亞",
+  "ko": "크레세리아",
+  "zh-Hans": "克雷色利亚"
+ },
+ "Pokemon_Name_0518": {
+  "ja": "チュリネ",
+  "en": "Petilil",
+  "fr": "Chlorobule",
+  "it": "Petilil",
+  "de": "Lilminip",
+  "es": "Petilil",
+  "zh-Hant": "百合根娃娃",
+  "ko": "치릴리",
+  "zh-Hans": "百合根娃娃"
+ },
+ "Pokemon_Name_0519": {
+  "ja": "ドレディア",
+  "en": "Lilligant",
+  "fr": "Fragilady",
+  "it": "Lilligant",
+  "de": "Dressella",
+  "es": "Lilligant",
+  "zh-Hant": "裙兒小姐",
+  "ko": "드레디어",
+  "zh-Hans": "裙儿小姐"
+ },
+ "Pokemon_Name_0520": {
+  "ja": "フォッコ",
+  "en": "Fennekin",
+  "fr": "Feunnec",
+  "it": "Fennekin",
+  "de": "Fynx",
+  "es": "Fennekin",
+  "zh-Hant": "火狐狸",
+  "ko": "푸호꼬",
+  "zh-Hans": "火狐狸"
+ },
+ "Pokemon_Name_0521": {
+  "ja": "テールナー",
+  "en": "Braixen",
+  "fr": "Roussil",
+  "it": "Braixen",
+  "de": "Rutena",
+  "es": "Braixen",
+  "zh-Hant": "長尾火狐",
+  "ko": "테르나",
+  "zh-Hans": "长尾火狐"
+ },
+ "Pokemon_Name_0522": {
+  "ja": "マフォクシー",
+  "en": "Delphox",
+  "fr": "Goupelin",
+  "it": "Delphox",
+  "de": "Fennexis",
+  "es": "Delphox",
+  "zh-Hant": "妖火紅狐",
+  "ko": "마폭시",
+  "zh-Hans": "妖火红狐"
+ },
+ "Pokemon_Name_0523": {
+  "ja": "マホミル",
+  "en": "Milcery",
+  "fr": "Crèmy",
+  "it": "Milcery",
+  "de": "Hokumil",
+  "es": "Milcery",
+  "zh-Hant": "小仙奶",
+  "ko": "마빌크",
+  "zh-Hans": "小仙奶"
+ },
+ "Pokemon_Name_0524": {
+  "ja": "マホイップ",
+  "en": "Alcremie",
+  "fr": "Charmilly",
+  "it": "Alcremie",
+  "de": "Pokusan",
+  "es": "Alcremie",
+  "zh-Hant": "霜奶仙",
+  "ko": "마휘핑",
+  "zh-Hans": "霜奶仙"
  }
 }

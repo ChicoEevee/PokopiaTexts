@@ -87,5 +87,9 @@
  "PokemonReaction_Personality15_0114": "Y a le truc au-dessus qui gêne, j'crois !",
  "PokemonReaction_Personality15_0115": "Ben alors ? J'ai halluciné, ou quoi ?",
  "PokemonReaction_Personality15_0116": "Y a eu un bruit ! C'était quoi ?",
- "PokemonReaction_Personality15_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !"
+ "PokemonReaction_Personality15_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color> !",
+ "PokemonReaction_Personality15_0120": "Alors, ces photos stylées ?",
+ "PokemonReaction_Personality15_0121": "C'est prêt ! Vise le travail d'artiste !",
+ "PokemonReaction_Personality15_0122": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Stylé !",
+ "PokemonReaction_Personality15_0124": "Bien reçu !"
 }

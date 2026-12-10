@@ -87,5 +87,8 @@
  "PokemonReaction_Personality14_0115": "Fehlalarm... Einbildung ist eben auch eine Bildung.",
  "PokemonReaction_Personality14_0116": "Habe ich da eben ein Geräusch vernommen?",
  "PokemonReaction_Personality14_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>? Herrlich!",
- "PokemonReaction_Personality14_0119": "Dürfte ich dich um <$cdef(27)>Blubberblasen</color> bitten?"
+ "PokemonReaction_Personality14_0119": "Dürfte ich dich um <$cdef(27)>Blubberblasen</color> bitten?",
+ "PokemonReaction_Personality14_0120": "Hast du das Foto schon vorgezeigt?",
+ "PokemonReaction_Personality14_0122": "Na so was, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality14_0124": "Aber natürlich!"
 }

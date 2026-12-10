@@ -629,7 +629,7 @@
  "Specialty_Message_0092": {
   "ja": "カメラを操作できません　さつえいを終了しました",
   "en": "You can’t operate the camera right now. Exiting photo mode.",
-  "fr": "Vous ne pouvez pas prendre de photo, car vous ne pouvez pas tenir l'appareil.",
+  "fr": "Vous ne pouvez pas prendre de photo, car vous ne pouvez pas utiliser l'appareil pour le moment.",
   "it": "La fotocamera non risponde. La sessione fotografica è stata annullata.",
   "de": "Der Fotomodus wurde beendet, weil die Kamera gerade nicht genutzt werden kann.",
   "es": "Has salido del modo foto porque no puedes operar la cámara.",
@@ -639,11 +639,11 @@
  },
  "Specialty_Message_0093": {
   "ja": "水に入ったため　さつえいを終了しました",
-  "en": "You’ve entered water. Exiting photo mode.",
-  "fr": "Vous ne pouvez pas prendre de photo, car vous êtes dans l'eau.",
-  "it": "La sessione fotografica è stata annullata poiché sei entrat<gen;-2(o,a)> in acqua.",
-  "de": "Der Fotomodus wurde beendet, weil du Wasser betreten hast.",
-  "es": "Has salido del modo foto porque estás en el agua.",
+  "en": "The camera has entered water. Exiting photo mode.",
+  "fr": "Vous ne pouvez pas prendre de photo, car l'appareil photo est dans l'eau.",
+  "it": "La sessione fotografica è stata annullata poiché la fotocamera è entrata in acqua.",
+  "de": "Der Fotomodus wurde beendet, weil die Kamera mit Wasser in Kontakt gekommen ist.",
+  "es": "Has salido del modo foto porque la cámara ha entrado en contacto con el agua.",
   "zh-Hant": "由於進入了水中，已關閉拍攝模式。",
   "ko": "물속에 들어가서 촬영을 종료했습니다.",
   "zh-Hans": "由于进入水中，已结束拍摄。"
@@ -1649,6 +1649,17 @@
   "ko": "완성된 아이템을 꺼내자.",
   "zh-Hans": "取出完成的物品吧。"
  },
+ "Specialty_Message_0195": {
+  "ja": "これは　入れられないようだ",
+  "en": "This doesn’t go in here.",
+  "fr": "Vous ne pouvez pas ranger cela ici.",
+  "it": "Non puoi mettere questo oggetto qui.",
+  "de": "Das gehört dort nicht hinein.",
+  "es": "Eso no se puede guardar aquí.",
+  "zh-Hant": "這個似乎是放不進去。",
+  "ko": "이것은 넣을 수 없는 것 같다.",
+  "zh-Hans": "这个物品似乎放不进去。"
+ },
  "Specialty_Message_0196": {
   "ja": "今は　カメラを起動できません",
   "en": "You can’t use the camera right now.",
@@ -2024,15 +2035,15 @@
   "zh-Hans": "物品过多，宝可梦似乎出不来了。"
  },
  "Specialty_Message_0235": {
-  "ja": "このクラウド島は　公開できません",
-  "en": "This Cloud Island can’t be made public.",
-  "fr": "Cette Île-Nuage ne peut pas être rendue publique.",
-  "it": "Quest'Isola Nebula non può essere condivisa.",
-  "de": "Diese Online-Insel kann nicht öffentlich gemacht werden.",
-  "es": "Esta Isla Nube no se puede hacer pública.",
-  "zh-Hant": "這個雲島無法開放。",
-  "ko": "이 클라우드섬은 공개할 수 없습니다.",
-  "zh-Hans": "无法公开该云岛。"
+  "ja": "現在　このクラウド島は　公開できません",
+  "en": "This Cloud Island can’t be made public at the moment.",
+  "fr": "Cette Île-Nuage ne peut pas être rendue publique pour le moment.",
+  "it": "Al momento quest'Isola Nebula non può essere condivisa.",
+  "de": "Diese Online-Insel kann gerade nicht öffentlich gemacht werden.",
+  "es": "Esta Isla Nube no se puede hacer pública ahora mismo.",
+  "zh-Hant": "目前這個雲島無法開放。",
+  "ko": "현재 이 클라우드섬은 공개할 수 없습니다.",
+  "zh-Hans": "目前无法公开该云岛。"
  },
  "Specialty_Message_0236": {
   "ja": "<$cdef(27)><pname;0></color>のすみごこちが　<$cdef(27)><$stflevel;1(lnum1)></color>になった！",
@@ -2684,15 +2695,15 @@
   "zh-Hans": "有玩家正在进行其他操作，因此现在无法这么做。"
  },
  "Specialty_Message_0297": {
-  "ja": "メタモンカラーのときは　服やバッグの色変更は反映されません",
-  "en": "When you’re Ditto color, other bag and clothing colors will not display.",
-  "fr": "La couleur de Métamorph ne permet pas de changer les couleurs des vêtements ou du Sac.",
-  "it": "Se hai scelto il colore di Ditto non puoi cambiare il colore dei vestiti o della Borsa.",
-  "de": "Wenn du die Ditto-Farbe verwendest, kannst du die Farbe von Kleidung und Beutel nicht ändern.",
-  "es": "El tono de piel \"Ditto\" no permite cambiar el color de la ropa o de la Bolsa.",
+  "ja": "メタモンカラーでは　服やアクセサリーの色変更は反映されません",
+  "en": "When you’re Ditto color, other accessory and clothing colors will not display.",
+  "fr": "La couleur de Métamorph ne permet pas de voir la couleur des vêtements ou des accessoires.",
+  "it": "Se hai scelto il colore di Ditto non puoi cambiare quello dei vestiti o degli accessori.",
+  "de": "Wenn du die Ditto-Farbe verwendest, kannst du die Farbe von Kleidung und Accessoires nicht ändern.",
+  "es": "El tono de piel \"Ditto\" también afecta al color de la ropa y de los accesorios.",
   "zh-Hant": "膚色是百變怪色的時候，不會顯示衣服和包包等的顏色變更。",
-  "ko": "메타몽색일 때는 옷이나 가방 색의 변경은 반영되지 않습니다.",
-  "zh-Hans": "处于百变怪色彩时，不会显示服装和包包颜色变化的状态。"
+  "ko": "메타몽색일 때는 옷이나 액세서리 색의 변경은 반영되지 않습니다.",
+  "zh-Hans": "处于百变怪色彩时，不会显示衣服和饰品的颜色变化。"
  },
  "Specialty_Message_0299": {
   "ja": "<水:みず>がないと　<浮:う>かせて<建築:けんちく>できない",
@@ -2825,5 +2836,357 @@
   "zh-Hant": "這是住處，還是不要破壞它吧。",
   "ko": "보금자리니 부수지 말자.",
   "zh-Hans": "这是住处，还是不要破坏吧。"
+ },
+ "Specialty_Message_0311": {
+  "ja": "さつえいするポケモンが　足りないようだ",
+  "en": "You don’t have enough Pokémon for the snapshot...",
+  "fr": "Il n'y a pas assez de Pokémon.",
+  "it": "Non ci sono abbastanza Pokémon per una sessione fotografica.",
+  "de": "Es sind nicht genug Pokémon für das Foto da.",
+  "es": "No hay suficientes Pokémon.",
+  "zh-Hant": "參加拍攝的寶可夢似乎不夠。",
+  "ko": "촬영할 포켓몬이 부족한 것 같다.",
+  "zh-Hans": "参加拍摄的宝可梦似乎不够。"
+ },
+ "Specialty_Message_0312": {
+  "ja": "写真のほぞんに　失敗しました",
+  "en": "Failed to save the photo.",
+  "fr": "La sauvegarde de la photo a échoué.",
+  "it": "Salvataggio non riuscito.",
+  "de": "Das Foto konnte nicht gespeichert werden.",
+  "es": "No se ha podido guardar la foto.",
+  "zh-Hant": "照片儲存失敗。",
+  "ko": "사진을 저장하지 못했습니다.",
+  "zh-Hans": "保存照片失败。"
+ },
+ "Specialty_Message_0313": {
+  "ja": "障害物があるので　カメラを起動できません",
+  "en": "You can’t use the camera right now because there are obstacles in the way.",
+  "fr": "Un obstacle vous empêche d'utiliser l'appareil photo.",
+  "it": "Non puoi attivare la fotocamera per via di un ostacolo.",
+  "de": "Du kannst die Kamera nicht in Betrieb nehmen, weil sie blockiert wird.",
+  "es": "No se puede usar la cámara porque hay algún obstáculo.",
+  "zh-Hant": "由於有障礙物，無法啟動相機。",
+  "ko": "장애물이 있어서 카메라를 실행할 수 없습니다.",
+  "zh-Hans": "有障碍物，无法启动相机。"
+ },
+ "Specialty_Message_0314": {
+  "ja": "障害物があるので　ステージに近づいて　さつえいします",
+  "en": "The camera has been moved closer to the stage because there were obstacles in the way.",
+  "fr": "L'appareil photo a été placé plus près de la scène à cause d'un obstacle.",
+  "it": "La fotocamera è stata avvicinata al palco per via di un ostacolo.",
+  "de": "Wegen eines Hindernisses befindet sich die Kamera jetzt näher an der Bühne.",
+  "es": "Se va a acercar la cámara al escenario porque hay algún obstáculo.",
+  "zh-Hant": "由於有障礙物，因此移動到了靠近舞台的位置拍攝。",
+  "ko": "장애물이 있어서 스테이지에 다가가서 촬영합니다.",
+  "zh-Hans": "有障碍物，已靠近舞台拍摄。"
+ },
+ "Specialty_Message_0315": {
+  "ja": "写真を　ほぞんしました",
+  "en": "Photo saved.",
+  "fr": "La photo a été sauvegardée.",
+  "it": "La foto è stata salvata.",
+  "de": "Das Foto wurde gespeichert.",
+  "es": "Se ha guardado la foto.",
+  "zh-Hant": "已儲存照片。",
+  "ko": "사진을 저장했습니다.",
+  "zh-Hans": "已保存照片。"
+ },
+ "Specialty_Message_0316": {
+  "ja": "ここでは　ドローンカメラを飛ばせません",
+  "en": "You can’t fly the drone here.",
+  "fr": "Vous ne pouvez pas utiliser le drone ici.",
+  "it": "Non puoi utilizzare il drone qui.",
+  "de": "Du kannst die Kameradrohne hier nicht fliegen lassen.",
+  "es": "El dron con cámara no se puede usar aquí.",
+  "zh-Hant": "空拍機無法在這裡起飛。",
+  "ko": "이곳에서는 드론 카메라를 띄울 수 없습니다.",
+  "zh-Hans": "无法在此处放飞无人机相机。"
+ },
+ "Specialty_Message_0317": {
+  "ja": "ドローンカメラを飛ばすのに　十分なスペースがありません",
+  "en": "There’s not enough space to fly the drone.",
+  "fr": "Il n'y a pas assez d'espace pour utiliser le drone.",
+  "it": "Non c'è abbastanza spazio per far volare il drone.",
+  "de": "Es gibt nicht genug Platz, um die Kameradrohne fliegen zu lassen.",
+  "es": "No hay espacio suficiente para usar el dron con cámara.",
+  "zh-Hant": "沒有足夠的空間可讓空拍機起飛。",
+  "ko": "드론 카메라를 띄우기 위한 충분한 공간이 없습니다.",
+  "zh-Hans": "没有足够的空间放飞无人机相机。"
+ },
+ "Specialty_Message_0318": {
+  "ja": "ドローンカメラが　<$cdef(27)>メタモン</color>から　離れすぎています",
+  "en": "The drone camera is too far from <$cdef(27)>Ditto</color>.",
+  "fr": "Le drone est trop loin <$cdef(27)></color>de vous.",
+  "it": "Il drone è troppo lontano da <$cdef(27)>Ditto</color>.",
+  "de": "Die Kameradrohne ist zu weit<$cdef(27)> </color>von dir entfernt.",
+  "es": "El dron con cámara se está alejando demasiado de ti.",
+  "zh-Hant": "空拍機距離<$cdef(27)>百變怪</color>太遠。",
+  "ko": "드론 카메라가 <$cdef(27)>메타몽</color>과 너무 멉니다.",
+  "zh-Hans": "无人机相机距离<$cdef(27)>百变怪</color>过远"
+ },
+ "Specialty_Message_0319": {
+  "ja": "ドローンカメラが離れすぎたため　さつえいを終了しました",
+  "en": "The drone is too far away. Exiting photo mode.",
+  "fr": "Vous ne pouvez pas prendre de photo, car le drone est trop loin de vous.",
+  "it": "La sessione fotografica è stata annullata poiché il drone è troppo lontano.",
+  "de": "Der Fotomodus wurde beendet, weil die Kameradrohne zu weit weg ist.",
+  "es": "Se ha cerrado el modo foto porque el dron está demasiado lejos.",
+  "zh-Hant": "由於空拍機飛得太遠，已結束拍攝模式。",
+  "ko": "드론 카메라가 너무 멀어서 촬영을 종료했습니다.",
+  "zh-Hans": "无人机相机距离过远，已结束拍摄。"
+ },
+ "Specialty_Message_0321": {
+  "ja": "別の<$cdef(27)>さつえいステージ</color>に　モデルをお願いしたポケモンがいます",
+  "en": "Pokémon have already been asked to model at another <$cdef(27)>snapshot stage</color>.",
+  "fr": "Un Pokémon est déjà en train de poser pour vous sur une autre <$cdef(27)>scène de photographie</color>.",
+  "it": "C'è già qualcuno in posa su un altro<$cdef(27)> palco fotografico</color>.",
+  "de": "Ein Pokémon ist bereits auf einer anderen <$cdef(27)>Fotobühne</color> als Modell aktiv.",
+  "es": "Ya hay Pokémon haciendo de modelos en otro <$cdef(27)>escenario para fotos</color>.",
+  "zh-Hant": "有寶可夢正在別的<$cdef(27)>拍攝舞台</color>當模特兒。",
+  "ko": "다른 <$cdef(27)>촬영 스테이지</color>에 모델을 부탁한 포켓몬이 있습니다.",
+  "zh-Hans": "有宝可梦已被邀请到其他<$cdef(27)>拍摄舞台</color>当模特。"
+ },
+ "Specialty_Message_0323": {
+  "ja": "別の<$cdef(27)>さつえいステージ</color>を使用中のプレイヤーがいるので　使えません",
+  "en": "You can’t use this right now because another player is using a different <$cdef(27)>snapshot stage</color>.",
+  "fr": "Vous ne pouvez pas l'utiliser, car quelqu'un utilise déjà une autre <$cdef(27)>scène de photographie</color>.",
+  "it": "Non puoi usare questo <$cdef(27)>palco fotografico </color>perché qualcuno ne sta già usando un altro.",
+  "de": "Du kannst diese Bühne jetzt nicht nutzen, weil ein Spieler gerade eine andere <$cdef(27)>Fotobühne</color> nutzt.",
+  "es": "Ya hay alguien sacando fotos en otro <$cdef(27)>escenario para fotos</color>.",
+  "zh-Hant": "有玩家正在使用別的<$cdef(27)>拍攝舞台</color>，因此無法使用。",
+  "ko": "다른 <$cdef(27)>촬영 스테이지</color>를 사용 중인 플레이어가 있어 사용할 수 없습니다.",
+  "zh-Hans": "有玩家正在使用其他<$cdef(27)>拍摄舞台</color>，无法使用。"
+ },
+ "Specialty_Message_0324": {
+  "ja": "モデルをお願いできませんでした",
+  "en": "Unable to assign models",
+  "fr": "Vous n'avez pas pu demander aux Pokémon de poser pour vous.",
+  "it": "Non è stato possibile far posizionare i Pokémon sul palco.",
+  "de": "Die Fotomodelle konnten nicht ausgewählt werden.",
+  "es": "No se ha podido pedirles a los Pokémon que hagan de modelos.",
+  "zh-Hant": "無法邀請寶可夢當模特兒。",
+  "ko": "모델을 부탁할 수 없었습니다.",
+  "zh-Hans": "邀请当模特失败。"
+ },
+ "Specialty_Message_0325": {
+  "ja": "ステージ上の物を　しまえませんでした",
+  "en": "Unable to put away the items on the stage",
+  "fr": "Vous n'avez pas pu ranger ce qui se trouve sur la scène.",
+  "it": "Non è stato possibile mettere via gli oggetti sul palco.",
+  "de": "Die Items konnten nicht von der Bühne geräumt werden.",
+  "es": "No se ha podido guardar lo que hay sobre el escenario.",
+  "zh-Hant": "無法收起舞台上的物品。",
+  "ko": "스테이지 위의 물건을 치울 수 없었습니다.",
+  "zh-Hans": "收起舞台上的物品失败。"
+ },
+ "Specialty_Message_0326": {
+  "ja": "ホストプレイヤー以外は　ステージ上の物を　しまえません",
+  "en": "Only the host player can put away the items on the stage.",
+  "fr": "Seule la personne responsable de la session de jeu peut ranger ce qui se trouve sur la scène.",
+  "it": "Solo la persona che fa da responsabile può mettere via gli oggetti sul palco.",
+  "de": "Nur der Gastgeber kann Items von der Bühne räumen.",
+  "es": "Solo el anfitrión o anfitriona puede guardar lo que haya sobre el escenario.",
+  "zh-Hant": "只有主辦玩家可以收起舞台上的物品。",
+  "ko": "호스트 플레이어 외에는 스테이지 위의 물건을 치울 수 없습니다.",
+  "zh-Hans": "除主办玩家以外无法收起舞台上的物品。"
+ },
+ "Specialty_Message_0327": {
+  "ja": "今は　使えないようだ",
+  "en": "You can’t use this right now.",
+  "fr": "Cette action est impossible pour le moment.",
+  "it": "Al momento non si può usare.",
+  "de": "Das kannst du zu diesem Zeitpunkt oder an diesem Ort nicht benutzen.",
+  "es": "No puedes usar eso ahora mismo.",
+  "zh-Hant": "現在似乎無法使用。",
+  "ko": "지금은 사용할 수 없는 것 같다.",
+  "zh-Hans": "现在似乎无法使用。"
+ },
+ "Specialty_Message_0328": {
+  "ja": "ステージの上に　建てるのはやめよう",
+  "en": "You shouldn’t build this on the stage.",
+  "fr": "Vous ne pouvez rien construire sur la scène.",
+  "it": "Non puoi costruire nulla sul palco.",
+  "de": "Das solltest du nicht auf der Bühne bauen.",
+  "es": "No se pueden construir cosas sobre el escenario.",
+  "zh-Hant": "還是不要建造在舞台上吧。",
+  "ko": "스테이지 위에는 짓지 말자.",
+  "zh-Hans": "无法建造在舞台上。"
+ },
+ "Specialty_Message_0329": {
+  "ja": "すでに　モデルのポケモンがいるようだ",
+  "en": "There are already enough model Pokémon.",
+  "fr": "Un autre Pokémon a déjà été désigné comme modèle.",
+  "it": "C'è già un altro Pokémon pronto a posare.",
+  "de": "Du hast bereits genug Pokémon als Fotomodelle ausgesucht.",
+  "es": "Ya hay otro Pokémon asignado como modelo.",
+  "zh-Hant": "似乎已經有當模特兒的寶可夢了。",
+  "ko": "이미 모델 포켓몬이 있는 것 같다.",
+  "zh-Hans": "已经有宝可梦当模特了。"
+ },
+ "Specialty_Message_0330": {
+  "ja": "すでに　モデルになっている",
+  "en": "You’re already in the photo.",
+  "fr": "Vous faites déjà partie des modèles.",
+  "it": "Stai già partecipando a questa sessione.",
+  "de": "Du nimmst bereits als Fotomodell teil.",
+  "es": "Ya estás asignad<gen;-2(o,a)> como modelo.",
+  "zh-Hant": "已經加入模特兒了。",
+  "ko": "이미 모델이다.",
+  "zh-Hans": "已经在当模特了。"
+ },
+ "Specialty_Message_0331": {
+  "ja": "モデルのポケモンが　そろっていないようだ",
+  "en": "You don’t have enough Pokémon to model for you...",
+  "fr": "Vous n'avez pas assez de modèles.",
+  "it": "Non ci sono abbastanza Pokémon da fotografare.",
+  "de": "Es sind nicht genug Fotomodelle da.",
+  "es": "No hay suficientes Pokémon asignados como modelos...",
+  "zh-Hant": "當模特兒的寶可夢似乎還不夠。",
+  "ko": "모델 포켓몬이 다 모이지 않은 것 같다.",
+  "zh-Hans": "当模特的宝可梦似乎还没有凑齐。"
+ },
+ "Specialty_Message_0332": {
+  "ja": "さつえい範囲に　ブロックがあるので　置けない",
+  "en": "This can’t be placed because there’s a block in the photo shoot area.",
+  "fr": "Vous ne pouvez pas placer cela ici, car un objet ou un bloc obstrue la zone de photographie.",
+  "it": "Non si può posizionare qui. C'è un blocco nell'area da fotografare.",
+  "de": "Das kann hier nicht platziert werden, da sich mindestens ein Block im Fotobereich befindet.",
+  "es": "No se puede colocar aquí porque hay algo bloqueando el área fotografiable.",
+  "zh-Hant": "拍攝範圍內有方塊，因此無法擺放。",
+  "ko": "촬영 범위에 블록이 있어서 놓을 수 없다.",
+  "zh-Hans": "拍摄范围内有方块，无法摆放。"
+ },
+ "Specialty_Message_0333": {
+  "ja": "<$cdef(27)><$iname;0(lnum1)></color>は　この街にありません",
+  "en": "The <$cdef(27)><class><fqty(1)><$iname;0(lnum1)></color> is not in this town.",
+  "fr": "Il n'y a pas <frde;0()><$cdef(27)><class><fqty(1)><$iname;0(lnum1)></color> dans cette zone.",
+  "it": "Non ci sono <$cdef(27)><fqty(2)><class><$iname;0(lnum1)></color> in questa città.",
+  "de": "In dieser Stadt gibt es keine <$cdef(27)><fqty(2)><accclass><$iname;0(lnum1)></color>.",
+  "es": "No hay ning<genqty;0(ún,una,unos,unas)> <$cdef(27)><class><fqty(1)><$iname;0(lnum1)></color> en este vecindario.",
+  "zh-Hant": "這座城鎮裡沒有<$cdef(27)><$iname;0(lnum1)></color>。",
+  "ko": "<$cdef(27)><$iname;0(lnum1)></color><ko(1)> 이 마을에 없습니다.",
+  "zh-Hans": "这座城市没有<$cdef(27)><$iname;0(lnum1)></color>。"
+ },
+ "Specialty_Message_0334": {
+  "ja": "ゆめしまでは探せません",
+  "en": "You can’t do that on Dream Islands.",
+  "fr": "La fonction de localisation n'est pas disponible sur les Îles Rêve.",
+  "it": "Non puoi usare la funzione di ricerca sulle isole oniriche.",
+  "de": "Die Suchfunktion kann nicht auf der Wunderinsel verwendet werden.",
+  "es": "No puedes usar la función de búsqueda en las Islas Ensueño.",
+  "zh-Hant": "無法在夢島尋找。",
+  "ko": "꿈섬에서는 찾을 수 없습니다.",
+  "zh-Hans": "无法在梦岛寻找。"
+ },
+ "Specialty_Message_0335": {
+  "ja": "たなに置いたアイテムは　使えない",
+  "en": "You can’t use items placed here.",
+  "fr": "Vous ne pouvez pas interagir avec les objets placés à cet endroit.",
+  "it": "Non puoi usare ciò che hai posizionato qui.",
+  "de": "Hier platzierte Items kannst du nicht benutzen.",
+  "es": "No puedes usar los objetos colocados aquí.",
+  "zh-Hant": "無法使用放在架子、櫃子的物品。",
+  "ko": "선반에 놓인 아이템은 사용할 수 없다.",
+  "zh-Hans": "放在架子上的物品无法使用。"
+ },
+ "Specialty_Message_0336": {
+  "ja": "さつえいした写真を　保存しました",
+  "en": "The photo has been saved.",
+  "fr": "La photo a été sauvegardée.",
+  "it": "La foto che hai scattato è stata salvata.",
+  "de": "Das Foto wurde gespeichert.",
+  "es": "Se ha guardado la foto que has sacado.",
+  "zh-Hant": "已儲存拍攝的照片。",
+  "ko": "촬영한 사진을 저장했습니다.",
+  "zh-Hans": "已保存拍摄的照片。"
+ },
+ "Specialty_Message_0337": {
+  "ja": "別の<$cdef(27)>さつえいステージ</color>の　さつえい範囲なので　置けない",
+  "en": "This can’t be placed because it’s in the photo shoot area of another <$cdef(27)>snapshot stage</color>.",
+  "fr": "Vous ne pouvez pas placer cela dans la zone de photographie d'une autre <$cdef(27)>scène</color>.",
+  "it": "Non si può posizionare qui. Copriresti l'area da fotografare di un altro<$cdef(27)> palco fotografico</color>.",
+  "de": "Das kann nicht im Fotobereich einer anderen <$cdef(27)>Fotobühne</color> platziert werden.",
+  "es": "No se puede colocar en el área fotografiable de otro <$cdef(27)>escenario para fotos</color>.",
+  "zh-Hant": "這是別的<$cdef(27)>拍攝舞台</color>的拍攝範圍，因此無法擺放。",
+  "ko": "다른 <$cdef(27)>촬영 스테이지</color>의 촬영 범위이므로 놓을 수 없다.",
+  "zh-Hans": "此处是其他<$cdef(27)>拍摄舞台</color>的拍摄范围，无法摆放。"
+ },
+ "Specialty_Message_0338": {
+  "ja": "今は　カメラを起動できません",
+  "en": "You can’t use the camera right now.",
+  "fr": "Vous ne pouvez pas utiliser l'appareil photo du drone pour le moment.",
+  "it": "Al momento non puoi attivare la fotocamera.",
+  "de": "Du kannst die Kameradrohne jetzt nicht in Betrieb nehmen.",
+  "es": "No puedes sacar fotos ahora mismo.",
+  "zh-Hant": "現在無法啟動相機。",
+  "ko": "지금은 카메라를 실행할 수 없습니다.",
+  "zh-Hans": "现在无法启动相机。"
+ },
+ "Specialty_Message_0339": {
+  "ja": "カメラを操作できません　さつえいを終了しました",
+  "en": "You can’t operate the camera right now. Exiting photo mode.",
+  "fr": "Vous ne pouvez pas prendre de photo, car vous ne pouvez pas utiliser le drone pour le moment.",
+  "it": "La fotocamera non risponde. La sessione fotografica è stata annullata.",
+  "de": "Der Fotomodus wurde beendet, weil die Kameradrohne gerade nicht genutzt werden kann.",
+  "es": "Has salido del modo foto porque no puedes operar la cámara.",
+  "zh-Hant": "無法操作相機。已結束拍攝模式。",
+  "ko": "카메라를 조작할 수 없습니다. 촬영을 종료했습니다.",
+  "zh-Hans": "无法操作相机，已结束拍摄。"
+ },
+ "Specialty_Message_0340": {
+  "ja": "水に入ったため　さつえいを終了しました",
+  "en": "The camera has entered water. Exiting photo mode.",
+  "fr": "Vous ne pouvez pas prendre de photo, car le drone est dans l'eau.",
+  "it": "La sessione fotografica è stata annullata poiché il drone è entrato in acqua.",
+  "de": "Der Fotomodus wurde beendet, weil die Kameradrohne mit Wasser in Kontakt gekommen ist.",
+  "es": "Has salido del modo foto porque el dron ha entrado en contacto con el agua.",
+  "zh-Hant": "由於進入了水中，已關閉拍攝模式。",
+  "ko": "물속에 들어가서 촬영을 종료했습니다.",
+  "zh-Hans": "由于进入水中，已结束拍摄。"
+ },
+ "Specialty_Message_0341": {
+  "ja": "これ以上　はれません",
+  "en": "You can’t place any more.",
+  "fr": "Vous ne pouvez pas placer davantage d'autocollants.",
+  "it": "Non puoi aggiungere altri adesivi.",
+  "de": "Mehr kannst du nicht aufkleben.",
+  "es": "No se pueden poner más pegatinas.",
+  "zh-Hant": "無法再貼更多了。",
+  "ko": "더 이상 붙일 수 없습니다.",
+  "zh-Hans": "无法贴更多了。"
+ },
+ "Specialty_Message_0342": {
+  "ja": "<$cdef(27)><$iname;0(lnum1)></color>は　<$cdef(27)><fqty(1)><$iname(602)></color>の中にあります",
+  "en": "The <$cdef(27)><class><fqty(1)><$iname;0(lnum1)></color> is inside a <$cdef(27)><fqty(1)><$iname(602)></color>.",
+  "fr": "Il y a au moins <iart;0()><class><$cdef(27)><fqty(1)><$iname;0(lnum1)> </color>dans un <$cdef(27)><fqty(1)><$iname(602)></color>.",
+  "it": "<qty;0(C'è,Ci sono)> <iart;0()><$cdef(27)><fqty(1)><$iname;0(lnum1)></color> in un <$cdef(27)><fqty(1)><$iname(602)></color>.",
+  "de": "Das Item <$cdef(27)><fqty(1)><$iname;0(lnum1)></color> befindet sich in der <$cdef(27)><fqty(1)><$iname(602)></color>.",
+  "es": "Hay al menos <iart;0()><$cdef(27)><class><fqty(1)><$iname;0(lnum1)></color> en el <$cdef(27)><fqty(1)><$iname(602)></color>.",
+  "zh-Hant": "<$cdef(27)><$iname;0(lnum1)></color>目前在<$cdef(27)><fqty(1)><$iname(602)></color>裡。",
+  "ko": "<$cdef(27)><$iname;0(lnum1)></color><ko(1)> <$cdef(27)><fqty(1)><$iname(602)></color> 안에 있습니다.",
+  "zh-Hans": "<$cdef(27)><$iname;0(lnum1)></color>在<$cdef(27)><fqty(1)><$iname(602)></color>内。"
+ },
+ "Specialty_Message_0343": {
+  "ja": "<他:ほか>のプレイヤーには　<自分:じぶん>でモデルをやめてもらう<必要:ひつよう>があります",
+  "en": "Other players will need to remove themselves from the photo.",
+  "fr": "Cette personne doit choisir elle-même de ne plus poser.",
+  "it": "Chiedi all'altra persona di smettere di partecipare.",
+  "de": "Dafür muss ein anderer Spieler seinen Platz als Fotomodell aufgeben.",
+  "es": "La otra persona debe elegir dejar de ser modelo.",
+  "zh-Hant": "需要請其他玩家自行放棄當模特兒。",
+  "ko": "다른 플레이어가 모델을 그만둬야 합니다.",
+  "zh-Hans": "其他玩家需要自行停止当模特。"
+ },
+ "Specialty_Message_0345": {
+  "ja": "水に入ったため　さつえいを終了しました",
+  "en": "The camera has entered water. Exiting photo mode.",
+  "fr": "Vous ne pouvez pas prendre de photo, car l'appareil photo est dans l'eau.",
+  "it": "La sessione fotografica è stata annullata poiché la fotocamera è entrata in acqua.",
+  "de": "Der Fotomodus wurde beendet, weil die Kamera mit Wasser in Kontakt gekommen ist.",
+  "es": "Has salido del modo foto porque la cámara ha entrado en contacto con el agua.",
+  "zh-Hant": "由於進入了水中，已關閉拍攝模式。",
+  "ko": "물속에 들어가서 촬영을 종료했습니다.",
+  "zh-Hans": "由于进入水中，已结束拍摄。"
  }
 }

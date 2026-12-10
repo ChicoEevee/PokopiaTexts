@@ -20,6 +20,8 @@
  "Story_Gate_0030": "<oneline><$emotion(1,14)><$voicel(1,9)>Oho, <$cdef(27)><pname;0></color>! It seems you’ve acquired<br><$emotion(1,8)><$voicel(1,8)>quite<slide><br>a<slide><br>special <$cdef(27)>recipe</color>!",
  "Story_Gate_0031": "<$comeff(1,20)><$motion(1,803)><$voicel(1,9)>I’ve got it! Once you’ve built that thing, <$comeff(1,6)><$motion(1,666)><$voicel(1,8)>why don’t you<br>try using it in the <$cdef(27)><$stgname;0(4)></color>?<clear><br><$comeff(1,14)><$motion(1,661)><$voicel(1,5)>You’re likely to find all sorts of rare things there!",
  "Story_Gate_0032": "<$comeff(1,10)><$facial(1,4)><$motion(1,664)><$voicel(1,9)>If you find any particularly notable treasure, please come<br>and show it to me!",
- "Story_Gate_0033": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Basin)</color>.",
- "Story_Gate_0034": "In honor of your achievement, please accept this<br>special <$cdef(27)>recipe</color>."
+ "Story_Gate_0033": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Bubbly)</color>.",
+ "Story_Gate_0034": "In honor of your achievement, please accept this<br>special <$cdef(27)>recipe</color>.",
+ "Story_Gate_0035": "*beep beep beep*<br>Congratulations!<clear><br>All Pokémon have been registered in your<br><$cdef(27)>Pokédex (Dazzling)</color>.",
+ "Story_Gate_0036": "In honor of your achievement, please accept this<br>special <$cdef(27)>recipe</color>."
 }

@@ -229,5 +229,49 @@
   "zh-Hant": "熱血包包",
   "ko": "열혈 가방",
   "zh-Hans": "热血包包"
+ },
+ "Accessory_Name_0032": {
+  "ja": "<fqty(1)><$iname(704)>",
+  "en": "<fqty(1)><$iname(704)>",
+  "fr": "<fcap><fqty(1)><$iname(704)>",
+  "it": "<fcap><fqty(1)><$iname(704)>",
+  "de": "<fqty(1)><$iname(704)>",
+  "es": "<fqty(1)><$iname(704)>",
+  "zh-Hant": "<fqty(1)><$iname(704)>",
+  "ko": "<fqty(1)><$iname(704)>",
+  "zh-Hans": "<fqty(1)><$iname(704)>"
+ },
+ "Accessory_Name_0033": {
+  "ja": "<fqty(1)><$iname(801)>",
+  "en": "<fqty(1)><$iname(801)>",
+  "fr": "<fcap><fqty(1)><$iname(801)>",
+  "it": "<fcap><fqty(1)><$iname(801)>",
+  "de": "<fqty(1)><$iname(801)>",
+  "es": "<fqty(1)><$iname(801)>",
+  "zh-Hant": "<fqty(1)><$iname(801)>",
+  "ko": "<fqty(1)><$iname(801)>",
+  "zh-Hans": "<fqty(1)><$iname(801)>"
+ },
+ "Accessory_Name_0034": {
+  "ja": "<fqty(1)><$iname(1015)>",
+  "en": "<fcap><fqty(1)><$iname(1015)>",
+  "fr": "<fcap><fqty(1)><$iname(1015)>",
+  "it": "<fcap><fqty(1)><$iname(1015)>",
+  "de": "<fqty(1)><$iname(1015)>",
+  "es": "<fqty(1)><$iname(1015)>",
+  "zh-Hant": "<fqty(1)><$iname(1015)>",
+  "ko": "<fqty(1)><$iname(1015)>",
+  "zh-Hans": "<fqty(1)><$iname(1015)>"
+ },
+ "Accessory_Name_0035": {
+  "ja": "<fqty(1)><$iname(1045)>",
+  "en": "<fqty(1)><$iname(1045)>",
+  "fr": "<fcap><fqty(1)><$iname(1045)>",
+  "it": "<fcap><fqty(1)><$iname(1045)>",
+  "de": "<fqty(1)><$iname(1045)>",
+  "es": "<fqty(1)><$iname(1045)>",
+  "zh-Hant": "<fqty(1)><$iname(1045)>",
+  "ko": "<fqty(1)><$iname(1045)>",
+  "zh-Hans": "<fqty(1)><$iname(1045)>"
  }
 }

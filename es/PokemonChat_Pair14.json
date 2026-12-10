@@ -160,7 +160,7 @@
  "PokemonChat_Pair14_0301": "<$comcan(2)><$comeff(1,6)><$motion(1,666)><$facial(1,2)><$voicel(1,5)>Pero bueno, tesoro, ¿a qué viene ese suspiro?<br>Cuéntame, ¿qué ha pasado?",
  "PokemonChat_Pair14_0302": "<$comeff(2,3)><$facial(2,1)><$voicel(2,6)>P-pues es que... el otro día estuve jugando con los demás<br>al pillapilla...<wait(1.2)><$emotion(2,291)><$voicel(2,4)> pero siempre pierdo...<clear><br><$comeff(2,4)><$motion(2,807)><$facial(2,10)><$voicel(2,2)>Y por más que entreno, sigo siendo más <gen;-3(lento,lenta)> que un<br>Magikarp fuera del agua.",
  "PokemonChat_Pair14_0303": "<$facial(2,9)><$comeff(1,10)><$motionoff(1,804)><$facial(1,1)><$voicel(1,7)>Haces muy bien en seguir entrenando a pesar de perder.<br>Tan solo te hace falta confiar más en ti mismo.",
- "PokemonChat_Pair14_0304": "<$emotion(2,178)><$voicel(2,1)>¿Tú crees? N-no sé yo si lograré ganar algún día...",
+ "PokemonChat_Pair14_0304": "<$emotion(2,1745)><$voicel(2,1)>¿Tú crees? N-no sé yo si lograré ganar algún día...",
  "PokemonChat_Pair14_0305": "<$comeff(1,17)><$motion(1,807)><$facial(1,14)><$voicel(1,5)>Bueno, creo que tendré que ayudarte a que confíes<br>un poquito más en tus habilidades.<clear><br><$motion(1,816)><$comeff(1,21)><$facial(1,1)><$voicel(1,8)>Fíjate bien en el patrón de mi cuerpo.<clear><br><$emotion(1,55)><$voicel(1,3)>Poooco a poooco, sientes cómo tus patitas se vuelven<br>máaas ligeras... Cada veeez más... Te vuelves muy ágil...",
  "PokemonChat_Pair14_0306": "<$comcan(1)><$comeff(2,14)><$motion(2,803)><$facial(2,1)><$voicel(2,8)>Más ágil y liger<gen;-3(o,a)>...",
  "PokemonChat_Pair14_0307": "<$comcan(2)><$emotion(1,38)><$voicel(1,7)>Nuuunca volverás a perder al pillapilla...",

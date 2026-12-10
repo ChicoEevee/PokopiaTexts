@@ -210,5 +210,13 @@
  "Tips_Text_0470": "<$cdef(27)><$spwname(8)></color>のが　得意な<br>ポケモンは　水中の植物に<br>泡をつけてくれる",
  "Tips_Text_0471": "<$cdef(27)><$spwname(15)></color>が　得意な<br>ポケモンは　<$cdef(27)><fqty(1)><$iname(520)></color>を切って<br><$cdef(27)><fqty(1)><$iname(521)></color>にしてくれる",
  "Tips_Text_0472": "<$cdef(27)>ダイビング</color>を　覚えたら<br>水中でも　<$cdef(27)><$spwname(1)></color>できる",
- "Tips_Text_0473": "海の深い場所は　真っ暗<br>明かりで照らしながら　進もう"
+ "Tips_Text_0473": "海の深い場所は　真っ暗<br>明かりで照らしながら　進もう",
+ "Tips_Text_0475": "カメラマークの前で　<$keyicon(6)><br>ポケモンに　<$cdef(27)>モデルをお願いしよう</color>",
+ "Tips_Text_0478": "アクセサリーを　入れておくと<br>ポケモンが　中のアクセサリーを<br>勝手に　着けてくれる",
+ "Tips_Text_0480": "ポケモンに　アクセサリーを<br>見せて　<$cdef(27)>着けてほしい！</color>を選ぶと<br>その場で　着けられる",
+ "Tips_Text_0481": "アクセサリーを着けたポケモンに<br><$keyicon(153)>で話しかけると　その場で<br>アクセサリーを　外せる",
+ "Tips_Text_0482": "カメラを<$cdef(27)><fqty(1)><$ifull(2110)></color>につけて<br>写真をとれるように　なった<br><$keyicon(52)>長押しで　起動",
+ "Tips_Text_0483": "アルバムから　写真を選んで<br><$keyicon(150)>を押すと　<$cdef(27)>ステッカー</color>などで<br>デコレーションできる",
+ "Tips_Text_0484": "コレクションの<$cdef(27)>アイテム</color>で<br><$keyicon(233)>を押すと<br>アイテムを　探せる",
+ "Tips_Text_0485": "使うと イイにおいに　つられて<br><$cdef(27)><$cname(206)></color>が<br>どこにでも　やってくる"
 }

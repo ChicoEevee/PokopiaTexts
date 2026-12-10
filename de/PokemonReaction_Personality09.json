@@ -87,5 +87,9 @@
  "PokemonReaction_Personality09_0115": "Oh... I-Ich muss mich verguckt haben...",
  "PokemonReaction_Personality09_0116": "Ich hab d-da doch was gehört...?",
  "PokemonReaction_Personality09_0117": "Oh... <fcap><iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality09_0119": "Du, äh, also... Da müssen noch <$cdef(27)>Blubberblasen</color> drauf..."
+ "PokemonReaction_Personality09_0119": "Du, äh, also... Da müssen noch <$cdef(27)>Blubberblasen</color> drauf...",
+ "PokemonReaction_Personality09_0120": "Ähm, also, wegen des Trendfotos...",
+ "PokemonReaction_Personality09_0121": "Ähm... I-Ich bin fertig...!",
+ "PokemonReaction_Personality09_0122": "Oh, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>...?",
+ "PokemonReaction_Personality09_0124": "O-Okay..."
 }

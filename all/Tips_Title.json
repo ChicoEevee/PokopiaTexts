@@ -2500,7 +2500,7 @@
   "ja": "クラウド<島:じま>の　ショップ",
   "en": "Shops on Cloud Islands",
   "fr": "Faire des achats sur les Îles-Nuages",
-  "it": "Il negozio dell'Isola Nebula",
+  "it": "Il negozio delle Isole Nebula",
   "de": "Einkaufen auf Online-Inseln",
   "es": "Compras en las Islas Nube",
   "zh-Hant": "雲島的商店",
@@ -2511,7 +2511,7 @@
   "ja": "クラウド<島:じま>の　<追加:ついか>コンテンツ",
   "en": "Downloadable Content on Cloud Islands",
   "fr": "Contenu téléchargeable et Îles-Nuages",
-  "it": "I contenuti aggiuntivi sull'Isola Nebula",
+  "it": "I contenuti aggiuntivi sulle Isole Nebula",
   "de": "Herunterladbare Inhalte auf Online-Inseln",
   "es": "Contenido descargable en las Islas Nube",
   "zh-Hant": "雲島的新增內容",
@@ -2583,5 +2583,115 @@
   "zh-Hant": "深海",
   "ko": "심해",
   "zh-Hans": "深海"
+ },
+ "Tips_Title_0475": {
+  "ja": "<$iicon(2648)>さつえいステージ",
+  "en": "<$iicon(2648)>Snapshot Stage",
+  "fr": "La scène de photographie<nbs2><$iicon(2648)>",
+  "it": "Il palco fotografico<$iicon(2648)>",
+  "de": "<$iicon(2648)>Fotobühnen",
+  "es": "Escenarios para fotos<nbs2><$iicon(2648)>",
+  "zh-Hant": "<$iicon(2648)>拍攝舞台",
+  "ko": "<$iicon(2648)>촬영 스테이지",
+  "zh-Hans": "<$iicon(2648)>拍摄舞台"
+ },
+ "Tips_Title_0476": {
+  "ja": "<映:ば>え<写真:しゃしん>",
+  "en": "Trendy Pics",
+  "fr": "Les photos stylées",
+  "it": "Foto supertrendy",
+  "de": "Trendfotos",
+  "es": "Superfotos",
+  "zh-Hant": "吸睛照",
+  "ko": "감성샷",
+  "zh-Hans": "靓照"
+ },
+ "Tips_Title_0478": {
+  "ja": "<fqty(1)><$ifull(2647)>",
+  "en": "<$iicon(2647)>Accessory Cases",
+  "fr": "La <fqty(1)><$ifull(2647)>",
+  "it": "Il <fqty(1)><$ifull(2647)>",
+  "de": "<fqty(2)><$ifull(2647)>",
+  "es": "<fcap><fqty(2)><$ifull(2647)>",
+  "zh-Hant": "<fqty(1)><$ifull(2647)>",
+  "ko": "<fqty(1)><$ifull(2647)>",
+  "zh-Hans": "<fqty(1)><$ifull(2647)>"
+ },
+ "Tips_Title_0479": {
+  "ja": "<$spwfull(38)>",
+  "en": "<fcap><$spwfull(38)>",
+  "fr": "Les <$spwfull(38)>",
+  "it": "I <$spwfull(38)>",
+  "de": "<$spwfull(38)>",
+  "es": "<fcap><$spwfull(38)>",
+  "zh-Hant": "<$spwfull(38)>",
+  "ko": "<$spwfull(38)>",
+  "zh-Hans": "<$spwfull(38)>"
+ },
+ "Tips_Title_0480": {
+  "ja": "アクセサリーを<着:つ>けよう",
+  "en": "Putting on Accessories",
+  "fr": "Porter des accessoires",
+  "it": "Mettere degli accessori",
+  "de": "Accessoires anlegen",
+  "es": "Cómo poner accesorios",
+  "zh-Hant": "戴上飾品吧",
+  "ko": "액세서리를 착용하자",
+  "zh-Hans": "戴上饰品吧"
+ },
+ "Tips_Title_0481": {
+  "ja": "アクセサリーの<外:はず>しかた",
+  "en": "Removing Accessories",
+  "fr": "Retirer des accessoires aux Pokémon",
+  "it": "Rimuovere degli accessori",
+  "de": "Accessoires ablegen",
+  "es": "Cómo quitar accesorios",
+  "zh-Hant": "如何取下飾品",
+  "ko": "액세서리를 착용 해제하는 방법",
+  "zh-Hans": "取下饰品的方法"
+ },
+ "Tips_Title_0482": {
+  "ja": "ドローンカメラ",
+  "en": "Drone Camera",
+  "fr": "Le drone",
+  "it": "Il drone",
+  "de": "Die Kameradrohne",
+  "es": "El dron con cámara",
+  "zh-Hant": "空拍機",
+  "ko": "드론 카메라",
+  "zh-Hans": "无人机相机"
+ },
+ "Tips_Title_0483": {
+  "ja": "<写真:しゃしん>を　デコレーションしよう",
+  "en": "Decorating Photos",
+  "fr": "Décorer des photos",
+  "it": "Decorare le fotografie",
+  "de": "Fotos dekorieren",
+  "es": "Decoración de fotos",
+  "zh-Hant": "裝飾照片吧",
+  "ko": "사진을 데코레이션하자",
+  "zh-Hans": "装饰照片吧"
+ },
+ "Tips_Title_0484": {
+  "ja": "ずかんで　アイテムをさがそう",
+  "en": "Using the Pokédex to Search for Items",
+  "fr": "Rechercher un objet à l'aide du Pokédex",
+  "it": "Cercare oggetti con il Pokédex",
+  "de": "Mit dem Pokédex nach Items suchen",
+  "es": "Localiza objetos con la Pokédex",
+  "zh-Hant": "用圖鑑尋找物品吧",
+  "ko": "도감으로 아이템을 찾자",
+  "zh-Hans": "用图鉴寻找物品吧"
+ },
+ "Tips_Title_0485": {
+  "ja": "<fqty(1)><$iname(2002)>",
+  "en": "Smearguru’s Signature Jam",
+  "fr": "La <fqty(1)><$iname(2002)>",
+  "it": "La <fqty(1)><$iname(2002)>",
+  "de": "<fqty(1)><$iname(2002)>",
+  "es": "La <fqty(1)><$iname(2002)>",
+  "zh-Hant": "<fqty(1)><$iname(2002)>",
+  "ko": "<fqty(1)><$iname(2002)>",
+  "zh-Hans": "<fqty(1)><$iname(2002)>"
  }
 }

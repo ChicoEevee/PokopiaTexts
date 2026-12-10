@@ -6,5 +6,10 @@
  "CloudIsland_Menu_0006": "Ir a una Isla Nube ya visitada",
  "CloudIsland_Menu_0007": "Buscar una Isla Nube nueva",
  "CloudIsland_Menu_0008": "Ajustes <esde;0()><$stgname;0(13)>",
- "CloudIsland_Menu_0009": "Ajustes de la Isla Nube"
+ "CloudIsland_Menu_0009": "Ajustes de la Isla Nube",
+ "CloudIsland_Menu_0010": "Generar usando una plantilla",
+ "CloudIsland_Menu_0011": "Ajustes de la Isla Nube <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0012": "Ajustes de <$strsname;0(lstr1,lnum1)>",
+ "CloudIsland_Menu_0013": "Isla Nube <dgt1;0(lnum1)>",
+ "CloudIsland_Menu_0014": "<$strsname;0(lstr1,lnum1)>"
 }

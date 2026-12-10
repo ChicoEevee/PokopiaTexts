@@ -439,6 +439,17 @@
   "ko": "입단 챌린지(?)에 도전하자!",
   "zh-Hans": "进行入队挑战（？）吧！"
  },
+ "MainQuest_Title_0042": {
+  "ja": "オシャレの<良:よ>さを<伝:つた>えよう！",
+  "en": "Spread the joy of fashion!",
+  "fr": "Partager l'amour de la mode",
+  "it": "La moda è per tutti!",
+  "de": "Verbreite Spaß am Aufstylen",
+  "es": "¡Llega la moda al vecindario!",
+  "zh-Hant": "傳遞時尚打扮的樂趣吧！",
+  "ko": "꾸미는 재미를 알려 주자!",
+  "zh-Hans": "传递时尚的美妙之处吧！"
+ },
  "MainQuest_Title_0045": {
   "ja": "キレイな<建物:たてもの>を<$cdef(27)><$spwname(1)></color>しよう！",
   "en": "<$cdef(27)><fcap><$spwname(1)> </color>the beautiful building!",

@@ -29,7 +29,7 @@
  "Online_Notification_0036": "<$cdef(27)><$strpname;0(lstr1,lnum1)> </color>kommt auf einen Besuch vorbei.",
  "Online_Notification_0037": "<$cdef(27)><$strpname;0(lstr1,lnum1)> </color>ist auf einen Besuch vorbeigekommen.",
  "Online_Notification_0040": "<$cdef(27)><$strpname;0(lstr1,lnum1)> </color>wurde gefunden!",
- "Online_Notification_0041": "<$cdef(27)><$pkname;0(lnum1)></color> wurde im Pokédex der Online-Insel registriert.",
+ "Online_Notification_0041": "<$cdef(27)><$pkname;0(lnum1)></color> wurde im Online-Insel-Pokédex registriert.",
  "Online_Notification_0042": "Bau beendet: <$cdef(27)><$bfull;0(lnum1)></color>",
  "Online_Notification_0043": "Abriss beendet: <$cdef(27)><$bfull;0(lnum1)></color>",
  "Online_Notification_0044": "Umzug beendet: <$cdef(27)><$bfull;0(lnum1)></color>",

@@ -3475,6 +3475,39 @@
   "ko": "정말 고마워!",
   "zh-Hans": "真的非常感谢！"
  },
+ "Field_ShortLine_1366": {
+  "ja": "映え写真　見たいなー！",
+  "en": "I wanna see trendy pics!",
+  "fr": "J'veux voir une photo stylée !",
+  "it": "Voglio foto supertrendy!",
+  "de": "Ein Trendfoto wär erste Sahne! ♪",
+  "es": "¡Una superfoto pa esta nena!",
+  "zh-Hant": "好想看吸睛照喔～！",
+  "ko": "감성샷 보구 싶당!",
+  "zh-Hans": "好想看看靓照呀！"
+ },
+ "Field_ShortLine_1367": {
+  "ja": "最新の<$cdef(27)>トレンド</color>ー！",
+  "en": "There’s a new <$cdef(27)>trend</color>!",
+  "fr": "Une nouvelle <$cdef(27)>tendance</color>...",
+  "it": "Adoooro il nuovo <$cdef(27)>trend</color>!",
+  "de": "Uiii, der neueste <$cdef(27)>Trend</color>...!",
+  "es": "¡La próxima <$cdef(27)>moda</color>!",
+  "zh-Hant": "最新<$cdef(27)>潮流</color>～！",
+  "ko": "최신 <$cdef(27)>트렌드</color>!",
+  "zh-Hans": "最新<$cdef(27)>潮流</color>～！"
+ },
+ "Field_ShortLine_1369": {
+  "ja": "仲良しだから　教えちゃうー！",
+  "en": "Wanna hear a secret?!",
+  "fr": "C'est ma pose préférée !",
+  "it": "Ti insegno una cosa, amo!",
+  "de": "Ich muss dir was zeigen!",
+  "es": "¡Tienes que ver esto, amorch!",
+  "zh-Hant": "我教你～因為我們是好朋友嘛！",
+  "ko": "친하니까 알려 줘야징!",
+  "zh-Hans": "和你关系好，所以让我来告诉你吧～！"
+ },
  "Field_ShortLine_1385": {
   "ja": "ないなあ",
   "en": "They’re not here...",
@@ -3607,6 +3640,50 @@
   "ko": "또 먹고 싶네",
   "zh-Hans": "好想再吃啊。"
  },
+ "Field_ShortLine_1397": {
+  "ja": "パーティーっていえば･･･",
+  "en": "Parties... Parties...",
+  "fr": "Faudrait pas manquer de cadeaux...",
+  "it": "Quando arrivano le feste, sono troppo un must!",
+  "de": "Hat jemand Party gesagt?",
+  "es": "No pueden faltar en una fiesta...",
+  "zh-Hant": "說到開派對……",
+  "ko": "파티라고 하면...!",
+  "zh-Hans": "说到开派对……"
+ },
+ "Field_ShortLine_1398": {
+  "ja": "<$cdef(27)>ギフト</color>　ほしいなー",
+  "en": "I want <$cdef(27)>gifts</color>!",
+  "fr": "Je veux encore des <$cdef(27)>cadeaux</color> !",
+  "it": "Mi servono <$cdef(27)>regali</color>...",
+  "de": "Ich brauch <$cdef(27)>Geschenke</color>!",
+  "es": "¡Quiero más, muchas más!",
+  "zh-Hant": "真想要<$cdef(27)>禮物</color>～",
+  "ko": "<$cdef(27)>선물</color>이 필요해!",
+  "zh-Hans": "好想要<$cdef(27)>礼物</color>呀～"
+ },
+ "Field_ShortLine_1399": {
+  "ja": "もしかして･･･　天才？",
+  "en": "Are you some kind of genius?!",
+  "fr": "ÇA, c'est du talent...",
+  "it": "Tu sì che ci sai fare!",
+  "de": "Ich glaube, die Idee ist VOLL GUT!",
+  "es": "¡Tengo una preguntaaa!",
+  "zh-Hant": "你該不會……是天才吧？",
+  "ko": "혹시... 천재!?",
+  "zh-Hans": "难道说……是天才？"
+ },
+ "Field_ShortLine_1400": {
+  "ja": "気持ち　伝えよー！",
+  "en": "It’s FEELINGS time!",
+  "fr": "Faut montrer aux autres Pokémon qu'on tient à eux !",
+  "it": "Mostra a tutti i tuoi sentimenti!",
+  "de": "Gefühle muss man ZEIGEN!",
+  "es": "¿Repetimos lo de las floreees?",
+  "zh-Hant": "把心意傳出去吧～！",
+  "ko": "마음을 전하자!",
+  "zh-Hans": "传达心意吧～！"
+ },
  "Field_ShortLine_1401": {
   "ja": "大会やりたーい！",
   "en": "I wanna have a contest!",
@@ -3640,6 +3717,28 @@
   "ko": "대회가 하고 싶어!",
   "zh-Hans": "好想举办比赛～！"
  },
+ "Field_ShortLine_1405": {
+  "ja": "パーティーっていえば･･･",
+  "en": "Parties... Parties...",
+  "fr": "Faudrait pas manquer de cadeaux...",
+  "it": "Quando arrivano le feste, sono troppo un must!",
+  "de": "Hat jemand Party gesagt?",
+  "es": "No pueden faltar en una fiesta...",
+  "zh-Hant": "說到開派對……",
+  "ko": "파티라고 하면...!",
+  "zh-Hans": "说到开派对……"
+ },
+ "Field_ShortLine_1406": {
+  "ja": "<$cdef(27)>ギフト</color>　ほしいなー",
+  "en": "I want <$cdef(27)>gifts</color>!",
+  "fr": "Je veux encore des <$cdef(27)>cadeaux</color> !",
+  "it": "Mi servono <$cdef(27)>regali</color>...",
+  "de": "Ich brauch <$cdef(27)>Geschenke</color>!",
+  "es": "¡Quiero más, muchas más!",
+  "zh-Hant": "真想要<$cdef(27)>禮物</color>～",
+  "ko": "<$cdef(27)>선물</color>이 필요해!",
+  "zh-Hans": "好想要<$cdef(27)>礼物</color>呀～"
+ },
  "Field_ShortLine_1407": {
   "ja": "みずみずしい刺激を・・・",
   "en": "I need something fresh and exciting...",
@@ -3661,6 +3760,28 @@
   "zh-Hant": "有沒有什麼好玩事啊？",
   "ko": "재밌는 일 없나?",
   "zh-Hans": "有没有什么有意思的事啊？"
+ },
+ "Field_ShortLine_1409": {
+  "ja": "やせたかのう･･･？",
+  "en": "My appetite seems a li’l off...",
+  "fr": "Je manque d'appétit, en ce moment...",
+  "it": "Mi sarà successo qualcosa...?",
+  "de": "Stimmt irgendwas nicht mit mir...?",
+  "es": "¿Qué me pasa?...",
+  "zh-Hant": "咱瘦了嗎……？",
+  "ko": "살 빠졌나...?",
+  "zh-Hans": "瘦了吗……？"
+ },
+ "Field_ShortLine_1410": {
+  "ja": "おいしいはずだ･･･！",
+  "en": "I bet it’s delicious!",
+  "fr": "Ce sera délicieux... C'est certain !",
+  "it": "Dovrebbe essere deliziosa...",
+  "de": "Das schmeckt garantiert...!",
+  "es": "Tiene que saber a gloria...",
+  "zh-Hant": "應該會很好吃……！",
+  "ko": "맛있을 거야...!",
+  "zh-Hans": "怪不得会好吃……！"
  },
  "Field_ShortLine_1411": {
   "ja": "気になるのう･･･",
@@ -4068,5 +4189,192 @@
   "zh-Hant": "感覺很棒喔～！",
   "ko": "좋은걸!",
   "zh-Hans": "感觉很不错～！"
+ },
+ "Field_ShortLine_1451": {
+  "ja": "アタマが重いのう･･･",
+  "en": "My head feels heavy...",
+  "fr": "Ma tête est lourde...",
+  "it": "Mi sento un peso sulla testa...",
+  "de": "Mein Kopf ist ganz schön schwer...",
+  "es": "Cuánto me pesa la cabeza...",
+  "zh-Hant": "頭好重哪……",
+  "ko": "머리가 무겁구먼...",
+  "zh-Hans": "脑袋好重啊……"
+ },
+ "Field_ShortLine_1452": {
+  "ja": "それ良くない？",
+  "en": "Isn’t that great?",
+  "fr": "Ça envoie pas du lourd, sérieux ?",
+  "it": "Sono superbelle, no?",
+  "de": "Echt erste Sahne!",
+  "es": "¿A que son una pasada?",
+  "zh-Hant": "這是不是超棒的？",
+  "ko": "그거 대박이징?",
+  "zh-Hans": "这不是很棒嘛？"
+ },
+ "Field_ShortLine_1453": {
+  "ja": "オシャレしたくない？",
+  "en": "Wanna spread the joy of fashion?",
+  "fr": "Et si on aidait les autres à être à la mode ?",
+  "it": "Mettiamo tutti in tiro, dai!",
+  "de": "Ich will alle so richtig aufstylen!",
+  "es": "¿A que molaría ir todos a la moda?",
+  "zh-Hant": "要不要來打扮一下？",
+  "ko": "꾸미고 싶지 않앙?",
+  "zh-Hans": "不想变得时髦嘛？"
+ },
+ "Field_ShortLine_1454": {
+  "ja": "またアクセ作りたい！",
+  "en": "I wanna make more accessories!",
+  "fr": "J'veux fabriquer d'autres accessoires !",
+  "it": "Voglio creare altri accessori!",
+  "de": "Ich will bald wieder Accessoires kreieren!",
+  "es": "¡Tengo que hacer más accesorios YA!",
+  "zh-Hant": "我還想做飾品！",
+  "ko": "액세서리 또 만들구 싶어!",
+  "zh-Hans": "还想再做饰品！"
+ },
+ "Field_ShortLine_1456": {
+  "ja": "あたしのトモダチを･･･",
+  "en": "My besties...",
+  "fr": "Elles sont où, mes stars... ?",
+  "it": "I miei amici...",
+  "de": "Meine Besties...",
+  "es": "¿Ánde andará mi panda?",
+  "zh-Hant": "我的朋友……",
+  "ko": "내 친구들을...",
+  "zh-Hans": "我的朋友……"
+ },
+ "Field_ShortLine_1457": {
+  "ja": "いいアイデアは･･･",
+  "en": "I just need a good idea...",
+  "fr": "Comment faire... ?",
+  "it": "Ci vuole un'idea...",
+  "de": "Ich brauch Inspiration...",
+  "es": "Tengo que darle al coco para idear algo...",
+  "zh-Hant": "好點子是……",
+  "ko": "좋은 아이디어는...",
+  "zh-Hans": "有什么好点子……"
+ },
+ "Field_ShortLine_1459": {
+  "ja": "楽しかったー！",
+  "en": "That was SO fun!",
+  "fr": "C'était trop fun !",
+  "it": "Che uscita devastante!",
+  "de": "Das hat vielleicht Spaß gemacht!",
+  "es": "¡Qué pasada!",
+  "zh-Hant": "好開心～！",
+  "ko": "재밌었당!",
+  "zh-Hans": "真开心～！"
+ },
+ "Field_ShortLine_1460": {
+  "ja": "この匂い！",
+  "en": "This smell is so familiar...",
+  "fr": "Je reconnais cette odeur !",
+  "it": "Quest'odore...!",
+  "de": "Oh, dieser Duft!",
+  "es": "Fuaaah... Este olorcillo...",
+  "zh-Hant": "這個氣味！",
+  "ko": "이 냄새!",
+  "zh-Hans": "这个味道！"
+ },
+ "Field_ShortLine_1461": {
+  "ja": "いーこと考えた！",
+  "en": "Wait—I have an idea!",
+  "fr": "J'ai une trop bonne idée !",
+  "it": "Ho avuto una superidea!",
+  "de": "Ich habe eine richtig sahntastische Idee!",
+  "es": "¡Ajá! ¡Se viene una ideaca!",
+  "zh-Hant": "我想到了好主意！",
+  "ko": "좋은 생각이 떠올랐당!",
+  "zh-Hans": "想到好点子了！"
+ },
+ "Field_ShortLine_1462": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2653)></color>　気になるし･･･",
+  "en": "A <$cdef(27)><fqty(1)><$ifull(2653)></color>, huh...",
+  "fr": "Je veux trop voir un <$cdef(27)><fqty(1)><$ifull(2653)> </color>!",
+  "it": "Che saranno mai quei <$cdef(27)><fqty(2)><$ifull(2653)></color>?",
+  "de": "Dieser <$cdef(27)><fqty(1)><$ifull(2653)></color> will mir nicht aus dem Kopf...",
+  "es": "Me dan mazo de curiosidad los <$cdef(27)><fqty(2)><$ifull(2653)></color>...",
+  "zh-Hant": "好在意<$cdef(27)><fqty(1)><$ifull(2653)></color>呀……",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2653)></color>...? 궁금하당...",
+  "zh-Hans": "好在意<$cdef(27)><fqty(1)><$ifull(2653)></color>……"
+ },
+ "Field_ShortLine_1463": {
+  "ja": "ヤバイかもー",
+  "en": "This is NOT good...",
+  "fr": "Ça craint...",
+  "it": "No cioè, una tragedia....",
+  "de": "Och nee, ich weiß nicht weiter...",
+  "es": "No me puede estar pasando esto...",
+  "zh-Hant": "好像有點誇張喔～",
+  "ko": "힝구...",
+  "zh-Hans": "可能有点不妙～"
+ },
+ "Field_ShortLine_1464": {
+  "ja": "いい匂い･･･",
+  "en": "Something smells GOOD...",
+  "fr": "Ça sent bon...",
+  "it": "Che profumino superbuono...",
+  "de": "Es riecht so gut...",
+  "es": "Huele mazo bien...",
+  "zh-Hant": "好香唷……",
+  "ko": "좋은 냄새...",
+  "zh-Hans": "好香的味道……"
+ },
+ "Field_ShortLine_1466": {
+  "ja": "あれ覚えてるー？",
+  "en": "Remember?",
+  "fr": "Je me souviens...",
+  "it": "Amo, ti ricordi?",
+  "de": "Weißt du noch?",
+  "es": "Je... Fue lo más.",
+  "zh-Hant": "你還記得那個嗎～？",
+  "ko": "그거 기억나?",
+  "zh-Hans": "还记得那个吗～？"
+ },
+ "Field_ShortLine_1467": {
+  "ja": "ついたー！",
+  "en": "We made it!",
+  "fr": "On y est !",
+  "it": "Eccoci!",
+  "de": "Da sind wir!",
+  "es": "¡Ya estamooos!",
+  "zh-Hant": "到了～！",
+  "ko": "도착이넹!",
+  "zh-Hans": "到啦～！"
+ },
+ "Field_ShortLine_1468": {
+  "ja": "楽しかったー！",
+  "en": "This has been SO much fun!",
+  "fr": "C'était trop fun !",
+  "it": "È stato superbello!",
+  "de": "Das hat Spaß gemacht!",
+  "es": "¡Lo estoy gozando fuerte!",
+  "zh-Hant": "好開心～！",
+  "ko": "즐거웠당!",
+  "zh-Hans": "真开心～！"
+ },
+ "Field_ShortLine_1469": {
+  "ja": "ただいまー！",
+  "en": "We’re back!",
+  "fr": "On est de retour !",
+  "it": "Rieccoci qui!",
+  "de": "Und schon sind wir wieder zurück!",
+  "es": "¡<$cdef(27)>LaKremie </color>está de vuelta, amigaaas!",
+  "zh-Hant": "我回來啦～！",
+  "ko": "다녀왔습니당!",
+  "zh-Hans": "我回来啦～！"
+ },
+ "Field_ShortLine_1470": {
+  "ja": "それって<$cdef(27)><fqty(1)><$ifull(2653)></color>？",
+  "en": "Is that a <$cdef(27)><fqty(1)><$ifull(2653)></color>?",
+  "fr": "C'est ça, un <$cdef(27)><fqty(1)><$ifull(2653)></color> ?",
+  "it": "Quello è un <$cdef(27)><fqty(1)><$ifull(2653)></color>?",
+  "de": "Ist das etwa ein <$cdef(27)><fqty(1)><$ifull(2653)></color>?",
+  "es": "¿Tienes un <$cdef(27)><fqty(1)><$ifull(2653)></color>?",
+  "zh-Hant": "那是<$cdef(27)><fqty(1)><$ifull(2653)></color>嗎？",
+  "ko": "그거 <$cdef(27)><fqty(1)><$ifull(2653)></color>?",
+  "zh-Hans": "那是<$cdef(27)><fqty(1)><$ifull(2653)></color>？"
  }
 }

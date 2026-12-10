@@ -977,5 +977,49 @@
   "zh-Hant": "麻煩<$etpkkindsp;0(lnum1)>先幫忙裹上<$cdef(27)>泡沫</color>嘍！",
   "ko": "먼저 <$cdef(27)>거품</color>을 뿌려 주십쇼!",
   "zh-Hans": "请先裹上<$cdef(27)>泡沫</color>哟！"
+ },
+ "PokemonReaction_Personality05_0120": {
+  "ja": "写真　どうだったスか？",
+  "en": "How’d the photo stuff go?",
+  "fr": "Alors, ces photos ?",
+  "it": "Collega, che ti hanno detto della foto?",
+  "de": "Und? Schon was wegen dem Foto gehört?",
+  "es": "¿Ha rentado la foto o qué?",
+  "zh-Hant": "照片怎麼樣嘍？",
+  "ko": "사진 반응 어땠슴까?",
+  "zh-Hans": "照片怎么样啦？"
+ },
+ "PokemonReaction_Personality05_0121": {
+  "ja": "完成っス！",
+  "en": "It’s ready, yo!",
+  "fr": "Cool, c'est prêt !",
+  "it": "Lavoro compiuto!",
+  "de": "Geschafft!",
+  "es": "¡Pues ya estaría!",
+  "zh-Hant": "完成！",
+  "ko": "완성임다!",
+  "zh-Hans": "完成了哟！"
+ },
+ "PokemonReaction_Personality05_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>っス！",
+  "en": "Yooo! An <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ! Trop fort !",
+  "it": "Un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Abbiamo svoltato, collega!",
+  "de": "Coolio, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "¡Un <$cdef(27)><fqty(1)><$ifull(2647)></color>! Qué hype.",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>！",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>임다!",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>哟！"
+ },
+ "PokemonReaction_Personality05_0124": {
+  "ja": "行きまっス！",
+  "en": "Here I go!",
+  "fr": "Compte sur moi !",
+  "it": "Ricevuto, collega! Mi avvio!",
+  "de": "Bin gleich da, hehe!",
+  "es": "¡Yasss!",
+  "zh-Hant": "出發嘍！",
+  "ko": "가겠슴다!",
+  "zh-Hans": "出发了哟！"
  }
 }

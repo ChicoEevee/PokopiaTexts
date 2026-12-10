@@ -87,5 +87,8 @@
  "PokemonReaction_Personality13_0115": "……是錯覺吧。",
  "PokemonReaction_Personality13_0116": "這聲音……",
  "PokemonReaction_Personality13_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>呢♪",
- "PokemonReaction_Personality13_0119": "<$etpkkindsp;0(lnum1)>可以先幫忙裹上<$cdef(27)>泡沫</color>嗎？"
+ "PokemonReaction_Personality13_0119": "<$etpkkindsp;0(lnum1)>可以先幫忙裹上<$cdef(27)>泡沫</color>嗎？",
+ "PokemonReaction_Personality13_0120": "照片怎麼樣了呢？",
+ "PokemonReaction_Personality13_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呢。",
+ "PokemonReaction_Personality13_0124": "<$etpkkindfp;0(lnum1)>知道了。"
 }

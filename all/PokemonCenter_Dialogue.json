@@ -187,37 +187,37 @@
   "zh-Hans": "把它摆在喜欢的地方，<br>将拿不下的物品都放进去吧！"
  },
  "PokemonCenter_Dialogue_0030": {
-  "ja": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　すでに<$cdef(27)>CD</color>が<入:はい>っている<br><持:も>っている<$cdef(27)>CD</color>と　<入:い>れかえようかな？",
-  "en": "There’s already a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>. Would you like<br>to swap it out for another <$cdef(27)>CD </color>you have?",
-  "fr": "Un <$cdef(27)>CD</color> est déjà inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Souhaitez-vous le remplacer par celui que vous tenez ?",
-  "it": "Nel <$cdef(27)><fqty(1)><$ifull(1802)> </color>c'è già un <$cdef(27)>CD</color>. Vuoi sostituirlo?",
-  "de": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist bereits eine <$cdef(27)>CD</color>.<br>Möchtest du sie gegen eine andere <$cdef(27)>CD </color>auswechseln?",
-  "es": "Ya hay un <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>¿Quieres introducir otro <$cdef(27)>CD</color> en su lugar?",
-  "zh-Hant": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡已有<$cdef(27)>CD</color>。<br>要更換成您持有的<$cdef(27)>CD</color>嗎？",
-  "ko": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 이미 <$cdef(27)>CD</color>가 들어 있다.<br>가지고 있는 <$cdef(27)>CD</color>와 교체할까?",
-  "zh-Hans": "<$cdef(27)><fqty(1)><$ifull(1802)></color>里已有<$cdef(27)>CD</color>。<br>要替换成拿着的<$cdef(27)>CD</color>吗？"
+  "ja": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っている<br><持:も>っている<$cdef(27)>CD</color>と　<入:い>れかえようかな？",
+  "en": "<oneline>There’s already a <$cdef(27)>CD</color> in the<br><fqty(1)><$cdef(27)><$ifull;0(lnum1)></color>.<slide><br>Would<slide><br>you<slide><br>like<slide><br>to<slide><br>swap<slide><br>it<slide><br>out<slide><br>for<slide><br>another<slide><br><$cdef(27)>CD</color><slide><br>you have?",
+  "fr": "<oneline>Un <$cdef(27)>CD</color> est déjà inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.<slide><br>Souhaitez-vous le remplacer par celui que vous tenez ?",
+  "it": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)> </color>c'è già<br>un <$cdef(27)>CD</color>. Vuoi sostituirlo?",
+  "de": "<oneline><fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält bereits<br>eine<slide><br><$cdef(27)>CD</color>.<slide><br>Möchtest du sie gegen eine andere <$cdef(27)>CD </color>auswechseln?",
+  "es": "<oneline>Ya hay un <$cdef(27)>CD</color> en<br><dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>¿Quieres introducir otro <$cdef(27)>CD</color> en su lugar?",
+  "zh-Hant": "<$cdef(27)><$ifull;0(lnum1)></color>裡放著<$cdef(27)>CD</color>。<br>要更換成您持有的<$cdef(27)>CD</color>嗎？",
+  "ko": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있다.<slide><br>가지고 있는 <$cdef(27)>CD</color>와 교체할까?",
+  "zh-Hans": "<$cdef(27)><$ifull;0(lnum1)></color>里已有<$cdef(27)>CD</color>。<br>要替换成拿着的<$cdef(27)>CD</color>吗？"
  },
  "PokemonCenter_Dialogue_0031": {
-  "ja": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　<$cdef(27)>CD</color>が<入:はい>っていない<br><$cdef(27)>CD</color>を<入:い>れよう",
-  "en": "There’s no <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>. Go ahead and put<br>one in.",
-  "fr": "Aucun <$cdef(27)>CD</color> n'est inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Insérez-en un.",
-  "it": "Non ci sono <$cdef(27)>CD</color> nel <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Inseriscine uno.",
-  "de": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist gerade keine <$cdef(27)>CD</color>.<br>Lege eine <$cdef(27)>CD </color>ein, um Musik abzuspielen.",
-  "es": "Aún no hay ningún <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.<br>Prueba a introducir uno.",
-  "zh-Hant": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡沒有<$cdef(27)>CD</color>。<br>放入<$cdef(27)>CD</color>吧。",
-  "ko": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 <$cdef(27)>CD</color>가 들어 있지 않다.<br><$cdef(27)>CD</color>를 넣자.",
-  "zh-Hans": "<$cdef(27)><fqty(1)><$ifull(1802)></color>中没有<$cdef(27)>CD</color>。<br>把<$cdef(27)>CD</color>放进去吧。"
+  "ja": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っていない<br><$cdef(27)>CD</color>を<入:い>れよう",
+  "en": "<oneline>There’s no <$cdef(27)>CD </color>in the<br><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>Go ahead<slide><br>and<slide><br>put<slide><br>one in.",
+  "fr": "<oneline>Aucun <$cdef(27)>CD</color> n'est inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.<slide><br>Insérez un <$cdef(27)>CD</color> !",
+  "it": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color> non ci sono<br><$cdef(27)>CD</color>. Prova a inserirne uno.",
+  "de": "<oneline><fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält gerade<br>keine<slide><br><$cdef(27)>CD</color>.<slide><br>Lege eine <$cdef(27)>CD </color>ein, um Musik abzuspielen.",
+  "es": "<$cdef(27)><oneline></color>Aún no hay ningún <$cdef(27)>CD</color> en<br><dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.<slide><br>Prueba a introducir uno.",
+  "zh-Hant": "<$cdef(27)><$ifull;0(lnum1)></color>裡沒有<$cdef(27)>CD</color>。<br>放入<$cdef(27)>CD</color>吧。",
+  "ko": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있지 않다.<slide><br><$cdef(27)>CD</color>를 넣자.",
+  "zh-Hans": "<$cdef(27)><$ifull;0(lnum1)></color>中没有<$cdef(27)>CD</color>。<br>把<$cdef(27)>CD</color>放进去吧。"
  },
  "PokemonCenter_Dialogue_0032": {
-  "ja": "<$cdef(27)><fqty(1)><$ifull(1802)></color>には　<$cdef(27)>CD</color>が<入:はい>っている",
-  "en": "There’s a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
-  "fr": "Un <$cdef(27)>CD</color> est inséré dans le <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
-  "it": "Nel <$cdef(27)><fqty(1)><$ifull(1802)> </color>c'è un <$cdef(27)>CD</color>.",
-  "de": "In diesem <$cdef(27)><fqty(1)><$ifull(1802)> </color>ist eine <$cdef(27)>CD</color>.",
-  "es": "Hay un <$cdef(27)>CD</color> en el <$cdef(27)><fqty(1)><$ifull(1802)></color>.",
-  "zh-Hant": "<$cdef(27)><fqty(1)><$ifull(1802)></color>裡有<$cdef(27)>CD</color>。",
-  "ko": "<$cdef(27)><fqty(1)><$ifull(1802)></color>에는 <$cdef(27)>CD</color>가 들어 있다.",
-  "zh-Hans": "<$cdef(27)><fqty(1)><$ifull(1802)></color>里已有<$cdef(27)>CD</color>。"
+  "ja": "<$cdef(27)><$ifull;0(lnum1)></color>には　<$cdef(27)>CD</color>が<入:はい>っている",
+  "en": "There’s a <$cdef(27)>CD </color>in the <$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.",
+  "fr": "<oneline>Un <$cdef(27)>CD</color> est inséré dans<br><dart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
+  "it": "<oneline><fcap><itin;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)> </color>c'è un <$cdef(27)>CD</color>.",
+  "de": "<fqty(1)><fcap><dart;0()><$cdef(27)><$ifull;0(lnum1)> </color>enthält eine <$cdef(27)>CD</color>.",
+  "es": "Hay un <$cdef(27)>CD</color> en <dart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>.",
+  "zh-Hant": "<$cdef(27)><$ifull;0(lnum1)></color>裡放著<$cdef(27)>CD</color>。",
+  "ko": "<$cdef(27)><$ifull;0(lnum1)></color>에는<br><$cdef(27)>CD</color>가 들어 있다.",
+  "zh-Hans": "<$cdef(27)><$ifull;0(lnum1)></color>里已有<$cdef(27)>CD</color>。"
  },
  "PokemonCenter_Dialogue_0038": {
   "ja": "<$cdef(27)>パソコン</color>に<回収:かいしゅう>された　<持:も>ちものを<br><受:う>け<取:と>った！",
@@ -451,14 +451,58 @@
   "zh-Hans": "尝试前往地图标示的地方，<br>用<$cdef(27)><fqty(1)><$ifull(2793)></color>寻宝吧！"
  },
  "PokemonCenter_Dialogue_0089": {
-  "ja": "<手:て>に<入:い>れた　<地図:ちず>は<br><$cdef(27)>コレクション（うみぞこ）</color>の<$cdef(27)>ニンゲンのきろく</color>で<slide><br>いつでも　<見返:みかえ>せますよ",
-  "en": "You can look at your treasure map at any time in the<br><$cdef(27)>Human Records</color> section of the <$cdef(27)>Collection (Basin)</color> menu.",
+  "ja": "<手:て>に<入:い>れた　<地図:ちず>は<br><$cdef(27)>コレクション（ブクブク）</color>の<$cdef(27)>ニンゲンのきろく</color>で<slide><br>いつでも　<見返:みかえ>せますよ",
+  "en": "You can look at your treasure map at any time in the<br><$cdef(27)>Human Records</color> section of the <$cdef(27)>Collection (Bubbly)</color> menu.",
   "fr": "Vous pouvez consulter les cartes que vous avez trouvées<br>en accédant aux <$cdef(27)>écrits d'êtres humains</color> du menu<slide><br>« <$cdef(27)>Collections (Fonds-Bulleux)</color> ».",
-  "it": "Puoi controllare quando vuoi le mappe del tesoro che hai<br>ottenuto consultando la sezione \"<$cdef(27)>Ricordi degli umani</color>\"<slide><br>della schermata \"<$cdef(27)>Collezioni (fondale)</color>\".",
+  "it": "Puoi controllare quando vuoi le mappe del tesoro che hai<br>ottenuto consultando la sezione \"<$cdef(27)>Ricordi degli umani</color>\"<slide><br>della schermata \"<$cdef(27)>Collezioni (Fondale Bolleblub)</color>\".",
   "de": "Erhaltene Karten kannst du dir jederzeit im Abschnitt<br><$cdef(27)>Menschendokumente</color> unter dem Menüpunkt<slide><br><$cdef(27)>Sammlung (Blubbmeeria)</color> ansehen.",
   "es": "Puedes ver los mapas que has conseguido en la sección<br>de <$cdef(27)>notas humanas</color> de la <$cdef(27)>colección de la Cuenca Coralina</color>.",
-  "zh-Hant": "獲得的地圖可以隨時從<br><$cdef(27)>收藏（海底）</color>的<$cdef(27)>人類的紀錄</color>再次確認。",
-  "ko": "획득한 지도는<br><$cdef(27)>컬렉션(해저)</color>의 <$cdef(27)>인간의 기록</color>에서<slide><br>언제든지 다시 확인할 수 있습니다.",
-  "zh-Hans": "获得的地图可以随时在<br><$cdef(27)>收藏（海底）</color>的<$cdef(27)>人类的记录</color>中查看。"
+  "zh-Hant": "獲得的地圖可以隨時從<br><$cdef(27)>收藏（冒泡泡）</color>的<$cdef(27)>人類的紀錄</color>再次確認。",
+  "ko": "획득한 지도는<br><$cdef(27)>컬렉션(보글보글)</color>의 <$cdef(27)>인간의 기록</color>에서<slide><br>언제든지 다시 확인할 수 있습니다.",
+  "zh-Hans": "获得的地图可以随时在<br><$cdef(27)>收藏（冒泡泡）</color>的<$cdef(27)>人类的记录</color>中查看。"
+ },
+ "PokemonCenter_Dialogue_0090": {
+  "ja": "アクセサリーを　<拾:ひろ>ったあなたに<br>ここで　ワンポイントアドバイスー！",
+  "en": "Now that you’ve picked up an accessory, here’s a tip!",
+  "fr": "Voici une astuce, maintenant que vous avez ramassé<br>un accessoire !",
+  "it": "Ecco un piccolo consiglio per te che hai appena trovato<br>un accessorio!",
+  "de": "Hier ist ein Tipp für fleißige Accessoire-Sammler!",
+  "es": "Ahora que has encontrado un accesorio, te vendrá bien<br>saber una cosa.",
+  "zh-Hant": "這裡有個貼心小建議，<br>要給撿到了飾品的您～！",
+  "ko": "액세서리를 습득한 당신에게<br>원 포인트 어드바이스!",
+  "zh-Hans": "这里有个小建议<br>给捡到饰品的你～！"
+ },
+ "PokemonCenter_Dialogue_0091": {
+  "ja": "この<$cdef(27)><$islandname;0(9)></color>では<br>アクセサリーが　たくさん<手:て>に<入:はい>りますが･･･",
+  "en": "On a <$cdef(27)><$islandname;0(9)></color>, you can find all sorts of<br>accessories...",
+  "fr": "Vous trouverez de nombreux accessoires comme celui-ci<br>sur l'<$cdef(27)><$islandname;0(9)></color>...",
+  "it": "Su un'<$cdef(27)><flow><$islandname;0(9)> </color>puoi ottenere<br>un sacco di accessori.",
+  "de": "<oneline>Auf einer <$cdef(27)><$islandname;0(9)></color> kann man zwar viele<br>Accessoires<slide><br>erhalten...",
+  "es": "En esta <$cdef(27)><$islandname;0(9)></color> puedes conseguir<br>un montón de accesorios, pero...",
+  "zh-Hant": "在這個<$cdef(27)><$islandname;0(9)></color><br>能獲得很多飾品，不過……",
+  "ko": "이 <$cdef(27)><$islandname;0(9)></color>에서는<br>액세서리를 잔뜩 획득할 수 있습니다만...",
+  "zh-Hans": "在这个<$cdef(27)><$islandname;0(9)></color>上，<br>可以获得很多饰品……"
+ },
+ "PokemonCenter_Dialogue_0092": {
+  "ja": "<$cdef(27)><$cname(74)></color>は　アクセサリーを<持:も>っていなくても<br>それを<身:み>につけた<姿:すがた>に　<$cdef(27)>へんしん</color>できます<clear><br><衣装:いしょう>を<変:か>えるときと　<同:おな>じように<br><鏡:かがみ>の<前:まえ>で　<姿:すがた>を<変:か>えてみましょう！",
+  "en": "But! As a <$cdef(27)><$cname(74)></color>, you don’t actually need to carry around<br>accessories—you can just <$cdef(27)>transform </color>to wear them!<clear><br>You can change your accessories by looking in a mirror,<br>just like when you change your outfit!",
+  "fr": "Mais en tant que <$cdef(27)><$cname(74)></color>, vous n'avez pas besoin<br>d'avoir l'accessoire avec vous pour pouvoir le porter.<slide><br>Il suffit de vous <$cdef(27)>transformer</color> !<clear><br>Comme pour changer de tenue, placez-vous devant un<br>miroir pour ajouter des accessoires à votre apparence !",
+  "it": "La tua <$cdef(27)>trasformazione </color>può includere degli accessori<br>anche se in realtà non li hai con te.<clear><br>Prova ad aggiungerli esaminando uno specchio, come<br>quando cambi la tua acconciatura o i tuoi vestiti!",
+  "de": "Aber <$cdef(27)><$cname(74)></color> kann sich auch so <$cdef(27)>verwandeln</color>, dass es<br>Accessoires trägt, die es gar nicht besitzt.<clear><br>Das funktioniert genau wie ein Outfitwechsel.<br>Probier es doch mal vor einem Spiegel aus!",
+  "es": "Al ser un <$cdef(27)><$cname(74)></color>, no necesitas tener contigo un accesorio<br>para poder ponértelo. ¡Solo tienes que <$cdef(27)>transformarte</color>!<clear><br>Puedes copiarlos cambiando de aspecto delante de<br>un espejo, tal y como haces con la ropa.",
+  "zh-Hant": "<$cdef(27)><$cname(74)></color>即使未持有飾品，<br>也能<$cdef(27)>變身</color>成戴上了飾品的樣子。<clear><br>就像換裝時一樣，<br>在鏡子前改變外觀看看吧！",
+  "ko": "<$cdef(27)><$cname(74)></color>은 액세서리를 가지고 있지 않아도<br>그것을 착용한 모습으로 <$cdef(27)>변신</color>할 수 있습니다.<clear><br>복장을 바꿀 때와 마찬가지로<br>거울 앞에서 모습을 바꿔 봅시다!",
+  "zh-Hans": "不过<$cdef(27)><$cname(74)></color>即使没持有饰品，<br>也能<$cdef(27)>变身</color>成佩戴着饰品的模样。<clear><br>就像更换服装一样，<br>试试在镜子前改变模样吧！"
+ },
+ "PokemonCenter_Dialogue_0093": {
+  "ja": "オシャレを<楽:たの>しんでいる　あなたに<br>ここで　ワンポイントアドバイスー！<clear><br>アクセサリーを<着:つ>けたポケモンに　<近:ちか>づいて<br><$keyicon(153)>を<押:お>すと　アクセサリーを<外:はず>すことができます<clear><br>ポケモンたちの　アクセサリーを<着:つ>け<外:はず>しして<br><最高:さいこう>のコーデを　<見:み>つけちゃいましょう！",
+  "en": "Now that you’re having fun with fashion, here’s a tip!<clear><br>If you get close to a Pokémon that’s wearing accessories<br>and press <$keyicon(153)>, you can take off their accessories!<clear><br>Experiment with a Pokémon’s best look by putting on and<br>taking off different accessories!",
+  "fr": "Maintenant que vous vous y connaissez un peu plus<br>en mode, voici une petite astuce !<clear><br>Pour retirer un accessoire à un Pokémon, approchez-vous<br>de lui et appuyez sur <$keyicon(153)>.<clear><br>N'hésitez pas à changer les accessoires des Pokémon<br>jusqu'à ce que vous leur trouviez le look parfait !",
+  "it": "Ecco un piccolo consiglio per te che ami la moda!<clear><br>Se vuoi che un Pokémon si tolga uno o più accessori,<br>avvicinati e premi <$keyicon(153)> per parlargli.<clear><br>Trova l'abbinamento perfetto, facendogli indossare<br>o togliere tanti accessori diversi!",
+  "de": "Ein kleiner Tipp für eine Stilikone wie dich!<clear><br>Wenn du an ein Pokémon herantrittst, das ein Accessoire<br>trägt, kannst du dieses entfernen, indem du <$keyicon(153)> drückst.<clear><br>Versuche, mit einer cleveren Kombination von Accessoires<br>das beste Outfit für jedes Pokémon zusammenzustellen!",
+  "es": "¡Un truco para que nada te pare cuando estás disfrutando<br>de la moda!<clear><br>Puedes acercarte a cualquier Pokémon que lleve uno o<br>más accesorios y pulsar <$keyicon(153)> para quitárselos.<clear><br>¡Así podrás gestionar su look más fácilmente hasta dar<br>con el conjunto ideal para cada uno!",
+  "zh-Hant": "這裡有個貼心小建議<br>要給正在享受打扮樂趣的您～！<clear><br>只要靠近已經戴上飾品的寶可夢並按下<$keyicon(153)>，<br>就能取下飾品。<clear><br>試著為寶可夢們戴上或取下飾品，<br>找出最完美的搭配吧！",
+  "ko": "꾸미기를 즐기는 당신에게<br>여기서 원 포인트 어드바이스!<clear><br>액세서리를 착용한 포켓몬에게 다가가 <$keyicon(153)>를 누르면<br>액세서리 착용을 해제시킬 수 있습니다.<clear><br>포켓몬들에게 액세서리를 착용시키거나 해제시키며<br>최고의 코디를 발견해 봅시다!",
+  "zh-Hans": "正在享受打扮乐趣的您，<br>这里有个小建议～！<clear><br>靠近戴了饰品的宝可梦，<br>按<$keyicon(153)>即可取下饰品。<clear><br>给宝可梦们戴上和取下饰品，<br>尝试找出最佳的搭配吧！"
  }
 }

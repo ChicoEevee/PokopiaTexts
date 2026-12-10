@@ -85,6 +85,8 @@
  "Building_Name_0078_AtLocation": "au temple de la mer",
  "Building_Name_0080_Name": "tour de l'horloge Lamantine",
  "Building_Name_0080_AtLocation": "à la tour de l'horloge Lamantine",
+ "Building_Name_0081_Name": "gâteau convivial",
+ "Building_Name_0081_AtLocation": "au gâteau convivial",
  "Building_Name_0100_Name": "parc relaxant",
  "Building_Name_0100_AtLocation": "au parc relaxant",
  "Building_Name_0101_Name": "maison rose",
@@ -118,5 +120,9 @@
  "Building_Name_0115_Name": "laboratoire",
  "Building_Name_0115_AtLocation": "au laboratoire",
  "Building_Name_0116_Name": "supermarché",
- "Building_Name_0116_AtLocation": "au supermarché"
+ "Building_Name_0116_AtLocation": "au supermarché",
+ "Building_Name_0117_Name": "maison gourmandise",
+ "Building_Name_0117_AtLocation": "à la maison gourmandise",
+ "Building_Name_0118_Name": "boutique de vêtements",
+ "Building_Name_0118_AtLocation": "à la boutique de vêtements"
 }

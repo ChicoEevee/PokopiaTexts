@@ -361,5 +361,27 @@
   "zh-Hant": "是<$cdef(27)><$ifull;0(lnum1)></color>哪！",
   "ko": "<$cdef(27)><$ifull;0(lnum1)></color><ko(6)>구먼!",
   "zh-Hans": "是<$cdef(27)><$ifull;0(lnum1)></color>啊！"
+ },
+ "PokemonReaction_Personality17_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>じゃのう",
+  "en": "It’s an <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "fr": "Ho ho ho ! C'est une <$cdef(27)><fqty(1)><$ifull(2647)></color> !",
+  "it": "Perliana, un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "de": "Oho, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "Un <$cdef(27)><fqty(1)><$ifull(2647)></color>... Veamos.",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>哪。",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>로구먼",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>啊。"
+ },
+ "PokemonReaction_Personality17_0124": {
+  "ja": "わかったぞ",
+  "en": "All right.",
+  "fr": "C'est entendu.",
+  "it": "Molto bene!",
+  "de": "Jawohl!",
+  "es": "¡Comprendo!",
+  "zh-Hant": "<$etpkkindfp;0(lnum1)>知道了。",
+  "ko": "알겠네",
+  "zh-Hans": "明白了。"
  }
 }

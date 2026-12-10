@@ -32,6 +32,17 @@
   "ko": "그 외",
   "zh-Hans": "其他"
  },
+ "ItemCategory_Name_0007": {
+  "ja": "アクセサリー",
+  "en": "Accessories",
+  "fr": "Accessoires",
+  "it": "Accessori",
+  "de": "Accessoires",
+  "es": "Accesorios",
+  "zh-Hant": "飾品",
+  "ko": "액세서리",
+  "zh-Hans": "饰品"
+ },
  "ItemCategory_Name_0008": {
   "ja": "ブロック",
   "en": "Blocks",

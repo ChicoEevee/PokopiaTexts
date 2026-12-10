@@ -295,5 +295,60 @@
   "zh-Hant": "運動員裝扮",
   "ko": "애슬리트 코디",
   "zh-Hans": "运动员装扮"
+ },
+ "Outfit_Name_0042": {
+  "ja": "おちついたコーデ",
+  "en": "Calm outfit",
+  "fr": "Tenue calme",
+  "it": "Completo calmo",
+  "de": "Ruhiges Outfit",
+  "es": "conjunto calmado",
+  "zh-Hant": "沉穩裝扮",
+  "ko": "차분한 코디",
+  "zh-Hans": "沉稳装扮"
+ },
+ "Outfit_Name_0043": {
+  "ja": "ハイセンスなコーデ",
+  "en": "Serene outfit",
+  "fr": "Tenue sereine",
+  "it": "Completo sereno",
+  "de": "Stylishes Outfit",
+  "es": "conjunto sereno",
+  "zh-Hant": "高品味裝扮",
+  "ko": "세련된 코디",
+  "zh-Hans": "高品味装扮"
+ },
+ "Outfit_Name_0044": {
+  "ja": "おしとやかなコーデ",
+  "en": "Graceful outfit",
+  "fr": "Tenue gracieuse",
+  "it": "Completo compostezza",
+  "de": "Anmutiges Outfit",
+  "es": "conjunto primoroso",
+  "zh-Hant": "淑女裝扮",
+  "ko": "단아한 코디",
+  "zh-Hans": "淑雅装扮"
+ },
+ "Outfit_Name_0045": {
+  "ja": "ブッこわしコーデ",
+  "en": "Beatdown outfit",
+  "fr": "Tenue rebelle",
+  "it": "Completo spietato",
+  "de": "Gnadenloses Outfit",
+  "es": "conjunto de amo del cotarro",
+  "zh-Hant": "破壞裝扮",
+  "ko": "박살 코디",
+  "zh-Hans": "破坏装扮"
+ },
+ "Outfit_Name_0046": {
+  "ja": "めんせつかんコーデ",
+  "en": "Interviewer outfit",
+  "fr": "Tenue de responsable d'examen",
+  "it": "Completo esaminatrice",
+  "de": "Prüfungs-Outfit",
+  "es": "conjunto de entrevistadora",
+  "zh-Hant": "面試官裝扮",
+  "ko": "면접관 코디",
+  "zh-Hans": "面试官装扮"
  }
 }

@@ -87,5 +87,9 @@
  "PokemonReaction_Personality09_0115": "Euh... Je crois que j'imagine des choses...",
  "PokemonReaction_Personality09_0116": "Ce bruit... Qu'est-ce que c'était ?",
  "PokemonReaction_Personality09_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>...",
- "PokemonReaction_Personality09_0119": "Est-ce que tu pourrais d'abord l'arroser d'<$cdef(27)>écume</color>... ?"
+ "PokemonReaction_Personality09_0119": "Est-ce que tu pourrais d'abord l'arroser d'<$cdef(27)>écume</color>... ?",
+ "PokemonReaction_Personality09_0120": "Alors, euh... tes photos stylées... ça a donné quoi ?",
+ "PokemonReaction_Personality09_0121": "Hmmm... C'est prêt...",
+ "PokemonReaction_Personality09_0122": "Oh... Une <$cdef(27)><fqty(1)><$ifull(2647)></color>... Cool... !",
+ "PokemonReaction_Personality09_0124": "D-d'accord... !"
 }

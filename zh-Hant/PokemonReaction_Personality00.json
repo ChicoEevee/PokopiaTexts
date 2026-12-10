@@ -87,5 +87,9 @@
  "PokemonReaction_Personality00_0115": "嗯～……是<$etpkkindfp;0(lnum1)>想太多了嗎。",
  "PokemonReaction_Personality00_0116": "剛剛是不是有聲音？",
  "PokemonReaction_Personality00_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>耶～",
- "PokemonReaction_Personality00_0119": "先把<$cdef(27)>泡沫</color>弄上去吧。"
+ "PokemonReaction_Personality00_0119": "先把<$cdef(27)>泡沫</color>弄上去吧。",
+ "PokemonReaction_Personality00_0120": "照片怎麼樣了～？",
+ "PokemonReaction_Personality00_0121": "完成～！",
+ "PokemonReaction_Personality00_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>耶～",
+ "PokemonReaction_Personality00_0124": "<$etpkkindfp;0(lnum1)>知道了～"
 }

@@ -87,5 +87,9 @@
  "PokemonReaction_Personality11_0115": "¿Me habrá jugado una mala pasada la imaginación?",
  "PokemonReaction_Personality11_0116": "Ese sonido resulta harto sospechoso...",
  "PokemonReaction_Personality11_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>.",
- "PokemonReaction_Personality11_0119": "Recomiendo cubrir esto de <$cdef(27)>burbujas </color>primero."
+ "PokemonReaction_Personality11_0119": "Recomiendo cubrir esto de <$cdef(27)>burbujas </color>primero.",
+ "PokemonReaction_Personality11_0120": "¿Le has mostrado la foto?",
+ "PokemonReaction_Personality11_0121": "No ha quedado nada mal.",
+ "PokemonReaction_Personality11_0122": "Oh, pero si se trata de un <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+ "PokemonReaction_Personality11_0124": "Como desees."
 }

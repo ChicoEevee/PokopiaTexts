@@ -977,5 +977,49 @@
   "zh-Hant": "希望<$etpkkindsp;0(lnum1)>可以先幫忙裹上<$cdef(27)>泡沫</color>～",
   "ko": "먼저 <$cdef(27)>거품</color>을 뿌려 주면 기쁠 거야",
   "zh-Hans": "希望可以先裹上<$cdef(27)>泡沫</color>～"
+ },
+ "PokemonReaction_Personality12_0120": {
+  "ja": "写真　どうだった～？",
+  "en": "How was the phoooto?",
+  "fr": "Alors, tes photos... ça a donné quoi ?",
+  "it": "Hai fatto valutaaare la foto?",
+  "de": "Naaa, was is’ mit dem Foto?",
+  "es": "La fotico... ¿bien?",
+  "zh-Hant": "照片的結果怎麼樣～？",
+  "ko": "사진은 반응이 어땠어?",
+  "zh-Hans": "照片怎么样～？"
+ },
+ "PokemonReaction_Personality12_0121": {
+  "ja": "完成したよぉ～",
+  "en": "Allll finished.",
+  "fr": "Ouaiiis, c'est terminééé... !",
+  "it": "Tutto prontooo!",
+  "de": "Feeertig.",
+  "es": "¡Hale, una cosica menos!",
+  "zh-Hant": "完成囉～",
+  "ko": "완성했어",
+  "zh-Hans": "完成了哦～"
+ },
+ "PokemonReaction_Personality12_0122": {
+  "ja": "<$cdef(27)><fqty(1)><$ifull(2647)></color>だね～",
+  "en": "Ohhh... An <$cdef(27)><fqty(1)><$ifull(2647)></color>...",
+  "fr": "Une <$cdef(27)><fqty(1)><$ifull(2647)></color> ? Coooool... !",
+  "it": "Abbiamo un bel <$cdef(27)><fqty(1)><$ifull(2647)></color> qui, eh?",
+  "de": "Groovy, eine <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+  "es": "Bonico el <$cdef(27)><fqty(1)><$ifull(2647)></color>.",
+  "zh-Hant": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>耶～",
+  "ko": "<$cdef(27)><fqty(1)><$ifull(2647)></color>구나",
+  "zh-Hans": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>呀～"
+ },
+ "PokemonReaction_Personality12_0124": {
+  "ja": "行くよ～",
+  "en": "Off I go...",
+  "fr": "J'y vaaais...",
+  "it": "Allora vaaado, eh!",
+  "de": "Und looos.",
+  "es": "Voy, voy...",
+  "zh-Hant": "出發吧～",
+  "ko": "갈게",
+  "zh-Hans": "出发啦～"
  }
 }

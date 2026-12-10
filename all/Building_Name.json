@@ -945,6 +945,28 @@
   "ko": "쥬레곤 시계탑",
   "zh-Hans": "白海狮钟塔"
  },
+ "Building_Name_0081_Name": {
+  "ja": "パーティーケーキ",
+  "en": "party cake",
+  "fr": "gâteau convivial",
+  "it": "Torta da festa",
+  "de": "Partykuchen",
+  "es": "tarta de fiesta",
+  "zh-Hant": "派對蛋糕",
+  "ko": "파티 케이크",
+  "zh-Hans": "派对蛋糕"
+ },
+ "Building_Name_0081_AtLocation": {
+  "ja": "",
+  "en": "by the party cake",
+  "fr": "au gâteau convivial",
+  "it": "intorno alla Torta da festa",
+  "de": "beim Partykuchen",
+  "es": "en la tarta de fiesta",
+  "zh-Hant": "派對蛋糕",
+  "ko": "파티 케이크",
+  "zh-Hans": "派对蛋糕"
+ },
  "Building_Name_0100_Name": {
   "ja": "いやしのこうえん",
   "en": "relaxing park",
@@ -1318,5 +1340,49 @@
   "zh-Hant": "超級市場",
   "ko": "슈퍼마켓",
   "zh-Hans": "超市"
+ },
+ "Building_Name_0117_Name": {
+  "ja": "スイーツないえ",
+  "en": "confectionery house",
+  "fr": "maison gourmandise",
+  "it": "Casa di dolciumi",
+  "de": "Süßigkeitenhäuschen",
+  "es": "casa dulce",
+  "zh-Hant": "甜點小家",
+  "ko": "스위츠집",
+  "zh-Hans": "甜点之家"
+ },
+ "Building_Name_0117_AtLocation": {
+  "ja": "",
+  "en": "at the confectionery house",
+  "fr": "à la maison gourmandise",
+  "it": "alla Casa di dolciumi",
+  "de": "beim Süßigkeitenhäuschen",
+  "es": "en la casa dulce",
+  "zh-Hant": "甜點小家",
+  "ko": "스위츠집",
+  "zh-Hans": "甜点之家"
+ },
+ "Building_Name_0118_Name": {
+  "ja": "アパレルショップ",
+  "en": "fashion boutique",
+  "fr": "boutique de vêtements",
+  "it": "Negozio di abbigliamento",
+  "de": "Modeladen",
+  "es": "boutique de ropa",
+  "zh-Hant": "服飾店",
+  "ko": "어패럴숍",
+  "zh-Hans": "服饰店"
+ },
+ "Building_Name_0118_AtLocation": {
+  "ja": "",
+  "en": "at the fashion boutique",
+  "fr": "à la boutique de vêtements",
+  "it": "al Negozio di abbigliamento",
+  "de": "beim Modeladen",
+  "es": "en la boutique de ropa",
+  "zh-Hant": "服飾店",
+  "ko": "어패럴숍",
+  "zh-Hans": "服饰店"
  }
 }

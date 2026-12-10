@@ -89,5 +89,9 @@
  "PokemonReaction_Personality02_0115": "Mah, forse mi sbaglio...",
  "PokemonReaction_Personality02_0116": "Oh? E questo rumore...?",
  "PokemonReaction_Personality02_0117": "Uauh, <iart;0()><$cdef(27)><fqty(1)><$ifull;0(lnum1)></color>!",
- "PokemonReaction_Personality02_0119": "Senza <$cdef(27)>bolle</color> la vedo difficile..."
+ "PokemonReaction_Personality02_0119": "Senza <$cdef(27)>bolle</color> la vedo difficile...",
+ "PokemonReaction_Personality02_0120": "Hai mostrato la foto?",
+ "PokemonReaction_Personality02_0121": "Ci siamo, è pronto!",
+ "PokemonReaction_Personality02_0122": "Uauh! È un <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality02_0124": "Ok, in posizione!"
 }

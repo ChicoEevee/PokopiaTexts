@@ -86,5 +86,9 @@
  "PokemonReaction_Personality10_0114": "Get rid o’ that thing up there.",
  "PokemonReaction_Personality10_0115": "Eyes mus’ be playin’ tricks on me...",
  "PokemonReaction_Personality10_0116": "What’s that noise?!",
- "PokemonReaction_Personality10_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!"
+ "PokemonReaction_Personality10_0117": "<fcap><iart;0()><$cdef(27)><fqty(1)><class><$ifull;0(lnum1)></color>!",
+ "PokemonReaction_Personality10_0120": "Did ya show off that photo?",
+ "PokemonReaction_Personality10_0121": "Now that’s a job well done, if I do say so myself!",
+ "PokemonReaction_Personality10_0122": "Well, I’ll be! An <$cdef(27)><fqty(1)><$ifull(2647)></color>!",
+ "PokemonReaction_Personality10_0124": "Got it!"
 }

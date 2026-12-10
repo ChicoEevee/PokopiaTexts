@@ -87,5 +87,9 @@
  "PokemonReaction_Personality08_0115": "應該真的是錯覺！",
  "PokemonReaction_Personality08_0116": "這聲音是！？",
  "PokemonReaction_Personality08_0117": "是<$cdef(27)><$ifull;0(lnum1)></color>～！",
- "PokemonReaction_Personality08_0119": "沒有裹著<$cdef(27)>泡沫</color>的話可能沒辦法耶～"
+ "PokemonReaction_Personality08_0119": "沒有裹著<$cdef(27)>泡沫</color>的話可能沒辦法耶～",
+ "PokemonReaction_Personality08_0120": "照片結果怎麼樣啦～？",
+ "PokemonReaction_Personality08_0121": "搞定啦～！",
+ "PokemonReaction_Personality08_0122": "是<$cdef(27)><fqty(1)><$ifull(2647)></color>～！",
+ "PokemonReaction_Personality08_0124": "了解！"
 }

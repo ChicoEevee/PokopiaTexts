@@ -1,4 +1,8 @@
 {
  "LinkPlay_Prompt_0001": "What do you want to do?",
- "LinkPlay_Prompt_0002": "Enter a magic number?"
+ "LinkPlay_Prompt_0002": "Enter a magic number?",
+ "LinkPlay_Prompt_0003": "Which slot would you like to use?",
+ "LinkPlay_Prompt_0004": "How would you like to generate it?",
+ "LinkPlay_Prompt_0005": "Please choose a size.",
+ "LinkPlay_Prompt_0006": "Please choose an island."
 }
